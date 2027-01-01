@@ -1,0 +1,16 @@
+# oc · Occupant – Ocupado
+
+- `Occupant` — [Occupant(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MonsterTactics.cs#L1324)
+- `Occupant` — [Occupant(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MonsterTactics.cs#L1355)
+- `Occupant` — [Occupant(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MonsterTactics.cs#L2837)
+- `Occupant` — [Occupant(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MonsterTactics.Planner.cs#L103)
+- `OccupantOf` — [Jondo.Unity.Server.Managers.MonsterTactics.Simulation.OccupantOf(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MonsterTactics.Planner.cs#L898)
+- `OccupantOf` — [Jondo.Unity.World.Fights.FightInstance.OccupantOf(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.World/Fights/FightInstance.cs#L1791)
+- `Occupants` — [Jondo.Unity.Server.Managers.Equipment.Occupants(Jondo.Unity.Server.Network.GameSession, int, long)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Equipment.cs#L513)
+- `OccupantThen` — [OccupantThen(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightPortals.cs#L87)
+- `Occupied` — [Jondo.Unity.Server.Dofus2.Dofus2Fight.Occupied(Jondo.Unity.Server.Dofus2.Dofus2Fighter)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs#L818)
+- `Occupied` — [Jondo.Unity.Server.Handlers.FightHandler.Occupied(Jondo.Unity.World.Fights.FightInstance, int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L14483)
+- `Occupied` — [Jondo.Unity.Server.Managers.MonsterTactics.Board.Occupied(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MonsterTactics.cs#L552)
+- `Occupies` — [Jondo.Unity.World.Fights.Fighter.Occupies(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.World/Fights/Fighter.cs#L151)
+- `OcraCharges` — [Jondo.Unity.Server.Network.ControlApi.OcraCharges(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.Server.Network.ControlApi.Scenario)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/ControlApiScenarios.cs#L750)
+- `Ocupado` — [Jondo.Unity.Launcher.UI.MainWindow.Ocupado(bool)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Launcher/UI/MainWindow.axaml.cs#L1444)

@@ -1,0 +1,621 @@
+{
+  "route": "diag-protocol",
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "profile": "default",
+  "configuration": "Debug",
+  "scope": "All unambiguous declarations mapped from existing evidence; direct relationships only; no runtime validation. Counts refer to retained graph roles, not complete invocation coverage.",
+  "evidenceMapped": 5,
+  "evidenceTotal": 6,
+  "roots": [
+    {
+      "symbol": "F:Jondo.Unity.Protocol.Game.Wire.GameCodec.JondoVersion",
+      "assembly": "Jondo.Unity.Protocol.Game.Wire",
+      "display": "Jondo.Unity.Protocol.Game.Wire.GameCodec.JondoVersion",
+      "path": "Jondo.Unity.Protocol.Game.Wire/GameCodec.cs",
+      "line": 19,
+      "end": 19,
+      "incomingCount": 0,
+      "outgoingCount": 0,
+      "card": "diag-protocol/01-jondoversion.md",
+      "incoming": [],
+      "outgoing": []
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Network.GameNodeProxy.RecordUnmatchedCompatibilityRequest(Jondo.Unity.Server.Network.GameSession,System.Byte[],Jondo.Unity.Protocol.Game.GameFrame,System.String,System.Action{Jondo.Unity.Server.Network.RejectedRequest})",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Network.GameNodeProxy.RecordUnmatchedCompatibilityRequest(Jondo.Unity.Server.Network.GameSession, byte[], Jondo.Unity.Protocol.Game.GameFrame?, string?, System.Action<Jondo.Unity.Server.Network.RejectedRequest>?)",
+      "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+      "line": 439,
+      "end": 449,
+      "incomingCount": 2,
+      "outgoingCount": 2,
+      "card": "diag-protocol/02-recordunmatchedcompatibilityrequest.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 402
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.DispatchLegacyAsync(Jondo.Unity.Protocol.Game.GameFrame,System.String)\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:178:24",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 178,
+            "name": "DispatchLegacyAsync",
+            "display": "DispatchLegacyAsync(Jondo.Unity.Protocol.Game.GameFrame?, string?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.RecordUnmatchedCompatibilityRequest(Jondo.Unity.Server.Network.GameSession,System.Byte[],Jondo.Unity.Protocol.Game.GameFrame,System.String,System.Action{Jondo.Unity.Server.Network.RejectedRequest})\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:439:29",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 439,
+            "name": "RecordUnmatchedCompatibilityRequest",
+            "display": "Jondo.Unity.Server.Network.GameNodeProxy.RecordUnmatchedCompatibilityRequest(Jondo.Unity.Server.Network.GameSession, byte[], Jondo.Unity.Protocol.Game.GameFrame?, string?, System.Action<Jondo.Unity.Server.Network.RejectedRequest>?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.GameNodeProxy.RecordUnmatchedCompatibilityRequest(Jondo.Unity.Server.Network.GameSession, byte[], Jondo.Unity.Protocol.Game.GameFrame?, string?, System.Action<Jondo.Unity.Server.Network.RejectedRequest>?)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 434
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.RecordUnmatchedCompatibilityRequest(Jondo.Unity.Server.Network.GameSession,System.Byte[],System.Action{Jondo.Unity.Server.Network.RejectedRequest})\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:428:30",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 428,
+            "name": "RecordUnmatchedCompatibilityRequest",
+            "display": "Jondo.Unity.Server.Network.GameNodeProxy.RecordUnmatchedCompatibilityRequest(Jondo.Unity.Server.Network.GameSession, byte[], System.Action<Jondo.Unity.Server.Network.RejectedRequest>?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.RecordUnmatchedCompatibilityRequest(Jondo.Unity.Server.Network.GameSession,System.Byte[],Jondo.Unity.Protocol.Game.GameFrame,System.String,System.Action{Jondo.Unity.Server.Network.RejectedRequest})\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:439:29",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 439,
+            "name": "RecordUnmatchedCompatibilityRequest",
+            "display": "Jondo.Unity.Server.Network.GameNodeProxy.RecordUnmatchedCompatibilityRequest(Jondo.Unity.Server.Network.GameSession, byte[], Jondo.Unity.Protocol.Game.GameFrame?, string?, System.Action<Jondo.Unity.Server.Network.RejectedRequest>?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.GameNodeProxy.RecordUnmatchedCompatibilityRequest(Jondo.Unity.Server.Network.GameSession, byte[], Jondo.Unity.Protocol.Game.GameFrame?, string?, System.Action<Jondo.Unity.Server.Network.RejectedRequest>?)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 444
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.RecordUnmatchedCompatibilityRequest(Jondo.Unity.Server.Network.GameSession,System.Byte[],Jondo.Unity.Protocol.Game.GameFrame,System.String,System.Action{Jondo.Unity.Server.Network.RejectedRequest})\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:439:29",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 439,
+            "name": "RecordUnmatchedCompatibilityRequest",
+            "display": "Jondo.Unity.Server.Network.GameNodeProxy.RecordUnmatchedCompatibilityRequest(Jondo.Unity.Server.Network.GameSession, byte[], Jondo.Unity.Protocol.Game.GameFrame?, string?, System.Action<Jondo.Unity.Server.Network.RejectedRequest>?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.RequestDiagnostics.Describe(Jondo.Unity.Server.Network.GameSession,System.Byte[],Jondo.Unity.Protocol.Game.GameFrame,System.String)\u001fJondo.Unity.Server/Network/RequestDiagnostics.cs:13:37",
+            "path": "Jondo.Unity.Server/Network/RequestDiagnostics.cs",
+            "line": 13,
+            "name": "Describe",
+            "display": "Jondo.Unity.Server.Network.RequestDiagnostics.Describe(Jondo.Unity.Server.Network.GameSession, byte[], Jondo.Unity.Protocol.Game.GameFrame?, string)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.RequestDiagnostics.Describe(Jondo.Unity.Server.Network.GameSession, byte[], Jondo.Unity.Protocol.Game.GameFrame?, string)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 446
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.RecordUnmatchedCompatibilityRequest(Jondo.Unity.Server.Network.GameSession,System.Byte[],Jondo.Unity.Protocol.Game.GameFrame,System.String,System.Action{Jondo.Unity.Server.Network.RejectedRequest})\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:439:29",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 439,
+            "name": "RecordUnmatchedCompatibilityRequest",
+            "display": "Jondo.Unity.Server.Network.GameNodeProxy.RecordUnmatchedCompatibilityRequest(Jondo.Unity.Server.Network.GameSession, byte[], Jondo.Unity.Protocol.Game.GameFrame?, string?, System.Action<Jondo.Unity.Server.Network.RejectedRequest>?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.RequestDiagnostics.Record(Jondo.Unity.Server.Network.RejectedRequest,System.Byte[])\u001fJondo.Unity.Server/Network/RequestDiagnostics.cs:32:26",
+            "path": "Jondo.Unity.Server/Network/RequestDiagnostics.cs",
+            "line": 32,
+            "name": "Record",
+            "display": "Jondo.Unity.Server.Network.RequestDiagnostics.Record(Jondo.Unity.Server.Network.RejectedRequest, byte[])",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.RequestDiagnostics.Record(Jondo.Unity.Server.Network.RejectedRequest, byte[])",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Network.RequestDiagnostics.Describe(Jondo.Unity.Server.Network.GameSession,System.Byte[],Jondo.Unity.Protocol.Game.GameFrame,System.String)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Network.RequestDiagnostics.Describe(Jondo.Unity.Server.Network.GameSession, byte[], Jondo.Unity.Protocol.Game.GameFrame?, string)",
+      "path": "Jondo.Unity.Server/Network/RequestDiagnostics.cs",
+      "line": 13,
+      "end": 30,
+      "incomingCount": 2,
+      "outgoingCount": 4,
+      "card": "diag-protocol/03-describe.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 444
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.RecordUnmatchedCompatibilityRequest(Jondo.Unity.Server.Network.GameSession,System.Byte[],Jondo.Unity.Protocol.Game.GameFrame,System.String,System.Action{Jondo.Unity.Server.Network.RejectedRequest})\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:439:29",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 439,
+            "name": "RecordUnmatchedCompatibilityRequest",
+            "display": "Jondo.Unity.Server.Network.GameNodeProxy.RecordUnmatchedCompatibilityRequest(Jondo.Unity.Server.Network.GameSession, byte[], Jondo.Unity.Protocol.Game.GameFrame?, string?, System.Action<Jondo.Unity.Server.Network.RejectedRequest>?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.RequestDiagnostics.Describe(Jondo.Unity.Server.Network.GameSession,System.Byte[],Jondo.Unity.Protocol.Game.GameFrame,System.String)\u001fJondo.Unity.Server/Network/RequestDiagnostics.cs:13:37",
+            "path": "Jondo.Unity.Server/Network/RequestDiagnostics.cs",
+            "line": 13,
+            "name": "Describe",
+            "display": "Jondo.Unity.Server.Network.RequestDiagnostics.Describe(Jondo.Unity.Server.Network.GameSession, byte[], Jondo.Unity.Protocol.Game.GameFrame?, string)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.RequestDiagnostics.Describe(Jondo.Unity.Server.Network.GameSession, byte[], Jondo.Unity.Protocol.Game.GameFrame?, string)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 472
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.DispatchPacketAsync(Jondo.Unity.Server.Network.GameSession,System.Byte[],Jondo.Unity.Server.Network.GameEntryService,System.Func{Jondo.Unity.Protocol.Game.GameFrame,System.String,System.Threading.Tasks.Task},System.Action{Jondo.Unity.Server.Network.RejectedRequest})\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:455:52",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 455,
+            "name": "DispatchPacketAsync",
+            "display": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchPacketAsync(Jondo.Unity.Server.Network.GameSession, byte[], Jondo.Unity.Server.Network.GameEntryService, System.Func<Jondo.Unity.Protocol.Game.GameFrame?, string?, System.Threading.Tasks.Task>, System.Action<Jondo.Unity.Server.Network.RejectedRequest>?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.RequestDiagnostics.Describe(Jondo.Unity.Server.Network.GameSession,System.Byte[],Jondo.Unity.Protocol.Game.GameFrame,System.String)\u001fJondo.Unity.Server/Network/RequestDiagnostics.cs:13:37",
+            "path": "Jondo.Unity.Server/Network/RequestDiagnostics.cs",
+            "line": 13,
+            "name": "Describe",
+            "display": "Jondo.Unity.Server.Network.RequestDiagnostics.Describe(Jondo.Unity.Server.Network.GameSession, byte[], Jondo.Unity.Protocol.Game.GameFrame?, string)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.RequestDiagnostics.Describe(Jondo.Unity.Server.Network.GameSession, byte[], Jondo.Unity.Protocol.Game.GameFrame?, string)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "construct",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/RequestDiagnostics.cs",
+            "line": 26
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.RequestDiagnostics.Describe(Jondo.Unity.Server.Network.GameSession,System.Byte[],Jondo.Unity.Protocol.Game.GameFrame,System.String)\u001fJondo.Unity.Server/Network/RequestDiagnostics.cs:13:37",
+            "path": "Jondo.Unity.Server/Network/RequestDiagnostics.cs",
+            "line": 13,
+            "name": "Describe",
+            "display": "Jondo.Unity.Server.Network.RequestDiagnostics.Describe(Jondo.Unity.Server.Network.GameSession, byte[], Jondo.Unity.Protocol.Game.GameFrame?, string)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "path": "Jondo.Unity.Server/Network/RequestDiagnostics.cs",
+            "line": 7,
+            "name": ".ctor",
+            "display": "Jondo.Unity.Server.Network.RejectedRequest.RejectedRequest(string, string, int?, string?, string, System.Guid, long, long, long, string)"
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.RejectedRequest.RejectedRequest(string, string, int?, string?, string, System.Guid, long, long, long, string)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/RequestDiagnostics.cs",
+            "line": 15
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.RequestDiagnostics.Describe(Jondo.Unity.Server.Network.GameSession,System.Byte[],Jondo.Unity.Protocol.Game.GameFrame,System.String)\u001fJondo.Unity.Server/Network/RequestDiagnostics.cs:13:37",
+            "path": "Jondo.Unity.Server/Network/RequestDiagnostics.cs",
+            "line": 13,
+            "name": "Describe",
+            "display": "Jondo.Unity.Server.Network.RequestDiagnostics.Describe(Jondo.Unity.Server.Network.GameSession, byte[], Jondo.Unity.Protocol.Game.GameFrame?, string)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Protocol/Jondo.Unity.Protocol.csproj\u001fM:Jondo.Unity.Protocol.Wire.Envelope.Read(System.Byte[])\u001fJondo.Unity.Protocol/Wire/Envelope.cs:89:37",
+            "path": "Jondo.Unity.Protocol/Wire/Envelope.cs",
+            "line": 89,
+            "name": "Read",
+            "display": "Jondo.Unity.Protocol.Wire.Envelope.Read(byte[]?)",
+            "project": "Jondo.Unity.Protocol/Jondo.Unity.Protocol.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Protocol.Wire.Envelope.Read(byte[]?)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/RequestDiagnostics.cs",
+            "line": 21
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.RequestDiagnostics.Describe(Jondo.Unity.Server.Network.GameSession,System.Byte[],Jondo.Unity.Protocol.Game.GameFrame,System.String)\u001fJondo.Unity.Server/Network/RequestDiagnostics.cs:13:37",
+            "path": "Jondo.Unity.Server/Network/RequestDiagnostics.cs",
+            "line": 13,
+            "name": "Describe",
+            "display": "Jondo.Unity.Server.Network.RequestDiagnostics.Describe(Jondo.Unity.Server.Network.GameSession, byte[], Jondo.Unity.Protocol.Game.GameFrame?, string)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Protocol/Jondo.Unity.Protocol.csproj\u001fM:Jondo.Unity.Protocol.Wire.WireMessage.Read(System.Byte[])\u001fJondo.Unity.Protocol/Wire/WireMessage.cs:77:35",
+            "path": "Jondo.Unity.Protocol/Wire/WireMessage.cs",
+            "line": 77,
+            "name": "Read",
+            "display": "Jondo.Unity.Protocol.Wire.WireMessage.Read(byte[]?)",
+            "project": "Jondo.Unity.Protocol/Jondo.Unity.Protocol.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Protocol.Wire.WireMessage.Read(byte[]?)",
+          "binding": "assembly-joined"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Network.RequestDiagnostics.Record(Jondo.Unity.Server.Network.RejectedRequest,System.Byte[])",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Network.RequestDiagnostics.Record(Jondo.Unity.Server.Network.RejectedRequest, byte[])",
+      "path": "Jondo.Unity.Server/Network/RequestDiagnostics.cs",
+      "line": 32,
+      "end": 39,
+      "incomingCount": 2,
+      "outgoingCount": 3,
+      "card": "diag-protocol/04-record.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 446
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.RecordUnmatchedCompatibilityRequest(Jondo.Unity.Server.Network.GameSession,System.Byte[],Jondo.Unity.Protocol.Game.GameFrame,System.String,System.Action{Jondo.Unity.Server.Network.RejectedRequest})\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:439:29",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 439,
+            "name": "RecordUnmatchedCompatibilityRequest",
+            "display": "Jondo.Unity.Server.Network.GameNodeProxy.RecordUnmatchedCompatibilityRequest(Jondo.Unity.Server.Network.GameSession, byte[], Jondo.Unity.Protocol.Game.GameFrame?, string?, System.Action<Jondo.Unity.Server.Network.RejectedRequest>?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.RequestDiagnostics.Record(Jondo.Unity.Server.Network.RejectedRequest,System.Byte[])\u001fJondo.Unity.Server/Network/RequestDiagnostics.cs:32:26",
+            "path": "Jondo.Unity.Server/Network/RequestDiagnostics.cs",
+            "line": 32,
+            "name": "Record",
+            "display": "Jondo.Unity.Server.Network.RequestDiagnostics.Record(Jondo.Unity.Server.Network.RejectedRequest, byte[])",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.RequestDiagnostics.Record(Jondo.Unity.Server.Network.RejectedRequest, byte[])",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 476
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.DispatchPacketAsync(Jondo.Unity.Server.Network.GameSession,System.Byte[],Jondo.Unity.Server.Network.GameEntryService,System.Func{Jondo.Unity.Protocol.Game.GameFrame,System.String,System.Threading.Tasks.Task},System.Action{Jondo.Unity.Server.Network.RejectedRequest})\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:455:52",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 455,
+            "name": "DispatchPacketAsync",
+            "display": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchPacketAsync(Jondo.Unity.Server.Network.GameSession, byte[], Jondo.Unity.Server.Network.GameEntryService, System.Func<Jondo.Unity.Protocol.Game.GameFrame?, string?, System.Threading.Tasks.Task>, System.Action<Jondo.Unity.Server.Network.RejectedRequest>?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.RequestDiagnostics.Record(Jondo.Unity.Server.Network.RejectedRequest,System.Byte[])\u001fJondo.Unity.Server/Network/RequestDiagnostics.cs:32:26",
+            "path": "Jondo.Unity.Server/Network/RequestDiagnostics.cs",
+            "line": 32,
+            "name": "Record",
+            "display": "Jondo.Unity.Server.Network.RequestDiagnostics.Record(Jondo.Unity.Server.Network.RejectedRequest, byte[])",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.RequestDiagnostics.Record(Jondo.Unity.Server.Network.RejectedRequest, byte[])",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/RequestDiagnostics.cs",
+            "line": 34
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.RequestDiagnostics.Record(Jondo.Unity.Server.Network.RejectedRequest,System.Byte[])\u001fJondo.Unity.Server/Network/RequestDiagnostics.cs:32:26",
+            "path": "Jondo.Unity.Server/Network/RequestDiagnostics.cs",
+            "line": 32,
+            "name": "Record",
+            "display": "Jondo.Unity.Server.Network.RequestDiagnostics.Record(Jondo.Unity.Server.Network.RejectedRequest, byte[])",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.UnknownPackets.RecordFrame(System.Byte[],Jondo.Unity.Server.Network.UnknownPackets.Kind)\u001fJondo.Unity.Server/Network/UnknownPackets.cs:188:28",
+            "path": "Jondo.Unity.Server/Network/UnknownPackets.cs",
+            "line": 188,
+            "name": "RecordFrame",
+            "display": "Jondo.Unity.Server.Network.UnknownPackets.RecordFrame(byte[], Jondo.Unity.Server.Network.UnknownPackets.Kind)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.UnknownPackets.RecordFrame(byte[], Jondo.Unity.Server.Network.UnknownPackets.Kind)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/RequestDiagnostics.cs",
+            "line": 36
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.RequestDiagnostics.Record(Jondo.Unity.Server.Network.RejectedRequest,System.Byte[])\u001fJondo.Unity.Server/Network/RequestDiagnostics.cs:32:26",
+            "path": "Jondo.Unity.Server/Network/RequestDiagnostics.cs",
+            "line": 32,
+            "name": "Record",
+            "display": "Jondo.Unity.Server.Network.RequestDiagnostics.Record(Jondo.Unity.Server.Network.RejectedRequest, byte[])",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.ActivityJournal.Write(System.String,System.Int64,System.Int64,System.Object)\u001fJondo.Unity.Server/Diagnostics/ActivityJournal.cs:34:21",
+            "path": "Jondo.Unity.Server/Diagnostics/ActivityJournal.cs",
+            "line": 34,
+            "name": "Write",
+            "display": "Jondo.Unity.Server.ActivityJournal.Write(string, long, long, object?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.ActivityJournal.Write(string, long, long, object?)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/RequestDiagnostics.cs",
+            "line": 37
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.RequestDiagnostics.Record(Jondo.Unity.Server.Network.RejectedRequest,System.Byte[])\u001fJondo.Unity.Server/Network/RequestDiagnostics.cs:32:26",
+            "path": "Jondo.Unity.Server/Network/RequestDiagnostics.cs",
+            "line": 32,
+            "name": "Record",
+            "display": "Jondo.Unity.Server.Network.RequestDiagnostics.Record(Jondo.Unity.Server.Network.RejectedRequest, byte[])",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Program.LogDebug(System.String)\u001fJondo.Unity.Server/Program.cs:504:28",
+            "path": "Jondo.Unity.Server/Program.cs",
+            "line": 504,
+            "name": "LogDebug",
+            "display": "Jondo.Unity.Server.Program.LogDebug(string)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Program.LogDebug(string)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameRequest,System.Int32)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 2159,
+      "end": 2199,
+      "incomingCount": 6,
+      "outgoingCount": 4,
+      "card": "diag-protocol/05-handleliverequestasync.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Combat/FightEndTests.cs",
+            "line": 339
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Combat.FightEndTests.A_bots_next_requests_leave_the_ending_to_the_persons_client\u001fJondo.Unity.Tests/Combat/FightEndTests.cs:313:27",
+            "path": "Jondo.Unity.Tests/Combat/FightEndTests.cs",
+            "line": 313,
+            "name": "A_bots_next_requests_leave_the_ending_to_the_persons_client",
+            "display": "Jondo.Unity.Tests.Combat.FightEndTests.A_bots_next_requests_leave_the_ending_to_the_persons_client()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameRequest,System.Int32)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:2159:36",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2159,
+            "name": "HandleLiveRequestAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "ModSources/Heroes.Server/Tests/HeroCastsLikeHisOwnerTests.cs",
+            "line": 67
+          },
+          "from": {
+            "key": "ModSources/Heroes.Server/Tests/Heroes.Server.Tests.csproj\u001fM:Jondo.Unity.Tests.World.HeroCastsLikeHisOwnerTests.Table.Cast(Jondo.Unity.World.Fights.Fighter,System.Int32,System.Int32)\u001fModSources/Heroes.Server/Tests/HeroCastsLikeHisOwnerTests.cs:64:33",
+            "path": "ModSources/Heroes.Server/Tests/HeroCastsLikeHisOwnerTests.cs",
+            "line": 64,
+            "name": "Cast",
+            "display": "Jondo.Unity.Tests.World.HeroCastsLikeHisOwnerTests.Table.Cast(Jondo.Unity.World.Fights.Fighter, int, int)",
+            "project": "ModSources/Heroes.Server/Tests/Heroes.Server.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameRequest,System.Int32)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:2159:36",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2159,
+            "name": "HandleLiveRequestAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "ModSources/Heroes.Server/Tests/HeroesAiFightTests.cs",
+            "line": 97
+          },
+          "from": {
+            "key": "ModSources/Heroes.Server/Tests/Heroes.Server.Tests.csproj\u001fM:Jondo.Unity.Tests.World.HeroesAiFightTests.ObserveAutomaticHeroTurn(Jondo.Unity.Tests.World.HeroesAiTestWorld,Jondo.Unity.World.Fights.FightInstance,Jondo.Unity.World.Fights.Fighter,Jondo.Unity.World.Fights.Fighter)\u001fModSources/Heroes.Server/Tests/HeroesAiFightTests.cs:89:31",
+            "path": "ModSources/Heroes.Server/Tests/HeroesAiFightTests.cs",
+            "line": 89,
+            "name": "ObserveAutomaticHeroTurn",
+            "display": "Jondo.Unity.Tests.World.HeroesAiFightTests.ObserveAutomaticHeroTurn(Jondo.Unity.Tests.World.HeroesAiTestWorld, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter)",
+            "project": "ModSources/Heroes.Server/Tests/Heroes.Server.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameRequest,System.Int32)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:2159:36",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2159,
+            "name": "HandleLiveRequestAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2161
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameRequest,System.Int32)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:2159:36",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2159,
+            "name": "HandleLiveRequestAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameEntryDispatch.IsAllowed(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameRequest)\u001fJondo.Unity.Server/Network/GameEntryDispatch.cs:8:26",
+            "path": "Jondo.Unity.Server/Network/GameEntryDispatch.cs",
+            "line": 8,
+            "name": "IsAllowed",
+            "display": "Jondo.Unity.Server.Network.GameEntryDispatch.IsAllowed(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.GameEntryDispatch.IsAllowed(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2162
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameRequest,System.Int32)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:2159:36",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2159,
+            "name": "HandleLiveRequestAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Network/GameSession.cs:256:35",
+            "path": "Jondo.Unity.Server/Network/GameSession.cs",
+            "line": 256,
+            "name": "Push",
+            "display": "Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2163
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameRequest,System.Int32)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:2159:36",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2159,
+            "name": "HandleLiveRequestAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.GetCurrentFight\u001fJondo.Unity.Server/Handlers/FightHandler.cs:2356:39",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2356,
+            "name": "GetCurrentFight",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.GetCurrentFight()",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.GetCurrentFight()",
+          "binding": "source"
+        }
+      ]
+    }
+  ]
+}

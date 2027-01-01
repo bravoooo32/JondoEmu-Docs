@@ -1,0 +1,11 @@
+# ba · BaseResourcesOf – Batch
+
+- `BaseResourcesOf` — [Jondo.Unity.Server.Managers.Recycling.BaseResourcesOf(int, int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Recycling.cs#L110)
+- `BaseRuneOf` — [Jondo.Unity.Server.Managers.Breaking.BaseRuneOf(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Breaking.cs#L243)
+- `BaseRunes` — [Jondo.Unity.Server.Managers.Breaking.BaseRunes()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Breaking.cs#L249)
+- `BaseValue` — [Jondo.Unity.Server.Network.IPresetMessagesBackend.BaseValue(int, int, Jondo.Unity.Server.Network.GameSession)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/PresetMessages.cs#L10)
+- `BaseValue` — [Jondo.Unity.Server.Network.PresetMessages.LiveBackend.BaseValue(int, int, Jondo.Unity.Server.Network.GameSession)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/PresetMessages.cs#L101)
+- `BaseValueOf` — [Jondo.Unity.Server.Network.CharacteristicCatalogue.BaseValueOf(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/CharacteristicCatalogue.cs#L151)
+- `Basic` — [Basic(Jondo.Unity.Server.Bots.SimulatedPlayer.QuestAction, long\[\], int, int, int, int, int, int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/SimulatedPlayer.Quests.cs#L203)
+- `BasicOf` — [Jondo.Unity.Server.Dofus2.Dofus2Guilds.BasicOf(Jondo.Unity.Server.Dofus2.Dofus2Collector)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2TaxCollectors.cs#L72)
+- `Batch` — [Jondo.Unity.Server.Network.OpenWorldView.Batch(System.Collections.Generic.IEnumerable&lt;Jondo.Unity.Protocol.Game.ActorPositionInformation&gt;)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/OpenWorldView.cs#L217)

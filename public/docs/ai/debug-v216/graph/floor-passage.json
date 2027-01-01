@@ -1,0 +1,352 @@
+{
+  "route": "floor-passage",
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "profile": "default",
+  "configuration": "Debug",
+  "scope": "All unambiguous declarations mapped from existing evidence; direct relationships only; no runtime validation. Counts refer to retained graph roles, not complete invocation coverage.",
+  "evidenceMapped": 3,
+  "evidenceTotal": 3,
+  "roots": [
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.TeleportManager.AddFloorPassages(System.Collections.Generic.Dictionary{System.ValueTuple{System.Int64,System.Int32},Jondo.Unity.Server.Managers.InteractiveTeleport})",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.TeleportManager.AddFloorPassages(System.Collections.Generic.Dictionary<(long, int), Jondo.Unity.Server.Managers.InteractiveTeleport>)",
+      "path": "Jondo.Unity.Server/Managers/TeleportManager.cs",
+      "line": 808,
+      "end": 826,
+      "incomingCount": 1,
+      "outgoingCount": 6,
+      "card": "floor-passage/01-addfloorpassages.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/TeleportManager.cs",
+            "line": 565
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.TeleportManager.LoadFromDatabase\u001fJondo.Unity.Server/Managers/TeleportManager.cs:527:29",
+            "path": "Jondo.Unity.Server/Managers/TeleportManager.cs",
+            "line": 527,
+            "name": "LoadFromDatabase",
+            "display": "Jondo.Unity.Server.Managers.TeleportManager.LoadFromDatabase()",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.TeleportManager.AddFloorPassages(System.Collections.Generic.Dictionary{System.ValueTuple{System.Int64,System.Int32},Jondo.Unity.Server.Managers.InteractiveTeleport})\u001fJondo.Unity.Server/Managers/TeleportManager.cs:808:29",
+            "path": "Jondo.Unity.Server/Managers/TeleportManager.cs",
+            "line": 808,
+            "name": "AddFloorPassages",
+            "display": "Jondo.Unity.Server.Managers.TeleportManager.AddFloorPassages(System.Collections.Generic.Dictionary<(long, int), Jondo.Unity.Server.Managers.InteractiveTeleport>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.TeleportManager.AddFloorPassages(System.Collections.Generic.Dictionary<(long, int), Jondo.Unity.Server.Managers.InteractiveTeleport>)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/TeleportManager.cs",
+            "line": 812
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.TeleportManager.AddFloorPassages(System.Collections.Generic.Dictionary{System.ValueTuple{System.Int64,System.Int32},Jondo.Unity.Server.Managers.InteractiveTeleport})\u001fJondo.Unity.Server/Managers/TeleportManager.cs:808:29",
+            "path": "Jondo.Unity.Server/Managers/TeleportManager.cs",
+            "line": 808,
+            "name": "AddFloorPassages",
+            "display": "Jondo.Unity.Server.Managers.TeleportManager.AddFloorPassages(System.Collections.Generic.Dictionary<(long, int), Jondo.Unity.Server.Managers.InteractiveTeleport>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.TeleportManager.AddFloorPassages(System.Collections.Generic.Dictionary{System.ValueTuple{System.Int64,System.Int32},Jondo.Unity.Server.Managers.InteractiveTeleport},System.Collections.Generic.IReadOnlyList{Jondo.Unity.World.Content.FloorPassage},System.String,System.Boolean)\u001fJondo.Unity.Server/Managers/TeleportManager.cs:828:28",
+            "path": "Jondo.Unity.Server/Managers/TeleportManager.cs",
+            "line": 828,
+            "name": "AddFloorPassages",
+            "display": "Jondo.Unity.Server.Managers.TeleportManager.AddFloorPassages(System.Collections.Generic.Dictionary<(long, int), Jondo.Unity.Server.Managers.InteractiveTeleport>, System.Collections.Generic.IReadOnlyList<Jondo.Unity.World.Content.FloorPassage>, string, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.TeleportManager.AddFloorPassages(System.Collections.Generic.Dictionary<(long, int), Jondo.Unity.Server.Managers.InteractiveTeleport>, System.Collections.Generic.IReadOnlyList<Jondo.Unity.World.Content.FloorPassage>, string, bool)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/TeleportManager.cs",
+            "line": 811
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.TeleportManager.AddFloorPassages(System.Collections.Generic.Dictionary{System.ValueTuple{System.Int64,System.Int32},Jondo.Unity.Server.Managers.InteractiveTeleport})\u001fJondo.Unity.Server/Managers/TeleportManager.cs:808:29",
+            "path": "Jondo.Unity.Server/Managers/TeleportManager.cs",
+            "line": 808,
+            "name": "AddFloorPassages",
+            "display": "Jondo.Unity.Server.Managers.TeleportManager.AddFloorPassages(System.Collections.Generic.Dictionary<(long, int), Jondo.Unity.Server.Managers.InteractiveTeleport>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Core/Jondo.Unity.Core.csproj\u001fM:Jondo.Unity.Launcher.Paths.ContentFile(System.String)\u001fJondo.Unity.Core/Paths.cs:489:30",
+            "path": "Jondo.Unity.Core/Paths.cs",
+            "line": 489,
+            "name": "ContentFile",
+            "display": "Jondo.Unity.Launcher.Paths.ContentFile(string)",
+            "project": "Jondo.Unity.Core/Jondo.Unity.Core.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Launcher.Paths.ContentFile(string)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/TeleportManager.cs",
+            "line": 812
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.TeleportManager.AddFloorPassages(System.Collections.Generic.Dictionary{System.ValueTuple{System.Int64,System.Int32},Jondo.Unity.Server.Managers.InteractiveTeleport})\u001fJondo.Unity.Server/Managers/TeleportManager.cs:808:29",
+            "path": "Jondo.Unity.Server/Managers/TeleportManager.cs",
+            "line": 808,
+            "name": "AddFloorPassages",
+            "display": "Jondo.Unity.Server.Managers.TeleportManager.AddFloorPassages(System.Collections.Generic.Dictionary<(long, int), Jondo.Unity.Server.Managers.InteractiveTeleport>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.World/Jondo.Unity.World.csproj\u001fM:Jondo.Unity.World.Content.FloorPassages.Load(System.String,System.Action{System.String})\u001fJondo.Unity.World/Content/FloorPassages.cs:48:51",
+            "path": "Jondo.Unity.World/Content/FloorPassages.cs",
+            "line": 48,
+            "name": "Load",
+            "display": "Jondo.Unity.World.Content.FloorPassages.Load(string?, System.Action<string>?)",
+            "project": "Jondo.Unity.World/Jondo.Unity.World.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.World.Content.FloorPassages.Load(string?, System.Action<string>?)",
+          "binding": "assembly-joined"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.TeleportManager.TryGetCellTrigger(System.Int64,System.Int32,Jondo.Unity.Server.Managers.InteractiveTeleport@)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.TeleportManager.TryGetCellTrigger(long, int, out Jondo.Unity.Server.Managers.InteractiveTeleport)",
+      "path": "Jondo.Unity.Server/Managers/TeleportManager.cs",
+      "line": 190,
+      "end": 191,
+      "incomingCount": 22,
+      "outgoingCount": 0,
+      "card": "floor-passage/02-trygetcelltrigger.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/WorldMoveHandler.cs",
+            "line": 294
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.WorldMoveHandler.CompleteMovementAsync(Jondo.Unity.Server.Network.GameSession,System.Net.Sockets.NetworkStream)\u001fJondo.Unity.Server/Handlers/WorldMoveHandler.cs:256:35",
+            "path": "Jondo.Unity.Server/Handlers/WorldMoveHandler.cs",
+            "line": 256,
+            "name": "CompleteMovementAsync",
+            "display": "Jondo.Unity.Server.Handlers.WorldMoveHandler.CompleteMovementAsync(Jondo.Unity.Server.Network.GameSession, System.Net.Sockets.NetworkStream?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.TeleportManager.TryGetCellTrigger(System.Int64,System.Int32,Jondo.Unity.Server.Managers.InteractiveTeleport@)\u001fJondo.Unity.Server/Managers/TeleportManager.cs:190:28",
+            "path": "Jondo.Unity.Server/Managers/TeleportManager.cs",
+            "line": 190,
+            "name": "TryGetCellTrigger",
+            "display": "Jondo.Unity.Server.Managers.TeleportManager.TryGetCellTrigger(long, int, out Jondo.Unity.Server.Managers.InteractiveTeleport)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.TeleportManager.TryGetCellTrigger(long, int, out Jondo.Unity.Server.Managers.InteractiveTeleport)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/World/AllianceTempleTests.cs",
+            "line": 93
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.World.AllianceTempleTests.The_door_is_not_a_passage\u001fJondo.Unity.Tests/World/AllianceTempleTests.cs:82:21",
+            "path": "Jondo.Unity.Tests/World/AllianceTempleTests.cs",
+            "line": 82,
+            "name": "The_door_is_not_a_passage",
+            "display": "Jondo.Unity.Tests.World.AllianceTempleTests.The_door_is_not_a_passage()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.TeleportManager.TryGetCellTrigger(System.Int64,System.Int32,Jondo.Unity.Server.Managers.InteractiveTeleport@)\u001fJondo.Unity.Server/Managers/TeleportManager.cs:190:28",
+            "path": "Jondo.Unity.Server/Managers/TeleportManager.cs",
+            "line": 190,
+            "name": "TryGetCellTrigger",
+            "display": "Jondo.Unity.Server.Managers.TeleportManager.TryGetCellTrigger(long, int, out Jondo.Unity.Server.Managers.InteractiveTeleport)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.TeleportManager.TryGetCellTrigger(long, int, out Jondo.Unity.Server.Managers.InteractiveTeleport)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/World/BworkDungeonTests.cs",
+            "line": 88
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.World.BworkDungeonTests.The_grille_drops_to_the_pit_the_ladder_climbs_back_and_the_door_leads_on\u001fJondo.Unity.Tests/World/BworkDungeonTests.cs:84:21",
+            "path": "Jondo.Unity.Tests/World/BworkDungeonTests.cs",
+            "line": 84,
+            "name": "The_grille_drops_to_the_pit_the_ladder_climbs_back_and_the_door_leads_on",
+            "display": "Jondo.Unity.Tests.World.BworkDungeonTests.The_grille_drops_to_the_pit_the_ladder_climbs_back_and_the_door_leads_on()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.TeleportManager.TryGetCellTrigger(System.Int64,System.Int32,Jondo.Unity.Server.Managers.InteractiveTeleport@)\u001fJondo.Unity.Server/Managers/TeleportManager.cs:190:28",
+            "path": "Jondo.Unity.Server/Managers/TeleportManager.cs",
+            "line": 190,
+            "name": "TryGetCellTrigger",
+            "display": "Jondo.Unity.Server.Managers.TeleportManager.TryGetCellTrigger(long, int, out Jondo.Unity.Server.Managers.InteractiveTeleport)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.TeleportManager.TryGetCellTrigger(long, int, out Jondo.Unity.Server.Managers.InteractiveTeleport)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": []
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Handlers.WorldMoveHandler.CompleteMovementAsync(Jondo.Unity.Server.Network.GameSession,System.Net.Sockets.NetworkStream)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Handlers.WorldMoveHandler.CompleteMovementAsync(Jondo.Unity.Server.Network.GameSession, System.Net.Sockets.NetworkStream?)",
+      "path": "Jondo.Unity.Server/Handlers/WorldMoveHandler.cs",
+      "line": 256,
+      "end": 326,
+      "incomingCount": 1,
+      "outgoingCount": 19,
+      "card": "floor-passage/03-completemovementasync.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/WorldMoveHandler.cs",
+            "line": 243
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.WorldMoveHandler.AllowMapExitAsync(Jondo.Unity.Server.Network.GameSession,System.Int32)\u001fJondo.Unity.Server/Handlers/WorldMoveHandler.cs:237:34",
+            "path": "Jondo.Unity.Server/Handlers/WorldMoveHandler.cs",
+            "line": 237,
+            "name": "AllowMapExitAsync",
+            "display": "Jondo.Unity.Server.Handlers.WorldMoveHandler.AllowMapExitAsync(Jondo.Unity.Server.Network.GameSession, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.WorldMoveHandler.CompleteMovementAsync(Jondo.Unity.Server.Network.GameSession,System.Net.Sockets.NetworkStream)\u001fJondo.Unity.Server/Handlers/WorldMoveHandler.cs:256:35",
+            "path": "Jondo.Unity.Server/Handlers/WorldMoveHandler.cs",
+            "line": 256,
+            "name": "CompleteMovementAsync",
+            "display": "Jondo.Unity.Server.Handlers.WorldMoveHandler.CompleteMovementAsync(Jondo.Unity.Server.Network.GameSession, System.Net.Sockets.NetworkStream?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.WorldMoveHandler.CompleteMovementAsync(Jondo.Unity.Server.Network.GameSession, System.Net.Sockets.NetworkStream?)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/WorldMoveHandler.cs",
+            "line": 294
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.WorldMoveHandler.CompleteMovementAsync(Jondo.Unity.Server.Network.GameSession,System.Net.Sockets.NetworkStream)\u001fJondo.Unity.Server/Handlers/WorldMoveHandler.cs:256:35",
+            "path": "Jondo.Unity.Server/Handlers/WorldMoveHandler.cs",
+            "line": 256,
+            "name": "CompleteMovementAsync",
+            "display": "Jondo.Unity.Server.Handlers.WorldMoveHandler.CompleteMovementAsync(Jondo.Unity.Server.Network.GameSession, System.Net.Sockets.NetworkStream?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.TeleportManager.TryGetCellTrigger(System.Int64,System.Int32,Jondo.Unity.Server.Managers.InteractiveTeleport@)\u001fJondo.Unity.Server/Managers/TeleportManager.cs:190:28",
+            "path": "Jondo.Unity.Server/Managers/TeleportManager.cs",
+            "line": 190,
+            "name": "TryGetCellTrigger",
+            "display": "Jondo.Unity.Server.Managers.TeleportManager.TryGetCellTrigger(long, int, out Jondo.Unity.Server.Managers.InteractiveTeleport)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.TeleportManager.TryGetCellTrigger(long, int, out Jondo.Unity.Server.Managers.InteractiveTeleport)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/WorldMoveHandler.cs",
+            "line": 261
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.WorldMoveHandler.CompleteMovementAsync(Jondo.Unity.Server.Network.GameSession,System.Net.Sockets.NetworkStream)\u001fJondo.Unity.Server/Handlers/WorldMoveHandler.cs:256:35",
+            "path": "Jondo.Unity.Server/Handlers/WorldMoveHandler.cs",
+            "line": 256,
+            "name": "CompleteMovementAsync",
+            "display": "Jondo.Unity.Server.Handlers.WorldMoveHandler.CompleteMovementAsync(Jondo.Unity.Server.Network.GameSession, System.Net.Sockets.NetworkStream?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.WorldMoveHandler.TryTakeCompletedMovement(Jondo.Unity.Server.SessionState,System.Int64@,System.Int32@)\u001fJondo.Unity.Server/Handlers/WorldMoveHandler.cs:332:30",
+            "path": "Jondo.Unity.Server/Handlers/WorldMoveHandler.cs",
+            "line": 332,
+            "name": "TryTakeCompletedMovement",
+            "display": "Jondo.Unity.Server.Handlers.WorldMoveHandler.TryTakeCompletedMovement(Jondo.Unity.Server.SessionState, out long, out int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.WorldMoveHandler.TryTakeCompletedMovement(Jondo.Unity.Server.SessionState, out long, out int)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/WorldMoveHandler.cs",
+            "line": 262
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.WorldMoveHandler.CompleteMovementAsync(Jondo.Unity.Server.Network.GameSession,System.Net.Sockets.NetworkStream)\u001fJondo.Unity.Server/Handlers/WorldMoveHandler.cs:256:35",
+            "path": "Jondo.Unity.Server/Handlers/WorldMoveHandler.cs",
+            "line": 256,
+            "name": "CompleteMovementAsync",
+            "display": "Jondo.Unity.Server.Handlers.WorldMoveHandler.CompleteMovementAsync(Jondo.Unity.Server.Network.GameSession, System.Net.Sockets.NetworkStream?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.FollowerWalks.PlayerIsAt(System.Int64,System.Int64,System.Int32)\u001fJondo.Unity.Server/Managers/FollowerWalks.cs:99:17",
+            "path": "Jondo.Unity.Server/Managers/FollowerWalks.cs",
+            "line": 99,
+            "name": "PlayerIsAt",
+            "display": "Jondo.Unity.Server.Managers.FollowerWalks.PlayerIsAt(long, long, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.FollowerWalks.PlayerIsAt(long, long, int)",
+          "binding": "source"
+        }
+      ]
+    }
+  ]
+}

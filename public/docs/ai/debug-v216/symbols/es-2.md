@@ -1,0 +1,15 @@
+# es · EstaCifrada – EsVueltaAtras
+
+- `EstaCifrada` — [Jondo.Unity.Server.Managers.Claves.EstaCifrada(string?)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Claves.cs#L36)
+- `Estado` — [Jondo.Unity.Launcher.UI.Textos.Estado(Jondo.Unity.Launcher.UI.Language, bool)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Launcher/UI/Textos.cs#L651)
+- `Estado` — [Jondo.Unity.Server.Network.ControlApi.Estado()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/ControlApi.cs#L508)
+- `EstadoApagado` — [Jondo.Unity.Server.Handlers.FightHandler.EstadoApagado(Jondo.Unity.World.Fights.Fighter, string)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L11390)
+- `EstadoContrario` — [Jondo.Unity.Server.Handlers.FightHandler.EstadoContrario(string)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L7924)
+- `EstadoDePack` — [Jondo.Unity.Launcher.UI.Textos.EstadoDePack(Jondo.Unity.Launcher.UI.Language, Jondo.Unity.Launcher.Packs.PackStatus)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Launcher/UI/Textos.cs#L235)
+- `EstadoHojaDeRuta` — [Jondo.Unity.Launcher.UI.Textos.EstadoHojaDeRuta(Jondo.Unity.Launcher.UI.Language, Jondo.Unity.Launcher.UI.News.RoadmapState)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Launcher/UI/Textos.cs#L779)
+- `EstadosQueVuelven` — [Jondo.Unity.Server.Handlers.FightHandler.EstadosQueVuelven(Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.IEnumerable&lt;Jondo.Unity.World.Fights.Buff&gt;)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L11409)
+- `EstaPuesto` — [Jondo.Unity.World.Fights.Buffs.EstaPuesto(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.World/Fights/Buff.cs#L560)
+- `EsTeletransporte` — [Jondo.Unity.Server.Handlers.FightHandler.EsTeletransporte(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L9271)
+- `Estimate` — [Jondo.Unity.Server.Managers.KoliseoRewards.Estimate(int, int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/KoliseoRewards.cs#L117)
+- `Estirar` — [Jondo.Unity.World.Maps.Zone.Estirar(System.Collections.Generic.List&lt;int&gt;, int, int, int, int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.World/Maps/Zone.cs#L668)
+- `EsVueltaAtras` — [Jondo.Unity.Server.Managers.EffectEngine.EsVueltaAtras(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/EffectEngine.cs#L2183)

@@ -1,0 +1,18 @@
+# sh · Shutdown – Shuts
+
+- `Shutdown` — [Jondo.Unity.ServerMods.IServerMod.Shutdown()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/IServerMod.cs#L18)
+- `Shutdown` — [Jondo.Unity.Server.Bots.PlayerbotDungeonReserve.Shutdown()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/PlayerbotDungeonReserve.cs#L188)
+- `Shutdown` — [Jondo.Unity.Server.Network.WebApi.Shutdown(Jondo.Unity.Server.Network.WebApi.Request, long)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/WebApi.Admin.cs#L126)
+- `Shutdown` — [Jondo.DynamicEconomy.Server.DynamicEconomyMod.Shutdown()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/ModSources/DynamicEconomy.Server/Jondo.DynamicEconomy.Server/DynamicEconomyMod.cs#L84)
+- `Shutdown` — [Headhunters.Server.HeadhuntersMod.Shutdown()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/ModSources/Headhunters.Server/HeadhuntersMod.cs#L53)
+- `Shutdown` — [Heroes.Server.HeroesMod.Shutdown()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/ModSources/Heroes.Server/HeroesMod.cs#L76)
+- `Shutdown` — [Jondo.Playerbots.PlayerbotsMod.Shutdown()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/ModSources/Playerbots.Server/PlayerbotsMod.cs#L125)
+- `ShutdownAsync` — [Jondo.Unity.Server.Dofus2.Dofus2StaffDesk.ShutdownAsync(Jondo.Unity.Server.Dofus2.Dofus2Player, string\[\], System.Func&lt;string, bool, System.Threading.Tasks.Task&gt;)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2StaffDesk.cs#L268)
+- `ShutdownAsync` — [Jondo.Unity.Server.Handlers.CommandHandler.ShutdownAsync(Jondo.Unity.Server.Network.GameSession, string)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/CommandHandler.Admin.cs#L799)
+- `ShutLaterAsync` — [Jondo.Unity.Server.Handlers.InteractiveActionHandler.ShutLaterAsync(Jondo.Unity.Server.Network.GameSession, long, Jondo.Unity.Server.Managers.InteractiveMessages.Said)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/InteractiveActionHandler.cs#L631)
+- `ShutLaterAsync` — [Jondo.Unity.Server.Managers.AbyssalBase.ShutLaterAsync(Jondo.Unity.Server.Managers.AbyssalBase.Door, System.TimeSpan)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/AbyssalBase.cs#L321)
+- `ShutLaterAsync` — [Jondo.Unity.Server.Managers.PlateGates.ShutLaterAsync(Jondo.Unity.Server.Managers.PlateGates.Gate, System.DateTime)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/PlateGates.cs#L375)
+- `ShutOut` — [Jondo.Unity.Server.Dofus2.Dofus2Game.ShutOut(long)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Game.cs#L102)
+- `ShutOut` — [Jondo.Unity.Server.Network.WebApi.ShutOut(long)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/WebApi.cs#L100)
+- `Shuts` — [Jondo.Unity.Server.Managers.ContactBook.Shuts(long, long)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/ContactBook.cs#L65)
+- `Shuts` — [Jondo.Unity.Server.Managers.Contacts.Shuts(long, long)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Contacts.cs#L59)

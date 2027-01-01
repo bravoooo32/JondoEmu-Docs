@@ -1,0 +1,787 @@
+{
+  "route": "diag-player-presence",
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "profile": "default",
+  "configuration": "Debug",
+  "scope": "All unambiguous declarations mapped from existing evidence; direct relationships only; no runtime validation. Counts refer to retained graph roles, not complete invocation coverage.",
+  "evidenceMapped": 6,
+  "evidenceTotal": 6,
+  "roots": [
+    {
+      "symbol": "M:Jondo.Unity.Server.Network.MapPresenceService.AnnounceAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Network.MapPresenceService.AnnounceAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+      "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+      "line": 20,
+      "end": 24,
+      "incomingCount": 2,
+      "outgoingCount": 3,
+      "card": "diag-player-presence/01-announceasync.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+            "line": 50
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapPresenceService.TravelAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Network.GameMapAudience,System.Nullable{System.Int32})\u001fJondo.Unity.Server/Network/MapPresenceService.cs:39:48",
+            "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+            "line": 39,
+            "name": "TravelAsync",
+            "display": "Jondo.Unity.Server.Network.MapPresenceService.TravelAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Network.GameMapAudience, int?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapPresenceService.AnnounceAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapPresenceService.cs:20:30",
+            "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+            "line": 20,
+            "name": "AnnounceAsync",
+            "display": "Jondo.Unity.Server.Network.MapPresenceService.AnnounceAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapPresenceService.AnnounceAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/GameEntryBackend.cs",
+            "line": 85
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameEntryBackend.AnnounceMapPresenceAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/GameEntryBackend.cs:84:17",
+            "path": "Jondo.Unity.Server/Network/GameEntryBackend.cs",
+            "line": 84,
+            "name": "AnnounceMapPresenceAsync",
+            "display": "Jondo.Unity.Server.Network.GameEntryBackend.AnnounceMapPresenceAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapPresenceService.AnnounceAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapPresenceService.cs:20:30",
+            "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+            "line": 20,
+            "name": "AnnounceAsync",
+            "display": "Jondo.Unity.Server.Network.MapPresenceService.AnnounceAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapPresenceService.AnnounceAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+            "line": 22
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapPresenceService.AnnounceAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapPresenceService.cs:20:30",
+            "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+            "line": 20,
+            "name": "AnnounceAsync",
+            "display": "Jondo.Unity.Server.Network.MapPresenceService.AnnounceAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Network/GameSession.cs:256:35",
+            "path": "Jondo.Unity.Server/Network/GameSession.cs",
+            "line": 256,
+            "name": "Push",
+            "display": "Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+            "line": 23
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapPresenceService.AnnounceAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapPresenceService.cs:20:30",
+            "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+            "line": 20,
+            "name": "AnnounceAsync",
+            "display": "Jondo.Unity.Server.Network.MapPresenceService.AnnounceAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameMapAudience.SendAsync(Jondo.Unity.Protocol.Game.GameEvent,System.Nullable{System.Guid},System.Nullable{System.Int64})\u001fJondo.Unity.Server/Network/GameMapAudience.cs:28:28",
+            "path": "Jondo.Unity.Server/Network/GameMapAudience.cs",
+            "line": 28,
+            "name": "SendAsync",
+            "display": "Jondo.Unity.Server.Network.GameMapAudience.SendAsync(Jondo.Unity.Protocol.Game.GameEvent, System.Guid?, long?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.GameMapAudience.SendAsync(Jondo.Unity.Protocol.Game.GameEvent, System.Guid?, long?)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+            "line": 23
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapPresenceService.AnnounceAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapPresenceService.cs:20:30",
+            "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+            "line": 20,
+            "name": "AnnounceAsync",
+            "display": "Jondo.Unity.Server.Network.MapPresenceService.AnnounceAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.IMapPresenceBackend.Refreshed(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapPresenceService.cs:10:33",
+            "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+            "line": 10,
+            "name": "Refreshed",
+            "display": "Jondo.Unity.Server.Network.IMapPresenceBackend.Refreshed(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.IMapPresenceBackend.Refreshed(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Network.MapPresenceService.TravelAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Network.GameMapAudience,System.Nullable{System.Int32})",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Network.MapPresenceService.TravelAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Network.GameMapAudience, int?)",
+      "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+      "line": 39,
+      "end": 54,
+      "incomingCount": 5,
+      "outgoingCount": 9,
+      "card": "diag-player-presence/02-travelasync.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server.Tests/MapPresenceServiceTests.cs",
+            "line": 40
+          },
+          "from": {
+            "key": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj\u001fM:Jondo.Unity.Server.Tests.MapPresenceServiceTests.Travel_notifies_captured_old_map_then_followers_then_new_map_excluding_the_mover(System.Nullable{System.Int32})\u001fJondo.Unity.Server.Tests/MapPresenceServiceTests.cs:14:23",
+            "path": "Jondo.Unity.Server.Tests/MapPresenceServiceTests.cs",
+            "line": 14,
+            "name": "Travel_notifies_captured_old_map_then_followers_then_new_map_excluding_the_mover",
+            "display": "Jondo.Unity.Server.Tests.MapPresenceServiceTests.Travel_notifies_captured_old_map_then_followers_then_new_map_excluding_the_mover(int?)",
+            "project": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapPresenceService.TravelAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Network.GameMapAudience,System.Nullable{System.Int32})\u001fJondo.Unity.Server/Network/MapPresenceService.cs:39:48",
+            "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+            "line": 39,
+            "name": "TravelAsync",
+            "display": "Jondo.Unity.Server.Network.MapPresenceService.TravelAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Network.GameMapAudience, int?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapPresenceService.TravelAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Network.GameMapAudience, int?)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Network/PartyFollowTests.cs",
+            "line": 387
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Network.PartyFollowTests.Live_follow_map_markers_are_independent_of_each_other_and_of_walking\u001fJondo.Unity.Tests/Network/PartyFollowTests.cs:359:27",
+            "path": "Jondo.Unity.Tests/Network/PartyFollowTests.cs",
+            "line": 359,
+            "name": "Live_follow_map_markers_are_independent_of_each_other_and_of_walking",
+            "display": "Jondo.Unity.Tests.Network.PartyFollowTests.Live_follow_map_markers_are_independent_of_each_other_and_of_walking()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapPresenceService.TravelAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Network.GameMapAudience,System.Nullable{System.Int32})\u001fJondo.Unity.Server/Network/MapPresenceService.cs:39:48",
+            "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+            "line": 39,
+            "name": "TravelAsync",
+            "display": "Jondo.Unity.Server.Network.MapPresenceService.TravelAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Network.GameMapAudience, int?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapPresenceService.TravelAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Network.GameMapAudience, int?)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Network/PartyFollowTests.cs",
+            "line": 435
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Network.PartyFollowTests.Live_follow_permission_is_persisted_and_does_not_gate_map_tracking\u001fJondo.Unity.Tests/Network/PartyFollowTests.cs:398:27",
+            "path": "Jondo.Unity.Tests/Network/PartyFollowTests.cs",
+            "line": 398,
+            "name": "Live_follow_permission_is_persisted_and_does_not_gate_map_tracking",
+            "display": "Jondo.Unity.Tests.Network.PartyFollowTests.Live_follow_permission_is_persisted_and_does_not_gate_map_tracking()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapPresenceService.TravelAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Network.GameMapAudience,System.Nullable{System.Int32})\u001fJondo.Unity.Server/Network/MapPresenceService.cs:39:48",
+            "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+            "line": 39,
+            "name": "TravelAsync",
+            "display": "Jondo.Unity.Server.Network.MapPresenceService.TravelAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Network.GameMapAudience, int?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapPresenceService.TravelAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Network.GameMapAudience, int?)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+            "line": 50
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapPresenceService.TravelAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Network.GameMapAudience,System.Nullable{System.Int32})\u001fJondo.Unity.Server/Network/MapPresenceService.cs:39:48",
+            "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+            "line": 39,
+            "name": "TravelAsync",
+            "display": "Jondo.Unity.Server.Network.MapPresenceService.TravelAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Network.GameMapAudience, int?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapPresenceService.AnnounceAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapPresenceService.cs:20:30",
+            "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+            "line": 20,
+            "name": "AnnounceAsync",
+            "display": "Jondo.Unity.Server.Network.MapPresenceService.AnnounceAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapPresenceService.AnnounceAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+            "line": 43
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapPresenceService.TravelAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Network.GameMapAudience,System.Nullable{System.Int32})\u001fJondo.Unity.Server/Network/MapPresenceService.cs:39:48",
+            "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+            "line": 39,
+            "name": "TravelAsync",
+            "display": "Jondo.Unity.Server.Network.MapPresenceService.TravelAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Network.GameMapAudience, int?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameMapAudience.SameInstance(Jondo.Unity.Server.Network.GameMapAudience)\u001fJondo.Unity.Server/Network/GameMapAudience.cs:23:19",
+            "path": "Jondo.Unity.Server/Network/GameMapAudience.cs",
+            "line": 23,
+            "name": "SameInstance",
+            "display": "Jondo.Unity.Server.Network.GameMapAudience.SameInstance(Jondo.Unity.Server.Network.GameMapAudience)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.GameMapAudience.SameInstance(Jondo.Unity.Server.Network.GameMapAudience)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+            "line": 45
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapPresenceService.TravelAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Network.GameMapAudience,System.Nullable{System.Int32})\u001fJondo.Unity.Server/Network/MapPresenceService.cs:39:48",
+            "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+            "line": 39,
+            "name": "TravelAsync",
+            "display": "Jondo.Unity.Server.Network.MapPresenceService.TravelAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Network.GameMapAudience, int?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapPresenceService.RemoveAsync(System.Collections.Generic.IReadOnlyList{Jondo.Unity.Server.Network.GameSession},System.Int64,System.Nullable{System.Int32})\u001fJondo.Unity.Server/Network/MapPresenceService.cs:63:30",
+            "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+            "line": 63,
+            "name": "RemoveAsync",
+            "display": "Jondo.Unity.Server.Network.MapPresenceService.RemoveAsync(System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Network.GameSession>, long, int?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapPresenceService.RemoveAsync(System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Network.GameSession>, long, int?)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Network.MapInformationService.SendAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Network.MapInformationService.SendAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+      "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+      "line": 42,
+      "end": 97,
+      "incomingCount": 16,
+      "outgoingCount": 29,
+      "card": "diag-player-presence/03-sendasync.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server.Tests/MapInformationServiceTests.cs",
+            "line": 26
+          },
+          "from": {
+            "key": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj\u001fM:Jondo.Unity.Server.Tests.MapInformationServiceTests.Map_reply_preserves_all_hooks_and_furniture_placement_under_the_owners_existing_turn(System.Boolean)\u001fJondo.Unity.Server.Tests/MapInformationServiceTests.cs:19:23",
+            "path": "Jondo.Unity.Server.Tests/MapInformationServiceTests.cs",
+            "line": 19,
+            "name": "Map_reply_preserves_all_hooks_and_furniture_placement_under_the_owners_existing_turn",
+            "display": "Jondo.Unity.Server.Tests.MapInformationServiceTests.Map_reply_preserves_all_hooks_and_furniture_placement_under_the_owners_existing_turn(bool)",
+            "project": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationService.SendAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationService.cs:42:25",
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 42,
+            "name": "SendAsync",
+            "display": "Jondo.Unity.Server.Network.MapInformationService.SendAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapInformationService.SendAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server.Tests/MapInformationServiceTests.cs",
+            "line": 46
+          },
+          "from": {
+            "key": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj\u001fM:Jondo.Unity.Server.Tests.MapInformationServiceTests.Quest_arrival_that_changes_visible_npcs_replays_actors_once_after_quest_objectives\u001fJondo.Unity.Server.Tests/MapInformationServiceTests.cs:43:23",
+            "path": "Jondo.Unity.Server.Tests/MapInformationServiceTests.cs",
+            "line": 43,
+            "name": "Quest_arrival_that_changes_visible_npcs_replays_actors_once_after_quest_objectives",
+            "display": "Jondo.Unity.Server.Tests.MapInformationServiceTests.Quest_arrival_that_changes_visible_npcs_replays_actors_once_after_quest_objectives()",
+            "project": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationService.SendAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationService.cs:42:25",
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 42,
+            "name": "SendAsync",
+            "display": "Jondo.Unity.Server.Network.MapInformationService.SendAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapInformationService.SendAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server.Tests/MapInformationServiceTests.cs",
+            "line": 105
+          },
+          "from": {
+            "key": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj\u001fM:Jondo.Unity.Server.Tests.MapInformationServiceTests.Repeated_replies_read_current_owner_state_without_repeating_world_initialization\u001fJondo.Unity.Server.Tests/MapInformationServiceTests.cs:102:23",
+            "path": "Jondo.Unity.Server.Tests/MapInformationServiceTests.cs",
+            "line": 102,
+            "name": "Repeated_replies_read_current_owner_state_without_repeating_world_initialization",
+            "display": "Jondo.Unity.Server.Tests.MapInformationServiceTests.Repeated_replies_read_current_owner_state_without_repeating_world_initialization()",
+            "project": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationService.SendAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationService.cs:42:25",
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 42,
+            "name": "SendAsync",
+            "display": "Jondo.Unity.Server.Network.MapInformationService.SendAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapInformationService.SendAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 83
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationService.SendAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationService.cs:42:25",
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 42,
+            "name": "SendAsync",
+            "display": "Jondo.Unity.Server.Network.MapInformationService.SendAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationService.RefreshActorsAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationService.cs:103:25",
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 103,
+            "name": "RefreshActorsAsync",
+            "display": "Jondo.Unity.Server.Network.MapInformationService.RefreshActorsAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapInformationService.RefreshActorsAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 44
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationService.SendAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationService.cs:42:25",
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 42,
+            "name": "SendAsync",
+            "display": "Jondo.Unity.Server.Network.MapInformationService.SendAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Network/GameSession.cs:256:35",
+            "path": "Jondo.Unity.Server/Network/GameSession.cs",
+            "line": 256,
+            "name": "Push",
+            "display": "Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 45
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationService.SendAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationService.cs:42:25",
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 42,
+            "name": "SendAsync",
+            "display": "Jondo.Unity.Server.Network.MapInformationService.SendAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.IMapInformationBackend.CloseWindowsLeftBehindAsync(Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Network/MapInformationService.cs:9:10",
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 9,
+            "name": "CloseWindowsLeftBehindAsync",
+            "display": "Jondo.Unity.Server.Network.IMapInformationBackend.CloseWindowsLeftBehindAsync(Jondo.Unity.Server.Network.GameSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.IMapInformationBackend.CloseWindowsLeftBehindAsync(Jondo.Unity.Server.Network.GameSession)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Network.MapInformationService.RefreshActorsAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Network.MapInformationService.RefreshActorsAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+      "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+      "line": 103,
+      "end": 108,
+      "incomingCount": 13,
+      "outgoingCount": 4,
+      "card": "diag-player-presence/04-refreshactorsasync.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 83
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationService.SendAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationService.cs:42:25",
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 42,
+            "name": "SendAsync",
+            "display": "Jondo.Unity.Server.Network.MapInformationService.SendAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationService.RefreshActorsAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationService.cs:103:25",
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 103,
+            "name": "RefreshActorsAsync",
+            "display": "Jondo.Unity.Server.Network.MapInformationService.RefreshActorsAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapInformationService.RefreshActorsAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server.Tests/MapInformationServiceTests.cs",
+            "line": 93
+          },
+          "from": {
+            "key": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj\u001fM:Jondo.Unity.Server.Tests.MapInformationServiceTests.Actor_refresh_sends_only_contents_and_modifier_without_replaying_map_arrival_hooks\u001fJondo.Unity.Server.Tests/MapInformationServiceTests.cs:86:23",
+            "path": "Jondo.Unity.Server.Tests/MapInformationServiceTests.cs",
+            "line": 86,
+            "name": "Actor_refresh_sends_only_contents_and_modifier_without_replaying_map_arrival_hooks",
+            "display": "Jondo.Unity.Server.Tests.MapInformationServiceTests.Actor_refresh_sends_only_contents_and_modifier_without_replaying_map_arrival_hooks()",
+            "project": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationService.RefreshActorsAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationService.cs:103:25",
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 103,
+            "name": "RefreshActorsAsync",
+            "display": "Jondo.Unity.Server.Network.MapInformationService.RefreshActorsAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapInformationService.RefreshActorsAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/World/TypedMapSnapshotTests.cs",
+            "line": 89
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.World.TypedMapSnapshotTests.Live_actor_refresh_uses_semantic_frames_and_filters_bag_instances_and_fighting_players_on_repeated_replies\u001fJondo.Unity.Tests/World/TypedMapSnapshotTests.cs:62:23",
+            "path": "Jondo.Unity.Tests/World/TypedMapSnapshotTests.cs",
+            "line": 62,
+            "name": "Live_actor_refresh_uses_semantic_frames_and_filters_bag_instances_and_fighting_players_on_repeated_replies",
+            "display": "Jondo.Unity.Tests.World.TypedMapSnapshotTests.Live_actor_refresh_uses_semantic_frames_and_filters_bag_instances_and_fighting_players_on_repeated_replies()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationService.RefreshActorsAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationService.cs:103:25",
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 103,
+            "name": "RefreshActorsAsync",
+            "display": "Jondo.Unity.Server.Network.MapInformationService.RefreshActorsAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapInformationService.RefreshActorsAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 105
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationService.RefreshActorsAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationService.cs:103:25",
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 103,
+            "name": "RefreshActorsAsync",
+            "display": "Jondo.Unity.Server.Network.MapInformationService.RefreshActorsAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Network/GameSession.cs:256:35",
+            "path": "Jondo.Unity.Server/Network/GameSession.cs",
+            "line": 256,
+            "name": "Push",
+            "display": "Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 106
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationService.RefreshActorsAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationService.cs:103:25",
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 103,
+            "name": "RefreshActorsAsync",
+            "display": "Jondo.Unity.Server.Network.MapInformationService.RefreshActorsAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.IMapInformationBackend.SendActorsAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationService.cs:13:10",
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 13,
+            "name": "SendActorsAsync",
+            "display": "Jondo.Unity.Server.Network.IMapInformationBackend.SendActorsAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.IMapInformationBackend.SendActorsAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 107
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationService.RefreshActorsAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationService.cs:103:25",
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 103,
+            "name": "RefreshActorsAsync",
+            "display": "Jondo.Unity.Server.Network.MapInformationService.RefreshActorsAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameSession.SendAsync(Jondo.Unity.Protocol.Game.GameEvent)\u001fJondo.Unity.Server/Network/GameSession.cs:152:27",
+            "path": "Jondo.Unity.Server/Network/GameSession.cs",
+            "line": 152,
+            "name": "SendAsync",
+            "display": "Jondo.Unity.Server.Network.GameSession.SendAsync(Jondo.Unity.Protocol.Game.GameEvent)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.GameSession.SendAsync(Jondo.Unity.Protocol.Game.GameEvent)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+      "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+      "line": 115,
+      "end": 169,
+      "incomingCount": 0,
+      "outgoingCount": 31,
+      "card": "diag-player-presence/05-actors.md",
+      "incoming": [],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 119
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationMessages.cs:115:56",
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 115,
+            "name": "Actors",
+            "display": "Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapActorMessages.Player(Jondo.Unity.Server.DbCharacter,System.Int32,System.Int32,System.Int64,Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Network/MapActorMessages.cs:13:46",
+            "path": "Jondo.Unity.Server/Network/MapActorMessages.cs",
+            "line": 13,
+            "name": "Player",
+            "display": "Jondo.Unity.Server.Network.MapActorMessages.Player(Jondo.Unity.Server.DbCharacter, int, int, long, Jondo.Unity.Server.Network.GameSession?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapActorMessages.Player(Jondo.Unity.Server.DbCharacter, int, int, long, Jondo.Unity.Server.Network.GameSession?)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 121
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationMessages.cs:115:56",
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 115,
+            "name": "Actors",
+            "display": "Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationMessages.OtherPlayers(Jondo.Unity.Server.Network.GameSession,System.Int64)\u001fJondo.Unity.Server/Network/MapInformationMessages.cs:106:35",
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 106,
+            "name": "OtherPlayers",
+            "display": "Jondo.Unity.Server.Network.MapInformationMessages.OtherPlayers(Jondo.Unity.Server.Network.GameSession, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapInformationMessages.OtherPlayers(Jondo.Unity.Server.Network.GameSession, long)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 123
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationMessages.cs:115:56",
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 115,
+            "name": "Actors",
+            "display": "Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.GetCharacterById(System.Int64)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:2357:36",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 2357,
+            "name": "GetCharacterById",
+            "display": "Jondo.Unity.Server.DatabaseManager.GetCharacterById(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.DatabaseManager.GetCharacterById(long)",
+          "binding": "source"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# ai · Aim – AiTurnAsync
+
+- `Aim` — [Jondo.Unity.Server.Dofus2.Dofus2Fight.Aim(Jondo.Unity.Server.Dofus2.Dofus2Fight.Trial, Jondo.Unity.Server.Dofus2.Dofus2Fighter?)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2FightChallenges.cs#L120)
+- `Aim` — [Aim(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Studio/Pages/SpellsPage.cs#L209)
+- `Aim` — [Aim(Jondo.Wakfu.Server.Fights.Fighter)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Wakfu.Server/Fights/MonsterMind.cs#L259)
+- `AimAsync` — [Jondo.Unity.Server.Managers.GuildRaidBelladona.AimAsync(Jondo.Unity.World.Content.RaidInstance, Jondo.Unity.Server.Managers.GuildRaidBelladona.Work, int, (bool IsLetter, int Value))](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildRaidBelladona.cs#L303)
+- `AimsByRows` — [Jondo.Unity.Server.Managers.MonsterTactics.AimsByRows(Jondo.Unity.Server.Managers.MonsterTactics.Board, Jondo.Unity.Server.Managers.MonsterTactics.Spell, Jondo.Unity.World.Fights.Fighter, int, System.Collections.Generic.List&lt;Jondo.Unity.World.Fights.Fighter&gt;, Jondo.Unity.Server.Managers.MonsterTactics.AimCache?)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MonsterTactics.cs#L1839)
+- `AiPlayEnabled` — [Heroes.Server.HeroGroups.AiPlayEnabled(long)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/ModSources/Heroes.Server/HeroGroups.AiPlay.cs#L12)
+- `AiTurnAsync` — [Jondo.Unity.Server.Dofus2.Dofus2Fight.AiTurnAsync(Jondo.Unity.Server.Dofus2.Dofus2Fighter)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2FightAi.cs#L85)

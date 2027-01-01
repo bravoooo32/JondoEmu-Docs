@@ -1,9 +1,11 @@
-# JondoEmu Docs — V214
-Independent documentation. Source commit: 41ae9815d52d44d9ccd346810010acb5da96aea5.
+# JondoEmu Docs — V216 AI-first debugging
+Independent community documentation. Audited source: 41ae9815d52d44d9ccd346810010acb5da96aea5 (default / Debug / Linux).
 Source: https://github.com/Keka-Bron/JondoEmu/tree/41ae9815d52d44d9ccd346810010acb5da96aea5
-1. Read ONE fast index: [FR](docs/ai/fast-index-fr.md), [EN](docs/ai/fast-index-en.md), [ES](docs/ai/fast-index-es.md), or [JSON](docs/ai/fast-routes-v213.json).
-2. Open one matching card. Its path:line references point to the source commit above; verify the exact code, data and tests. Do not load full files unless necessary.
-3. For change/impact only, read [V214 dependency routing](docs/ai/impact/README.md) or one topic at docs/ai/impact/topics/ROUTE-ID.json. Filter method shards to exact IDs; static relationships, no runtime guarantee.
-4. No match/insufficient evidence: use [V212 FR](docs/ai/functional-fr.md), [EN](docs/ai/functional-en.md), [ES](docs/ai/functional-es.md) or [method index](docs/ai/routes/README.md).
-[Copy prompts](docs/how-to-use-ai.html) · [Fast search](docs/fast-router-v213.html)
-Distinguish verified facts from hypotheses; no guaranteed token savings, no runtime tests of cards.
+
+1. Choose ONE route index (match the user's language): [FR](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/debug-v216/index-fr.md) | [EN](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/debug-v216/index-en.md) | [ES](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/debug-v216/index-es.md). GitHub fallback: [FR](https://github.com/bravoooo32/JondoEmu-Docs/blob/main/public/docs/ai/debug-v216/index-fr.md) | [EN](https://github.com/bravoooo32/JondoEmu-Docs/blob/main/public/docs/ai/debug-v216/index-en.md) | [ES](https://github.com/bravoooo32/JondoEmu-Docs/blob/main/public/docs/ai/debug-v216/index-es.md).
+2. Open one matching card. For changes, read its bounded V215 graph card only if needed. If no match: [project map](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/debug-v216/projects.md) or [exact method names](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/debug-v216/symbols.md).
+3. Open the pinned source links and inspect only relevant functions and configuration/data. If the user's commit differs, compare actual current source; do not apply stale line numbers blindly. Ask for the minimal reproducible symptom, client version and logs if needed.
+4. Identify cause vs hypotheses, propose a minimal fix and targeted regression test with exact file+method references. Never claim builds/tests executed unless actually run.
+5. Static edges are not execution traces. Do not fetch whole raw audit exports. [Coverage and limits](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/debug-v216/status.md).
+
+If Pages access fails, use the same paths in https://github.com/bravoooo32/JondoEmu-Docs/blob/main/public/docs/ai/debug-v216/. No login, API or MCP required for these static cards; browsing/file access is still required.

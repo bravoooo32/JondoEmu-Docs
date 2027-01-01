@@ -1,0 +1,10 @@
+# Method names starting with r
+
+- **r** (1) — [R–R](r-1.md)
+- **ra** (102) — [RaceOf–Rank](ra-1.md) · [Rank–RareTimersOf](ra-2.md) · [Rarities–Rays](ra-3.md)
+- **rd** (1) — [Rdkf2–Rdkf2](rd-1.md)
+- **re** (1722) — [Reach–Read](re-1.md) · [Read–Read](re-2.md) · [Read–Read](re-3.md) · [Read–Read](re-4.md) · [Read–Read](re-5.md) · [Read–Read](re-6.md) · [Read–Read](re-7.md) · [Read–Read](re-8.md) · [Read–Read](re-9.md) · [Read–ReadAsync](re-10.md) · [ReadAsync–ReadCollect](re-11.md) · [ReadColoured–ReadExactAsync](re-12.md) · [ReadExactly–ReadInteractiveType](re-13.md) · [ReadItemNames–ReadOfferings](re-14.md) · [ReadOfficial–ReadSavedServers](re-15.md) · [ReadSavedServers–ReadTable](re-16.md) · [ReadTabLevels–Ready](re-17.md) · [Ready–RebuildTurnOrderOnFighterDeath](re-18.md) · [Recall–RecordAbsence](re-19.md) · [RecordarDeDondeViene–recv_connect](re-20.md) · [recv_settings_get–Reference](re-21.md) · [ReferencePrice–Refresh](re-22.md) · [Refresh–RefreshMemberLifeAsync](re-23.md) · [RefreshMercenaryAsync–RefusalOf](re-24.md) · [Refuse–Register](re-25.md) · [Register–Regroup](re-26.md) · [Regroup–ReleaseCreatorAsync](re-27.md) · [Released–Reload](re-28.md) · [Reload–RememberBar](re-29.md) · [RememberBar–Remove](re-30.md) · [Remove–RemoveMarkersAsync](re-31.md) · [RemoveMemberAsync–Renamed](re-32.md) · [RenameLegacyHeadhunters–RenewAsync](re-33.md) · [RenewWagerAsync–Replies](re-34.md) · [RepliesFor–ReportsAsync](re-35.md) · [ReportSpellIds–RequirePackageFile](re-36.md) · [Requires–Reset](re-37.md) · [Reset–Resolved](re-38.md) · [ResolveDestination–Restart](re-39.md) · [Restart–RestoreFollowerPresenceAsync](re-40.md) · [RestoreFreeEntry–ResumeFight](re-41.md) · [ResumeFor–RevealOne](re-42.md) · [Reveals–RewriteApplicationAsync](re-43.md) · [RewriteBytes–RewriteMessage](re-44.md)
+- **ri** (39) — [Ridden–RitualTurn](ri-1.md)
+- **rn** (1) — [Rng–Rng](rn-1.md)
+- **ro** (148) — [RoadsOf–Room](ro-1.md) · [Room–RotAsync](ro-2.md) · [Rotate–RowGrid](ro-3.md) · [RowOf–RoyalTombReleased](ro-4.md)
+- **ru** (122) — [RuleAsync–Run](ru-1.md) · [Run–RuneOnHim](ru-2.md) · [RuneProposal–RunTests](ru-3.md) · [RuntimeIn–RunTypedRequest](ru-4.md)

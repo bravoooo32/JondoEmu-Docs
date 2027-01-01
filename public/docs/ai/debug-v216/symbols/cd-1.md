@@ -1,0 +1,13 @@
+# cd · CdnBusy – CdnWhere
+
+- `CdnBusy` — [Jondo.Unity.Launcher.UI.SetupTexts.CdnBusy(Jondo.Unity.Launcher.UI.Language)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Launcher/UI/SetupTexts.cs#L527)
+- `CdnDownload` — [Jondo.Unity.Launcher.UI.SetupTexts.CdnDownload(Jondo.Unity.Launcher.UI.Language)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Launcher/UI/SetupTexts.cs#L499)
+- `CdnDownloading` — [Jondo.Unity.Launcher.UI.SetupTexts.CdnDownloading(Jondo.Unity.Launcher.UI.Language, string)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Launcher/UI/SetupTexts.cs#L506)
+- `CdnModsMissing` — [Jondo.Unity.Launcher.UI.SetupTexts.CdnModsMissing(Jondo.Unity.Launcher.UI.Language)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Launcher/UI/SetupTexts.cs#L531)
+- `CdnNote` — [Jondo.Unity.Launcher.UI.SetupTexts.CdnNote(Jondo.Unity.Launcher.UI.Language, string, string, bool, string)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Launcher/UI/SetupTexts.cs#L483)
+- `CdnReady` — [Jondo.Unity.Launcher.UI.SetupTexts.CdnReady(Jondo.Unity.Launcher.UI.Language)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Launcher/UI/SetupTexts.cs#L514)
+- `CdnReadyNote` — [Jondo.Unity.Launcher.UI.SetupTexts.CdnReadyNote(Jondo.Unity.Launcher.UI.Language, string, string, string, bool)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Launcher/UI/SetupTexts.cs#L516)
+- `CdnTitle` — [Jondo.Unity.Launcher.UI.SetupTexts.CdnTitle(Jondo.Unity.Launcher.UI.Language)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Launcher/UI/SetupTexts.cs#L479)
+- `CdnVerify` — [Jondo.Unity.Launcher.UI.SetupTexts.CdnVerify(Jondo.Unity.Launcher.UI.Language)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Launcher/UI/SetupTexts.cs#L500)
+- `CdnVerifying` — [Jondo.Unity.Launcher.UI.SetupTexts.CdnVerifying(Jondo.Unity.Launcher.UI.Language, string)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Launcher/UI/SetupTexts.cs#L510)
+- `CdnWhere` — [Jondo.Unity.Launcher.UI.SetupTexts.CdnWhere(Jondo.Unity.Launcher.UI.Language, string)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Launcher/UI/SetupTexts.cs#L502)

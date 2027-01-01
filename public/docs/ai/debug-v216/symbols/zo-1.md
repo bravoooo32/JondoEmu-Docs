@@ -1,0 +1,11 @@
+# zo · ZobalMasks – ZoneWithinTheWalls
+
+- `ZobalMasks` — [Jondo.Unity.Server.Network.ControlApi.ZobalMasks(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.Server.Network.ControlApi.Scenario)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/ControlApiScenarios.cs#L1465)
+- `Zone` — [Jondo.Unity.Server.Dofus2.Dofus2SpellRows.Zone(string?)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2SpellRows.cs#L100)
+- `ZoneBonusAsync` — [Jondo.Unity.Server.Handlers.AnomalyHandler.ZoneBonusAsync(Jondo.Unity.Server.Network.GameSession, long)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/AnomalyHandler.cs#L138)
+- `ZoneBonusAt` — [Jondo.Unity.Server.Handlers.AnomalyHandler.ZoneBonusAt(long)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/AnomalyHandler.cs#L91)
+- `ZoneIds` — [Jondo.Unity.Server.Managers.RareMonsterPool.ZoneIds(System.Text.Json.JsonElement)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/RareMonsterPool.cs#L82)
+- `ZoneOf` — [Jondo.Wakfu.Server.Fights.Fight.ZoneOf(Jondo.Wakfu.Server.Fights.Fighter)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Wakfu.Server/Fights/Fight.Ground.cs#L26)
+- `ZoneOf` — [Jondo.Wakfu.Server.Fights.FightQuestions.ZoneOf(Jondo.Wakfu.Server.Fights.Fighter?)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Wakfu.Server/Fights/FightQuestions.cs#L377)
+- `ZoneOf` — [Jondo.Wakfu.Server.World.ChallengeHandler.ZoneOf(Jondo.Wakfu.Server.Data.Protector)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Wakfu.Server/World/ChallengeHandler.cs#L245)
+- `ZoneWithinTheWalls` — [Jondo.Unity.Server.Managers.FightPrisons.ZoneWithinTheWalls(Jondo.Unity.World.Fights.FightInstance, int, int, int, System.Collections.Generic.List&lt;int&gt;)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/FightPrisons.cs#L91)

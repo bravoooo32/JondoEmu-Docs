@@ -1,0 +1,14 @@
+# vo · Volcar – VowOf
+
+- `Volcar` — [Volcar(string\[\])](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.ProtocolBuilder/Program.cs#L1002)
+- `Volunteer` — [Jondo.Wakfu.Server.Battles.BattleHandler.Volunteer(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Wakfu.Server/Battles/BattleHandler.Volunteers.cs#L16)
+- `VolverALaAnterior` — [Jondo.Unity.World.Fights.Fighter.VolverALaAnterior(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.World/Fights/Fighter.cs#L735)
+- `VolverAVerseAsync` — [Jondo.Unity.Server.Handlers.FightHandler.VolverAVerseAsync(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L9310)
+- `Vote` — [Jondo.Wakfu.Server.Nations.IWakfuNations.Vote(int, System.DateTimeOffset, long, long)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Wakfu.Server/Nations/SqliteNations.cs#L30)
+- `Vote` — [Jondo.Wakfu.Server.Nations.SqliteNations.Vote(int, System.DateTimeOffset, long, long)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Wakfu.Server/Nations/SqliteNations.cs#L171)
+- `VoteAsync` — [Jondo.Wakfu.Server.World.CallingHandler.VoteAsync(Jondo.Wakfu.Server.WakfuConnection, Jondo.Wakfu.Server.World.Calling, Jondo.Wakfu.Server.World.CallingUrn, int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Wakfu.Server/World/CallingHandler.cs#L184)
+- `VoteKick` — [Jondo.Unity.Server.Managers.Matchmaking.VoteKick(int, long, long, bool, System.Collections.Generic.IReadOnlyCollection&lt;long&gt;, System.DateTime)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Matchmaking.cs#L414)
+- `VotersOf` — [Jondo.Unity.Server.Handlers.FightHandler.VotersOf(Jondo.Unity.World.Fights.FightInstance, int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/KoliseoSurrender.cs#L197)
+- `VoteSurrender` — [Jondo.Unity.Server.Managers.Matchmaking.VoteSurrender(int, long, bool, System.Collections.Generic.IReadOnlyCollection&lt;long&gt;, System.DateTime)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Matchmaking.cs#L383)
+- `VotingNow` — [Jondo.Wakfu.Server.Nations.NationHandler.VotingNow(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Wakfu.Server/Nations/NationHandler.cs#L72)
+- `VowOf` — [Jondo.Wakfu.Server.World.Dungeons.VowOf(Jondo.Wakfu.Server.World.MonsterArea)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Wakfu.Server/World/Dungeons.cs#L95)

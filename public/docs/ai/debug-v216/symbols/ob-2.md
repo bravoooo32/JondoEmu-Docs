@@ -1,0 +1,12 @@
+# ob · ObservePurchase – Obtaining
+
+- `ObservePurchase` — [Jondo.DynamicEconomy.Buyback.ObservePurchase(Jondo.DynamicEconomy.Buyback.Planned, Jondo.ModApi.MarketBuyResult?)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/ModSources/DynamicEconomy.Server/Jondo.DynamicEconomy/Buyback.cs#L266)
+- `Obstacles` — [Jondo.Unity.Server.Handlers.InteractiveActionHandler.Obstacles(int\[\], int\[\])](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/InteractiveActionHandler.cs#L621)
+- `Obstacles` — [Jondo.Unity.Server.Managers.LinkedPlateCircuits.Obstacles(long)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/LinkedPlateCircuits.cs#L176)
+- `Obstacles` — [Jondo.Unity.Server.Managers.VictoryRespawnGates.Obstacles(long)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/VictoryRespawnGates.cs#L118)
+- `Obstacles` — [Jondo.Unity.Server.Network.IMapInformationSource.Obstacles(long)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationMessages.cs#L11)
+- `Obstacles` — [Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Obstacles(long)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationMessages.cs#L174)
+- `ObstacleUpdates` — [Jondo.Unity.Server.Managers.InteractiveTriggers.ObstacleUpdates(Jondo.Unity.World.Content.InteractiveTriggerContent.Target, int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/InteractiveTriggers.cs#L255)
+- `ObstacleUpdates` — [Jondo.Unity.Server.Managers.InteractiveTriggers.ObstacleUpdates(Jondo.Unity.World.Content.InteractiveTriggerContent.Target, int, System.Func&lt;int, bool&gt;)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/InteractiveTriggers.cs#L259)
+- `Obtained` — [Jondo.Unity.World.Achievements.AchievementCatalogue.Obtained(string)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.World/Achievements/AchievementCatalogue.cs#L458)
+- `Obtaining` — [Jondo.Unity.Server.Managers.Almanax.Where.Obtaining(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Almanax.cs#L307)

@@ -1,0 +1,922 @@
+{
+  "route": "diag-npc-visibility",
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "profile": "default",
+  "configuration": "Debug",
+  "scope": "All unambiguous declarations mapped from existing evidence; direct relationships only; no runtime validation. Counts refer to retained graph roles, not complete invocation coverage.",
+  "evidenceMapped": 7,
+  "evidenceTotal": 7,
+  "roots": [
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+      "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+      "line": 71,
+      "end": 73,
+      "incomingCount": 54,
+      "outgoingCount": 2,
+      "card": "diag-npc-visibility/01-visiblenow.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 643
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.Find(System.Int64,System.Int64)\u001fJondo.Unity.Server/Managers/Npcs.cs:638:30",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 638,
+            "name": "Find",
+            "display": "Jondo.Unity.Server.Managers.Npcs.Find(long, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)\u001fJondo.Unity.Server/Managers/Npcs.cs:71:28",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 71,
+            "name": "VisibleNow",
+            "display": "Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 135
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationMessages.cs:115:56",
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 115,
+            "name": "Actors",
+            "display": "Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)\u001fJondo.Unity.Server/Managers/Npcs.cs:71:28",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 71,
+            "name": "VisibleNow",
+            "display": "Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Quests/AlmanaxActivityVisibilityTests.cs",
+            "line": 50
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Quests.AlmanaxActivityVisibilityTests.Calendar_givers_survive_official_maps_and_only_offer_on_their_day_and_alignment\u001fJondo.Unity.Tests/Quests/AlmanaxActivityVisibilityTests.cs:25:23",
+            "path": "Jondo.Unity.Tests/Quests/AlmanaxActivityVisibilityTests.cs",
+            "line": 25,
+            "name": "Calendar_givers_survive_official_maps_and_only_offer_on_their_day_and_alignment",
+            "display": "Jondo.Unity.Tests.Quests.AlmanaxActivityVisibilityTests.Calendar_givers_survive_official_maps_and_only_offer_on_their_day_and_alignment()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)\u001fJondo.Unity.Server/Managers/Npcs.cs:71:28",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 71,
+            "name": "VisibleNow",
+            "display": "Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 72
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)\u001fJondo.Unity.Server/Managers/Npcs.cs:71:28",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 71,
+            "name": "VisibleNow",
+            "display": "Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.VisibleAsThingsStand(Jondo.Unity.Server.Managers.Npcs.Spawn)\u001fJondo.Unity.Server/Managers/Npcs.cs:75:30",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 75,
+            "name": "VisibleAsThingsStand",
+            "display": "Jondo.Unity.Server.Managers.Npcs.VisibleAsThingsStand(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.VisibleAsThingsStand(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 73
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)\u001fJondo.Unity.Server/Managers/Npcs.cs:71:28",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 71,
+            "name": "VisibleNow",
+            "display": "Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.QuestHoles.StillWaits(Jondo.Unity.Server.Managers.Npcs.Spawn,System.Func{System.Boolean})\u001fJondo.Unity.Server/Managers/QuestHoles.cs:56:30",
+            "path": "Jondo.Unity.Server/Managers/QuestHoles.cs",
+            "line": 56,
+            "name": "StillWaits",
+            "display": "Jondo.Unity.Server.Managers.QuestHoles.StillWaits(Jondo.Unity.Server.Managers.Npcs.Spawn, System.Func<bool>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.QuestHoles.StillWaits(Jondo.Unity.Server.Managers.Npcs.Spawn, System.Func<bool>)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.Npcs.VisibleAsThingsStand(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.Npcs.VisibleAsThingsStand(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+      "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+      "line": 75,
+      "end": 94,
+      "incomingCount": 3,
+      "outgoingCount": 12,
+      "card": "diag-npc-visibility/02-visibleasthingsstand.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 72
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)\u001fJondo.Unity.Server/Managers/Npcs.cs:71:28",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 71,
+            "name": "VisibleNow",
+            "display": "Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.VisibleAsThingsStand(Jondo.Unity.Server.Managers.Npcs.Spawn)\u001fJondo.Unity.Server/Managers/Npcs.cs:75:30",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 75,
+            "name": "VisibleAsThingsStand",
+            "display": "Jondo.Unity.Server.Managers.Npcs.VisibleAsThingsStand(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.VisibleAsThingsStand(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 77
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.VisibleAsThingsStand(Jondo.Unity.Server.Managers.Npcs.Spawn)\u001fJondo.Unity.Server/Managers/Npcs.cs:75:30",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 75,
+            "name": "VisibleAsThingsStand",
+            "display": "Jondo.Unity.Server.Managers.Npcs.VisibleAsThingsStand(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.SkaleTraining.IsRecruit(System.Int32)\u001fJondo.Unity.Server/Managers/SkaleTraining.cs:24:26",
+            "path": "Jondo.Unity.Server/Managers/SkaleTraining.cs",
+            "line": 24,
+            "name": "IsRecruit",
+            "display": "Jondo.Unity.Server.Managers.SkaleTraining.IsRecruit(int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.SkaleTraining.IsRecruit(int)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 78
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.VisibleAsThingsStand(Jondo.Unity.Server.Managers.Npcs.Spawn)\u001fJondo.Unity.Server/Managers/Npcs.cs:75:30",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 75,
+            "name": "VisibleAsThingsStand",
+            "display": "Jondo.Unity.Server.Managers.Npcs.VisibleAsThingsStand(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.SkaleTraining.Current(Jondo.Unity.World.Quests.QuestLog)\u001fJondo.Unity.Server/Managers/SkaleTraining.cs:38:25",
+            "path": "Jondo.Unity.Server/Managers/SkaleTraining.cs",
+            "line": 38,
+            "name": "Current",
+            "display": "Jondo.Unity.Server.Managers.SkaleTraining.Current(Jondo.Unity.World.Quests.QuestLog?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.SkaleTraining.Current(Jondo.Unity.World.Quests.QuestLog?)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 79
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.VisibleAsThingsStand(Jondo.Unity.Server.Managers.Npcs.Spawn)\u001fJondo.Unity.Server/Managers/Npcs.cs:75:30",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 75,
+            "name": "VisibleAsThingsStand",
+            "display": "Jondo.Unity.Server.Managers.Npcs.VisibleAsThingsStand(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.NpcHarvests.Visible(System.Int64,System.Int32,System.Int64)\u001fJondo.Unity.Server/Managers/NpcHarvests.cs:57:24",
+            "path": "Jondo.Unity.Server/Managers/NpcHarvests.cs",
+            "line": 57,
+            "name": "Visible",
+            "display": "Jondo.Unity.Server.Managers.NpcHarvests.Visible(long, int, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.NpcHarvests.Visible(long, int, long)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.Npcs.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.Npcs.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+      "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+      "line": 218,
+      "end": 313,
+      "incomingCount": 1,
+      "outgoingCount": 23,
+      "card": "diag-npc-visibility/03-read.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 205
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.Initialize\u001fJondo.Unity.Server/Managers/Npcs.cs:195:28",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 195,
+            "name": "Initialize",
+            "display": "Jondo.Unity.Server.Managers.Npcs.Initialize()",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.Read(Microsoft.Data.Sqlite.SqliteConnection)\u001fJondo.Unity.Server/Managers/Npcs.cs:218:29",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 218,
+            "name": "Read",
+            "display": "Jondo.Unity.Server.Managers.Npcs.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 230
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.Read(Microsoft.Data.Sqlite.SqliteConnection)\u001fJondo.Unity.Server/Managers/Npcs.cs:218:29",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 218,
+            "name": "Read",
+            "display": "Jondo.Unity.Server.Managers.Npcs.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Vendors.IsAbsorbed(System.Int32)\u001fJondo.Unity.Server/Managers/Vendors.cs:158:28",
+            "path": "Jondo.Unity.Server/Managers/Vendors.cs",
+            "line": 158,
+            "name": "IsAbsorbed",
+            "display": "Jondo.Unity.Server.Managers.Vendors.IsAbsorbed(int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Vendors.IsAbsorbed(int)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 247
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.Read(Microsoft.Data.Sqlite.SqliteConnection)\u001fJondo.Unity.Server/Managers/Npcs.cs:218:29",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 218,
+            "name": "Read",
+            "display": "Jondo.Unity.Server.Managers.Npcs.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Vendors.PlacementOf(System.Int32)\u001fJondo.Unity.Server/Managers/Vendors.cs:161:34",
+            "path": "Jondo.Unity.Server/Managers/Vendors.cs",
+            "line": 161,
+            "name": "PlacementOf",
+            "display": "Jondo.Unity.Server.Managers.Vendors.PlacementOf(int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Vendors.PlacementOf(int)",
+          "binding": "source"
+        },
+        {
+          "role": "construct",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 249
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.Read(Microsoft.Data.Sqlite.SqliteConnection)\u001fJondo.Unity.Server/Managers/Npcs.cs:218:29",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 218,
+            "name": "Read",
+            "display": "Jondo.Unity.Server.Managers.Npcs.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 30,
+            "name": ".ctor",
+            "display": "Jondo.Unity.Server.Managers.Npcs.Spawn.Spawn()"
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.Spawn.Spawn()",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.Npcs.Of(System.Int64)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.Npcs.Of(long)",
+      "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+      "line": 620,
+      "end": 624,
+      "incomingCount": 93,
+      "outgoingCount": 1,
+      "card": "diag-npc-visibility/04-of.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 134
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationMessages.cs:115:56",
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 115,
+            "name": "Actors",
+            "display": "Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.Of(System.Int64)\u001fJondo.Unity.Server/Managers/Npcs.cs:620:44",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 620,
+            "name": "Of",
+            "display": "Jondo.Unity.Server.Managers.Npcs.Of(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.Of(long)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+            "line": 724
+          },
+          "from": {
+            "key": "Jondo.Unity.Replay.Tests/Jondo.Unity.Replay.Tests.csproj\u001fM:Jondo.Unity.Replay.Tests.QuestReplay.StandsThere(System.Int32,System.Int64,Jondo.Unity.World.Content.DialogueChoice,System.Collections.Generic.List{Jondo.Unity.World.Content.Condition},System.Collections.Generic.IReadOnlyList{System.Collections.Generic.List{Jondo.Unity.World.Content.Condition}})\u001fJondo.Unity.Replay.Tests/QuestReplay.cs:715:29",
+            "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+            "line": 715,
+            "name": "StandsThere",
+            "display": "Jondo.Unity.Replay.Tests.QuestReplay.StandsThere(int, long, Jondo.Unity.World.Content.DialogueChoice, System.Collections.Generic.List<Jondo.Unity.World.Content.Condition>, System.Collections.Generic.IReadOnlyList<System.Collections.Generic.List<Jondo.Unity.World.Content.Condition>>)",
+            "project": "Jondo.Unity.Replay.Tests/Jondo.Unity.Replay.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.Of(System.Int64)\u001fJondo.Unity.Server/Managers/Npcs.cs:620:44",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 620,
+            "name": "Of",
+            "display": "Jondo.Unity.Server.Managers.Npcs.Of(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.Of(long)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+            "line": 765
+          },
+          "from": {
+            "key": "Jondo.Unity.Replay.Tests/Jondo.Unity.Replay.Tests.csproj\u001fM:Jondo.Unity.Replay.Tests.QuestReplay.Stands\u001fJondo.Unity.Replay.Tests/QuestReplay.cs:765:18",
+            "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+            "line": 765,
+            "name": "Stands",
+            "display": "Stands()",
+            "project": "Jondo.Unity.Replay.Tests/Jondo.Unity.Replay.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.Of(System.Int64)\u001fJondo.Unity.Server/Managers/Npcs.cs:620:44",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 620,
+            "name": "Of",
+            "display": "Jondo.Unity.Server.Managers.Npcs.Of(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.Of(long)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 622
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.Of(System.Int64)\u001fJondo.Unity.Server/Managers/Npcs.cs:620:44",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 620,
+            "name": "Of",
+            "display": "Jondo.Unity.Server.Managers.Npcs.Of(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.AlmanaxTemple.KeepSaint(System.Int64)\u001fJondo.Unity.Server/Managers/AlmanaxTemple.cs:224:28",
+            "path": "Jondo.Unity.Server/Managers/AlmanaxTemple.cs",
+            "line": 224,
+            "name": "KeepSaint",
+            "display": "Jondo.Unity.Server.Managers.AlmanaxTemple.KeepSaint(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.AlmanaxTemple.KeepSaint(long)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.Npcs.Find(System.Int64,System.Int64)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.Npcs.Find(long, long)",
+      "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+      "line": 638,
+      "end": 644,
+      "incomingCount": 5,
+      "outgoingCount": 2,
+      "card": "diag-npc-visibility/05-find.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Economy/BankTests.cs",
+            "line": 749
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Economy.BankVisitTests.A_visit_to_the_Bontarian_banker_is_the_capture_s_traffic\u001fJondo.Unity.Tests/Economy/BankTests.cs:740:27",
+            "path": "Jondo.Unity.Tests/Economy/BankTests.cs",
+            "line": 740,
+            "name": "A_visit_to_the_Bontarian_banker_is_the_capture_s_traffic",
+            "display": "Jondo.Unity.Tests.Economy.BankVisitTests.A_visit_to_the_Bontarian_banker_is_the_capture_s_traffic()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.Find(System.Int64,System.Int64)\u001fJondo.Unity.Server/Managers/Npcs.cs:638:30",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 638,
+            "name": "Find",
+            "display": "Jondo.Unity.Server.Managers.Npcs.Find(long, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.Find(long, long)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/NpcBarterHandler.cs",
+            "line": 198
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.NpcBarterHandler.ReadyAsync(Jondo.Unity.Server.Network.GameSession,System.Boolean)\u001fJondo.Unity.Server/Handlers/NpcBarterHandler.cs:188:40",
+            "path": "Jondo.Unity.Server/Handlers/NpcBarterHandler.cs",
+            "line": 188,
+            "name": "ReadyAsync",
+            "display": "Jondo.Unity.Server.Handlers.NpcBarterHandler.ReadyAsync(Jondo.Unity.Server.Network.GameSession, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.Find(System.Int64,System.Int64)\u001fJondo.Unity.Server/Managers/Npcs.cs:638:30",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 638,
+            "name": "Find",
+            "display": "Jondo.Unity.Server.Managers.Npcs.Find(long, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.Find(long, long)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/NpcHandler.cs",
+            "line": 126
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.NpcHandler.InteractAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.NpcGenericActionRequest)\u001fJondo.Unity.Server/Handlers/NpcHandler.cs:97:34",
+            "path": "Jondo.Unity.Server/Handlers/NpcHandler.cs",
+            "line": 97,
+            "name": "InteractAsync",
+            "display": "Jondo.Unity.Server.Handlers.NpcHandler.InteractAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.NpcGenericActionRequest)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.Find(System.Int64,System.Int64)\u001fJondo.Unity.Server/Managers/Npcs.cs:638:30",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 638,
+            "name": "Find",
+            "display": "Jondo.Unity.Server.Managers.Npcs.Find(long, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.Find(long, long)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 643
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.Find(System.Int64,System.Int64)\u001fJondo.Unity.Server/Managers/Npcs.cs:638:30",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 638,
+            "name": "Find",
+            "display": "Jondo.Unity.Server.Managers.Npcs.Find(long, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)\u001fJondo.Unity.Server/Managers/Npcs.cs:71:28",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 71,
+            "name": "VisibleNow",
+            "display": "Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 640
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.Find(System.Int64,System.Int64)\u001fJondo.Unity.Server/Managers/Npcs.cs:638:30",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 638,
+            "name": "Find",
+            "display": "Jondo.Unity.Server.Managers.Npcs.Find(long, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.AlmanaxTemple.KeepSaint(System.Int64)\u001fJondo.Unity.Server/Managers/AlmanaxTemple.cs:224:28",
+            "path": "Jondo.Unity.Server/Managers/AlmanaxTemple.cs",
+            "line": 224,
+            "name": "KeepSaint",
+            "display": "Jondo.Unity.Server.Managers.AlmanaxTemple.KeepSaint(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.AlmanaxTemple.KeepSaint(long)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.NpcDialogues.For(System.Int32,System.Int64)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.NpcDialogues.For(int, long)",
+      "path": "Jondo.Unity.Server/Managers/NpcDialogues.cs",
+      "line": 87,
+      "end": 91,
+      "incomingCount": 116,
+      "outgoingCount": 2,
+      "card": "diag-npc-visibility/06-for.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+            "line": 342
+          },
+          "from": {
+            "key": "Jondo.Unity.Replay.Tests/Jondo.Unity.Replay.Tests.csproj\u001fM:Jondo.Unity.Replay.Tests.QuestReplay.PlayAsync(Jondo.Unity.World.Quests.Quest)\u001fJondo.Unity.Replay.Tests/QuestReplay.cs:318:37",
+            "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+            "line": 318,
+            "name": "PlayAsync",
+            "display": "Jondo.Unity.Replay.Tests.QuestReplay.PlayAsync(Jondo.Unity.World.Quests.Quest)",
+            "project": "Jondo.Unity.Replay.Tests/Jondo.Unity.Replay.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.NpcDialogues.For(System.Int32,System.Int64)\u001fJondo.Unity.Server/Managers/NpcDialogues.cs:87:36",
+            "path": "Jondo.Unity.Server/Managers/NpcDialogues.cs",
+            "line": 87,
+            "name": "For",
+            "display": "Jondo.Unity.Server.Managers.NpcDialogues.For(int, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.NpcDialogues.For(int, long)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+            "line": 1020
+          },
+          "from": {
+            "key": "Jondo.Unity.Replay.Tests/Jondo.Unity.Replay.Tests.csproj\u001fM:Jondo.Unity.Replay.Tests.QuestReplay.HeldUpAsync(System.Int32,System.Int64,Jondo.Unity.World.Content.DialogueChoice)\u001fJondo.Unity.Replay.Tests/QuestReplay.cs:1018:36",
+            "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+            "line": 1018,
+            "name": "HeldUpAsync",
+            "display": "Jondo.Unity.Replay.Tests.QuestReplay.HeldUpAsync(int, long, Jondo.Unity.World.Content.DialogueChoice)",
+            "project": "Jondo.Unity.Replay.Tests/Jondo.Unity.Replay.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.NpcDialogues.For(System.Int32,System.Int64)\u001fJondo.Unity.Server/Managers/NpcDialogues.cs:87:36",
+            "path": "Jondo.Unity.Server/Managers/NpcDialogues.cs",
+            "line": 87,
+            "name": "For",
+            "display": "Jondo.Unity.Server.Managers.NpcDialogues.For(int, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.NpcDialogues.For(int, long)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+            "line": 2457
+          },
+          "from": {
+            "key": "Jondo.Unity.Replay.Tests/Jondo.Unity.Replay.Tests.csproj\u001fM:Jondo.Unity.Replay.Tests.QuestReplay.TalkAsync(System.Int32,System.Int64[],System.Func{System.Int64,Jondo.Unity.World.Content.DialogueChoice,System.Boolean},System.Int32,System.Func{System.Boolean})\u001fJondo.Unity.Replay.Tests/QuestReplay.cs:2431:34",
+            "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+            "line": 2431,
+            "name": "TalkAsync",
+            "display": "Jondo.Unity.Replay.Tests.QuestReplay.TalkAsync(int, long[], System.Func<long, Jondo.Unity.World.Content.DialogueChoice, bool>, int, System.Func<bool>)",
+            "project": "Jondo.Unity.Replay.Tests/Jondo.Unity.Replay.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.NpcDialogues.For(System.Int32,System.Int64)\u001fJondo.Unity.Server/Managers/NpcDialogues.cs:87:36",
+            "path": "Jondo.Unity.Server/Managers/NpcDialogues.cs",
+            "line": 87,
+            "name": "For",
+            "display": "Jondo.Unity.Server.Managers.NpcDialogues.For(int, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.NpcDialogues.For(int, long)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/NpcDialogues.cs",
+            "line": 89
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.NpcDialogues.For(System.Int32,System.Int64)\u001fJondo.Unity.Server/Managers/NpcDialogues.cs:87:36",
+            "path": "Jondo.Unity.Server/Managers/NpcDialogues.cs",
+            "line": 87,
+            "name": "For",
+            "display": "Jondo.Unity.Server.Managers.NpcDialogues.For(int, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.NpcDialogues.Ensure\u001fJondo.Unity.Server/Managers/NpcDialogues.cs:49:29",
+            "path": "Jondo.Unity.Server/Managers/NpcDialogues.cs",
+            "line": 49,
+            "name": "Ensure",
+            "display": "Jondo.Unity.Server.Managers.NpcDialogues.Ensure()",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.NpcDialogues.Ensure()",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/NpcDialogues.cs",
+            "line": 90
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.NpcDialogues.For(System.Int32,System.Int64)\u001fJondo.Unity.Server/Managers/NpcDialogues.cs:87:36",
+            "path": "Jondo.Unity.Server/Managers/NpcDialogues.cs",
+            "line": 87,
+            "name": "For",
+            "display": "Jondo.Unity.Server.Managers.NpcDialogues.For(int, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.World/Jondo.Unity.World.csproj\u001fM:Jondo.Unity.World.Content.NpcDialogueContent.For(Jondo.Unity.World.Content.ContentStore{Jondo.Unity.World.Content.NpcDialogueKey,Jondo.Unity.World.Content.NpcDialogue},System.Int32,System.Int64)\u001fJondo.Unity.World/Content/NpcDialogueContent.cs:1947:36",
+            "path": "Jondo.Unity.World/Content/NpcDialogueContent.cs",
+            "line": 1947,
+            "name": "For",
+            "display": "Jondo.Unity.World.Content.NpcDialogueContent.For(Jondo.Unity.World.Content.ContentStore<Jondo.Unity.World.Content.NpcDialogueKey, Jondo.Unity.World.Content.NpcDialogue>, int, long)",
+            "project": "Jondo.Unity.World/Jondo.Unity.World.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.World.Content.NpcDialogueContent.For(Jondo.Unity.World.Content.ContentStore<Jondo.Unity.World.Content.NpcDialogueKey, Jondo.Unity.World.Content.NpcDialogue>, int, long)",
+          "binding": "assembly-joined"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+      "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+      "line": 115,
+      "end": 169,
+      "incomingCount": 0,
+      "outgoingCount": 31,
+      "card": "diag-npc-visibility/07-actors.md",
+      "incoming": [],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 134
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationMessages.cs:115:56",
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 115,
+            "name": "Actors",
+            "display": "Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.Of(System.Int64)\u001fJondo.Unity.Server/Managers/Npcs.cs:620:44",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 620,
+            "name": "Of",
+            "display": "Jondo.Unity.Server.Managers.Npcs.Of(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.Of(long)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 135
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationMessages.cs:115:56",
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 115,
+            "name": "Actors",
+            "display": "Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)\u001fJondo.Unity.Server/Managers/Npcs.cs:71:28",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 71,
+            "name": "VisibleNow",
+            "display": "Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 119
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationMessages.cs:115:56",
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 115,
+            "name": "Actors",
+            "display": "Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapActorMessages.Player(Jondo.Unity.Server.DbCharacter,System.Int32,System.Int32,System.Int64,Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Network/MapActorMessages.cs:13:46",
+            "path": "Jondo.Unity.Server/Network/MapActorMessages.cs",
+            "line": 13,
+            "name": "Player",
+            "display": "Jondo.Unity.Server.Network.MapActorMessages.Player(Jondo.Unity.Server.DbCharacter, int, int, long, Jondo.Unity.Server.Network.GameSession?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapActorMessages.Player(Jondo.Unity.Server.DbCharacter, int, int, long, Jondo.Unity.Server.Network.GameSession?)",
+          "binding": "source"
+        }
+      ]
+    }
+  ]
+}

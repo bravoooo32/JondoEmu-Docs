@@ -1,0 +1,1156 @@
+{
+  "route": "diag-loot",
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "profile": "default",
+  "configuration": "Debug",
+  "scope": "All unambiguous declarations mapped from existing evidence; direct relationships only; no runtime validation. Counts refer to retained graph roles, not complete invocation coverage.",
+  "evidenceMapped": 9,
+  "evidenceTotal": 10,
+  "roots": [
+    {
+      "symbol": "M:Jondo.Unity.Server.Handlers.FightHandler.ProspectingOf(Jondo.Unity.Server.Network.GameSession)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Handlers.FightHandler.ProspectingOf(Jondo.Unity.Server.Network.GameSession)",
+      "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+      "line": 91,
+      "end": 93,
+      "incomingCount": 8,
+      "outgoingCount": 3,
+      "card": "diag-loot/01-prospectingof.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 15893
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.RollLoot(Jondo.Unity.World.Fights.FightInstance,System.Int32,System.Collections.Generic.List{Jondo.Unity.Server.Managers.RandomLoot.Drop},System.Collections.Generic.Dictionary{System.Int32,System.Int32})\u001fJondo.Unity.Server/Handlers/FightHandler.cs:15874:45",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 15874,
+            "name": "RollLoot",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.RollLoot(Jondo.Unity.World.Fights.FightInstance, int, System.Collections.Generic.List<Jondo.Unity.Server.Managers.RandomLoot.Drop>, System.Collections.Generic.Dictionary<int, int>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.ProspectingOf(Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Handlers/FightRewards.cs:91:29",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 91,
+            "name": "ProspectingOf",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.ProspectingOf(Jondo.Unity.Server.Network.GameSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.ProspectingOf(Jondo.Unity.Server.Network.GameSession)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Economy/ProspectingLootTests.cs",
+            "line": 43
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Economy.ProspectingLootTests.Prospecting_belongs_to_the_player_who_rolls_the_loot\u001fJondo.Unity.Tests/Economy/ProspectingLootTests.cs:34:21",
+            "path": "Jondo.Unity.Tests/Economy/ProspectingLootTests.cs",
+            "line": 34,
+            "name": "Prospecting_belongs_to_the_player_who_rolls_the_loot",
+            "display": "Jondo.Unity.Tests.Economy.ProspectingLootTests.Prospecting_belongs_to_the_player_who_rolls_the_loot()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.ProspectingOf(Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Handlers/FightRewards.cs:91:29",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 91,
+            "name": "ProspectingOf",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.ProspectingOf(Jondo.Unity.Server.Network.GameSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.ProspectingOf(Jondo.Unity.Server.Network.GameSession)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Mods/CharacterWorld.Characters.cs",
+            "line": 58
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Mods.CharacterWorld.CharacterVitals(Jondo.Unity.ServerMods.ICharacterSession)\u001fJondo.Unity.Server/Mods/CharacterWorld.Characters.cs:49:28",
+            "path": "Jondo.Unity.Server/Mods/CharacterWorld.Characters.cs",
+            "line": 49,
+            "name": "CharacterVitals",
+            "display": "Jondo.Unity.Server.Mods.CharacterWorld.CharacterVitals(Jondo.Unity.ServerMods.ICharacterSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.ProspectingOf(Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Handlers/FightRewards.cs:91:29",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 91,
+            "name": "ProspectingOf",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.ProspectingOf(Jondo.Unity.Server.Network.GameSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.ProspectingOf(Jondo.Unity.Server.Network.GameSession)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 92
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.ProspectingOf(Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Handlers/FightRewards.cs:91:29",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 91,
+            "name": "ProspectingOf",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.ProspectingOf(Jondo.Unity.Server.Network.GameSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.ProspectingFrom(System.Int32,System.Collections.Generic.IReadOnlyDictionary{System.Int32,System.Int64},System.Collections.Generic.IReadOnlyDictionary{System.Int32,System.Int64})\u001fJondo.Unity.Server/Handlers/FightRewards.cs:95:29",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 95,
+            "name": "ProspectingFrom",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.ProspectingFrom(int, System.Collections.Generic.IReadOnlyDictionary<int, long>, System.Collections.Generic.IReadOnlyDictionary<int, long>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.ProspectingFrom(int, System.Collections.Generic.IReadOnlyDictionary<int, long>, System.Collections.Generic.IReadOnlyDictionary<int, long>)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 92
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.ProspectingOf(Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Handlers/FightRewards.cs:91:29",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 91,
+            "name": "ProspectingOf",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.ProspectingOf(Jondo.Unity.Server.Network.GameSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Equipment.Bonuses(Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Managers/Equipment.cs:602:45",
+            "path": "Jondo.Unity.Server/Managers/Equipment.cs",
+            "line": 602,
+            "name": "Bonuses",
+            "display": "Jondo.Unity.Server.Managers.Equipment.Bonuses(Jondo.Unity.Server.Network.GameSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Equipment.Bonuses(Jondo.Unity.Server.Network.GameSession)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 93
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.ProspectingOf(Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Handlers/FightRewards.cs:91:29",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 91,
+            "name": "ProspectingOf",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.ProspectingOf(Jondo.Unity.Server.Network.GameSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Alterations.Bonuses(System.Int64)\u001fJondo.Unity.Server/Managers/Alterations.cs:234:45",
+            "path": "Jondo.Unity.Server/Managers/Alterations.cs",
+            "line": 234,
+            "name": "Bonuses",
+            "display": "Jondo.Unity.Server.Managers.Alterations.Bonuses(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Alterations.Bonuses(long)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Handlers.FightHandler.DropMultiplier(System.Int32)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Handlers.FightHandler.DropMultiplier(int)",
+      "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+      "line": 112,
+      "end": 118,
+      "incomingCount": 7,
+      "outgoingCount": 0,
+      "card": "diag-loot/02-dropmultiplier.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 15893
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.RollLoot(Jondo.Unity.World.Fights.FightInstance,System.Int32,System.Collections.Generic.List{Jondo.Unity.Server.Managers.RandomLoot.Drop},System.Collections.Generic.Dictionary{System.Int32,System.Int32})\u001fJondo.Unity.Server/Handlers/FightHandler.cs:15874:45",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 15874,
+            "name": "RollLoot",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.RollLoot(Jondo.Unity.World.Fights.FightInstance, int, System.Collections.Generic.List<Jondo.Unity.Server.Managers.RandomLoot.Drop>, System.Collections.Generic.Dictionary<int, int>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.DropMultiplier(System.Int32)\u001fJondo.Unity.Server/Handlers/FightRewards.cs:112:32",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 112,
+            "name": "DropMultiplier",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.DropMultiplier(int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.DropMultiplier(int)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Economy/GroupPreviewTests.cs",
+            "line": 36
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Economy.GroupPreviewTests.Prospecting_raises_a_row_as_the_fight_does\u001fJondo.Unity.Tests/Economy/GroupPreviewTests.cs:34:21",
+            "path": "Jondo.Unity.Tests/Economy/GroupPreviewTests.cs",
+            "line": 34,
+            "name": "Prospecting_raises_a_row_as_the_fight_does",
+            "display": "Jondo.Unity.Tests.Economy.GroupPreviewTests.Prospecting_raises_a_row_as_the_fight_does()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.DropMultiplier(System.Int32)\u001fJondo.Unity.Server/Handlers/FightRewards.cs:112:32",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 112,
+            "name": "DropMultiplier",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.DropMultiplier(int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.DropMultiplier(int)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Economy/GroupPreviewTests.cs",
+            "line": 42
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Economy.GroupPreviewTests.A_row_that_disables_prospecting_keeps_its_chance\u001fJondo.Unity.Tests/Economy/GroupPreviewTests.cs:41:21",
+            "path": "Jondo.Unity.Tests/Economy/GroupPreviewTests.cs",
+            "line": 41,
+            "name": "A_row_that_disables_prospecting_keeps_its_chance",
+            "display": "Jondo.Unity.Tests.Economy.GroupPreviewTests.A_row_that_disables_prospecting_keeps_its_chance()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.DropMultiplier(System.Int32)\u001fJondo.Unity.Server/Handlers/FightRewards.cs:112:32",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 112,
+            "name": "DropMultiplier",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.DropMultiplier(int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.DropMultiplier(int)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": []
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)",
+      "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+      "line": 141,
+      "end": 287,
+      "incomingCount": 12,
+      "outgoingCount": 57,
+      "card": "diag-loot/03-planrewards.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14773
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14760:35",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14760,
+            "name": "EndFightAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightRewards.cs:141:30",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 141,
+            "name": "PlanRewards",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Combat/CombatExperienceTests.cs",
+            "line": 106
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Combat.CombatExperienceTests.A_defeat_pays_nothing\u001fJondo.Unity.Tests/Combat/CombatExperienceTests.cs:89:21",
+            "path": "Jondo.Unity.Tests/Combat/CombatExperienceTests.cs",
+            "line": 89,
+            "name": "A_defeat_pays_nothing",
+            "display": "Jondo.Unity.Tests.Combat.CombatExperienceTests.A_defeat_pays_nothing()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightRewards.cs:141:30",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 141,
+            "name": "PlanRewards",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Combat/CombatExperienceTests.cs",
+            "line": 136
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Combat.CombatExperienceTests.A_shared_challenge_keeps_personal_wisdom\u001fJondo.Unity.Tests/Combat/CombatExperienceTests.cs:113:21",
+            "path": "Jondo.Unity.Tests/Combat/CombatExperienceTests.cs",
+            "line": 113,
+            "name": "A_shared_challenge_keeps_personal_wisdom",
+            "display": "Jondo.Unity.Tests.Combat.CombatExperienceTests.A_shared_challenge_keeps_personal_wisdom()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightRewards.cs:141:30",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 141,
+            "name": "PlanRewards",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 206
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightRewards.cs:141:30",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 141,
+            "name": "PlanRewards",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.RollLoot(Jondo.Unity.World.Fights.FightInstance,System.Int32,System.Collections.Generic.List{Jondo.Unity.Server.Managers.RandomLoot.Drop},System.Collections.Generic.Dictionary{System.Int32,System.Int32})\u001fJondo.Unity.Server/Handlers/FightHandler.cs:15874:45",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 15874,
+            "name": "RollLoot",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.RollLoot(Jondo.Unity.World.Fights.FightInstance, int, System.Collections.Generic.List<Jondo.Unity.Server.Managers.RandomLoot.Drop>, System.Collections.Generic.Dictionary<int, int>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.RollLoot(Jondo.Unity.World.Fights.FightInstance, int, System.Collections.Generic.List<Jondo.Unity.Server.Managers.RandomLoot.Drop>, System.Collections.Generic.Dictionary<int, int>)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 268
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightRewards.cs:141:30",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 141,
+            "name": "PlanRewards",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.RouteSharedLoot(System.Collections.Generic.Dictionary{System.Int64,Jondo.Unity.Server.Handlers.FightHandler.Reward})\u001fJondo.Unity.Server/Handlers/FightRewards.cs:296:30",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 296,
+            "name": "RouteSharedLoot",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.RouteSharedLoot(System.Collections.Generic.Dictionary<long, Jondo.Unity.Server.Handlers.FightHandler.Reward>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.RouteSharedLoot(System.Collections.Generic.Dictionary<long, Jondo.Unity.Server.Handlers.FightHandler.Reward>)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 148
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightRewards.cs:141:30",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 141,
+            "name": "PlanRewards",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.TaxCollectorHandler.ShareTheBag(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/TaxCollectorHandler.cs:537:64",
+            "path": "Jondo.Unity.Server/Handlers/TaxCollectorHandler.cs",
+            "line": 537,
+            "name": "ShareTheBag",
+            "display": "Jondo.Unity.Server.Handlers.TaxCollectorHandler.ShareTheBag(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.TaxCollectorHandler.ShareTheBag(Jondo.Unity.World.Fights.FightInstance)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Handlers.FightHandler.RouteSharedLoot(System.Collections.Generic.Dictionary{System.Int64,Jondo.Unity.Server.Handlers.FightHandler.Reward})",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Handlers.FightHandler.RouteSharedLoot(System.Collections.Generic.Dictionary<long, Jondo.Unity.Server.Handlers.FightHandler.Reward>)",
+      "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+      "line": 296,
+      "end": 318,
+      "incomingCount": 5,
+      "outgoingCount": 4,
+      "card": "diag-loot/04-routesharedloot.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 268
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightRewards.cs:141:30",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 141,
+            "name": "PlanRewards",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.RouteSharedLoot(System.Collections.Generic.Dictionary{System.Int64,Jondo.Unity.Server.Handlers.FightHandler.Reward})\u001fJondo.Unity.Server/Handlers/FightRewards.cs:296:30",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 296,
+            "name": "RouteSharedLoot",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.RouteSharedLoot(System.Collections.Generic.Dictionary<long, Jondo.Unity.Server.Handlers.FightHandler.Reward>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.RouteSharedLoot(System.Collections.Generic.Dictionary<long, Jondo.Unity.Server.Handlers.FightHandler.Reward>)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "ModSources/Heroes.Server/Tests/HeroesTests.cs",
+            "line": 368
+          },
+          "from": {
+            "key": "ModSources/Heroes.Server/Tests/Heroes.Server.Tests.csproj\u001fM:Jondo.Unity.Tests.World.HeroesTests.The_group_panels_switches_pass_a_heros_turns_and_send_the_items_to_one\u001fModSources/Heroes.Server/Tests/HeroesTests.cs:345:27",
+            "path": "ModSources/Heroes.Server/Tests/HeroesTests.cs",
+            "line": 345,
+            "name": "The_group_panels_switches_pass_a_heros_turns_and_send_the_items_to_one",
+            "display": "Jondo.Unity.Tests.World.HeroesTests.The_group_panels_switches_pass_a_heros_turns_and_send_the_items_to_one()",
+            "project": "ModSources/Heroes.Server/Tests/Heroes.Server.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.RouteSharedLoot(System.Collections.Generic.Dictionary{System.Int64,Jondo.Unity.Server.Handlers.FightHandler.Reward})\u001fJondo.Unity.Server/Handlers/FightRewards.cs:296:30",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 296,
+            "name": "RouteSharedLoot",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.RouteSharedLoot(System.Collections.Generic.Dictionary<long, Jondo.Unity.Server.Handlers.FightHandler.Reward>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.RouteSharedLoot(System.Collections.Generic.Dictionary<long, Jondo.Unity.Server.Handlers.FightHandler.Reward>)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "ModSources/Heroes.Server/Tests/HeroesTests.cs",
+            "line": 447
+          },
+          "from": {
+            "key": "ModSources/Heroes.Server/Tests/Heroes.Server.Tests.csproj\u001fM:Jondo.Unity.Tests.World.HeroesTests.A_recipient_takes_the_heroes_set_items_and_resources_and_a_quest_item_stays\u001fModSources/Heroes.Server/Tests/HeroesTests.cs:406:27",
+            "path": "ModSources/Heroes.Server/Tests/HeroesTests.cs",
+            "line": 406,
+            "name": "A_recipient_takes_the_heroes_set_items_and_resources_and_a_quest_item_stays",
+            "display": "Jondo.Unity.Tests.World.HeroesTests.A_recipient_takes_the_heroes_set_items_and_resources_and_a_quest_item_stays()",
+            "project": "ModSources/Heroes.Server/Tests/Heroes.Server.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.RouteSharedLoot(System.Collections.Generic.Dictionary{System.Int64,Jondo.Unity.Server.Handlers.FightHandler.Reward})\u001fJondo.Unity.Server/Handlers/FightRewards.cs:296:30",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 296,
+            "name": "RouteSharedLoot",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.RouteSharedLoot(System.Collections.Generic.Dictionary<long, Jondo.Unity.Server.Handlers.FightHandler.Reward>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.RouteSharedLoot(System.Collections.Generic.Dictionary<long, Jondo.Unity.Server.Handlers.FightHandler.Reward>)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 309
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.RouteSharedLoot(System.Collections.Generic.Dictionary{System.Int64,Jondo.Unity.Server.Handlers.FightHandler.Reward})\u001fJondo.Unity.Server/Handlers/FightRewards.cs:296:30",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 296,
+            "name": "RouteSharedLoot",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.RouteSharedLoot(System.Collections.Generic.Dictionary<long, Jondo.Unity.Server.Handlers.FightHandler.Reward>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.StaysWithWinner(System.Int32)\u001fJondo.Unity.Server/Handlers/FightRewards.cs:332:30",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 332,
+            "name": "StaysWithWinner",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.StaysWithWinner(int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.StaysWithWinner(int)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 298
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.RouteSharedLoot(System.Collections.Generic.Dictionary{System.Int64,Jondo.Unity.Server.Handlers.FightHandler.Reward})\u001fJondo.Unity.Server/Handlers/FightRewards.cs:296:30",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 296,
+            "name": "RouteSharedLoot",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.RouteSharedLoot(System.Collections.Generic.Dictionary<long, Jondo.Unity.Server.Handlers.FightHandler.Reward>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Contract/Jondo.Unity.Contract.csproj\u001fM:Jondo.Unity.ServerMods.IFightParticipantPolicy.SelectLootRecipients(System.Collections.Generic.IReadOnlyList{System.Int64})\u001fJondo.Unity.Contract/FightParticipantPolicy.cs:22:49",
+            "path": "Jondo.Unity.Contract/FightParticipantPolicy.cs",
+            "line": 22,
+            "name": "SelectLootRecipients",
+            "display": "Jondo.Unity.ServerMods.IFightParticipantPolicy.SelectLootRecipients(System.Collections.Generic.IReadOnlyList<long>)",
+            "project": "Jondo.Unity.Contract/Jondo.Unity.Contract.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.ServerMods.IFightParticipantPolicy.SelectLootRecipients(System.Collections.Generic.IReadOnlyList<long>)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "write",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 315
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.RouteSharedLoot(System.Collections.Generic.Dictionary{System.Int64,Jondo.Unity.Server.Handlers.FightHandler.Reward})\u001fJondo.Unity.Server/Handlers/FightRewards.cs:296:30",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 296,
+            "name": "RouteSharedLoot",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.RouteSharedLoot(System.Collections.Generic.Dictionary<long, Jondo.Unity.Server.Handlers.FightHandler.Reward>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fP:Jondo.Unity.Server.Handlers.FightHandler.Reward.Perfect\u001fJondo.Unity.Server/Handlers/FightRewards.cs:56:42",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 56,
+            "name": "Perfect",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.Reward.Perfect",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.Reward.Perfect",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Handlers.FightHandler.RollLoot(Jondo.Unity.World.Fights.FightInstance,System.Int32,System.Collections.Generic.List{Jondo.Unity.Server.Managers.RandomLoot.Drop},System.Collections.Generic.Dictionary{System.Int32,System.Int32})",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Handlers.FightHandler.RollLoot(Jondo.Unity.World.Fights.FightInstance, int, System.Collections.Generic.List<Jondo.Unity.Server.Managers.RandomLoot.Drop>, System.Collections.Generic.Dictionary<int, int>)",
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 15874,
+      "end": 16076,
+      "incomingCount": 2,
+      "outgoingCount": 66,
+      "card": "diag-loot/05-rollloot.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 206
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightRewards.cs:141:30",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 141,
+            "name": "PlanRewards",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.RollLoot(Jondo.Unity.World.Fights.FightInstance,System.Int32,System.Collections.Generic.List{Jondo.Unity.Server.Managers.RandomLoot.Drop},System.Collections.Generic.Dictionary{System.Int32,System.Int32})\u001fJondo.Unity.Server/Handlers/FightHandler.cs:15874:45",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 15874,
+            "name": "RollLoot",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.RollLoot(Jondo.Unity.World.Fights.FightInstance, int, System.Collections.Generic.List<Jondo.Unity.Server.Managers.RandomLoot.Drop>, System.Collections.Generic.Dictionary<int, int>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.RollLoot(Jondo.Unity.World.Fights.FightInstance, int, System.Collections.Generic.List<Jondo.Unity.Server.Managers.RandomLoot.Drop>, System.Collections.Generic.Dictionary<int, int>)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 15859
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.RollFightLoot(Jondo.Unity.World.Fights.FightInstance,System.Int32,System.Collections.Generic.List{Jondo.Unity.Server.PlayerItem}@)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:15855:45",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 15855,
+            "name": "RollFightLoot",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.RollFightLoot(Jondo.Unity.World.Fights.FightInstance, int, out System.Collections.Generic.List<Jondo.Unity.Server.PlayerItem>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.RollLoot(Jondo.Unity.World.Fights.FightInstance,System.Int32,System.Collections.Generic.List{Jondo.Unity.Server.Managers.RandomLoot.Drop},System.Collections.Generic.Dictionary{System.Int32,System.Int32})\u001fJondo.Unity.Server/Handlers/FightHandler.cs:15874:45",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 15874,
+            "name": "RollLoot",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.RollLoot(Jondo.Unity.World.Fights.FightInstance, int, System.Collections.Generic.List<Jondo.Unity.Server.Managers.RandomLoot.Drop>, System.Collections.Generic.Dictionary<int, int>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.RollLoot(Jondo.Unity.World.Fights.FightInstance, int, System.Collections.Generic.List<Jondo.Unity.Server.Managers.RandomLoot.Drop>, System.Collections.Generic.Dictionary<int, int>)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 15893
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.RollLoot(Jondo.Unity.World.Fights.FightInstance,System.Int32,System.Collections.Generic.List{Jondo.Unity.Server.Managers.RandomLoot.Drop},System.Collections.Generic.Dictionary{System.Int32,System.Int32})\u001fJondo.Unity.Server/Handlers/FightHandler.cs:15874:45",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 15874,
+            "name": "RollLoot",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.RollLoot(Jondo.Unity.World.Fights.FightInstance, int, System.Collections.Generic.List<Jondo.Unity.Server.Managers.RandomLoot.Drop>, System.Collections.Generic.Dictionary<int, int>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.DropMultiplier(System.Int32)\u001fJondo.Unity.Server/Handlers/FightRewards.cs:112:32",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 112,
+            "name": "DropMultiplier",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.DropMultiplier(int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.DropMultiplier(int)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 15893
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.RollLoot(Jondo.Unity.World.Fights.FightInstance,System.Int32,System.Collections.Generic.List{Jondo.Unity.Server.Managers.RandomLoot.Drop},System.Collections.Generic.Dictionary{System.Int32,System.Int32})\u001fJondo.Unity.Server/Handlers/FightHandler.cs:15874:45",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 15874,
+            "name": "RollLoot",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.RollLoot(Jondo.Unity.World.Fights.FightInstance, int, System.Collections.Generic.List<Jondo.Unity.Server.Managers.RandomLoot.Drop>, System.Collections.Generic.Dictionary<int, int>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.ProspectingOf(Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Handlers/FightRewards.cs:91:29",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 91,
+            "name": "ProspectingOf",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.ProspectingOf(Jondo.Unity.Server.Network.GameSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.ProspectingOf(Jondo.Unity.Server.Network.GameSession)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 15886
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.RollLoot(Jondo.Unity.World.Fights.FightInstance,System.Int32,System.Collections.Generic.List{Jondo.Unity.Server.Managers.RandomLoot.Drop},System.Collections.Generic.Dictionary{System.Int32,System.Int32})\u001fJondo.Unity.Server/Handlers/FightHandler.cs:15874:45",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 15874,
+            "name": "RollLoot",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.RollLoot(Jondo.Unity.World.Fights.FightInstance, int, System.Collections.Generic.List<Jondo.Unity.Server.Managers.RandomLoot.Drop>, System.Collections.Generic.Dictionary<int, int>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Equipment.WornTemplates(Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Managers/Equipment.cs:82:33",
+            "path": "Jondo.Unity.Server/Managers/Equipment.cs",
+            "line": 82,
+            "name": "WornTemplates",
+            "display": "Jondo.Unity.Server.Managers.Equipment.WornTemplates(Jondo.Unity.Server.Network.GameSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Equipment.WornTemplates(Jondo.Unity.Server.Network.GameSession)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.DatabaseManager.DropPercentForGrade(System.Text.Json.JsonElement,System.Int32)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.DatabaseManager.DropPercentForGrade(System.Text.Json.JsonElement, int)",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5346,
+      "end": 5350,
+      "incomingCount": 1,
+      "outgoingCount": 1,
+      "card": "diag-loot/06-droppercentforgrade.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Economy/MonsterDropGradeTests.cs",
+            "line": 34
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Economy.MonsterDropGradeTests.Percent(System.String,System.Int32)\u001fJondo.Unity.Tests/Economy/MonsterDropGradeTests.cs:31:31",
+            "path": "Jondo.Unity.Tests/Economy/MonsterDropGradeTests.cs",
+            "line": 31,
+            "name": "Percent",
+            "display": "Jondo.Unity.Tests.Economy.MonsterDropGradeTests.Percent(string, int)",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.DropPercentForGrade(System.Text.Json.JsonElement,System.Int32)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:5346:32",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 5346,
+            "name": "DropPercentForGrade",
+            "display": "Jondo.Unity.Server.DatabaseManager.DropPercentForGrade(System.Text.Json.JsonElement, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.DatabaseManager.DropPercentForGrade(System.Text.Json.JsonElement, int)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 5348
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.DropPercentForGrade(System.Text.Json.JsonElement,System.Int32)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:5346:32",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 5346,
+            "name": "DropPercentForGrade",
+            "display": "Jondo.Unity.Server.DatabaseManager.DropPercentForGrade(System.Text.Json.JsonElement, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MonsterTemplate.Chances(System.Text.Json.JsonElement)\u001fJondo.Unity.Server/Managers/MonsterCatalogue.cs:255:44",
+            "path": "Jondo.Unity.Server/Managers/MonsterCatalogue.cs",
+            "line": 255,
+            "name": "Chances",
+            "display": "Jondo.Unity.Server.Managers.MonsterTemplate.Chances(System.Text.Json.JsonElement)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MonsterTemplate.Chances(System.Text.Json.JsonElement)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.GroupPreview.ChanceOf(System.Double,System.Boolean,System.Double,System.Int32)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.GroupPreview.ChanceOf(double, bool, double, int)",
+      "path": "Jondo.Unity.Server/Managers/GroupPreview.cs",
+      "line": 51,
+      "end": 55,
+      "incomingCount": 7,
+      "outgoingCount": 1,
+      "card": "diag-loot/07-chanceof.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Economy/GroupPreviewTests.cs",
+            "line": 37
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Economy.GroupPreviewTests.Prospecting_raises_a_row_as_the_fight_does\u001fJondo.Unity.Tests/Economy/GroupPreviewTests.cs:34:21",
+            "path": "Jondo.Unity.Tests/Economy/GroupPreviewTests.cs",
+            "line": 34,
+            "name": "Prospecting_raises_a_row_as_the_fight_does",
+            "display": "Jondo.Unity.Tests.Economy.GroupPreviewTests.Prospecting_raises_a_row_as_the_fight_does()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.GroupPreview.ChanceOf(System.Double,System.Boolean,System.Double,System.Int32)\u001fJondo.Unity.Server/Managers/GroupPreview.cs:51:30",
+            "path": "Jondo.Unity.Server/Managers/GroupPreview.cs",
+            "line": 51,
+            "name": "ChanceOf",
+            "display": "Jondo.Unity.Server.Managers.GroupPreview.ChanceOf(double, bool, double, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.GroupPreview.ChanceOf(double, bool, double, int)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Economy/GroupPreviewTests.cs",
+            "line": 42
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Economy.GroupPreviewTests.A_row_that_disables_prospecting_keeps_its_chance\u001fJondo.Unity.Tests/Economy/GroupPreviewTests.cs:41:21",
+            "path": "Jondo.Unity.Tests/Economy/GroupPreviewTests.cs",
+            "line": 41,
+            "name": "A_row_that_disables_prospecting_keeps_its_chance",
+            "display": "Jondo.Unity.Tests.Economy.GroupPreviewTests.A_row_that_disables_prospecting_keeps_its_chance()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.GroupPreview.ChanceOf(System.Double,System.Boolean,System.Double,System.Int32)\u001fJondo.Unity.Server/Managers/GroupPreview.cs:51:30",
+            "path": "Jondo.Unity.Server/Managers/GroupPreview.cs",
+            "line": 51,
+            "name": "ChanceOf",
+            "display": "Jondo.Unity.Server.Managers.GroupPreview.ChanceOf(double, bool, double, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.GroupPreview.ChanceOf(double, bool, double, int)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Economy/GroupPreviewTests.cs",
+            "line": 47
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Economy.GroupPreviewTests.The_server_bonus_goes_on_top_and_never_past_certainty\u001fJondo.Unity.Tests/Economy/GroupPreviewTests.cs:45:21",
+            "path": "Jondo.Unity.Tests/Economy/GroupPreviewTests.cs",
+            "line": 45,
+            "name": "The_server_bonus_goes_on_top_and_never_past_certainty",
+            "display": "Jondo.Unity.Tests.Economy.GroupPreviewTests.The_server_bonus_goes_on_top_and_never_past_certainty()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.GroupPreview.ChanceOf(System.Double,System.Boolean,System.Double,System.Int32)\u001fJondo.Unity.Server/Managers/GroupPreview.cs:51:30",
+            "path": "Jondo.Unity.Server/Managers/GroupPreview.cs",
+            "line": 51,
+            "name": "ChanceOf",
+            "display": "Jondo.Unity.Server.Managers.GroupPreview.ChanceOf(double, bool, double, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.GroupPreview.ChanceOf(double, bool, double, int)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/GroupPreview.cs",
+            "line": 54
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.GroupPreview.ChanceOf(System.Double,System.Boolean,System.Double,System.Int32)\u001fJondo.Unity.Server/Managers/GroupPreview.cs:51:30",
+            "path": "Jondo.Unity.Server/Managers/GroupPreview.cs",
+            "line": 51,
+            "name": "ChanceOf",
+            "display": "Jondo.Unity.Server.Managers.GroupPreview.ChanceOf(double, bool, double, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.ServerSettings.ChanceWithBonus(System.Double,System.Int32)\u001fJondo.Unity.Server/ServerSettings.cs:555:30",
+            "path": "Jondo.Unity.Server/ServerSettings.cs",
+            "line": 555,
+            "name": "ChanceWithBonus",
+            "display": "Jondo.Unity.Server.ServerSettings.ChanceWithBonus(double, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.ServerSettings.ChanceWithBonus(double, int)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)",
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 14760,
+      "end": 14803,
+      "incomingCount": 6,
+      "outgoingCount": 23,
+      "card": "diag-loot/08-endfightasync.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2281
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.FinishPendingFightAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:2275:41",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2275,
+            "name": "FinishPendingFightAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.FinishPendingFightAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14760:35",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14760,
+            "name": "EndFightAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14504
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.AcuseAsync(Jondo.Unity.World.Fights.FightInstance,System.Int32)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14499:35",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14499,
+            "name": "AcuseAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.AcuseAsync(Jondo.Unity.World.Fights.FightInstance, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14760:35",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14760,
+            "name": "EndFightAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14711
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.CheckFightOverAsync(System.Net.Sockets.NetworkStream,Jondo.Unity.World.Fights.FightInstance,System.Int32,System.Boolean,System.Boolean)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14673:42",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14673,
+            "name": "CheckFightOverAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.CheckFightOverAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, int, bool, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14760:35",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14760,
+            "name": "EndFightAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14773
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14760:35",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14760,
+            "name": "EndFightAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightRewards.cs:141:30",
+            "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+            "line": 141,
+            "name": "PlanRewards",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.PlanRewards(Jondo.Unity.World.Fights.FightInstance)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14770
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14760:35",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14760,
+            "name": "EndFightAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.Publico(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:8448:42",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 8448,
+            "name": "Publico",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.Publico(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.Publico(Jondo.Unity.World.Fights.FightInstance)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14771
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14760:35",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14760,
+            "name": "EndFightAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.EpicMode.FightEndedAsync(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Managers/EpicMode.cs:101:26",
+            "path": "Jondo.Unity.Server/Managers/EpicMode.cs",
+            "line": 101,
+            "name": "FightEndedAsync",
+            "display": "Jondo.Unity.Server.Managers.EpicMode.FightEndedAsync(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.EpicMode.FightEndedAsync(Jondo.Unity.World.Fights.FightInstance)",
+          "binding": "source"
+        }
+      ]
+    }
+  ]
+}

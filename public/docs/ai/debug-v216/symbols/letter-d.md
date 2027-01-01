@@ -1,0 +1,9 @@
+# Method names starting with d
+
+- **da** (45) — [DadoDelSorteoPorDefecto–DayOf](da-1.md) · [DayOf–DazahkAndWarEnemyDiedAsync](da-2.md)
+- **de** (1210) — [De–Decode](de-1.md) · [Decode–Defeated](de-2.md) · [DefeatedAsync–DeleteAsync](de-3.md) · [DeleteAsync–Derive](de-4.md) · [Desactivado–DescripcionDePack](de-5.md) · [Description–Deserialize](de-6.md) · [Deserialize–Deserialize](de-7.md) · [Deserialize–Deserialize](de-8.md) · [Deserialize–Deserialize](de-9.md) · [Deserialize–Deserialize](de-10.md) · [Deserialize–Deserialize](de-11.md) · [Deserialize–Deserialize](de-12.md) · [Deserialize–Deserialize](de-13.md) · [Deserialize–Deserialize](de-14.md) · [Deserialize–Deserialize](de-15.md) · [Deserialize–Deserialize](de-16.md) · [Deserialize–Deserialize](de-17.md) · [Deserialize–Deserialize](de-18.md) · [Deserialize–Deserialize](de-19.md) · [Deserialize–Deserialize](de-20.md) · [Deserialize–Deserialize](de-21.md) · [Deserialize–Deserialize](de-22.md) · [Deserialize–Deserialize](de-23.md) · [Deserialize–Deserialize](de-24.md) · [Deserialize–Deserialize](de-25.md) · [Deserialize–Deserialize](de-26.md) · [Deserialize–Deserialize](de-27.md) · [Deserialize–Deserialize](de-28.md) · [Deserialize–Deserialize](de-29.md) · [Deserialize–DetailedSection](de-30.md) · [Details–DevuelveElGolpe](de-31.md)
+- **di** (180) — [DiagnosticScenario–DirectoryOpenedAsync](di-1.md) · [Dirty–DispararAsync](di-2.md) · [DispararLosDelGolpeAsync–Dispose](di-3.md) · [Dispose–Dissolve](di-4.md) · [Dissolve–DivorceAsync](di-5.md)
+- **do** (87) — [Do–DoneBy](do-1.md) · [DoneBy–DownloadAsync](do-2.md) · [DownloadAsync–DownloadStopped](do-3.md)
+- **dr** (151) — [DraconicRefusal–Drawable](dr-1.md) · [DrawAsync–DreamAsync](dr-2.md) · [DreamBandDoneAsync–Drop](dr-3.md) · [Drop–DropTableAsync](dr-4.md)
+- **du** (25) — [Due–DuringBackup](du-1.md)
+- **dy** (2) — [DyeAsync–DyingInAHaloAsync](dy-1.md)

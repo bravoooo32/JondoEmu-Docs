@@ -1,0 +1,965 @@
+{
+  "route": "diag-spell",
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "profile": "default",
+  "configuration": "Debug",
+  "scope": "All unambiguous declarations mapped from existing evidence; direct relationships only; no runtime validation. Counts refer to retained graph roles, not complete invocation coverage.",
+  "evidenceMapped": 6,
+  "evidenceTotal": 8,
+  "roots": [
+    {
+      "symbol": "M:Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameFrame,Jondo.Unity.Server.Network.GameEntryService,Jondo.Unity.Server.Handlers.CharacteristicsHandler)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameFrame?, Jondo.Unity.Server.Network.GameEntryService, Jondo.Unity.Server.Handlers.CharacteristicsHandler?)",
+      "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+      "line": 565,
+      "end": 1060,
+      "incomingCount": 24,
+      "outgoingCount": 250,
+      "card": "diag-spell/01-dispatchtypedasync.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server.Tests/ArtisanDirectoryTests.cs",
+            "line": 38
+          },
+          "from": {
+            "key": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj\u001fM:Jondo.Unity.Server.Tests.ArtisanDirectoryTests.Reader_gets_list_and_live_updates_for_the_selected_job(System.Int32,Jondo.Unity.Protocol.Game.Gender)\u001fJondo.Unity.Server.Tests/ArtisanDirectoryTests.cs:15:23",
+            "path": "Jondo.Unity.Server.Tests/ArtisanDirectoryTests.cs",
+            "line": 15,
+            "name": "Reader_gets_list_and_live_updates_for_the_selected_job",
+            "display": "Jondo.Unity.Server.Tests.ArtisanDirectoryTests.Reader_gets_list_and_live_updates_for_the_selected_job(int, Jondo.Unity.Protocol.Game.Gender)",
+            "project": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameFrame,Jondo.Unity.Server.Network.GameEntryService,Jondo.Unity.Server.Handlers.CharacteristicsHandler)\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:565:53",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 565,
+            "name": "DispatchTypedAsync",
+            "display": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameFrame?, Jondo.Unity.Server.Network.GameEntryService, Jondo.Unity.Server.Handlers.CharacteristicsHandler?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameFrame?, Jondo.Unity.Server.Network.GameEntryService, Jondo.Unity.Server.Handlers.CharacteristicsHandler?)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server.Tests/FriendListTests.cs",
+            "line": 135
+          },
+          "from": {
+            "key": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj\u001fM:Jondo.Unity.Server.Tests.FriendListTests.Typed_community_dispatch_uses_explicit_owner_codec_without_echoing_the_scalar\u001fJondo.Unity.Server.Tests/FriendListTests.cs:126:23",
+            "path": "Jondo.Unity.Server.Tests/FriendListTests.cs",
+            "line": 126,
+            "name": "Typed_community_dispatch_uses_explicit_owner_codec_without_echoing_the_scalar",
+            "display": "Jondo.Unity.Server.Tests.FriendListTests.Typed_community_dispatch_uses_explicit_owner_codec_without_echoing_the_scalar()",
+            "project": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameFrame,Jondo.Unity.Server.Network.GameEntryService,Jondo.Unity.Server.Handlers.CharacteristicsHandler)\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:565:53",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 565,
+            "name": "DispatchTypedAsync",
+            "display": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameFrame?, Jondo.Unity.Server.Network.GameEntryService, Jondo.Unity.Server.Handlers.CharacteristicsHandler?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameFrame?, Jondo.Unity.Server.Network.GameEntryService, Jondo.Unity.Server.Handlers.CharacteristicsHandler?)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server.Tests/MovementDispatchTests.cs",
+            "line": 123
+          },
+          "from": {
+            "key": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj\u001fM:Jondo.Unity.Server.Tests.MovementDispatchTests.Requests_before_world_entry_are_decoded_but_not_claimed_or_answered(System.Int32)\u001fJondo.Unity.Server.Tests/MovementDispatchTests.cs:109:23",
+            "path": "Jondo.Unity.Server.Tests/MovementDispatchTests.cs",
+            "line": 109,
+            "name": "Requests_before_world_entry_are_decoded_but_not_claimed_or_answered",
+            "display": "Jondo.Unity.Server.Tests.MovementDispatchTests.Requests_before_world_entry_are_decoded_but_not_claimed_or_answered(int)",
+            "project": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameFrame,Jondo.Unity.Server.Network.GameEntryService,Jondo.Unity.Server.Handlers.CharacteristicsHandler)\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:565:53",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 565,
+            "name": "DispatchTypedAsync",
+            "display": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameFrame?, Jondo.Unity.Server.Network.GameEntryService, Jondo.Unity.Server.Handlers.CharacteristicsHandler?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameFrame?, Jondo.Unity.Server.Network.GameEntryService, Jondo.Unity.Server.Handlers.CharacteristicsHandler?)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 1042
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameFrame,Jondo.Unity.Server.Network.GameEntryService,Jondo.Unity.Server.Handlers.CharacteristicsHandler)\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:565:53",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 565,
+            "name": "DispatchTypedAsync",
+            "display": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameFrame?, Jondo.Unity.Server.Network.GameEntryService, Jondo.Unity.Server.Handlers.CharacteristicsHandler?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameRequest,System.Int32)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:2159:36",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2159,
+            "name": "HandleLiveRequestAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 569
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameFrame,Jondo.Unity.Server.Network.GameEntryService,Jondo.Unity.Server.Handlers.CharacteristicsHandler)\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:565:53",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 565,
+            "name": "DispatchTypedAsync",
+            "display": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameFrame?, Jondo.Unity.Server.Network.GameEntryService, Jondo.Unity.Server.Handlers.CharacteristicsHandler?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.EpicMode.Refuses(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameRequest)\u001fJondo.Unity.Server/Managers/EpicMode.cs:162:26",
+            "path": "Jondo.Unity.Server/Managers/EpicMode.cs",
+            "line": 162,
+            "name": "Refuses",
+            "display": "Jondo.Unity.Server.Managers.EpicMode.Refuses(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.EpicMode.Refuses(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 570
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameFrame,Jondo.Unity.Server.Network.GameEntryService,Jondo.Unity.Server.Handlers.CharacteristicsHandler)\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:565:53",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 565,
+            "name": "DispatchTypedAsync",
+            "display": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameFrame?, Jondo.Unity.Server.Network.GameEntryService, Jondo.Unity.Server.Handlers.CharacteristicsHandler?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.WorkshopDispatch.TryHandleAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameRequest,System.Int32)\u001fJondo.Unity.Server/Network/WorkshopDispatch.cs:9:38",
+            "path": "Jondo.Unity.Server/Network/WorkshopDispatch.cs",
+            "line": 9,
+            "name": "TryHandleAsync",
+            "display": "Jondo.Unity.Server.Network.WorkshopDispatch.TryHandleAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.WorkshopDispatch.TryHandleAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameRequest,System.Int32)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 2159,
+      "end": 2199,
+      "incomingCount": 6,
+      "outgoingCount": 4,
+      "card": "diag-spell/02-handleliverequestasync.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 1042
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameFrame,Jondo.Unity.Server.Network.GameEntryService,Jondo.Unity.Server.Handlers.CharacteristicsHandler)\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:565:53",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 565,
+            "name": "DispatchTypedAsync",
+            "display": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameFrame?, Jondo.Unity.Server.Network.GameEntryService, Jondo.Unity.Server.Handlers.CharacteristicsHandler?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameRequest,System.Int32)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:2159:36",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2159,
+            "name": "HandleLiveRequestAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Combat/FightEndTests.cs",
+            "line": 339
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Combat.FightEndTests.A_bots_next_requests_leave_the_ending_to_the_persons_client\u001fJondo.Unity.Tests/Combat/FightEndTests.cs:313:27",
+            "path": "Jondo.Unity.Tests/Combat/FightEndTests.cs",
+            "line": 313,
+            "name": "A_bots_next_requests_leave_the_ending_to_the_persons_client",
+            "display": "Jondo.Unity.Tests.Combat.FightEndTests.A_bots_next_requests_leave_the_ending_to_the_persons_client()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameRequest,System.Int32)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:2159:36",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2159,
+            "name": "HandleLiveRequestAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "ModSources/Heroes.Server/Tests/HeroCastsLikeHisOwnerTests.cs",
+            "line": 67
+          },
+          "from": {
+            "key": "ModSources/Heroes.Server/Tests/Heroes.Server.Tests.csproj\u001fM:Jondo.Unity.Tests.World.HeroCastsLikeHisOwnerTests.Table.Cast(Jondo.Unity.World.Fights.Fighter,System.Int32,System.Int32)\u001fModSources/Heroes.Server/Tests/HeroCastsLikeHisOwnerTests.cs:64:33",
+            "path": "ModSources/Heroes.Server/Tests/HeroCastsLikeHisOwnerTests.cs",
+            "line": 64,
+            "name": "Cast",
+            "display": "Jondo.Unity.Tests.World.HeroCastsLikeHisOwnerTests.Table.Cast(Jondo.Unity.World.Fights.Fighter, int, int)",
+            "project": "ModSources/Heroes.Server/Tests/Heroes.Server.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameRequest,System.Int32)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:2159:36",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2159,
+            "name": "HandleLiveRequestAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2161
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameRequest,System.Int32)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:2159:36",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2159,
+            "name": "HandleLiveRequestAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameEntryDispatch.IsAllowed(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameRequest)\u001fJondo.Unity.Server/Network/GameEntryDispatch.cs:8:26",
+            "path": "Jondo.Unity.Server/Network/GameEntryDispatch.cs",
+            "line": 8,
+            "name": "IsAllowed",
+            "display": "Jondo.Unity.Server.Network.GameEntryDispatch.IsAllowed(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.GameEntryDispatch.IsAllowed(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2162
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameRequest,System.Int32)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:2159:36",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2159,
+            "name": "HandleLiveRequestAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Network/GameSession.cs:256:35",
+            "path": "Jondo.Unity.Server/Network/GameSession.cs",
+            "line": 256,
+            "name": "Push",
+            "display": "Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2163
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameRequest,System.Int32)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:2159:36",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2159,
+            "name": "HandleLiveRequestAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.HandleLiveRequestAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.GetCurrentFight\u001fJondo.Unity.Server/Handlers/FightHandler.cs:2356:39",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2356,
+            "name": "GetCurrentFight",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.GetCurrentFight()",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.GetCurrentFight()",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Handlers.FightHandler.CastAsync(System.Net.Sockets.NetworkStream,Jondo.Unity.World.Fights.FightInstance,System.Int32,System.Int32,System.Func{Jondo.Unity.Protocol.Game.TextInformationEvent,System.Threading.Tasks.Task})",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Handlers.FightHandler.CastAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, int, int, System.Func<Jondo.Unity.Protocol.Game.TextInformationEvent, System.Threading.Tasks.Task>?)",
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 5817,
+      "end": 6368,
+      "incomingCount": 18,
+      "outgoingCount": 166,
+      "card": "diag-spell/03-castasync.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Combat/CarryAndThrowTests.cs",
+            "line": 136
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Combat.CarryAndThrowTests.Board.CastAsync(System.Int32,System.Int32)\u001fJondo.Unity.Tests/Combat/CarryAndThrowTests.cs:131:31",
+            "path": "Jondo.Unity.Tests/Combat/CarryAndThrowTests.cs",
+            "line": 131,
+            "name": "CastAsync",
+            "display": "Jondo.Unity.Tests.Combat.CarryAndThrowTests.Board.CastAsync(int, int)",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.CastAsync(System.Net.Sockets.NetworkStream,Jondo.Unity.World.Fights.FightInstance,System.Int32,System.Int32,System.Func{Jondo.Unity.Protocol.Game.TextInformationEvent,System.Threading.Tasks.Task})\u001fJondo.Unity.Server/Handlers/FightHandler.cs:5817:36",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 5817,
+            "name": "CastAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.CastAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, int, int, System.Func<Jondo.Unity.Protocol.Game.TextInformationEvent, System.Threading.Tasks.Task>?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.CastAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, int, int, System.Func<Jondo.Unity.Protocol.Game.TextInformationEvent, System.Threading.Tasks.Task>?)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Combat/CastSequenceTests.cs",
+            "line": 70
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Combat.CastSequenceTests.A_weapon_blow_opens_and_closes_a_weapon_sequence_around_a_set_off_one\u001fJondo.Unity.Tests/Combat/CastSequenceTests.cs:43:27",
+            "path": "Jondo.Unity.Tests/Combat/CastSequenceTests.cs",
+            "line": 43,
+            "name": "A_weapon_blow_opens_and_closes_a_weapon_sequence_around_a_set_off_one",
+            "display": "Jondo.Unity.Tests.Combat.CastSequenceTests.A_weapon_blow_opens_and_closes_a_weapon_sequence_around_a_set_off_one()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.CastAsync(System.Net.Sockets.NetworkStream,Jondo.Unity.World.Fights.FightInstance,System.Int32,System.Int32,System.Func{Jondo.Unity.Protocol.Game.TextInformationEvent,System.Threading.Tasks.Task})\u001fJondo.Unity.Server/Handlers/FightHandler.cs:5817:36",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 5817,
+            "name": "CastAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.CastAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, int, int, System.Func<Jondo.Unity.Protocol.Game.TextInformationEvent, System.Threading.Tasks.Task>?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.CastAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, int, int, System.Func<Jondo.Unity.Protocol.Game.TextInformationEvent, System.Threading.Tasks.Task>?)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Combat/CrossClassTurnTests.cs",
+            "line": 216
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Combat.CrossClassTurnTests.OneFight(System.Random,System.Int32,System.Int64[],System.String[],Jondo.Unity.Tests.Economy.ClientPipe[],System.Collections.Generic.List{System.Int32})\u001fJondo.Unity.Tests/Combat/CrossClassTurnTests.cs:150:42",
+            "path": "Jondo.Unity.Tests/Combat/CrossClassTurnTests.cs",
+            "line": 150,
+            "name": "OneFight",
+            "display": "Jondo.Unity.Tests.Combat.CrossClassTurnTests.OneFight(System.Random, int, long[], string[], Jondo.Unity.Tests.Economy.ClientPipe[], System.Collections.Generic.List<int>)",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.CastAsync(System.Net.Sockets.NetworkStream,Jondo.Unity.World.Fights.FightInstance,System.Int32,System.Int32,System.Func{Jondo.Unity.Protocol.Game.TextInformationEvent,System.Threading.Tasks.Task})\u001fJondo.Unity.Server/Handlers/FightHandler.cs:5817:36",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 5817,
+            "name": "CastAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.CastAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, int, int, System.Func<Jondo.Unity.Protocol.Game.TextInformationEvent, System.Threading.Tasks.Task>?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.CastAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, int, int, System.Func<Jondo.Unity.Protocol.Game.TextInformationEvent, System.Threading.Tasks.Task>?)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 6063
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.CastAsync(System.Net.Sockets.NetworkStream,Jondo.Unity.World.Fights.FightInstance,System.Int32,System.Int32,System.Func{Jondo.Unity.Protocol.Game.TextInformationEvent,System.Threading.Tasks.Task})\u001fJondo.Unity.Server/Handlers/FightHandler.cs:5817:36",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 5817,
+            "name": "CastAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.CastAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, int, int, System.Func<Jondo.Unity.Protocol.Game.TextInformationEvent, System.Threading.Tasks.Task>?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.SpellEffects.De(System.Int32,System.Int32)\u001fJondo.Unity.Server/Managers/SpellEffects.cs:520:50",
+            "path": "Jondo.Unity.Server/Managers/SpellEffects.cs",
+            "line": 520,
+            "name": "De",
+            "display": "Jondo.Unity.Server.Managers.SpellEffects.De(int, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.SpellEffects.De(int, int)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 5826
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.CastAsync(System.Net.Sockets.NetworkStream,Jondo.Unity.World.Fights.FightInstance,System.Int32,System.Int32,System.Func{Jondo.Unity.Protocol.Game.TextInformationEvent,System.Threading.Tasks.Task})\u001fJondo.Unity.Server/Handlers/FightHandler.cs:5817:36",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 5817,
+            "name": "CastAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.CastAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, int, int, System.Func<Jondo.Unity.Protocol.Game.TextInformationEvent, System.Threading.Tasks.Task>?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Program.LogDebug(System.String)\u001fJondo.Unity.Server/Program.cs:504:28",
+            "path": "Jondo.Unity.Server/Program.cs",
+            "line": 504,
+            "name": "LogDebug",
+            "display": "Jondo.Unity.Server.Program.LogDebug(string)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Program.LogDebug(string)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 5836
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.CastAsync(System.Net.Sockets.NetworkStream,Jondo.Unity.World.Fights.FightInstance,System.Int32,System.Int32,System.Func{Jondo.Unity.Protocol.Game.TextInformationEvent,System.Threading.Tasks.Task})\u001fJondo.Unity.Server/Handlers/FightHandler.cs:5817:36",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 5817,
+            "name": "CastAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.CastAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, int, int, System.Func<Jondo.Unity.Protocol.Game.TextInformationEvent, System.Threading.Tasks.Task>?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.OsatopiaDeck.Allowed(Jondo.Unity.World.Fights.FightInstance,Jondo.Unity.World.Fights.Fighter,System.Int32,Jondo.Unity.Server.Managers.OsatopiaDeck.Form@,Jondo.Unity.Server.Managers.OsatopiaDeck.Choice@)\u001fJondo.Unity.Server/Managers/OsatopiaDeck.cs:393:26",
+            "path": "Jondo.Unity.Server/Managers/OsatopiaDeck.cs",
+            "line": 393,
+            "name": "Allowed",
+            "display": "Jondo.Unity.Server.Managers.OsatopiaDeck.Allowed(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, out Jondo.Unity.Server.Managers.OsatopiaDeck.Form?, out Jondo.Unity.Server.Managers.OsatopiaDeck.Choice?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.OsatopiaDeck.Allowed(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, out Jondo.Unity.Server.Managers.OsatopiaDeck.Form?, out Jondo.Unity.Server.Managers.OsatopiaDeck.Choice?)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.SpellEffects.De(System.Int32,System.Int32)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.SpellEffects.De(int, int)",
+      "path": "Jondo.Unity.Server/Managers/SpellEffects.cs",
+      "line": 520,
+      "end": 521,
+      "incomingCount": 536,
+      "outgoingCount": 1,
+      "card": "diag-spell/04-de.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 6063
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.CastAsync(System.Net.Sockets.NetworkStream,Jondo.Unity.World.Fights.FightInstance,System.Int32,System.Int32,System.Func{Jondo.Unity.Protocol.Game.TextInformationEvent,System.Threading.Tasks.Task})\u001fJondo.Unity.Server/Handlers/FightHandler.cs:5817:36",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 5817,
+            "name": "CastAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.CastAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, int, int, System.Func<Jondo.Unity.Protocol.Game.TextInformationEvent, System.Threading.Tasks.Task>?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.SpellEffects.De(System.Int32,System.Int32)\u001fJondo.Unity.Server/Managers/SpellEffects.cs:520:50",
+            "path": "Jondo.Unity.Server/Managers/SpellEffects.cs",
+            "line": 520,
+            "name": "De",
+            "display": "Jondo.Unity.Server.Managers.SpellEffects.De(int, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.SpellEffects.De(int, int)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Combat/AdminSpellTests.cs",
+            "line": 37
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Combat.AdminSpellTests.Mata_a_los_de_enfrente_y_a_nadie_mas\u001fJondo.Unity.Tests/Combat/AdminSpellTests.cs:35:21",
+            "path": "Jondo.Unity.Tests/Combat/AdminSpellTests.cs",
+            "line": 35,
+            "name": "Mata_a_los_de_enfrente_y_a_nadie_mas",
+            "display": "Jondo.Unity.Tests.Combat.AdminSpellTests.Mata_a_los_de_enfrente_y_a_nadie_mas()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.SpellEffects.De(System.Int32,System.Int32)\u001fJondo.Unity.Server/Managers/SpellEffects.cs:520:50",
+            "path": "Jondo.Unity.Server/Managers/SpellEffects.cs",
+            "line": 520,
+            "name": "De",
+            "display": "Jondo.Unity.Server.Managers.SpellEffects.De(int, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.SpellEffects.De(int, int)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Combat/AdminSpellTests.cs",
+            "line": 68
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Combat.AdminSpellTests.Every_administration_spell_is_in_the_data\u001fJondo.Unity.Tests/Combat/AdminSpellTests.cs:56:21",
+            "path": "Jondo.Unity.Tests/Combat/AdminSpellTests.cs",
+            "line": 56,
+            "name": "Every_administration_spell_is_in_the_data",
+            "display": "Jondo.Unity.Tests.Combat.AdminSpellTests.Every_administration_spell_is_in_the_data()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.SpellEffects.De(System.Int32,System.Int32)\u001fJondo.Unity.Server/Managers/SpellEffects.cs:520:50",
+            "path": "Jondo.Unity.Server/Managers/SpellEffects.cs",
+            "line": 520,
+            "name": "De",
+            "display": "Jondo.Unity.Server.Managers.SpellEffects.De(int, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.SpellEffects.De(int, int)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/SpellEffects.cs",
+            "line": 521
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.SpellEffects.De(System.Int32,System.Int32)\u001fJondo.Unity.Server/Managers/SpellEffects.cs:520:50",
+            "path": "Jondo.Unity.Server/Managers/SpellEffects.cs",
+            "line": 520,
+            "name": "De",
+            "display": "Jondo.Unity.Server.Managers.SpellEffects.De(int, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.SpellEffects.Leer(System.Int32,System.Int32)\u001fJondo.Unity.Server/Managers/SpellEffects.cs:544:13",
+            "path": "Jondo.Unity.Server/Managers/SpellEffects.cs",
+            "line": 544,
+            "name": "Leer",
+            "display": "Jondo.Unity.Server.Managers.SpellEffects.Leer(int, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.SpellEffects.Leer(int, int)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.SpellEffects.Criticos(System.Int32,System.Int32)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.SpellEffects.Criticos(int, int)",
+      "path": "Jondo.Unity.Server/Managers/SpellEffects.cs",
+      "line": 523,
+      "end": 524,
+      "incomingCount": 13,
+      "outgoingCount": 1,
+      "card": "diag-spell/05-criticos.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Combat/ChallengeInvalidationTests.cs",
+            "line": 213
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Combat.ChallengeInvalidationTests.Every_2877_row_of_the_data_fails_the_challenge_it_names\u001fJondo.Unity.Tests/Combat/ChallengeInvalidationTests.cs:192:21",
+            "path": "Jondo.Unity.Tests/Combat/ChallengeInvalidationTests.cs",
+            "line": 192,
+            "name": "Every_2877_row_of_the_data_fails_the_challenge_it_names",
+            "display": "Jondo.Unity.Tests.Combat.ChallengeInvalidationTests.Every_2877_row_of_the_data_fails_the_challenge_it_names()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.SpellEffects.Criticos(System.Int32,System.Int32)\u001fJondo.Unity.Server/Managers/SpellEffects.cs:523:50",
+            "path": "Jondo.Unity.Server/Managers/SpellEffects.cs",
+            "line": 523,
+            "name": "Criticos",
+            "display": "Jondo.Unity.Server.Managers.SpellEffects.Criticos(int, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.SpellEffects.Criticos(int, int)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Combat/DispelTests.cs",
+            "line": 156
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Combat.DispelTests.A_row_naming_its_spell_row_gets_its_dispellable_as_it_is_put\u001fJondo.Unity.Tests/Combat/DispelTests.cs:152:21",
+            "path": "Jondo.Unity.Tests/Combat/DispelTests.cs",
+            "line": 152,
+            "name": "A_row_naming_its_spell_row_gets_its_dispellable_as_it_is_put",
+            "display": "Jondo.Unity.Tests.Combat.DispelTests.A_row_naming_its_spell_row_gets_its_dispellable_as_it_is_put()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.SpellEffects.Criticos(System.Int32,System.Int32)\u001fJondo.Unity.Server/Managers/SpellEffects.cs:523:50",
+            "path": "Jondo.Unity.Server/Managers/SpellEffects.cs",
+            "line": 523,
+            "name": "Criticos",
+            "display": "Jondo.Unity.Server.Managers.SpellEffects.Criticos(int, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.SpellEffects.Criticos(int, int)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Combat/ShieldRowTests.cs",
+            "line": 77
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Combat.ShieldRowTests.A_critical_row_replaces_the_normal_one_under_a_cap_of_one\u001fJondo.Unity.Tests/Combat/ShieldRowTests.cs:73:21",
+            "path": "Jondo.Unity.Tests/Combat/ShieldRowTests.cs",
+            "line": 73,
+            "name": "A_critical_row_replaces_the_normal_one_under_a_cap_of_one",
+            "display": "Jondo.Unity.Tests.Combat.ShieldRowTests.A_critical_row_replaces_the_normal_one_under_a_cap_of_one()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.SpellEffects.Criticos(System.Int32,System.Int32)\u001fJondo.Unity.Server/Managers/SpellEffects.cs:523:50",
+            "path": "Jondo.Unity.Server/Managers/SpellEffects.cs",
+            "line": 523,
+            "name": "Criticos",
+            "display": "Jondo.Unity.Server.Managers.SpellEffects.Criticos(int, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.SpellEffects.Criticos(int, int)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/SpellEffects.cs",
+            "line": 524
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.SpellEffects.Criticos(System.Int32,System.Int32)\u001fJondo.Unity.Server/Managers/SpellEffects.cs:523:50",
+            "path": "Jondo.Unity.Server/Managers/SpellEffects.cs",
+            "line": 523,
+            "name": "Criticos",
+            "display": "Jondo.Unity.Server.Managers.SpellEffects.Criticos(int, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.SpellEffects.Leer(System.Int32,System.Int32)\u001fJondo.Unity.Server/Managers/SpellEffects.cs:544:13",
+            "path": "Jondo.Unity.Server/Managers/SpellEffects.cs",
+            "line": 544,
+            "name": "Leer",
+            "display": "Jondo.Unity.Server.Managers.SpellEffects.Leer(int, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.SpellEffects.Leer(int, int)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.EffectEngine.Resolver(Jondo.Unity.World.Fights.FightInstance,Jondo.Unity.World.Fights.Fighter,System.Int32,System.Int32,Jondo.Unity.World.Fights.Fighter,System.String,System.Int32,System.Int32,System.Int32,System.Boolean,System.Int32,Jondo.Unity.World.Fights.Fighter,System.Collections.Generic.HashSet{System.Int64},System.Collections.Generic.IReadOnlyList{Jondo.Unity.Server.Managers.SpellEffect},System.Int32,System.Boolean,System.Boolean,System.Boolean,System.Boolean)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.EffectEngine.Resolver(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, int, int, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool)",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 3284,
+      "end": 3354,
+      "incomingCount": 245,
+      "outgoingCount": 20,
+      "card": "diag-spell/06-resolver.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Combat/ArchivesOfBarkTests.cs",
+            "line": 176
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Combat.ArchivesOfBarkTests.A_counter_moved_on_the_scene_opens_on_its_first_move_and_somebody_stands_for_the_scene\u001fJondo.Unity.Tests/Combat/ArchivesOfBarkTests.cs:169:21",
+            "path": "Jondo.Unity.Tests/Combat/ArchivesOfBarkTests.cs",
+            "line": 169,
+            "name": "A_counter_moved_on_the_scene_opens_on_its_first_move_and_somebody_stands_for_the_scene",
+            "display": "Jondo.Unity.Tests.Combat.ArchivesOfBarkTests.A_counter_moved_on_the_scene_opens_on_its_first_move_and_somebody_stands_for_the_scene()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.EffectEngine.Resolver(Jondo.Unity.World.Fights.FightInstance,Jondo.Unity.World.Fights.Fighter,System.Int32,System.Int32,Jondo.Unity.World.Fights.Fighter,System.String,System.Int32,System.Int32,System.Int32,System.Boolean,System.Int32,Jondo.Unity.World.Fights.Fighter,System.Collections.Generic.HashSet{System.Int64},System.Collections.Generic.IReadOnlyList{Jondo.Unity.Server.Managers.SpellEffect},System.Int32,System.Boolean,System.Boolean,System.Boolean,System.Boolean)\u001fJondo.Unity.Server/Managers/EffectEngine.cs:3284:37",
+            "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+            "line": 3284,
+            "name": "Resolver",
+            "display": "Jondo.Unity.Server.Managers.EffectEngine.Resolver(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, int, int, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.EffectEngine.Resolver(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, int, int, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Combat/ArchivesOfBarkTests.cs",
+            "line": 200
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Combat.ArchivesOfBarkTests.The_scenes_counters_outlive_who_moved_them_and_go_on_to_the_next_stand_in\u001fJondo.Unity.Tests/Combat/ArchivesOfBarkTests.cs:194:27",
+            "path": "Jondo.Unity.Tests/Combat/ArchivesOfBarkTests.cs",
+            "line": 194,
+            "name": "The_scenes_counters_outlive_who_moved_them_and_go_on_to_the_next_stand_in",
+            "display": "Jondo.Unity.Tests.Combat.ArchivesOfBarkTests.The_scenes_counters_outlive_who_moved_them_and_go_on_to_the_next_stand_in()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.EffectEngine.Resolver(Jondo.Unity.World.Fights.FightInstance,Jondo.Unity.World.Fights.Fighter,System.Int32,System.Int32,Jondo.Unity.World.Fights.Fighter,System.String,System.Int32,System.Int32,System.Int32,System.Boolean,System.Int32,Jondo.Unity.World.Fights.Fighter,System.Collections.Generic.HashSet{System.Int64},System.Collections.Generic.IReadOnlyList{Jondo.Unity.Server.Managers.SpellEffect},System.Int32,System.Boolean,System.Boolean,System.Boolean,System.Boolean)\u001fJondo.Unity.Server/Managers/EffectEngine.cs:3284:37",
+            "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+            "line": 3284,
+            "name": "Resolver",
+            "display": "Jondo.Unity.Server.Managers.EffectEngine.Resolver(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, int, int, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.EffectEngine.Resolver(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, int, int, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Combat/ArchivesOfBarkTests.cs",
+            "line": 231
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Combat.ArchivesOfBarkTests.A_counter_opened_on_the_scene_is_the_scenes_and_outlives_who_opened_it\u001fJondo.Unity.Tests/Combat/ArchivesOfBarkTests.cs:224:27",
+            "path": "Jondo.Unity.Tests/Combat/ArchivesOfBarkTests.cs",
+            "line": 224,
+            "name": "A_counter_opened_on_the_scene_is_the_scenes_and_outlives_who_opened_it",
+            "display": "Jondo.Unity.Tests.Combat.ArchivesOfBarkTests.A_counter_opened_on_the_scene_is_the_scenes_and_outlives_who_opened_it()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.EffectEngine.Resolver(Jondo.Unity.World.Fights.FightInstance,Jondo.Unity.World.Fights.Fighter,System.Int32,System.Int32,Jondo.Unity.World.Fights.Fighter,System.String,System.Int32,System.Int32,System.Int32,System.Boolean,System.Int32,Jondo.Unity.World.Fights.Fighter,System.Collections.Generic.HashSet{System.Int64},System.Collections.Generic.IReadOnlyList{Jondo.Unity.Server.Managers.SpellEffect},System.Int32,System.Boolean,System.Boolean,System.Boolean,System.Boolean)\u001fJondo.Unity.Server/Managers/EffectEngine.cs:3284:37",
+            "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+            "line": 3284,
+            "name": "Resolver",
+            "display": "Jondo.Unity.Server.Managers.EffectEngine.Resolver(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, int, int, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.EffectEngine.Resolver(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, int, int, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+            "line": 3323
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.EffectEngine.Resolver(Jondo.Unity.World.Fights.FightInstance,Jondo.Unity.World.Fights.Fighter,System.Int32,System.Int32,Jondo.Unity.World.Fights.Fighter,System.String,System.Int32,System.Int32,System.Int32,System.Boolean,System.Int32,Jondo.Unity.World.Fights.Fighter,System.Collections.Generic.HashSet{System.Int64},System.Collections.Generic.IReadOnlyList{Jondo.Unity.Server.Managers.SpellEffect},System.Int32,System.Boolean,System.Boolean,System.Boolean,System.Boolean)\u001fJondo.Unity.Server/Managers/EffectEngine.cs:3284:37",
+            "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+            "line": 3284,
+            "name": "Resolver",
+            "display": "Jondo.Unity.Server.Managers.EffectEngine.Resolver(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, int, int, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.EffectEngine.Todos(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Managers/EffectEngine.cs:5837:45",
+            "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+            "line": 5837,
+            "name": "Todos",
+            "display": "Jondo.Unity.Server.Managers.EffectEngine.Todos(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.EffectEngine.Todos(Jondo.Unity.World.Fights.FightInstance)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+            "line": 3325
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.EffectEngine.Resolver(Jondo.Unity.World.Fights.FightInstance,Jondo.Unity.World.Fights.Fighter,System.Int32,System.Int32,Jondo.Unity.World.Fights.Fighter,System.String,System.Int32,System.Int32,System.Int32,System.Boolean,System.Int32,Jondo.Unity.World.Fights.Fighter,System.Collections.Generic.HashSet{System.Int64},System.Collections.Generic.IReadOnlyList{Jondo.Unity.Server.Managers.SpellEffect},System.Int32,System.Boolean,System.Boolean,System.Boolean,System.Boolean)\u001fJondo.Unity.Server/Managers/EffectEngine.cs:3284:37",
+            "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+            "line": 3284,
+            "name": "Resolver",
+            "display": "Jondo.Unity.Server.Managers.EffectEngine.Resolver(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, int, int, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.OsavoraFights.ServerRows(Jondo.Unity.World.Fights.FightInstance,System.Int32,Jondo.Unity.World.Fights.Fighter)\u001fJondo.Unity.Server/Managers/OsavoraFights.cs:105:50",
+            "path": "Jondo.Unity.Server/Managers/OsavoraFights.cs",
+            "line": 105,
+            "name": "ServerRows",
+            "display": "Jondo.Unity.Server.Managers.OsavoraFights.ServerRows(Jondo.Unity.World.Fights.FightInstance, int, Jondo.Unity.World.Fights.Fighter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.OsavoraFights.ServerRows(Jondo.Unity.World.Fights.FightInstance, int, Jondo.Unity.World.Fights.Fighter)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+            "line": 3326
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.EffectEngine.Resolver(Jondo.Unity.World.Fights.FightInstance,Jondo.Unity.World.Fights.Fighter,System.Int32,System.Int32,Jondo.Unity.World.Fights.Fighter,System.String,System.Int32,System.Int32,System.Int32,System.Boolean,System.Int32,Jondo.Unity.World.Fights.Fighter,System.Collections.Generic.HashSet{System.Int64},System.Collections.Generic.IReadOnlyList{Jondo.Unity.Server.Managers.SpellEffect},System.Int32,System.Boolean,System.Boolean,System.Boolean,System.Boolean)\u001fJondo.Unity.Server/Managers/EffectEngine.cs:3284:37",
+            "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+            "line": 3284,
+            "name": "Resolver",
+            "display": "Jondo.Unity.Server.Managers.EffectEngine.Resolver(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, int, int, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance,Jondo.Unity.World.Fights.Fighter,System.Int32,System.Int32,Jondo.Unity.World.Fights.Fighter,System.String,System.Int32,System.Collections.Generic.IReadOnlyList{Jondo.Unity.Server.Managers.SpellEffect},System.Int32,System.Int32,System.Func{Jondo.Unity.Server.Managers.SpellEffect,System.Int32},System.Boolean,System.Int32,Jondo.Unity.World.Fights.Fighter,System.Collections.Generic.HashSet{System.Int64},System.Boolean,System.Int32,System.Boolean,System.Boolean,System.Boolean)\u001fJondo.Unity.Server/Managers/EffectEngine.cs:3383:39",
+            "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+            "line": 3383,
+            "name": "ResolveEffects",
+            "display": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+          "binding": "source"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# aq · AQuien – AQuien
+
+- `AQuien` — [Jondo.Unity.Server.Managers.EffectEngine.AQuien(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.Server.Managers.SpellEffect, int, System.Collections.Generic.IReadOnlyDictionary&lt;Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet&lt;int&gt;&gt;, System.Collections.Generic.IReadOnlyDictionary&lt;Jondo.Unity.World.Fights.Fighter, int&gt;, bool, bool, int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/EffectEngine.cs#L4962)

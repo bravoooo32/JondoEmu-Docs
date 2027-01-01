@@ -1,0 +1,17 @@
+# ev · Evaluar – Evolve
+
+- `Evaluar` — [Evaluar(string\[\])](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.ProtocolBuilder/Program.cs#L806)
+- `Evaluate` — [Jondo.Unity.Server.Handlers.FightHandler.Coffiot.Evaluate(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightCoffiot.cs#L55)
+- `Evaluate` — [Jondo.Unity.World.Content.Criterion.Evaluate(string, Jondo.Unity.World.Content.Criterion.Resolver)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.World/Content/Criterion.cs#L73)
+- `Event` — [Jondo.Unity.Protocol.Game.Wire.RawMessages.Event(string, System.ReadOnlySpan&lt;byte&gt;)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/RawMessages.cs#L67)
+- `Event` — [Jondo.Unity.Server.Network.ChatServer.Event(uint, Jondo.Unity.Server.Network.Pb)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/ChatServer.cs#L582)
+- `Events` — [Jondo.Unity.Server.Network.WebApi.Events(Jondo.Unity.Server.Network.WebApi.Request, bool)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/WebApi.Admin.cs#L144)
+- `Events` — [Jondo.Unity.Server.UI.GameBuild.Events()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/UI/GameBuild.cs#L35)
+- `Everybody` — [Jondo.Wakfu.Server.World.Population.Everybody()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Wakfu.Server/World/Population.cs#L131)
+- `EveryLine` — [Jondo.Unity.Studio.Data.NpcCatalogue.EveryLine()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Studio/Data/NpcCatalogue.cs#L249)
+- `EveryReply` — [Jondo.Unity.Studio.Data.NpcCatalogue.EveryReply()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Studio/Data/NpcCatalogue.cs#L284)
+- `EverySpellModifiers` — [Jondo.Unity.Server.Handlers.FightHandler.EverySpellModifiers(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.IEnumerable&lt;int&gt;)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L3625)
+- `EveryTurnsFor` — [Jondo.Unity.Server.Managers.DimensionDungeons.Rules.EveryTurnsFor(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DimensionDungeons.cs#L55)
+- `Evolution` — [Evolution(Jondo.Unity.World.Fights.Fighter)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/ControlApiScenarios.cs#L395)
+- `EvolutionsOf` — [Jondo.Unity.Server.Managers.Breeding.EvolutionsOf(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Breeding.cs#L129)
+- `Evolve` — [Jondo.Unity.Server.Dofus2.Dofus2Fight.Evolve(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Fighter, System.Collections.Generic.List&lt;Jondo.Dofus2.Protocol.NetworkMessage&gt;)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2FightReactions.cs#L305)

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "routes": 23,
+  "localizedCards": 69,
+  "individualImpactCards": 147,
+  "documentationLinksChecked": 1530,
+  "bounds": {
+    "maxLocalizedCardBytes": 9175,
+    "maxGraphRootCardBytes": 3585,
+    "symbolIndexBytes": 1009
+  },
+  "spawnScenario": "static route, evidence and method lookup verified; no runtime or DeepSeek test"
+}

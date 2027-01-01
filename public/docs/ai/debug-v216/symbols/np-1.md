@@ -1,0 +1,15 @@
+# np · Npc – NpcTemplateIds
+
+- `Npc` — [Jondo.Unity.Server.Network.MapActorMessages.Npc(Jondo.Unity.Server.Managers.Npcs.Spawn, long, ref Jondo.Unity.World.Content.Criterion.Resolver?)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapActorMessages.cs#L128)
+- `NpcDelMapa` — [Jondo.Unity.Server.Managers.ActorIds.NpcDelMapa(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/ActorIds.cs#L76)
+- `NpcIn` — [Jondo.Unity.World.Content.NpcSpawn.NpcIn(System.Collections.Generic.IReadOnlySet&lt;long&gt;)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.World/Content/NpcSpawnContent.cs#L32)
+- `NpcLine` — [Jondo.Unity.Studio.Pages.NpcDialoguesPage.NpcLine(Jondo.Unity.Studio.Pages.NpcDialoguesPage.DialogueTarget?)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Studio/Pages/NpcDialoguesPage.cs#L685)
+- `NpcLook` — [Jondo.Unity.Server.Network.MapActorMessages.NpcLook(long, System.Collections.Generic.IEnumerable&lt;long&gt;, System.Collections.Generic.IEnumerable&lt;long&gt;, System.Collections.Generic.IEnumerable&lt;long&gt;)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapActorMessages.cs#L118)
+- `NpcLooksOf` — [Jondo.Unity.Server.Managers.KoliseoBots.NpcLooksOf(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/KoliseoBots.cs#L65)
+- `NpcPlace` — [Jondo.Unity.Server.Managers.GuildRaidEfedra.NpcPlace()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildRaidEfedra.cs#L171)
+- `NpcPresent` — [Jondo.Unity.ServerMods.IQuestWorld.NpcPresent(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/CharacterWorld.cs#L24)
+- `NpcPresent` — [Jondo.Unity.Server.Mods.CharacterWorld.NpcPresent(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Mods/CharacterWorld.Quests.cs#L10)
+- `NpcReplies` — [Jondo.Unity.Studio.Data.NpcCatalogue.NpcReplies()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Studio/Data/NpcCatalogue.cs#L321)
+- `NpcShown` — [Jondo.Unity.Server.Network.MapActorMessages.NpcShown(Jondo.Unity.Server.Managers.Npcs.Spawn, long)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapActorMessages.cs#L122)
+- `NpcsPerMap` — [Jondo.Unity.Studio.Data.WorldData.NpcsPerMap()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Studio/Data/WorldData.cs#L168)
+- `NpcTemplateIds` — [Jondo.Unity.Server.Managers.TeleportManager.NpcTemplateIds(bool)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/TeleportManager.cs#L726)

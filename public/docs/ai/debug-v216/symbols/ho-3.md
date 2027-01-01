@@ -1,0 +1,17 @@
+# ho · House – HowManyWorn
+
+- `House` — [Jondo.DynamicEconomy.CatalogSettings.House(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/ModSources/DynamicEconomy.Server/Jondo.DynamicEconomy/CatalogSettings.cs#L118)
+- `HouseChest` — [Jondo.Unity.Server.Managers.StorageStacks.HouseChest(long, int, int, int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/StorageStacks.cs#L69)
+- `HouseChestsPrefix` — [Jondo.Unity.Server.Managers.StorageStacks.HouseChestsPrefix(long, int, int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/StorageStacks.cs#L76)
+- `HouseFor` — [Jondo.Unity.Server.Bots.SimulatedPlayer.HouseFor(int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/SimulatedPlayer.Gear.cs#L402)
+- `HouseIdOf` — [Jondo.Unity.Server.Managers.Houses.HouseIdOf(long, int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Houses.cs#L458)
+- `HouseOf` — [Jondo.Unity.Server.Dofus2.Dofus2Houses.HouseOf(Jondo.Unity.Server.Dofus2.Dofus2Player)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Houses.cs#L18)
+- `HouseOf` — [Jondo.Unity.Server.Handlers.HouseHandler.HouseOf(Jondo.Unity.Server.SessionState)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/HouseHandler.cs#L511)
+- `Houses` — [Jondo.Unity.ServerMods.IMarketplaceWorld.Houses()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/MarketplaceWorld.cs#L11)
+- `Houses` — [Jondo.Unity.Server.Dofus2.Dofus2EstateAgency.Houses(Jondo.Dofus2.Protocol.HouseToSellFilterMessage, int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2EstateAgency.cs#L43)
+- `Houses` — [Jondo.Unity.Server.Mods.MarketplaceWorld.Houses()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Mods/MarketplaceWorld.cs#L13)
+- `Houses` — [Jondo.Unity.Server.Network.IMapInformationSource.Houses(long)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationMessages.cs#L12)
+- `Houses` — [Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Houses(long)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationMessages.cs#L184)
+- `HowMany` — [Jondo.Unity.Server.Bots.SimulatedPlayer.HowMany(Jondo.Unity.Server.Network.GameSession, int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/SimulatedPlayer.Gear.cs#L270)
+- `HowMany` — [Jondo.Unity.Server.Managers.Equipment.HowMany(Jondo.Unity.Server.Network.GameSession, int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Equipment.cs#L1049)
+- `HowManyWorn` — [Jondo.Unity.Server.Managers.Equipment.HowManyWorn(Jondo.Unity.Server.Network.GameSession, int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Equipment.cs#L1046)

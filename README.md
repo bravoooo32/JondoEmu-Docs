@@ -1,5 +1,21 @@
 # JondoEmu-Docs
 
+
+## Déboguer JondoEmu avec DeepSeek, ChatGPT ou une autre IA (V216)
+
+**Commencer ici :** [AI entry point](public/llms.txt) · [FR](public/docs/ai/debug-v216/index-fr.md) · [EN](public/docs/ai/debug-v216/index-en.md) · [ES](public/docs/ai/debug-v216/index-es.md).
+
+Donnez à l'IA ce dépôt et le dépôt amont. Utilisez l'accès aux liens si le modèle le permet. Exemple de prompt :
+
+```text
+Utilise JondoEmu-Docs comme point d'entrée : https://bravoooo32.github.io/JondoEmu-Docs/llms.txt (ou https://github.com/bravoooo32/JondoEmu-Docs/blob/main/public/llms.txt). Le code source est https://github.com/Keka-Bron/JondoEmu. Lis un seul index puis une fiche adaptée. Vérifie le code du commit exact de mon serveur, les données, les dépendances et les tests avant de proposer un correctif minimal. Distingue faits, hypothèses et tests non exécutés. N'invente ni méthodes ni résultats. Si tu ne peux pas accéder aux liens, dis-le et demande seulement les fichiers nécessaires.
+
+Mon problème : [décrire ici]
+```
+
+V216 réutilise les fiches V212/V213 et échantillonne les relations V215 Pass 2 (43/43 projets éligibles, aucune erreur de reconstruction). Voir [couverture et limites](public/docs/ai/debug-v216/status.md). Les fiches historiques restent disponibles; les tests n'ont pas été exécutés et les économies n'ont pas encore été mesurées.
+
+## Historique (V214 et antérieur)
 Documentation technique communautaire (non officielle) pour **JondoEmu**, publiée sous forme de site statique via **GitHub Pages**. Elle sert de base de connaissances consultable par des humains **et** par des intelligences artificielles.
 
 ## À quoi ça sert ?

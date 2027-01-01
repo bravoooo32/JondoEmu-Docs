@@ -1,0 +1,1073 @@
+{
+  "route": "flow-equipment",
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "profile": "default",
+  "configuration": "Debug",
+  "scope": "All unambiguous declarations mapped from existing evidence; direct relationships only; no runtime validation. Counts refer to retained graph roles, not complete invocation coverage.",
+  "evidenceMapped": 19,
+  "evidenceTotal": 19,
+  "roots": [
+    {
+      "symbol": "M:Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameFrame,Jondo.Unity.Server.Network.GameEntryService,Jondo.Unity.Server.Handlers.CharacteristicsHandler)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameFrame?, Jondo.Unity.Server.Network.GameEntryService, Jondo.Unity.Server.Handlers.CharacteristicsHandler?)",
+      "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+      "line": 565,
+      "end": 1060,
+      "incomingCount": 24,
+      "outgoingCount": 250,
+      "card": "flow-equipment/01-dispatchtypedasync.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server.Tests/ArtisanDirectoryTests.cs",
+            "line": 38
+          },
+          "from": {
+            "key": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj\u001fM:Jondo.Unity.Server.Tests.ArtisanDirectoryTests.Reader_gets_list_and_live_updates_for_the_selected_job(System.Int32,Jondo.Unity.Protocol.Game.Gender)\u001fJondo.Unity.Server.Tests/ArtisanDirectoryTests.cs:15:23",
+            "path": "Jondo.Unity.Server.Tests/ArtisanDirectoryTests.cs",
+            "line": 15,
+            "name": "Reader_gets_list_and_live_updates_for_the_selected_job",
+            "display": "Jondo.Unity.Server.Tests.ArtisanDirectoryTests.Reader_gets_list_and_live_updates_for_the_selected_job(int, Jondo.Unity.Protocol.Game.Gender)",
+            "project": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameFrame,Jondo.Unity.Server.Network.GameEntryService,Jondo.Unity.Server.Handlers.CharacteristicsHandler)\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:565:53",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 565,
+            "name": "DispatchTypedAsync",
+            "display": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameFrame?, Jondo.Unity.Server.Network.GameEntryService, Jondo.Unity.Server.Handlers.CharacteristicsHandler?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameFrame?, Jondo.Unity.Server.Network.GameEntryService, Jondo.Unity.Server.Handlers.CharacteristicsHandler?)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server.Tests/FriendListTests.cs",
+            "line": 135
+          },
+          "from": {
+            "key": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj\u001fM:Jondo.Unity.Server.Tests.FriendListTests.Typed_community_dispatch_uses_explicit_owner_codec_without_echoing_the_scalar\u001fJondo.Unity.Server.Tests/FriendListTests.cs:126:23",
+            "path": "Jondo.Unity.Server.Tests/FriendListTests.cs",
+            "line": 126,
+            "name": "Typed_community_dispatch_uses_explicit_owner_codec_without_echoing_the_scalar",
+            "display": "Jondo.Unity.Server.Tests.FriendListTests.Typed_community_dispatch_uses_explicit_owner_codec_without_echoing_the_scalar()",
+            "project": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameFrame,Jondo.Unity.Server.Network.GameEntryService,Jondo.Unity.Server.Handlers.CharacteristicsHandler)\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:565:53",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 565,
+            "name": "DispatchTypedAsync",
+            "display": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameFrame?, Jondo.Unity.Server.Network.GameEntryService, Jondo.Unity.Server.Handlers.CharacteristicsHandler?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameFrame?, Jondo.Unity.Server.Network.GameEntryService, Jondo.Unity.Server.Handlers.CharacteristicsHandler?)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server.Tests/MovementDispatchTests.cs",
+            "line": 123
+          },
+          "from": {
+            "key": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj\u001fM:Jondo.Unity.Server.Tests.MovementDispatchTests.Requests_before_world_entry_are_decoded_but_not_claimed_or_answered(System.Int32)\u001fJondo.Unity.Server.Tests/MovementDispatchTests.cs:109:23",
+            "path": "Jondo.Unity.Server.Tests/MovementDispatchTests.cs",
+            "line": 109,
+            "name": "Requests_before_world_entry_are_decoded_but_not_claimed_or_answered",
+            "display": "Jondo.Unity.Server.Tests.MovementDispatchTests.Requests_before_world_entry_are_decoded_but_not_claimed_or_answered(int)",
+            "project": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameFrame,Jondo.Unity.Server.Network.GameEntryService,Jondo.Unity.Server.Handlers.CharacteristicsHandler)\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:565:53",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 565,
+            "name": "DispatchTypedAsync",
+            "display": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameFrame?, Jondo.Unity.Server.Network.GameEntryService, Jondo.Unity.Server.Handlers.CharacteristicsHandler?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameFrame?, Jondo.Unity.Server.Network.GameEntryService, Jondo.Unity.Server.Handlers.CharacteristicsHandler?)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 657
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameFrame,Jondo.Unity.Server.Network.GameEntryService,Jondo.Unity.Server.Handlers.CharacteristicsHandler)\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:565:53",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 565,
+            "name": "DispatchTypedAsync",
+            "display": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameFrame?, Jondo.Unity.Server.Network.GameEntryService, Jondo.Unity.Server.Handlers.CharacteristicsHandler?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:93:34",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 93,
+            "name": "MoveAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 569
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameFrame,Jondo.Unity.Server.Network.GameEntryService,Jondo.Unity.Server.Handlers.CharacteristicsHandler)\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:565:53",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 565,
+            "name": "DispatchTypedAsync",
+            "display": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameFrame?, Jondo.Unity.Server.Network.GameEntryService, Jondo.Unity.Server.Handlers.CharacteristicsHandler?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.EpicMode.Refuses(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameRequest)\u001fJondo.Unity.Server/Managers/EpicMode.cs:162:26",
+            "path": "Jondo.Unity.Server/Managers/EpicMode.cs",
+            "line": 162,
+            "name": "Refuses",
+            "display": "Jondo.Unity.Server.Managers.EpicMode.Refuses(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.EpicMode.Refuses(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 570
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameFrame,Jondo.Unity.Server.Network.GameEntryService,Jondo.Unity.Server.Handlers.CharacteristicsHandler)\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:565:53",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 565,
+            "name": "DispatchTypedAsync",
+            "display": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameFrame?, Jondo.Unity.Server.Network.GameEntryService, Jondo.Unity.Server.Handlers.CharacteristicsHandler?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.WorkshopDispatch.TryHandleAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameRequest,System.Int32)\u001fJondo.Unity.Server/Network/WorkshopDispatch.cs:9:38",
+            "path": "Jondo.Unity.Server/Network/WorkshopDispatch.cs",
+            "line": 9,
+            "name": "TryHandleAsync",
+            "display": "Jondo.Unity.Server.Network.WorkshopDispatch.TryHandleAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.WorkshopDispatch.TryHandleAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)",
+      "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+      "line": 93,
+      "end": 122,
+      "incomingCount": 13,
+      "outgoingCount": 6,
+      "card": "flow-equipment/02-moveasync.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 657
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameFrame,Jondo.Unity.Server.Network.GameEntryService,Jondo.Unity.Server.Handlers.CharacteristicsHandler)\u001fJondo.Unity.Server/Network/GameNodeProxy.cs:565:53",
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 565,
+            "name": "DispatchTypedAsync",
+            "display": "Jondo.Unity.Server.Network.GameNodeProxy.DispatchTypedAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameFrame?, Jondo.Unity.Server.Network.GameEntryService, Jondo.Unity.Server.Handlers.CharacteristicsHandler?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:93:34",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 93,
+            "name": "MoveAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+            "line": 1083
+          },
+          "from": {
+            "key": "Jondo.Unity.Replay.Tests/Jondo.Unity.Replay.Tests.csproj\u001fM:Jondo.Unity.Replay.Tests.QuestReplay.DoAsync(Jondo.Unity.World.Quests.Quest,Jondo.Unity.World.Quests.QuestStep,Jondo.Unity.World.Quests.QuestObjective)\u001fJondo.Unity.Replay.Tests/QuestReplay.cs:1064:34",
+            "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+            "line": 1064,
+            "name": "DoAsync",
+            "display": "Jondo.Unity.Replay.Tests.QuestReplay.DoAsync(Jondo.Unity.World.Quests.Quest, Jondo.Unity.World.Quests.QuestStep, Jondo.Unity.World.Quests.QuestObjective)",
+            "project": "Jondo.Unity.Replay.Tests/Jondo.Unity.Replay.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:93:34",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 93,
+            "name": "MoveAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/World/TaxCollectorTests.cs",
+            "line": 440
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.World.TaxCollectorTests.Its_pieces_are_not_worn_by_the_character\u001fJondo.Unity.Tests/World/TaxCollectorTests.cs:426:50",
+            "path": "Jondo.Unity.Tests/World/TaxCollectorTests.cs",
+            "line": 426,
+            "name": "Its_pieces_are_not_worn_by_the_character",
+            "display": "Jondo.Unity.Tests.World.TaxCollectorTests.Its_pieces_are_not_worn_by_the_character()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:93:34",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 93,
+            "name": "MoveAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 114
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:93:34",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 93,
+            "name": "MoveAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MovedAsync(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:39:29",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 39,
+            "name": "MovedAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MovedAsync(Jondo.Unity.Server.Network.GameSession, long, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.EquipmentHandler.MovedAsync(Jondo.Unity.Server.Network.GameSession, long, int)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 121
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:93:34",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 93,
+            "name": "MoveAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32,System.Boolean)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:129:40",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 129,
+            "name": "MoveItemAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession, long, int, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession, long, int, bool)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 95
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:93:34",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 93,
+            "name": "MoveAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Network/GameSession.cs:256:35",
+            "path": "Jondo.Unity.Server/Network/GameSession.cs",
+            "line": 256,
+            "name": "Push",
+            "display": "Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "F:Jondo.Unity.Server.Handlers.EquipmentHandler.Bag",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.Bag",
+      "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+      "line": 37,
+      "end": 37,
+      "incomingCount": 0,
+      "outgoingCount": 0,
+      "card": "flow-equipment/03-bag.md",
+      "incoming": [],
+      "outgoing": []
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32,System.Boolean)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession, long, int, bool)",
+      "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+      "line": 129,
+      "end": 343,
+      "incomingCount": 15,
+      "outgoingCount": 55,
+      "card": "flow-equipment/04-moveitemasync.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 121
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:93:34",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 93,
+            "name": "MoveAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32,System.Boolean)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:129:40",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 129,
+            "name": "MoveItemAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession, long, int, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession, long, int, bool)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Economy/EquipOneOfAStackTests.cs",
+            "line": 49
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Economy.EquipOneOfAStackTests.Returning_to_the_bag_joins_only_a_stackable_item_with_identical_effects(System.Boolean,System.Int32,System.Int32)\u001fJondo.Unity.Tests/Economy/EquipOneOfAStackTests.cs:32:27",
+            "path": "Jondo.Unity.Tests/Economy/EquipOneOfAStackTests.cs",
+            "line": 32,
+            "name": "Returning_to_the_bag_joins_only_a_stackable_item_with_identical_effects",
+            "display": "Jondo.Unity.Tests.Economy.EquipOneOfAStackTests.Returning_to_the_bag_joins_only_a_stackable_item_with_identical_effects(bool, int, int)",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32,System.Boolean)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:129:40",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 129,
+            "name": "MoveItemAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession, long, int, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession, long, int, bool)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Economy/EquipOneOfAStackTests.cs",
+            "line": 105
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Economy.EquipOneOfAStackTests.Replacing_with_an_identical_consumable_does_not_merge_into_the_item_being_equipped(System.Int32)\u001fJondo.Unity.Tests/Economy/EquipOneOfAStackTests.cs:90:27",
+            "path": "Jondo.Unity.Tests/Economy/EquipOneOfAStackTests.cs",
+            "line": 90,
+            "name": "Replacing_with_an_identical_consumable_does_not_merge_into_the_item_being_equipped",
+            "display": "Jondo.Unity.Tests.Economy.EquipOneOfAStackTests.Replacing_with_an_identical_consumable_does_not_merge_into_the_item_being_equipped(int)",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32,System.Boolean)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:129:40",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 129,
+            "name": "MoveItemAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession, long, int, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession, long, int, bool)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 139
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32,System.Boolean)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:129:40",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 129,
+            "name": "MoveItemAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession, long, int, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MovedAsync(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:39:29",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 39,
+            "name": "MovedAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MovedAsync(Jondo.Unity.Server.Network.GameSession, long, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.EquipmentHandler.MovedAsync(Jondo.Unity.Server.Network.GameSession, long, int)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 239
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32,System.Boolean)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:129:40",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 129,
+            "name": "MoveItemAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession, long, int, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.ReturnToBagAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Managers.Equipment.Item,System.Int64)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:42:35",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 42,
+            "name": "ReturnToBagAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.ReturnToBagAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.EquipmentHandler.ReturnToBagAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item, long)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 262
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32,System.Boolean)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:129:40",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 129,
+            "name": "MoveItemAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession, long, int, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.SaveItemPosition(System.Int64,System.Int32,System.Int64,System.String)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:4173:28",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 4173,
+            "name": "SaveItemPosition",
+            "display": "Jondo.Unity.Server.DatabaseManager.SaveItemPosition(long, int, long, string?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.DatabaseManager.SaveItemPosition(long, int, long, string?)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Handlers.EquipmentHandler.ReturnToBagAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Managers.Equipment.Item,System.Int64)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.ReturnToBagAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item, long)",
+      "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+      "line": 42,
+      "end": 56,
+      "incomingCount": 2,
+      "outgoingCount": 9,
+      "card": "flow-equipment/05-returntobagasync.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 239
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32,System.Boolean)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:129:40",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 129,
+            "name": "MoveItemAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession, long, int, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.ReturnToBagAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Managers.Equipment.Item,System.Int64)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:42:35",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 42,
+            "name": "ReturnToBagAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.ReturnToBagAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.EquipmentHandler.ReturnToBagAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item, long)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 52
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.ReturnToBagAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Managers.Equipment.Item,System.Int64)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:42:35",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 42,
+            "name": "ReturnToBagAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.ReturnToBagAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.SaveItemPosition(System.Int64,System.Int32,System.Int64,System.String)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:4173:28",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 4173,
+            "name": "SaveItemPosition",
+            "display": "Jondo.Unity.Server.DatabaseManager.SaveItemPosition(long, int, long, string?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.DatabaseManager.SaveItemPosition(long, int, long, string?)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 53
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.ReturnToBagAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Managers.Equipment.Item,System.Int64)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:42:35",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 42,
+            "name": "ReturnToBagAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.ReturnToBagAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Equipment.Move(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32)\u001fJondo.Unity.Server/Managers/Equipment.cs:448:28",
+            "path": "Jondo.Unity.Server/Managers/Equipment.cs",
+            "line": 448,
+            "name": "Move",
+            "display": "Jondo.Unity.Server.Managers.Equipment.Move(Jondo.Unity.Server.Network.GameSession, long, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Equipment.Move(Jondo.Unity.Server.Network.GameSession, long, int)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 55
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.ReturnToBagAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Managers.Equipment.Item,System.Int64)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:42:35",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 42,
+            "name": "ReturnToBagAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.ReturnToBagAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MovedAsync(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:39:29",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 39,
+            "name": "MovedAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MovedAsync(Jondo.Unity.Server.Network.GameSession, long, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.EquipmentHandler.MovedAsync(Jondo.Unity.Server.Network.GameSession, long, int)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.DatabaseManager.SaveItemPosition(System.Int64,System.Int32,System.Int64,System.String)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.DatabaseManager.SaveItemPosition(long, int, long, string?)",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4173,
+      "end": 4189,
+      "incomingCount": 16,
+      "outgoingCount": 0,
+      "card": "flow-equipment/06-saveitemposition.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 52
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.ReturnToBagAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Managers.Equipment.Item,System.Int64)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:42:35",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 42,
+            "name": "ReturnToBagAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.ReturnToBagAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.SaveItemPosition(System.Int64,System.Int32,System.Int64,System.String)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:4173:28",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 4173,
+            "name": "SaveItemPosition",
+            "display": "Jondo.Unity.Server.DatabaseManager.SaveItemPosition(long, int, long, string?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.DatabaseManager.SaveItemPosition(long, int, long, string?)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 262
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32,System.Boolean)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:129:40",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 129,
+            "name": "MoveItemAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession, long, int, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.SaveItemPosition(System.Int64,System.Int32,System.Int64,System.String)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:4173:28",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 4173,
+            "name": "SaveItemPosition",
+            "display": "Jondo.Unity.Server.DatabaseManager.SaveItemPosition(long, int, long, string?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.DatabaseManager.SaveItemPosition(long, int, long, string?)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Combat/CastSequenceTests.cs",
+            "line": 54
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Combat.CastSequenceTests.A_weapon_blow_opens_and_closes_a_weapon_sequence_around_a_set_off_one\u001fJondo.Unity.Tests/Combat/CastSequenceTests.cs:43:27",
+            "path": "Jondo.Unity.Tests/Combat/CastSequenceTests.cs",
+            "line": 43,
+            "name": "A_weapon_blow_opens_and_closes_a_weapon_sequence_around_a_set_off_one",
+            "display": "Jondo.Unity.Tests.Combat.CastSequenceTests.A_weapon_blow_opens_and_closes_a_weapon_sequence_around_a_set_off_one()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.SaveItemPosition(System.Int64,System.Int32,System.Int64,System.String)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:4173:28",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 4173,
+            "name": "SaveItemPosition",
+            "display": "Jondo.Unity.Server.DatabaseManager.SaveItemPosition(long, int, long, string?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.DatabaseManager.SaveItemPosition(long, int, long, string?)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": []
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.Equipment.Move(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.Equipment.Move(Jondo.Unity.Server.Network.GameSession, long, int)",
+      "path": "Jondo.Unity.Server/Managers/Equipment.cs",
+      "line": 448,
+      "end": 458,
+      "incomingCount": 22,
+      "outgoingCount": 3,
+      "card": "flow-equipment/07-move.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 53
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.ReturnToBagAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Managers.Equipment.Item,System.Int64)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:42:35",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 42,
+            "name": "ReturnToBagAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.ReturnToBagAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Equipment.Move(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32)\u001fJondo.Unity.Server/Managers/Equipment.cs:448:28",
+            "path": "Jondo.Unity.Server/Managers/Equipment.cs",
+            "line": 448,
+            "name": "Move",
+            "display": "Jondo.Unity.Server.Managers.Equipment.Move(Jondo.Unity.Server.Network.GameSession, long, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Equipment.Move(Jondo.Unity.Server.Network.GameSession, long, int)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 265
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32,System.Boolean)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:129:40",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 129,
+            "name": "MoveItemAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession, long, int, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Equipment.Move(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32)\u001fJondo.Unity.Server/Managers/Equipment.cs:448:28",
+            "path": "Jondo.Unity.Server/Managers/Equipment.cs",
+            "line": 448,
+            "name": "Move",
+            "display": "Jondo.Unity.Server.Managers.Equipment.Move(Jondo.Unity.Server.Network.GameSession, long, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Equipment.Move(Jondo.Unity.Server.Network.GameSession, long, int)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Economy/EquipOneOfAStackTests.cs",
+            "line": 44
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Economy.EquipOneOfAStackTests.Returning_to_the_bag_joins_only_a_stackable_item_with_identical_effects(System.Boolean,System.Int32,System.Int32)\u001fJondo.Unity.Tests/Economy/EquipOneOfAStackTests.cs:32:27",
+            "path": "Jondo.Unity.Tests/Economy/EquipOneOfAStackTests.cs",
+            "line": 32,
+            "name": "Returning_to_the_bag_joins_only_a_stackable_item_with_identical_effects",
+            "display": "Jondo.Unity.Tests.Economy.EquipOneOfAStackTests.Returning_to_the_bag_joins_only_a_stackable_item_with_identical_effects(bool, int, int)",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Equipment.Move(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32)\u001fJondo.Unity.Server/Managers/Equipment.cs:448:28",
+            "path": "Jondo.Unity.Server/Managers/Equipment.cs",
+            "line": 448,
+            "name": "Move",
+            "display": "Jondo.Unity.Server.Managers.Equipment.Move(Jondo.Unity.Server.Network.GameSession, long, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Equipment.Move(Jondo.Unity.Server.Network.GameSession, long, int)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Equipment.cs",
+            "line": 453
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Equipment.Move(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32)\u001fJondo.Unity.Server/Managers/Equipment.cs:448:28",
+            "path": "Jondo.Unity.Server/Managers/Equipment.cs",
+            "line": 448,
+            "name": "Move",
+            "display": "Jondo.Unity.Server.Managers.Equipment.Move(Jondo.Unity.Server.Network.GameSession, long, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.SessionState.GetInventoryItem(System.Int64)\u001fJondo.Unity.Server/Sessions/SessionState.cs:604:28",
+            "path": "Jondo.Unity.Server/Sessions/SessionState.cs",
+            "line": 604,
+            "name": "GetInventoryItem",
+            "display": "Jondo.Unity.Server.SessionState.GetInventoryItem(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.SessionState.GetInventoryItem(long)",
+          "binding": "source"
+        },
+        {
+          "role": "write",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Equipment.cs",
+            "line": 454
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Equipment.Move(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32)\u001fJondo.Unity.Server/Managers/Equipment.cs:448:28",
+            "path": "Jondo.Unity.Server/Managers/Equipment.cs",
+            "line": 448,
+            "name": "Move",
+            "display": "Jondo.Unity.Server.Managers.Equipment.Move(Jondo.Unity.Server.Network.GameSession, long, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fP:Jondo.Unity.Server.PlayerItem.Position\u001fJondo.Unity.Server/Sessions/GameState.cs:83:20",
+            "path": "Jondo.Unity.Server/Sessions/GameState.cs",
+            "line": 83,
+            "name": "Position",
+            "display": "Jondo.Unity.Server.PlayerItem.Position",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.PlayerItem.Position",
+          "binding": "source"
+        },
+        {
+          "role": "write",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Equipment.cs",
+            "line": 456
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Equipment.Move(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32)\u001fJondo.Unity.Server/Managers/Equipment.cs:448:28",
+            "path": "Jondo.Unity.Server/Managers/Equipment.cs",
+            "line": 448,
+            "name": "Move",
+            "display": "Jondo.Unity.Server.Managers.Equipment.Move(Jondo.Unity.Server.Network.GameSession, long, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fP:Jondo.Unity.Server.Managers.Equipment.Item.Position\u001fJondo.Unity.Server/Managers/Equipment.cs:67:24",
+            "path": "Jondo.Unity.Server/Managers/Equipment.cs",
+            "line": 67,
+            "name": "Position",
+            "display": "Jondo.Unity.Server.Managers.Equipment.Item.Position",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Equipment.Item.Position",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Handlers.EquipmentHandler.MovedAsync(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MovedAsync(Jondo.Unity.Server.Network.GameSession, long, int)",
+      "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+      "line": 39,
+      "end": 40,
+      "incomingCount": 10,
+      "outgoingCount": 2,
+      "card": "flow-equipment/08-movedasync.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 55
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.ReturnToBagAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Managers.Equipment.Item,System.Int64)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:42:35",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 42,
+            "name": "ReturnToBagAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.ReturnToBagAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MovedAsync(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:39:29",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 39,
+            "name": "MovedAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MovedAsync(Jondo.Unity.Server.Network.GameSession, long, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.EquipmentHandler.MovedAsync(Jondo.Unity.Server.Network.GameSession, long, int)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 114
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:93:34",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 93,
+            "name": "MoveAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.ObjectSetPositionRequest)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MovedAsync(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:39:29",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 39,
+            "name": "MovedAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MovedAsync(Jondo.Unity.Server.Network.GameSession, long, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.EquipmentHandler.MovedAsync(Jondo.Unity.Server.Network.GameSession, long, int)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 139
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32,System.Boolean)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:129:40",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 129,
+            "name": "MoveItemAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MoveItemAsync(Jondo.Unity.Server.Network.GameSession, long, int, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MovedAsync(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:39:29",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 39,
+            "name": "MovedAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MovedAsync(Jondo.Unity.Server.Network.GameSession, long, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.EquipmentHandler.MovedAsync(Jondo.Unity.Server.Network.GameSession, long, int)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 40
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.EquipmentHandler.MovedAsync(Jondo.Unity.Server.Network.GameSession,System.Int64,System.Int32)\u001fJondo.Unity.Server/Handlers/EquipmentHandler.cs:39:29",
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 39,
+            "name": "MovedAsync",
+            "display": "Jondo.Unity.Server.Handlers.EquipmentHandler.MovedAsync(Jondo.Unity.Server.Network.GameSession, long, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameSession.SendAsync(Jondo.Unity.Protocol.Game.GameEvent)\u001fJondo.Unity.Server/Network/GameSession.cs:152:27",
+            "path": "Jondo.Unity.Server/Network/GameSession.cs",
+            "line": 152,
+            "name": "SendAsync",
+            "display": "Jondo.Unity.Server.Network.GameSession.SendAsync(Jondo.Unity.Protocol.Game.GameEvent)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.GameSession.SendAsync(Jondo.Unity.Protocol.Game.GameEvent)",
+          "binding": "source"
+        }
+      ]
+    }
+  ]
+}

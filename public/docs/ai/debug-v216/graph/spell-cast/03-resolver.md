@@ -1,0 +1,17 @@
+# Resolver
+
+Source: [Jondo.Unity.Server/Managers/EffectEngine.cs:3284](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/EffectEngine.cs#L3284) · commit 41ae9815d52d44d9ccd346810010acb5da96aea5. Declaration span 3284–3354.
+
+245 incoming / 20 outgoing retained occurrences (call, construct, override, implements, write, read-write, by-ref). Samples are bounded; not an exhaustive call graph or executed tests.
+
+## Incoming
+- ← [Jondo.Unity.Tests.Combat.ArchivesOfBarkTests.A_counter_moved_on_the_scene_opens_on_its_first_move_and_somebody_stands_for_the_scene()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Combat/ArchivesOfBarkTests.cs#L169) · call, assembly-joined; [site](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Combat/ArchivesOfBarkTests.cs#L176) · test-project candidate (not executed)
+- ← [Jondo.Unity.Tests.Combat.ArchivesOfBarkTests.The_scenes_counters_outlive_who_moved_them_and_go_on_to_the_next_stand_in()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Combat/ArchivesOfBarkTests.cs#L194) · call, assembly-joined; [site](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Combat/ArchivesOfBarkTests.cs#L200) · test-project candidate (not executed)
+- ← [Jondo.Unity.Tests.Combat.ArchivesOfBarkTests.A_counter_opened_on_the_scene_is_the_scenes_and_outlives_who_opened_it()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Combat/ArchivesOfBarkTests.cs#L224) · call, assembly-joined; [site](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Combat/ArchivesOfBarkTests.cs#L231) · test-project candidate (not executed)
+
+## Outgoing
+- → [Jondo.Unity.Server.Managers.EffectEngine.Todos(Jondo.Unity.World.Fights.FightInstance)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/EffectEngine.cs#L5837) · call, source; [site](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/EffectEngine.cs#L3323)
+- → [Jondo.Unity.Server.Managers.OsavoraFights.ServerRows(Jondo.Unity.World.Fights.FightInstance, int, Jondo.Unity.World.Fights.Fighter)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/OsavoraFights.cs#L105) · call, source; [site](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/EffectEngine.cs#L3325)
+- → [Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList&lt;Jondo.Unity.Server.Managers.SpellEffect&gt;, int, int, System.Func&lt;Jondo.Unity.Server.Managers.SpellEffect, int&gt;, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet&lt;long&gt;, bool, int, bool, bool, bool)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/EffectEngine.cs#L3383) · call, source; [site](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/EffectEngine.cs#L3326)
+
+[Route impact index](../spell-cast.md)

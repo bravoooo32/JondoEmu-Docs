@@ -1,3 +1,3 @@
-# AI entry point V212
+# V216
 
-[Main guide](../../llms.txt) · [Functional index](functional-en.md) · [Exact routing](routes/README.md)
+Use the [main AI entry](https://bravoooo32.github.io/JondoEmu-Docs/llms.txt) or [GitHub entry](https://github.com/bravoooo32/JondoEmu-Docs/blob/main/public/llms.txt).

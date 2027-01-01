@@ -1,0 +1,638 @@
+{
+  "route": "dungeon-exit-npc",
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "profile": "default",
+  "configuration": "Debug",
+  "scope": "All unambiguous declarations mapped from existing evidence; direct relationships only; no runtime validation. Counts refer to retained graph roles, not complete invocation coverage.",
+  "evidenceMapped": 4,
+  "evidenceTotal": 4,
+  "roots": [
+    {
+      "symbol": "M:Jondo.Unity.Server.Handlers.DungeonHandler.AfterAWinIn(System.Int64,System.Int64)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Handlers.DungeonHandler.AfterAWinIn(long, long)",
+      "path": "Jondo.Unity.Server/Handlers/DungeonHandler.cs",
+      "line": 553,
+      "end": 574,
+      "incomingCount": 25,
+      "outgoingCount": 6,
+      "card": "dungeon-exit-npc/01-afterawinin.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Quests/BrotherhoodLividHeartsTests.cs",
+            "line": 56
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Quests.BrotherhoodLividHeartsTests.Both_towers_require_ordered_victory_heart_interaction_and_final_report\u001fJondo.Unity.Tests/Quests/BrotherhoodLividHeartsTests.cs:21:23",
+            "path": "Jondo.Unity.Tests/Quests/BrotherhoodLividHeartsTests.cs",
+            "line": 21,
+            "name": "Both_towers_require_ordered_victory_heart_interaction_and_final_report",
+            "display": "Jondo.Unity.Tests.Quests.BrotherhoodLividHeartsTests.Both_towers_require_ordered_victory_heart_interaction_and_final_report()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.DungeonHandler.AfterAWinIn(System.Int64,System.Int64)\u001fJondo.Unity.Server/Handlers/DungeonHandler.cs:553:44",
+            "path": "Jondo.Unity.Server/Handlers/DungeonHandler.cs",
+            "line": 553,
+            "name": "AfterAWinIn",
+            "display": "Jondo.Unity.Server.Handlers.DungeonHandler.AfterAWinIn(long, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.DungeonHandler.AfterAWinIn(long, long)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Quests/VulkaniaFinaleTests.cs",
+            "line": 91
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Quests.VulkaniaFinaleTests.Each_door_requires_two_complete_five_species_rooms_before_Malikila(System.Int64,System.Int32)\u001fJondo.Unity.Tests/Quests/VulkaniaFinaleTests.cs:80:17",
+            "path": "Jondo.Unity.Tests/Quests/VulkaniaFinaleTests.cs",
+            "line": 80,
+            "name": "Each_door_requires_two_complete_five_species_rooms_before_Malikila",
+            "display": "Jondo.Unity.Tests.Quests.VulkaniaFinaleTests.Each_door_requires_two_complete_five_species_rooms_before_Malikila(long, int)",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.DungeonHandler.AfterAWinIn(System.Int64,System.Int64)\u001fJondo.Unity.Server/Handlers/DungeonHandler.cs:553:44",
+            "path": "Jondo.Unity.Server/Handlers/DungeonHandler.cs",
+            "line": 553,
+            "name": "AfterAWinIn",
+            "display": "Jondo.Unity.Server.Handlers.DungeonHandler.AfterAWinIn(long, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.DungeonHandler.AfterAWinIn(long, long)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Quests/VulkaniaHeroTests.cs",
+            "line": 140
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Quests.VulkaniaHeroTests.Malikila_rewards_the_matching_exit_and_shares_the_daily_reset(System.Int32,System.Int32,System.Int64,System.Int64,System.Int32,System.Int32,System.Int32,System.Int32)\u001fJondo.Unity.Tests/Quests/VulkaniaHeroTests.cs:98:23",
+            "path": "Jondo.Unity.Tests/Quests/VulkaniaHeroTests.cs",
+            "line": 98,
+            "name": "Malikila_rewards_the_matching_exit_and_shares_the_daily_reset",
+            "display": "Jondo.Unity.Tests.Quests.VulkaniaHeroTests.Malikila_rewards_the_matching_exit_and_shares_the_daily_reset(int, int, long, long, int, int, int, int)",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.DungeonHandler.AfterAWinIn(System.Int64,System.Int64)\u001fJondo.Unity.Server/Handlers/DungeonHandler.cs:553:44",
+            "path": "Jondo.Unity.Server/Handlers/DungeonHandler.cs",
+            "line": 553,
+            "name": "AfterAWinIn",
+            "display": "Jondo.Unity.Server.Handlers.DungeonHandler.AfterAWinIn(long, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.DungeonHandler.AfterAWinIn(long, long)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/DungeonHandler.cs",
+            "line": 555
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.DungeonHandler.AfterAWinIn(System.Int64,System.Int64)\u001fJondo.Unity.Server/Handlers/DungeonHandler.cs:553:44",
+            "path": "Jondo.Unity.Server/Handlers/DungeonHandler.cs",
+            "line": 553,
+            "name": "AfterAWinIn",
+            "display": "Jondo.Unity.Server.Handlers.DungeonHandler.AfterAWinIn(long, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.DungeonManager.OfRoom(System.Int64)\u001fJondo.Unity.Server/Managers/DungeonManager.cs:1352:32",
+            "path": "Jondo.Unity.Server/Managers/DungeonManager.cs",
+            "line": 1352,
+            "name": "OfRoom",
+            "display": "Jondo.Unity.Server.Managers.DungeonManager.OfRoom(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.DungeonManager.OfRoom(long)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/DungeonHandler.cs",
+            "line": 560
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.DungeonHandler.AfterAWinIn(System.Int64,System.Int64)\u001fJondo.Unity.Server/Handlers/DungeonHandler.cs:553:44",
+            "path": "Jondo.Unity.Server/Handlers/DungeonHandler.cs",
+            "line": 553,
+            "name": "AfterAWinIn",
+            "display": "Jondo.Unity.Server.Handlers.DungeonHandler.AfterAWinIn(long, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.DungeonExitRooms.AfterBoss(System.Int64)\u001fJondo.Unity.Server/Managers/DungeonExitRooms.cs:54:33",
+            "path": "Jondo.Unity.Server/Managers/DungeonExitRooms.cs",
+            "line": 54,
+            "name": "AfterBoss",
+            "display": "Jondo.Unity.Server.Managers.DungeonExitRooms.AfterBoss(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.DungeonExitRooms.AfterBoss(long)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/DungeonHandler.cs",
+            "line": 565
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.DungeonHandler.AfterAWinIn(System.Int64,System.Int64)\u001fJondo.Unity.Server/Handlers/DungeonHandler.cs:553:44",
+            "path": "Jondo.Unity.Server/Handlers/DungeonHandler.cs",
+            "line": 553,
+            "name": "AfterAWinIn",
+            "display": "Jondo.Unity.Server.Handlers.DungeonHandler.AfterAWinIn(long, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.DungeonManager.DungeonHub.AfterAWin(System.Int64,System.Collections.Generic.IReadOnlyCollection{System.Int64})\u001fJondo.Unity.Server/Managers/DungeonManager.cs:65:42",
+            "path": "Jondo.Unity.Server/Managers/DungeonManager.cs",
+            "line": 65,
+            "name": "AfterAWin",
+            "display": "Jondo.Unity.Server.Managers.DungeonManager.DungeonHub.AfterAWin(long, System.Collections.Generic.IReadOnlyCollection<long>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.DungeonManager.DungeonHub.AfterAWin(long, System.Collections.Generic.IReadOnlyCollection<long>)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Handlers.DungeonHandler.ExitForReply(System.Int32,System.Int64,System.Int64)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Handlers.DungeonHandler.ExitForReply(int, long, long)",
+      "path": "Jondo.Unity.Server/Handlers/DungeonHandler.cs",
+      "line": 590,
+      "end": 597,
+      "incomingCount": 15,
+      "outgoingCount": 3,
+      "card": "dungeon-exit-npc/02-exitforreply.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Quests/DungeonExitReplyTests.cs",
+            "line": 173
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Quests.DungeonExitReplyTests.Belladone_gives_collars_only_once_and_the_real_exit_remains_available\u001fJondo.Unity.Tests/Quests/DungeonExitReplyTests.cs:137:27",
+            "path": "Jondo.Unity.Tests/Quests/DungeonExitReplyTests.cs",
+            "line": 137,
+            "name": "Belladone_gives_collars_only_once_and_the_real_exit_remains_available",
+            "display": "Jondo.Unity.Tests.Quests.DungeonExitReplyTests.Belladone_gives_collars_only_once_and_the_real_exit_remains_available()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.DungeonHandler.ExitForReply(System.Int32,System.Int64,System.Int64)\u001fJondo.Unity.Server/Handlers/DungeonHandler.cs:590:30",
+            "path": "Jondo.Unity.Server/Handlers/DungeonHandler.cs",
+            "line": 590,
+            "name": "ExitForReply",
+            "display": "Jondo.Unity.Server.Handlers.DungeonHandler.ExitForReply(int, long, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.DungeonHandler.ExitForReply(int, long, long)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/World/AguabrialSanctuaryTests.cs",
+            "line": 49
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.World.AguabrialSanctuaryTests.The_porco_takes_the_winners_out_of_the_throne_room\u001fJondo.Unity.Tests/World/AguabrialSanctuaryTests.cs:44:21",
+            "path": "Jondo.Unity.Tests/World/AguabrialSanctuaryTests.cs",
+            "line": 44,
+            "name": "The_porco_takes_the_winners_out_of_the_throne_room",
+            "display": "Jondo.Unity.Tests.World.AguabrialSanctuaryTests.The_porco_takes_the_winners_out_of_the_throne_room()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.DungeonHandler.ExitForReply(System.Int32,System.Int64,System.Int64)\u001fJondo.Unity.Server/Handlers/DungeonHandler.cs:590:30",
+            "path": "Jondo.Unity.Server/Handlers/DungeonHandler.cs",
+            "line": 590,
+            "name": "ExitForReply",
+            "display": "Jondo.Unity.Server.Handlers.DungeonHandler.ExitForReply(int, long, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.DungeonHandler.ExitForReply(int, long, long)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/World/KardorimExitTests.cs",
+            "line": 174
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.World.KardorimExitTests.All_four_template_exit_replies_lead_outside(System.Int64)\u001fJondo.Unity.Tests/World/KardorimExitTests.cs:169:21",
+            "path": "Jondo.Unity.Tests/World/KardorimExitTests.cs",
+            "line": 169,
+            "name": "All_four_template_exit_replies_lead_outside",
+            "display": "Jondo.Unity.Tests.World.KardorimExitTests.All_four_template_exit_replies_lead_outside(long)",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.DungeonHandler.ExitForReply(System.Int32,System.Int64,System.Int64)\u001fJondo.Unity.Server/Handlers/DungeonHandler.cs:590:30",
+            "path": "Jondo.Unity.Server/Handlers/DungeonHandler.cs",
+            "line": 590,
+            "name": "ExitForReply",
+            "display": "Jondo.Unity.Server.Handlers.DungeonHandler.ExitForReply(int, long, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.DungeonHandler.ExitForReply(int, long, long)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/DungeonHandler.cs",
+            "line": 592
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.DungeonHandler.ExitForReply(System.Int32,System.Int64,System.Int64)\u001fJondo.Unity.Server/Handlers/DungeonHandler.cs:590:30",
+            "path": "Jondo.Unity.Server/Handlers/DungeonHandler.cs",
+            "line": 590,
+            "name": "ExitForReply",
+            "display": "Jondo.Unity.Server.Handlers.DungeonHandler.ExitForReply(int, long, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.DungeonExitRooms.At(System.Int64)\u001fJondo.Unity.Server/Managers/DungeonExitRooms.cs:58:33",
+            "path": "Jondo.Unity.Server/Managers/DungeonExitRooms.cs",
+            "line": 58,
+            "name": "At",
+            "display": "Jondo.Unity.Server.Managers.DungeonExitRooms.At(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.DungeonExitRooms.At(long)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/DungeonHandler.cs",
+            "line": 595
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.DungeonHandler.ExitForReply(System.Int32,System.Int64,System.Int64)\u001fJondo.Unity.Server/Handlers/DungeonHandler.cs:590:30",
+            "path": "Jondo.Unity.Server/Handlers/DungeonHandler.cs",
+            "line": 590,
+            "name": "ExitForReply",
+            "display": "Jondo.Unity.Server.Handlers.DungeonHandler.ExitForReply(int, long, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.DungeonManager.Get(System.Int32)\u001fJondo.Unity.Server/Managers/DungeonManager.cs:1348:32",
+            "path": "Jondo.Unity.Server/Managers/DungeonManager.cs",
+            "line": 1348,
+            "name": "Get",
+            "display": "Jondo.Unity.Server.Managers.DungeonManager.Get(int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.DungeonManager.Get(int)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/DungeonHandler.cs",
+            "line": 596
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.DungeonHandler.ExitForReply(System.Int32,System.Int64,System.Int64)\u001fJondo.Unity.Server/Handlers/DungeonHandler.cs:590:30",
+            "path": "Jondo.Unity.Server/Handlers/DungeonHandler.cs",
+            "line": 590,
+            "name": "ExitForReply",
+            "display": "Jondo.Unity.Server.Handlers.DungeonHandler.ExitForReply(int, long, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.DungeonManager.WayOut(Jondo.Unity.Server.Managers.DungeonManager.Dungeon)\u001fJondo.Unity.Server/Managers/DungeonManager.cs:1514:28",
+            "path": "Jondo.Unity.Server/Managers/DungeonManager.cs",
+            "line": 1514,
+            "name": "WayOut",
+            "display": "Jondo.Unity.Server.Managers.DungeonManager.WayOut(Jondo.Unity.Server.Managers.DungeonManager.Dungeon)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.DungeonManager.WayOut(Jondo.Unity.Server.Managers.DungeonManager.Dungeon)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+      "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+      "line": 71,
+      "end": 73,
+      "incomingCount": 54,
+      "outgoingCount": 2,
+      "card": "dungeon-exit-npc/03-visiblenow.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Quests/AlmanaxActivityVisibilityTests.cs",
+            "line": 50
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Quests.AlmanaxActivityVisibilityTests.Calendar_givers_survive_official_maps_and_only_offer_on_their_day_and_alignment\u001fJondo.Unity.Tests/Quests/AlmanaxActivityVisibilityTests.cs:25:23",
+            "path": "Jondo.Unity.Tests/Quests/AlmanaxActivityVisibilityTests.cs",
+            "line": 25,
+            "name": "Calendar_givers_survive_official_maps_and_only_offer_on_their_day_and_alignment",
+            "display": "Jondo.Unity.Tests.Quests.AlmanaxActivityVisibilityTests.Calendar_givers_survive_official_maps_and_only_offer_on_their_day_and_alignment()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)\u001fJondo.Unity.Server/Managers/Npcs.cs:71:28",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 71,
+            "name": "VisibleNow",
+            "display": "Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Quests/AlmanaxActivityVisibilityTests.cs",
+            "line": 91
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Quests.AlmanaxActivityVisibilityTests.Isidowe_colour_survives_reload_then_disappears_and_is_cleared_on_repeat(System.Int32,System.Int32,System.Int32)\u001fJondo.Unity.Tests/Quests/AlmanaxActivityVisibilityTests.cs:77:23",
+            "path": "Jondo.Unity.Tests/Quests/AlmanaxActivityVisibilityTests.cs",
+            "line": 77,
+            "name": "Isidowe_colour_survives_reload_then_disappears_and_is_cleared_on_repeat",
+            "display": "Jondo.Unity.Tests.Quests.AlmanaxActivityVisibilityTests.Isidowe_colour_survives_reload_then_disappears_and_is_cleared_on_repeat(int, int, int)",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)\u001fJondo.Unity.Server/Managers/Npcs.cs:71:28",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 71,
+            "name": "VisibleNow",
+            "display": "Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Quests/AlmanaxActivityVisibilityTests.cs",
+            "line": 141
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Quests.AlmanaxActivityVisibilityTests.Brakmar_fight_opponents_survive_official_layer_and_only_exist_while_their_objective_is_pending\u001fJondo.Unity.Tests/Quests/AlmanaxActivityVisibilityTests.cs:127:23",
+            "path": "Jondo.Unity.Tests/Quests/AlmanaxActivityVisibilityTests.cs",
+            "line": 127,
+            "name": "Brakmar_fight_opponents_survive_official_layer_and_only_exist_while_their_objective_is_pending",
+            "display": "Jondo.Unity.Tests.Quests.AlmanaxActivityVisibilityTests.Brakmar_fight_opponents_survive_official_layer_and_only_exist_while_their_objective_is_pending()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)\u001fJondo.Unity.Server/Managers/Npcs.cs:71:28",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 71,
+            "name": "VisibleNow",
+            "display": "Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 72
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)\u001fJondo.Unity.Server/Managers/Npcs.cs:71:28",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 71,
+            "name": "VisibleNow",
+            "display": "Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.VisibleAsThingsStand(Jondo.Unity.Server.Managers.Npcs.Spawn)\u001fJondo.Unity.Server/Managers/Npcs.cs:75:30",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 75,
+            "name": "VisibleAsThingsStand",
+            "display": "Jondo.Unity.Server.Managers.Npcs.VisibleAsThingsStand(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.VisibleAsThingsStand(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 73
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)\u001fJondo.Unity.Server/Managers/Npcs.cs:71:28",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 71,
+            "name": "VisibleNow",
+            "display": "Jondo.Unity.Server.Managers.Npcs.VisibleNow(Jondo.Unity.Server.Managers.Npcs.Spawn)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.QuestHoles.StillWaits(Jondo.Unity.Server.Managers.Npcs.Spawn,System.Func{System.Boolean})\u001fJondo.Unity.Server/Managers/QuestHoles.cs:56:30",
+            "path": "Jondo.Unity.Server/Managers/QuestHoles.cs",
+            "line": 56,
+            "name": "StillWaits",
+            "display": "Jondo.Unity.Server.Managers.QuestHoles.StillWaits(Jondo.Unity.Server.Managers.Npcs.Spawn, System.Func<bool>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.QuestHoles.StillWaits(Jondo.Unity.Server.Managers.Npcs.Spawn, System.Func<bool>)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.Npcs.OnMap(System.Int64)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.Npcs.OnMap(long)",
+      "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+      "line": 627,
+      "end": 635,
+      "incomingCount": 185,
+      "outgoingCount": 1,
+      "card": "dungeon-exit-npc/04-onmap.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+            "line": 1020
+          },
+          "from": {
+            "key": "Jondo.Unity.Replay.Tests/Jondo.Unity.Replay.Tests.csproj\u001fM:Jondo.Unity.Replay.Tests.QuestReplay.HeldUpAsync(System.Int32,System.Int64,Jondo.Unity.World.Content.DialogueChoice)\u001fJondo.Unity.Replay.Tests/QuestReplay.cs:1018:36",
+            "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+            "line": 1018,
+            "name": "HeldUpAsync",
+            "display": "Jondo.Unity.Replay.Tests.QuestReplay.HeldUpAsync(int, long, Jondo.Unity.World.Content.DialogueChoice)",
+            "project": "Jondo.Unity.Replay.Tests/Jondo.Unity.Replay.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.OnMap(System.Int64)\u001fJondo.Unity.Server/Managers/Npcs.cs:627:44",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 627,
+            "name": "OnMap",
+            "display": "Jondo.Unity.Server.Managers.Npcs.OnMap(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.OnMap(long)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+            "line": 1225
+          },
+          "from": {
+            "key": "Jondo.Unity.Replay.Tests/Jondo.Unity.Replay.Tests.csproj\u001fM:Jondo.Unity.Replay.Tests.QuestReplay.DoAsync(Jondo.Unity.World.Quests.Quest,Jondo.Unity.World.Quests.QuestStep,Jondo.Unity.World.Quests.QuestObjective)\u001fJondo.Unity.Replay.Tests/QuestReplay.cs:1064:34",
+            "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+            "line": 1064,
+            "name": "DoAsync",
+            "display": "Jondo.Unity.Replay.Tests.QuestReplay.DoAsync(Jondo.Unity.World.Quests.Quest, Jondo.Unity.World.Quests.QuestStep, Jondo.Unity.World.Quests.QuestObjective)",
+            "project": "Jondo.Unity.Replay.Tests/Jondo.Unity.Replay.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.OnMap(System.Int64)\u001fJondo.Unity.Server/Managers/Npcs.cs:627:44",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 627,
+            "name": "OnMap",
+            "display": "Jondo.Unity.Server.Managers.Npcs.OnMap(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.OnMap(long)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+            "line": 2400
+          },
+          "from": {
+            "key": "Jondo.Unity.Replay.Tests/Jondo.Unity.Replay.Tests.csproj\u001fM:Jondo.Unity.Replay.Tests.QuestReplay.ByTalkingAsync(Jondo.Unity.World.Quests.Quest,Jondo.Unity.World.Quests.QuestObjective,Jondo.Unity.World.Quests.QuestBinding,System.Func{System.Boolean})\u001fJondo.Unity.Replay.Tests/QuestReplay.cs:2363:34",
+            "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+            "line": 2363,
+            "name": "ByTalkingAsync",
+            "display": "Jondo.Unity.Replay.Tests.QuestReplay.ByTalkingAsync(Jondo.Unity.World.Quests.Quest, Jondo.Unity.World.Quests.QuestObjective, Jondo.Unity.World.Quests.QuestBinding?, System.Func<bool>)",
+            "project": "Jondo.Unity.Replay.Tests/Jondo.Unity.Replay.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.OnMap(System.Int64)\u001fJondo.Unity.Server/Managers/Npcs.cs:627:44",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 627,
+            "name": "OnMap",
+            "display": "Jondo.Unity.Server.Managers.Npcs.OnMap(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.OnMap(long)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 629
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.OnMap(System.Int64)\u001fJondo.Unity.Server/Managers/Npcs.cs:627:44",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 627,
+            "name": "OnMap",
+            "display": "Jondo.Unity.Server.Managers.Npcs.OnMap(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Npcs.Of(System.Int64)\u001fJondo.Unity.Server/Managers/Npcs.cs:620:44",
+            "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+            "line": 620,
+            "name": "Of",
+            "display": "Jondo.Unity.Server.Managers.Npcs.Of(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Npcs.Of(long)",
+          "binding": "source"
+        }
+      ]
+    }
+  ]
+}

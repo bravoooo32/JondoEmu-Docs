@@ -1,0 +1,11 @@
+# gl · Glob – GlyphTriggered
+
+- `Glob` — [Jondo.Unity.Reversing.Cytrus.Glob(string, string)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Reversing/Cytrus.cs#L416)
+- `Glyph` — [Jondo.Unity.Server.Network.CombatMarks.Glyph(Jondo.Unity.World.Fights.Glifo, int, int, int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/CombatMarks.cs#L38)
+- `Glyph` — [Jondo.Unity.Server.UI.ServerTheme.Glyph(string, uint, double)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/UI/ServerTheme.cs#L65)
+- `GlyphCatches` — [Jondo.Unity.Server.Handlers.FightHandler.GlyphCatches(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Glifo, Jondo.Unity.World.Fights.Fighter, bool)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L5304)
+- `GlyphCells` — [Jondo.Unity.Server.Managers.GuildRaidGuardians.GlyphCells(System.Collections.Generic.IEnumerable&lt;int&gt;, System.Collections.Generic.ISet&lt;int&gt;, int, System.Random)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildRaidGuardians.cs#L301)
+- `GlyphCells` — [Jondo.Unity.Server.Managers.GuildRaidPrincesa.GlyphCells()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildRaidPrincesa.cs#L127)
+- `GlyphGone` — [Jondo.Unity.Server.Network.CombatActions.GlyphGone(long, int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/CombatActions.cs#L98)
+- `GlyphsAsync` — [Jondo.Unity.Server.Dofus2.Dofus2Fight.GlyphsAsync(Jondo.Unity.Server.Dofus2.Dofus2Fighter, int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2FightMarks.cs#L168)
+- `GlyphTriggered` — [Jondo.Unity.Server.Network.CombatActions.GlyphTriggered(long, int, int, long, bool)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/CombatActions.cs#L101)

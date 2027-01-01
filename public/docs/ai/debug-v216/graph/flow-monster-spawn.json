@@ -1,0 +1,2511 @@
+{
+  "route": "flow-monster-spawn",
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "profile": "default",
+  "configuration": "Debug",
+  "scope": "All unambiguous declarations mapped from existing evidence; direct relationships only; no runtime validation. Counts refer to retained graph roles, not complete invocation coverage.",
+  "evidenceMapped": 25,
+  "evidenceTotal": 25,
+  "roots": [
+    {
+      "symbol": "M:Jondo.Unity.Server.Program.StartServicesAndWaitAsync",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Program.StartServicesAndWaitAsync()",
+      "path": "Jondo.Unity.Server/Program.cs",
+      "line": 125,
+      "end": 275,
+      "incomingCount": 1,
+      "outgoingCount": 79,
+      "card": "flow-monster-spawn/01-startservicesandwaitasync.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Program.cs",
+            "line": 97
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Program.RunServerAsync\u001fJondo.Unity.Server/Program.cs:95:36",
+            "path": "Jondo.Unity.Server/Program.cs",
+            "line": 95,
+            "name": "RunServerAsync",
+            "display": "Jondo.Unity.Server.Program.RunServerAsync()",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Program.StartServicesAndWaitAsync\u001fJondo.Unity.Server/Program.cs:125:35",
+            "path": "Jondo.Unity.Server/Program.cs",
+            "line": 125,
+            "name": "StartServicesAndWaitAsync",
+            "display": "Jondo.Unity.Server.Program.StartServicesAndWaitAsync()",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Program.StartServicesAndWaitAsync()",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Program.cs",
+            "line": 155
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Program.StartServicesAndWaitAsync\u001fJondo.Unity.Server/Program.cs:125:35",
+            "path": "Jondo.Unity.Server/Program.cs",
+            "line": 125,
+            "name": "StartServicesAndWaitAsync",
+            "display": "Jondo.Unity.Server.Program.StartServicesAndWaitAsync()",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:23:30",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 23,
+            "name": "Initialize",
+            "display": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Program.cs",
+            "line": 164
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Program.StartServicesAndWaitAsync\u001fJondo.Unity.Server/Program.cs:125:35",
+            "path": "Jondo.Unity.Server/Program.cs",
+            "line": 125,
+            "name": "StartServicesAndWaitAsync",
+            "display": "Jondo.Unity.Server.Program.StartServicesAndWaitAsync()",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:427:30",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 427,
+            "name": "InitializeAndSpawnAll",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload?)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Program.cs",
+            "line": 149
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Program.StartServicesAndWaitAsync\u001fJondo.Unity.Server/Program.cs:125:35",
+            "path": "Jondo.Unity.Server/Program.cs",
+            "line": 125,
+            "name": "StartServicesAndWaitAsync",
+            "display": "Jondo.Unity.Server.Program.StartServicesAndWaitAsync()",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.ServerSettings.LoadAtStartup\u001fJondo.Unity.Server/ServerSettings.cs:336:30",
+            "path": "Jondo.Unity.Server/ServerSettings.cs",
+            "line": 336,
+            "name": "LoadAtStartup",
+            "display": "Jondo.Unity.Server.ServerSettings.LoadAtStartup()",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.ServerSettings.LoadAtStartup()",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 23,
+      "end": 787,
+      "incomingCount": 2,
+      "outgoingCount": 39,
+      "card": "flow-monster-spawn/02-initialize.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Program.cs",
+            "line": 155
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Program.StartServicesAndWaitAsync\u001fJondo.Unity.Server/Program.cs:125:35",
+            "path": "Jondo.Unity.Server/Program.cs",
+            "line": 125,
+            "name": "StartServicesAndWaitAsync",
+            "display": "Jondo.Unity.Server.Program.StartServicesAndWaitAsync()",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:23:30",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 23,
+            "name": "Initialize",
+            "display": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 21
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.Initialize\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:20:28",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 20,
+            "name": "Initialize",
+            "display": "Jondo.Unity.Server.DatabaseManager.Initialize()",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:23:30",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 23,
+            "name": "Initialize",
+            "display": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 709
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:23:30",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 23,
+            "name": "Initialize",
+            "display": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection,Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:1163:29",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1163,
+            "name": "EnsureMobsSeeded",
+            "display": "Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.Server.MapManager.CellPreload?)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 25
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:23:30",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 23,
+            "name": "Initialize",
+            "display": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.StartupTimings.Begin(System.String)\u001fJondo.Unity.Server/Diagnostics/StartupTimings.cs:13:37",
+            "path": "Jondo.Unity.Server/Diagnostics/StartupTimings.cs",
+            "line": 13,
+            "name": "Begin",
+            "display": "Jondo.Unity.Server.StartupTimings.Begin(string)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.StartupTimings.Begin(string)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 79
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:23:30",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 23,
+            "name": "Initialize",
+            "display": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.StartupTimings.Mark(System.String,System.Nullable{System.Int64})\u001fJondo.Unity.Server/Diagnostics/StartupTimings.cs:28:19",
+            "path": "Jondo.Unity.Server/Diagnostics/StartupTimings.cs",
+            "line": 28,
+            "name": "Mark",
+            "display": "Jondo.Unity.Server.StartupTimings.Mark(string, long?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.StartupTimings.Mark(string, long?)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection,Jondo.Unity.Server.MapManager.CellPreload)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.Server.MapManager.CellPreload?)",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1163,
+      "end": 1294,
+      "incomingCount": 2,
+      "outgoingCount": 11,
+      "card": "flow-monster-spawn/03-ensuremobsseeded.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 709
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:23:30",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 23,
+            "name": "Initialize",
+            "display": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection,Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:1163:29",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1163,
+            "name": "EnsureMobsSeeded",
+            "display": "Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.Server.MapManager.CellPreload?)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1161
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:1160:28",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1160,
+            "name": "EnsureMobsSeeded",
+            "display": "Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection,Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:1163:29",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1163,
+            "name": "EnsureMobsSeeded",
+            "display": "Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.Server.MapManager.CellPreload?)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1173
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection,Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:1163:29",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1163,
+            "name": "EnsureMobsSeeded",
+            "display": "Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.SubareasWithoutGroups(Microsoft.Data.Sqlite.SqliteConnection)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:1297:37",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1297,
+            "name": "SubareasWithoutGroups",
+            "display": "Jondo.Unity.Server.DatabaseManager.SubareasWithoutGroups(Microsoft.Data.Sqlite.SqliteConnection)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.DatabaseManager.SubareasWithoutGroups(Microsoft.Data.Sqlite.SqliteConnection)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1178
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection,Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:1163:29",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1163,
+            "name": "EnsureMobsSeeded",
+            "display": "Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.PopulateMapMobs(Microsoft.Data.Sqlite.SqliteConnection,System.Collections.Generic.IReadOnlySet{System.Int32})\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:1314:29",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1314,
+            "name": "PopulateMapMobs",
+            "display": "Jondo.Unity.Server.DatabaseManager.PopulateMapMobs(Microsoft.Data.Sqlite.SqliteConnection, System.Collections.Generic.IReadOnlySet<int>?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.DatabaseManager.PopulateMapMobs(Microsoft.Data.Sqlite.SqliteConnection, System.Collections.Generic.IReadOnlySet<int>?)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1165
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection,Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:1163:29",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1163,
+            "name": "EnsureMobsSeeded",
+            "display": "Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.StartupTimings.Begin(System.String)\u001fJondo.Unity.Server/Diagnostics/StartupTimings.cs:13:37",
+            "path": "Jondo.Unity.Server/Diagnostics/StartupTimings.cs",
+            "line": 13,
+            "name": "Begin",
+            "display": "Jondo.Unity.Server.StartupTimings.Begin(string)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.StartupTimings.Begin(string)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.DatabaseManager.SubareasWithoutGroups(Microsoft.Data.Sqlite.SqliteConnection)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.DatabaseManager.SubareasWithoutGroups(Microsoft.Data.Sqlite.SqliteConnection)",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1297,
+      "end": 1311,
+      "incomingCount": 1,
+      "outgoingCount": 0,
+      "card": "flow-monster-spawn/04-subareaswithoutgroups.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1173
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection,Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:1163:29",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1163,
+            "name": "EnsureMobsSeeded",
+            "display": "Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.SubareasWithoutGroups(Microsoft.Data.Sqlite.SqliteConnection)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:1297:37",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1297,
+            "name": "SubareasWithoutGroups",
+            "display": "Jondo.Unity.Server.DatabaseManager.SubareasWithoutGroups(Microsoft.Data.Sqlite.SqliteConnection)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.DatabaseManager.SubareasWithoutGroups(Microsoft.Data.Sqlite.SqliteConnection)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": []
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.DatabaseManager.PopulateMapMobs(Microsoft.Data.Sqlite.SqliteConnection,System.Collections.Generic.IReadOnlySet{System.Int32})",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.DatabaseManager.PopulateMapMobs(Microsoft.Data.Sqlite.SqliteConnection, System.Collections.Generic.IReadOnlySet<int>?)",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1314,
+      "end": 1455,
+      "incomingCount": 2,
+      "outgoingCount": 8,
+      "card": "flow-monster-spawn/05-populatemapmobs.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1178
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection,Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:1163:29",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1163,
+            "name": "EnsureMobsSeeded",
+            "display": "Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.PopulateMapMobs(Microsoft.Data.Sqlite.SqliteConnection,System.Collections.Generic.IReadOnlySet{System.Int32})\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:1314:29",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1314,
+            "name": "PopulateMapMobs",
+            "display": "Jondo.Unity.Server.DatabaseManager.PopulateMapMobs(Microsoft.Data.Sqlite.SqliteConnection, System.Collections.Generic.IReadOnlySet<int>?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.DatabaseManager.PopulateMapMobs(Microsoft.Data.Sqlite.SqliteConnection, System.Collections.Generic.IReadOnlySet<int>?)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "construct",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1326
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.PopulateMapMobs(Microsoft.Data.Sqlite.SqliteConnection,System.Collections.Generic.IReadOnlySet{System.Int32})\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:1314:29",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1314,
+            "name": "PopulateMapMobs",
+            "display": "Jondo.Unity.Server.DatabaseManager.PopulateMapMobs(Microsoft.Data.Sqlite.SqliteConnection, System.Collections.Generic.IReadOnlySet<int>?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 209,
+            "name": ".ctor",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.MonsterData.MonsterData()"
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.MonsterData.MonsterData()",
+          "binding": "source"
+        },
+        {
+          "role": "construct",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1346
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.PopulateMapMobs(Microsoft.Data.Sqlite.SqliteConnection,System.Collections.Generic.IReadOnlySet{System.Int32})\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:1314:29",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1314,
+            "name": "PopulateMapMobs",
+            "display": "Jondo.Unity.Server.DatabaseManager.PopulateMapMobs(Microsoft.Data.Sqlite.SqliteConnection, System.Collections.Generic.IReadOnlySet<int>?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 204,
+            "name": ".ctor",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.MonsterGrade.MonsterGrade()"
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.MonsterGrade.MonsterGrade()",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1410
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.DatabaseManager.PopulateMapMobs(Microsoft.Data.Sqlite.SqliteConnection,System.Collections.Generic.IReadOnlySet{System.Int32})\u001fJondo.Unity.Server/Managers/DatabaseManager.cs:1314:29",
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1314,
+            "name": "PopulateMapMobs",
+            "display": "Jondo.Unity.Server.DatabaseManager.PopulateMapMobs(Microsoft.Data.Sqlite.SqliteConnection, System.Collections.Generic.IReadOnlySet<int>?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.RoamingRoster(System.Collections.Generic.IEnumerable{System.Int32},System.Collections.Generic.IReadOnlyDictionary{System.Int32,Jondo.Unity.Server.Managers.MobSpawnManager.MonsterData})\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1237:35",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1237,
+            "name": "RoamingRoster",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.RoamingRoster(System.Collections.Generic.IEnumerable<int>, System.Collections.Generic.IReadOnlyDictionary<int, Jondo.Unity.Server.Managers.MobSpawnManager.MonsterData>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.RoamingRoster(System.Collections.Generic.IEnumerable<int>, System.Collections.Generic.IReadOnlyDictionary<int, Jondo.Unity.Server.Managers.MobSpawnManager.MonsterData>)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload?)",
+      "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+      "line": 427,
+      "end": 704,
+      "incomingCount": 2,
+      "outgoingCount": 64,
+      "card": "flow-monster-spawn/06-initializeandspawnall.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Program.cs",
+            "line": 164
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Program.StartServicesAndWaitAsync\u001fJondo.Unity.Server/Program.cs:125:35",
+            "path": "Jondo.Unity.Server/Program.cs",
+            "line": 125,
+            "name": "StartServicesAndWaitAsync",
+            "display": "Jondo.Unity.Server.Program.StartServicesAndWaitAsync()",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:427:30",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 427,
+            "name": "InitializeAndSpawnAll",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload?)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 425
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:424:28",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 424,
+            "name": "InitializeAndSpawnAll",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll()",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:427:30",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 427,
+            "name": "InitializeAndSpawnAll",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload?)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 521
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:427:30",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 427,
+            "name": "InitializeAndSpawnAll",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MapMob.Read(Microsoft.Data.Sqlite.SqliteConnection)\u001fJondo.Unity.Server/Managers/MapMob.cs:16:34",
+            "path": "Jondo.Unity.Server/Managers/MapMob.cs",
+            "line": 16,
+            "name": "Read",
+            "display": "Jondo.Unity.Server.Managers.MapMob.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MapMob.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 429
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:427:30",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 427,
+            "name": "InitializeAndSpawnAll",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.StartupTimings.Begin(System.String)\u001fJondo.Unity.Server/Diagnostics/StartupTimings.cs:13:37",
+            "path": "Jondo.Unity.Server/Diagnostics/StartupTimings.cs",
+            "line": 13,
+            "name": "Begin",
+            "display": "Jondo.Unity.Server.StartupTimings.Begin(string)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.StartupTimings.Begin(string)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 440
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:427:30",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 427,
+            "name": "InitializeAndSpawnAll",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.StartupTimings.Mark(System.String,System.Nullable{System.Int64})\u001fJondo.Unity.Server/Diagnostics/StartupTimings.cs:28:19",
+            "path": "Jondo.Unity.Server/Diagnostics/StartupTimings.cs",
+            "line": 28,
+            "name": "Mark",
+            "display": "Jondo.Unity.Server.StartupTimings.Mark(string, long?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.StartupTimings.Mark(string, long?)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.MapMob.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.MapMob.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+      "path": "Jondo.Unity.Server/Managers/MapMob.cs",
+      "line": 16,
+      "end": 31,
+      "incomingCount": 3,
+      "outgoingCount": 1,
+      "card": "flow-monster-spawn/07-read.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 521
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:427:30",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 427,
+            "name": "InitializeAndSpawnAll",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MapMob.Read(Microsoft.Data.Sqlite.SqliteConnection)\u001fJondo.Unity.Server/Managers/MapMob.cs:16:34",
+            "path": "Jondo.Unity.Server/Managers/MapMob.cs",
+            "line": 16,
+            "name": "Read",
+            "display": "Jondo.Unity.Server.Managers.MapMob.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MapMob.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/World/MapMobTests.cs",
+            "line": 29
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.World.MapMobTests.One_read_feeds_spawn_order_and_seeded_room_order_without_sharing_mutable_ids\u001fJondo.Unity.Tests/World/MapMobTests.cs:11:17",
+            "path": "Jondo.Unity.Tests/World/MapMobTests.cs",
+            "line": 11,
+            "name": "One_read_feeds_spawn_order_and_seeded_room_order_without_sharing_mutable_ids",
+            "display": "Jondo.Unity.Tests.World.MapMobTests.One_read_feeds_spawn_order_and_seeded_room_order_without_sharing_mutable_ids()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MapMob.Read(Microsoft.Data.Sqlite.SqliteConnection)\u001fJondo.Unity.Server/Managers/MapMob.cs:16:34",
+            "path": "Jondo.Unity.Server/Managers/MapMob.cs",
+            "line": 16,
+            "name": "Read",
+            "display": "Jondo.Unity.Server.Managers.MapMob.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MapMob.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Dreams.cs",
+            "line": 1037
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Dreams.get_Monsters\u001fJondo.Unity.Server/Managers/Dreams.cs:1027:13",
+            "path": "Jondo.Unity.Server/Managers/Dreams.cs",
+            "line": 1027,
+            "name": "get_Monsters",
+            "display": "Jondo.Unity.Server.Managers.Dreams.Monsters.get",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MapMob.Read(Microsoft.Data.Sqlite.SqliteConnection)\u001fJondo.Unity.Server/Managers/MapMob.cs:16:34",
+            "path": "Jondo.Unity.Server/Managers/MapMob.cs",
+            "line": 16,
+            "name": "Read",
+            "display": "Jondo.Unity.Server.Managers.MapMob.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MapMob.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MapMob.cs",
+            "line": 26
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MapMob.Read(Microsoft.Data.Sqlite.SqliteConnection)\u001fJondo.Unity.Server/Managers/MapMob.cs:16:34",
+            "path": "Jondo.Unity.Server/Managers/MapMob.cs",
+            "line": 16,
+            "name": "Read",
+            "display": "Jondo.Unity.Server.Managers.MapMob.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MapMob.Parse(System.Int32,System.Int64,System.Int64,System.Int32,System.Byte[])\u001fJondo.Unity.Server/Managers/MapMob.cs:33:29",
+            "path": "Jondo.Unity.Server/Managers/MapMob.cs",
+            "line": 33,
+            "name": "Parse",
+            "display": "Jondo.Unity.Server.Managers.MapMob.Parse(int, long, long, int, byte[])",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MapMob.Parse(int, long, long, int, byte[])",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.MobSpawnManager.GetMobsForMap(System.Int64)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GetMobsForMap(long)",
+      "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+      "line": 1523,
+      "end": 1554,
+      "incomingCount": 75,
+      "outgoingCount": 8,
+      "card": "flow-monster-spawn/08-getmobsformap.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 129
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationMessages.cs:115:56",
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 115,
+            "name": "Actors",
+            "display": "Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.GetMobsForMap(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1523:38",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1523,
+            "name": "GetMobsForMap",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GetMobsForMap(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.GetMobsForMap(long)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Combat/TynrilTests.cs",
+            "line": 103
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Combat.TynrilTests.The_four_tynrils_are_fought_alone\u001fJondo.Unity.Tests/Combat/TynrilTests.cs:96:21",
+            "path": "Jondo.Unity.Tests/Combat/TynrilTests.cs",
+            "line": 96,
+            "name": "The_four_tynrils_are_fought_alone",
+            "display": "Jondo.Unity.Tests.Combat.TynrilTests.The_four_tynrils_are_fought_alone()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.GetMobsForMap(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1523:38",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1523,
+            "name": "GetMobsForMap",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GetMobsForMap(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.GetMobsForMap(long)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Quests/EternaleDustTests.cs",
+            "line": 48
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Quests.EternaleDustTests.OnTheMap(System.Int64)\u001fJondo.Unity.Tests/Quests/EternaleDustTests.cs:47:29",
+            "path": "Jondo.Unity.Tests/Quests/EternaleDustTests.cs",
+            "line": 47,
+            "name": "OnTheMap",
+            "display": "Jondo.Unity.Tests.Quests.EternaleDustTests.OnTheMap(long)",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.GetMobsForMap(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1523:38",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1523,
+            "name": "GetMobsForMap",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GetMobsForMap(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.GetMobsForMap(long)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1549
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.GetMobsForMap(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1523:38",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1523,
+            "name": "GetMobsForMap",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GetMobsForMap(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.GenerateDynamicMobsForMap(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1773:39",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1773,
+            "name": "GenerateDynamicMobsForMap",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GenerateDynamicMobsForMap(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.GenerateDynamicMobsForMap(long)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1529
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.GetMobsForMap(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1523:38",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1523,
+            "name": "GetMobsForMap",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GetMobsForMap(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.PlaceCriminals(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:2857:28",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 2857,
+            "name": "PlaceCriminals",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.PlaceCriminals(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.PlaceCriminals(long)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1530
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.GetMobsForMap(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1523:38",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1523,
+            "name": "GetMobsForMap",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GetMobsForMap(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.InRetreat(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:2726:29",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 2726,
+            "name": "InRetreat",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.InRetreat(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.InRetreat(long)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.MobSpawnManager.GenerateDynamicMobsForMap(System.Int64)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GenerateDynamicMobsForMap(long)",
+      "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+      "line": 1773,
+      "end": 1827,
+      "incomingCount": 1,
+      "outgoingCount": 9,
+      "card": "flow-monster-spawn/09-generatedynamicmobsformap.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1549
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.GetMobsForMap(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1523:38",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1523,
+            "name": "GetMobsForMap",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GetMobsForMap(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.GenerateDynamicMobsForMap(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1773:39",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1773,
+            "name": "GenerateDynamicMobsForMap",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GenerateDynamicMobsForMap(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.GenerateDynamicMobsForMap(long)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1815
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.GenerateDynamicMobsForMap(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1773:39",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1773,
+            "name": "GenerateDynamicMobsForMap",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GenerateDynamicMobsForMap(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.GetSpawnableMonsterIds(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1607:34",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1607,
+            "name": "GetSpawnableMonsterIds",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GetSpawnableMonsterIds(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.GetSpawnableMonsterIds(long)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1822
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.GenerateDynamicMobsForMap(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1773:39",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1773,
+            "name": "GenerateDynamicMobsForMap",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GenerateDynamicMobsForMap(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.BuildRandomGroup(System.Int64,System.Collections.Generic.List{System.Int32},System.Collections.Generic.List{System.Int32},System.Collections.Generic.HashSet{System.Int32})\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1649:34",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1649,
+            "name": "BuildRandomGroup",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.BuildRandomGroup(long, System.Collections.Generic.List<int>, System.Collections.Generic.List<int>, System.Collections.Generic.HashSet<int>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.BuildRandomGroup(long, System.Collections.Generic.List<int>, System.Collections.Generic.List<int>, System.Collections.Generic.HashSet<int>)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1798
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.GenerateDynamicMobsForMap(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1773:39",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1773,
+            "name": "GenerateDynamicMobsForMap",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GenerateDynamicMobsForMap(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Merkasako.IsHavenBag(System.Int64)\u001fJondo.Unity.Server/Managers/Merkasako.cs:159:28",
+            "path": "Jondo.Unity.Server/Managers/Merkasako.cs",
+            "line": 159,
+            "name": "IsHavenBag",
+            "display": "Jondo.Unity.Server.Managers.Merkasako.IsHavenBag(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Merkasako.IsHavenBag(long)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.MobSpawnManager.GetSpawnableMonsterIds(System.Int64)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GetSpawnableMonsterIds(long)",
+      "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+      "line": 1607,
+      "end": 1640,
+      "incomingCount": 3,
+      "outgoingCount": 7,
+      "card": "flow-monster-spawn/10-getspawnablemonsterids.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1815
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.GenerateDynamicMobsForMap(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1773:39",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1773,
+            "name": "GenerateDynamicMobsForMap",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GenerateDynamicMobsForMap(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.GetSpawnableMonsterIds(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1607:34",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1607,
+            "name": "GetSpawnableMonsterIds",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GetSpawnableMonsterIds(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.GetSpawnableMonsterIds(long)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1853
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1835:33",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1835,
+            "name": "RespawnOneGroup",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.GetSpawnableMonsterIds(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1607:34",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1607,
+            "name": "GetSpawnableMonsterIds",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GetSpawnableMonsterIds(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.GetSpawnableMonsterIds(long)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1609
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.GetSpawnableMonsterIds(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1607:34",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1607,
+            "name": "GetSpawnableMonsterIds",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GetSpawnableMonsterIds(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.MapManager.GetMapInfo(System.Int64)\u001fJondo.Unity.Server/Managers/MapManager.cs:349:31",
+            "path": "Jondo.Unity.Server/Managers/MapManager.cs",
+            "line": 349,
+            "name": "GetMapInfo",
+            "display": "Jondo.Unity.Server.MapManager.GetMapInfo(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.MapManager.GetMapInfo(long)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1614
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.GetSpawnableMonsterIds(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1607:34",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1607,
+            "name": "GetSpawnableMonsterIds",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GetSpawnableMonsterIds(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.OsatopiaSeason.WildArea(System.Int32)\u001fJondo.Unity.Server/Managers/OsatopiaSeason.cs:70:26",
+            "path": "Jondo.Unity.Server/Managers/OsatopiaSeason.cs",
+            "line": 70,
+            "name": "WildArea",
+            "display": "Jondo.Unity.Server.Managers.OsatopiaSeason.WildArea(int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.OsatopiaSeason.WildArea(int)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1615
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.GetSpawnableMonsterIds(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1607:34",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1607,
+            "name": "GetSpawnableMonsterIds",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GetSpawnableMonsterIds(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.DungeonManager.IsRoom(System.Int64)\u001fJondo.Unity.Server/Managers/DungeonManager.cs:1361:28",
+            "path": "Jondo.Unity.Server/Managers/DungeonManager.cs",
+            "line": 1361,
+            "name": "IsRoom",
+            "display": "Jondo.Unity.Server.Managers.DungeonManager.IsRoom(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.DungeonManager.IsRoom(long)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.MobSpawnManager.BuildRandomGroup(System.Int64,System.Collections.Generic.List{System.Int32},System.Collections.Generic.List{System.Int32},System.Collections.Generic.HashSet{System.Int32})",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.MobSpawnManager.BuildRandomGroup(long, System.Collections.Generic.List<int>, System.Collections.Generic.List<int>, System.Collections.Generic.HashSet<int>)",
+      "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+      "line": 1649,
+      "end": 1734,
+      "incomingCount": 3,
+      "outgoingCount": 22,
+      "card": "flow-monster-spawn/11-buildrandomgroup.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1822
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.GenerateDynamicMobsForMap(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1773:39",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1773,
+            "name": "GenerateDynamicMobsForMap",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GenerateDynamicMobsForMap(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.BuildRandomGroup(System.Int64,System.Collections.Generic.List{System.Int32},System.Collections.Generic.List{System.Int32},System.Collections.Generic.HashSet{System.Int32})\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1649:34",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1649,
+            "name": "BuildRandomGroup",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.BuildRandomGroup(long, System.Collections.Generic.List<int>, System.Collections.Generic.List<int>, System.Collections.Generic.HashSet<int>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.BuildRandomGroup(long, System.Collections.Generic.List<int>, System.Collections.Generic.List<int>, System.Collections.Generic.HashSet<int>)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1855
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1835:33",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1835,
+            "name": "RespawnOneGroup",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.BuildRandomGroup(System.Int64,System.Collections.Generic.List{System.Int32},System.Collections.Generic.List{System.Int32},System.Collections.Generic.HashSet{System.Int32})\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1649:34",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1649,
+            "name": "BuildRandomGroup",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.BuildRandomGroup(long, System.Collections.Generic.List<int>, System.Collections.Generic.List<int>, System.Collections.Generic.HashSet<int>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.BuildRandomGroup(long, System.Collections.Generic.List<int>, System.Collections.Generic.List<int>, System.Collections.Generic.HashSet<int>)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 2906
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.PlaceCriminals(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:2857:28",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 2857,
+            "name": "PlaceCriminals",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.PlaceCriminals(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.BuildRandomGroup(System.Int64,System.Collections.Generic.List{System.Int32},System.Collections.Generic.List{System.Int32},System.Collections.Generic.HashSet{System.Int32})\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1649:34",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1649,
+            "name": "BuildRandomGroup",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.BuildRandomGroup(long, System.Collections.Generic.List<int>, System.Collections.Generic.List<int>, System.Collections.Generic.HashSet<int>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.BuildRandomGroup(long, System.Collections.Generic.List<int>, System.Collections.Generic.List<int>, System.Collections.Generic.HashSet<int>)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "construct",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1665
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.BuildRandomGroup(System.Int64,System.Collections.Generic.List{System.Int32},System.Collections.Generic.List{System.Int32},System.Collections.Generic.HashSet{System.Int32})\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1649:34",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1649,
+            "name": "BuildRandomGroup",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.BuildRandomGroup(long, System.Collections.Generic.List<int>, System.Collections.Generic.List<int>, System.Collections.Generic.HashSet<int>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 243,
+            "name": ".ctor",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup.MobGroup()"
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup.MobGroup()",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1667
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.BuildRandomGroup(System.Int64,System.Collections.Generic.List{System.Int32},System.Collections.Generic.List{System.Int32},System.Collections.Generic.HashSet{System.Int32})\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1649:34",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1649,
+            "name": "BuildRandomGroup",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.BuildRandomGroup(long, System.Collections.Generic.List<int>, System.Collections.Generic.List<int>, System.Collections.Generic.HashSet<int>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.ActorIds.NuevoMonstruo\u001fJondo.Unity.Server/Managers/ActorIds.cs:56:28",
+            "path": "Jondo.Unity.Server/Managers/ActorIds.cs",
+            "line": 56,
+            "name": "NuevoMonstruo",
+            "display": "Jondo.Unity.Server.Managers.ActorIds.NuevoMonstruo()",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.ActorIds.NuevoMonstruo()",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1674
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.BuildRandomGroup(System.Int64,System.Collections.Generic.List{System.Int32},System.Collections.Generic.List{System.Int32},System.Collections.Generic.HashSet{System.Int32})\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1649:34",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1649,
+            "name": "BuildRandomGroup",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.BuildRandomGroup(long, System.Collections.Generic.List<int>, System.Collections.Generic.List<int>, System.Collections.Generic.HashSet<int>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.IncarnamGroupSize(System.Int32)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:34:29",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 34,
+            "name": "IncarnamGroupSize",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.IncarnamGroupSize(int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.IncarnamGroupSize(int)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+      "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+      "line": 115,
+      "end": 169,
+      "incomingCount": 0,
+      "outgoingCount": 31,
+      "card": "flow-monster-spawn/12-actors.md",
+      "incoming": [],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 129
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationMessages.cs:115:56",
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 115,
+            "name": "Actors",
+            "display": "Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.GetMobsForMap(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1523:38",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1523,
+            "name": "GetMobsForMap",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GetMobsForMap(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.GetMobsForMap(long)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 131
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationMessages.cs:115:56",
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 115,
+            "name": "Actors",
+            "display": "Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.SeenBy(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup,System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:331:28",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 331,
+            "name": "SeenBy",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.SeenBy(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.SeenBy(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup, long)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 119
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationMessages.cs:115:56",
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 115,
+            "name": "Actors",
+            "display": "Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapActorMessages.Player(Jondo.Unity.Server.DbCharacter,System.Int32,System.Int32,System.Int64,Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Network/MapActorMessages.cs:13:46",
+            "path": "Jondo.Unity.Server/Network/MapActorMessages.cs",
+            "line": 13,
+            "name": "Player",
+            "display": "Jondo.Unity.Server.Network.MapActorMessages.Player(Jondo.Unity.Server.DbCharacter, int, int, long, Jondo.Unity.Server.Network.GameSession?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapActorMessages.Player(Jondo.Unity.Server.DbCharacter, int, int, long, Jondo.Unity.Server.Network.GameSession?)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.MobSpawnManager.SeenBy(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup,System.Int64)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.MobSpawnManager.SeenBy(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup, long)",
+      "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+      "line": 331,
+      "end": 338,
+      "incomingCount": 17,
+      "outgoingCount": 2,
+      "card": "flow-monster-spawn/13-seenby.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 131
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationMessages.cs:115:56",
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 115,
+            "name": "Actors",
+            "display": "Jondo.Unity.Server.Network.MapInformationMessages.LiveSource.Actors(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.SeenBy(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup,System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:331:28",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 331,
+            "name": "SeenBy",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.SeenBy(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.SeenBy(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup, long)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Content/BlessingMechanicsTests.cs",
+            "line": 127
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Content.BlessingMechanicsTests.A_group_without_a_criterion_is_everybody_s\u001fJondo.Unity.Tests/Content/BlessingMechanicsTests.cs:125:21",
+            "path": "Jondo.Unity.Tests/Content/BlessingMechanicsTests.cs",
+            "line": 125,
+            "name": "A_group_without_a_criterion_is_everybody_s",
+            "display": "Jondo.Unity.Tests.Content.BlessingMechanicsTests.A_group_without_a_criterion_is_everybody_s()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.SeenBy(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup,System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:331:28",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 331,
+            "name": "SeenBy",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.SeenBy(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.SeenBy(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup, long)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Content/BlessingMechanicsTests.cs",
+            "line": 133
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Content.BlessingMechanicsTests.A_group_with_a_criterion_is_nobody_s_without_a_session\u001fJondo.Unity.Tests/Content/BlessingMechanicsTests.cs:132:21",
+            "path": "Jondo.Unity.Tests/Content/BlessingMechanicsTests.cs",
+            "line": 132,
+            "name": "A_group_with_a_criterion_is_nobody_s_without_a_session",
+            "display": "Jondo.Unity.Tests.Content.BlessingMechanicsTests.A_group_with_a_criterion_is_nobody_s_without_a_session()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.SeenBy(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup,System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:331:28",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 331,
+            "name": "SeenBy",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.SeenBy(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.SeenBy(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup, long)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 337
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.SeenBy(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup,System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:331:28",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 331,
+            "name": "SeenBy",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.SeenBy(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Network/GameSession.cs:256:35",
+            "path": "Jondo.Unity.Server/Network/GameSession.cs",
+            "line": 256,
+            "name": "Push",
+            "display": "Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 337
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.SeenBy(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup,System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:331:28",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 331,
+            "name": "SeenBy",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.SeenBy(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.PlayerCriteria.Met(System.String,System.Int64,System.Func{System.Int32,System.Int32},System.Int32)\u001fJondo.Unity.Server/Managers/PlayerCriteria.cs:50:28",
+            "path": "Jondo.Unity.Server/Managers/PlayerCriteria.cs",
+            "line": 50,
+            "name": "Met",
+            "display": "Jondo.Unity.Server.Managers.PlayerCriteria.Met(string, long, System.Func<int, int>?, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.PlayerCriteria.Met(string, long, System.Func<int, int>?, int)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Network.MapActorMessages.MonsterGroup(Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup,System.Boolean)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Network.MapActorMessages.MonsterGroup(Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup, bool)",
+      "path": "Jondo.Unity.Server/Network/MapActorMessages.cs",
+      "line": 84,
+      "end": 116,
+      "incomingCount": 7,
+      "outgoingCount": 6,
+      "card": "flow-monster-spawn/14-monstergroup.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server.Tests/MapInformationMessagesTests.cs",
+            "line": 59
+          },
+          "from": {
+            "key": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj\u001fM:Jondo.Unity.Server.Tests.MapInformationMessagesTests.Monster_groups_detach_members_and_alternatives_and_keep_the_leaders_look_absent(System.Boolean)\u001fJondo.Unity.Server.Tests/MapInformationMessagesTests.cs:48:17",
+            "path": "Jondo.Unity.Server.Tests/MapInformationMessagesTests.cs",
+            "line": 48,
+            "name": "Monster_groups_detach_members_and_alternatives_and_keep_the_leaders_look_absent",
+            "display": "Jondo.Unity.Server.Tests.MapInformationMessagesTests.Monster_groups_detach_members_and_alternatives_and_keep_the_leaders_look_absent(bool)",
+            "project": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapActorMessages.MonsterGroup(Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup,System.Boolean)\u001fJondo.Unity.Server/Network/MapActorMessages.cs:84:46",
+            "path": "Jondo.Unity.Server/Network/MapActorMessages.cs",
+            "line": 84,
+            "name": "MonsterGroup",
+            "display": "Jondo.Unity.Server.Network.MapActorMessages.MonsterGroup(Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapActorMessages.MonsterGroup(Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup, bool)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/World/BlopEnclaveTests.cs",
+            "line": 88
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.World.BlopEnclaveTests.The_lair_brings_the_royal_rainbow_blop_and_the_four_royals_to_whoever_comes\u001fJondo.Unity.Tests/World/BlopEnclaveTests.cs:75:21",
+            "path": "Jondo.Unity.Tests/World/BlopEnclaveTests.cs",
+            "line": 75,
+            "name": "The_lair_brings_the_royal_rainbow_blop_and_the_four_royals_to_whoever_comes",
+            "display": "Jondo.Unity.Tests.World.BlopEnclaveTests.The_lair_brings_the_royal_rainbow_blop_and_the_four_royals_to_whoever_comes()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapActorMessages.MonsterGroup(Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup,System.Boolean)\u001fJondo.Unity.Server/Network/MapActorMessages.cs:84:46",
+            "path": "Jondo.Unity.Server/Network/MapActorMessages.cs",
+            "line": 84,
+            "name": "MonsterGroup",
+            "display": "Jondo.Unity.Server.Network.MapActorMessages.MonsterGroup(Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapActorMessages.MonsterGroup(Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup, bool)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/World/DungeonCompositionTests.cs",
+            "line": 180
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.World.DungeonCompositionTests.A_room_counted_beside_its_boss_shows_one_alternative_per_count\u001fJondo.Unity.Tests/World/DungeonCompositionTests.cs:172:21",
+            "path": "Jondo.Unity.Tests/World/DungeonCompositionTests.cs",
+            "line": 172,
+            "name": "A_room_counted_beside_its_boss_shows_one_alternative_per_count",
+            "display": "Jondo.Unity.Tests.World.DungeonCompositionTests.A_room_counted_beside_its_boss_shows_one_alternative_per_count()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapActorMessages.MonsterGroup(Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup,System.Boolean)\u001fJondo.Unity.Server/Network/MapActorMessages.cs:84:46",
+            "path": "Jondo.Unity.Server/Network/MapActorMessages.cs",
+            "line": 84,
+            "name": "MonsterGroup",
+            "display": "Jondo.Unity.Server.Network.MapActorMessages.MonsterGroup(Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapActorMessages.MonsterGroup(Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup, bool)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapActorMessages.cs",
+            "line": 112
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapActorMessages.MonsterGroup(Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup,System.Boolean)\u001fJondo.Unity.Server/Network/MapActorMessages.cs:84:46",
+            "path": "Jondo.Unity.Server/Network/MapActorMessages.cs",
+            "line": 84,
+            "name": "MonsterGroup",
+            "display": "Jondo.Unity.Server.Network.MapActorMessages.MonsterGroup(Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapActorMessages.Roleplay(System.Int64,System.Int32,System.Int32,Jondo.Unity.Protocol.Game.EntityLook,Jondo.Unity.Protocol.Game.RolePlayActorCase)\u001fJondo.Unity.Server/Network/MapActorMessages.cs:78:46",
+            "path": "Jondo.Unity.Server/Network/MapActorMessages.cs",
+            "line": 78,
+            "name": "Roleplay",
+            "display": "Jondo.Unity.Server.Network.MapActorMessages.Roleplay(long, int, int, Jondo.Unity.Protocol.Game.EntityLook, Jondo.Unity.Protocol.Game.RolePlayActorCase)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapActorMessages.Roleplay(long, int, int, Jondo.Unity.Protocol.Game.EntityLook, Jondo.Unity.Protocol.Game.RolePlayActorCase)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapActorMessages.cs",
+            "line": 113
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapActorMessages.MonsterGroup(Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup,System.Boolean)\u001fJondo.Unity.Server/Network/MapActorMessages.cs:84:46",
+            "path": "Jondo.Unity.Server/Network/MapActorMessages.cs",
+            "line": 84,
+            "name": "MonsterGroup",
+            "display": "Jondo.Unity.Server.Network.MapActorMessages.MonsterGroup(Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MonsterMessages.Look(System.String,System.Boolean)\u001fJondo.Unity.Server/Network/MonsterMessages.cs:13:32",
+            "path": "Jondo.Unity.Server/Network/MonsterMessages.cs",
+            "line": 13,
+            "name": "Look",
+            "display": "Jondo.Unity.Server.Network.MonsterMessages.Look(string, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MonsterMessages.Look(string, bool)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapActorMessages.cs",
+            "line": 115
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapActorMessages.MonsterGroup(Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup,System.Boolean)\u001fJondo.Unity.Server/Network/MapActorMessages.cs:84:46",
+            "path": "Jondo.Unity.Server/Network/MapActorMessages.cs",
+            "line": 84,
+            "name": "MonsterGroup",
+            "display": "Jondo.Unity.Server.Network.MapActorMessages.MonsterGroup(Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapActorMessages.Member(Jondo.Unity.Server.Managers.MobSpawnManager.MobMember,System.Boolean)\u001fJondo.Unity.Server/Network/MapActorMessages.cs:86:35",
+            "path": "Jondo.Unity.Server/Network/MapActorMessages.cs",
+            "line": 86,
+            "name": "Member",
+            "display": "Member(Jondo.Unity.Server.Managers.MobSpawnManager.MobMember, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Member(Jondo.Unity.Server.Managers.MobSpawnManager.MobMember, bool)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Network.MapInformationMessages.Snapshot(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Network.MapInformationMessages.Snapshot(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+      "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+      "line": 92,
+      "end": 104,
+      "incomingCount": 4,
+      "outgoingCount": 9,
+      "card": "flow-monster-spawn/15-snapshot.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/World/HavenBagRoomsTests.cs",
+            "line": 41
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.World.HavenBagRoomsTests.Whose_bag_uses_the_current_owner_theme_and_room\u001fJondo.Unity.Tests/World/HavenBagRoomsTests.cs:32:21",
+            "path": "Jondo.Unity.Tests/World/HavenBagRoomsTests.cs",
+            "line": 32,
+            "name": "Whose_bag_uses_the_current_owner_theme_and_room",
+            "display": "Jondo.Unity.Tests.World.HavenBagRoomsTests.Whose_bag_uses_the_current_owner_theme_and_room()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationMessages.Snapshot(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationMessages.cs:92:47",
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 92,
+            "name": "Snapshot",
+            "display": "Jondo.Unity.Server.Network.MapInformationMessages.Snapshot(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapInformationMessages.Snapshot(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/World/HavenBagRoomsTests.cs",
+            "line": 116
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.World.HavenBagRoomsTests.Rooms_are_gone_to_and_themed\u001fJondo.Unity.Tests/World/HavenBagRoomsTests.cs:77:27",
+            "path": "Jondo.Unity.Tests/World/HavenBagRoomsTests.cs",
+            "line": 77,
+            "name": "Rooms_are_gone_to_and_themed",
+            "display": "Jondo.Unity.Tests.World.HavenBagRoomsTests.Rooms_are_gone_to_and_themed()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationMessages.Snapshot(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationMessages.cs:92:47",
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 92,
+            "name": "Snapshot",
+            "display": "Jondo.Unity.Server.Network.MapInformationMessages.Snapshot(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapInformationMessages.Snapshot(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/World/HouseTests.cs",
+            "line": 605
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.World.HouseVisitTests.The_way_out_is_declared_without_a_state\u001fJondo.Unity.Tests/World/HouseTests.cs:588:21",
+            "path": "Jondo.Unity.Tests/World/HouseTests.cs",
+            "line": 588,
+            "name": "The_way_out_is_declared_without_a_state",
+            "display": "Jondo.Unity.Tests.World.HouseVisitTests.The_way_out_is_declared_without_a_state()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationMessages.Snapshot(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationMessages.cs:92:47",
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 92,
+            "name": "Snapshot",
+            "display": "Jondo.Unity.Server.Network.MapInformationMessages.Snapshot(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.MapInformationMessages.Snapshot(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 94
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationMessages.Snapshot(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationMessages.cs:92:47",
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 92,
+            "name": "Snapshot",
+            "display": "Jondo.Unity.Server.Network.MapInformationMessages.Snapshot(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Network/GameSession.cs:256:35",
+            "path": "Jondo.Unity.Server/Network/GameSession.cs",
+            "line": 256,
+            "name": "Push",
+            "display": "Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 96
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationMessages.Snapshot(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationMessages.cs:92:47",
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 92,
+            "name": "Snapshot",
+            "display": "Jondo.Unity.Server.Network.MapInformationMessages.Snapshot(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.IMapInformationSource.Specific(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationMessages.cs:15:45",
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 15,
+            "name": "Specific",
+            "display": "Jondo.Unity.Server.Network.IMapInformationSource.Specific(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.IMapInformationSource.Specific(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 97
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.MapInformationMessages.Snapshot(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationMessages.cs:92:47",
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 92,
+            "name": "Snapshot",
+            "display": "Jondo.Unity.Server.Network.MapInformationMessages.Snapshot(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.IMapInformationSource.Actors(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.DbCharacter)\u001fJondo.Unity.Server/Network/MapInformationMessages.cs:9:45",
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 9,
+            "name": "Actors",
+            "display": "Jondo.Unity.Server.Network.IMapInformationSource.Actors(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.IMapInformationSource.Actors(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.DbCharacter)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Handlers.FightHandler.TerminarParaUnoAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.World.Fights.FightInstance,System.Boolean,System.Boolean)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Handlers.FightHandler.TerminarParaUnoAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.World.Fights.FightInstance, bool, bool)",
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 14891,
+      "end": 15394,
+      "incomingCount": 2,
+      "outgoingCount": 168,
+      "card": "flow-monster-spawn/16-terminarparaunoasync.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14620
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.GoesOnWithoutHimAsync(System.Net.Sockets.NetworkStream,Jondo.Unity.World.Fights.FightInstance,Jondo.Unity.World.Fights.Fighter,System.Collections.Generic.List{Jondo.Unity.World.Fights.Fighter})\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14611:35",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14611,
+            "name": "GoesOnWithoutHimAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.GoesOnWithoutHimAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.List<Jondo.Unity.World.Fights.Fighter>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.TerminarParaUnoAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.World.Fights.FightInstance,System.Boolean,System.Boolean)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14891:35",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14891,
+            "name": "TerminarParaUnoAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.TerminarParaUnoAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.World.Fights.FightInstance, bool, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.TerminarParaUnoAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.World.Fights.FightInstance, bool, bool)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 15233
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.TerminarParaUnoAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.World.Fights.FightInstance,System.Boolean,System.Boolean)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14891:35",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14891,
+            "name": "TerminarParaUnoAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.TerminarParaUnoAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.World.Fights.FightInstance, bool, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.RestoreWritten(System.Int64,System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1876:33",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1876,
+            "name": "RestoreWritten",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.RestoreWritten(long, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.RestoreWritten(long, long)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 15236
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.TerminarParaUnoAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.World.Fights.FightInstance,System.Boolean,System.Boolean)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14891:35",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14891,
+            "name": "TerminarParaUnoAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.TerminarParaUnoAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.World.Fights.FightInstance, bool, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1835:33",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1835,
+            "name": "RespawnOneGroup",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(long)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14894
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.TerminarParaUnoAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.World.Fights.FightInstance,System.Boolean,System.Boolean)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14891:35",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14891,
+            "name": "TerminarParaUnoAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.TerminarParaUnoAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.World.Fights.FightInstance, bool, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Network/GameSession.cs:256:35",
+            "path": "Jondo.Unity.Server/Network/GameSession.cs",
+            "line": 256,
+            "name": "Push",
+            "display": "Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.MobSpawnManager.RestoreWritten(System.Int64,System.Int64)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.MobSpawnManager.RestoreWritten(long, long)",
+      "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+      "line": 1876,
+      "end": 1894,
+      "incomingCount": 3,
+      "outgoingCount": 1,
+      "card": "flow-monster-spawn/17-restorewritten.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 15233
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.TerminarParaUnoAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.World.Fights.FightInstance,System.Boolean,System.Boolean)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14891:35",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14891,
+            "name": "TerminarParaUnoAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.TerminarParaUnoAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.World.Fights.FightInstance, bool, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.RestoreWritten(System.Int64,System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1876:33",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1876,
+            "name": "RestoreWritten",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.RestoreWritten(long, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.RestoreWritten(long, long)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/World/MonsterVetoTests.cs",
+            "line": 195
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.World.MonsterVetoTests.A_replenished_group_never_draws_the_monsters_of_a_written_quest_group\u001fJondo.Unity.Tests/World/MonsterVetoTests.cs:169:21",
+            "path": "Jondo.Unity.Tests/World/MonsterVetoTests.cs",
+            "line": 169,
+            "name": "A_replenished_group_never_draws_the_monsters_of_a_written_quest_group",
+            "display": "Jondo.Unity.Tests.World.MonsterVetoTests.A_replenished_group_never_draws_the_monsters_of_a_written_quest_group()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.RestoreWritten(System.Int64,System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1876:33",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1876,
+            "name": "RestoreWritten",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.RestoreWritten(long, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.RestoreWritten(long, long)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/VictoryRespawnGates.cs",
+            "line": 177
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.VictoryRespawnGates.RestoreLaterAsync(Jondo.Unity.Server.Managers.VictoryRespawnGates.Entry,System.Object)\u001fJondo.Unity.Server/Managers/VictoryRespawnGates.cs:165:31",
+            "path": "Jondo.Unity.Server/Managers/VictoryRespawnGates.cs",
+            "line": 165,
+            "name": "RestoreLaterAsync",
+            "display": "Jondo.Unity.Server.Managers.VictoryRespawnGates.RestoreLaterAsync(Jondo.Unity.Server.Managers.VictoryRespawnGates.Entry, object)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.RestoreWritten(System.Int64,System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1876:33",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1876,
+            "name": "RestoreWritten",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.RestoreWritten(long, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.RestoreWritten(long, long)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1890
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.RestoreWritten(System.Int64,System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1876:33",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1876,
+            "name": "RestoreWritten",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.RestoreWritten(long, long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.CloneOf(Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:2007:33",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 2007,
+            "name": "CloneOf",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.CloneOf(Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.CloneOf(Jondo.Unity.Server.Managers.MobSpawnManager.MobGroup)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(System.Int64)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(long)",
+      "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+      "line": 1835,
+      "end": 1864,
+      "incomingCount": 7,
+      "outgoingCount": 5,
+      "card": "flow-monster-spawn/18-respawnonegroup.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 15236
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.TerminarParaUnoAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.World.Fights.FightInstance,System.Boolean,System.Boolean)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14891:35",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14891,
+            "name": "TerminarParaUnoAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.TerminarParaUnoAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.World.Fights.FightInstance, bool, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1835:33",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1835,
+            "name": "RespawnOneGroup",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(long)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/World/MonsterVetoTests.cs",
+            "line": 131
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.World.MonsterVetoTests.Incarnam_mine_spawns_and_replenishes_aminitas(System.Int64)\u001fJondo.Unity.Tests/World/MonsterVetoTests.cs:117:21",
+            "path": "Jondo.Unity.Tests/World/MonsterVetoTests.cs",
+            "line": 117,
+            "name": "Incarnam_mine_spawns_and_replenishes_aminitas",
+            "display": "Jondo.Unity.Tests.World.MonsterVetoTests.Incarnam_mine_spawns_and_replenishes_aminitas(long)",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1835:33",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1835,
+            "name": "RespawnOneGroup",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(long)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/World/MonsterVetoTests.cs",
+            "line": 154
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.World.MonsterVetoTests.Astrub_sewers_load_and_replenish_their_groups\u001fJondo.Unity.Tests/World/MonsterVetoTests.cs:142:21",
+            "path": "Jondo.Unity.Tests/World/MonsterVetoTests.cs",
+            "line": 142,
+            "name": "Astrub_sewers_load_and_replenish_their_groups",
+            "display": "Jondo.Unity.Tests.World.MonsterVetoTests.Astrub_sewers_load_and_replenish_their_groups()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1835:33",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1835,
+            "name": "RespawnOneGroup",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(long)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1853
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1835:33",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1835,
+            "name": "RespawnOneGroup",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.GetSpawnableMonsterIds(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1607:34",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1607,
+            "name": "GetSpawnableMonsterIds",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.GetSpawnableMonsterIds(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.GetSpawnableMonsterIds(long)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1855
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1835:33",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1835,
+            "name": "RespawnOneGroup",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.BuildRandomGroup(System.Int64,System.Collections.Generic.List{System.Int32},System.Collections.Generic.List{System.Int32},System.Collections.Generic.HashSet{System.Int32})\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1649:34",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1649,
+            "name": "BuildRandomGroup",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.BuildRandomGroup(long, System.Collections.Generic.List<int>, System.Collections.Generic.List<int>, System.Collections.Generic.HashSet<int>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.BuildRandomGroup(long, System.Collections.Generic.List<int>, System.Collections.Generic.List<int>, System.Collections.Generic.HashSet<int>)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1854
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1835:33",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1835,
+            "name": "RespawnOneGroup",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.RespawnOneGroup(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.InRetreat(System.Int64)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:2726:29",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 2726,
+            "name": "InRetreat",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.InRetreat(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.InRetreat(long)",
+          "binding": "source"
+        }
+      ]
+    }
+  ]
+}

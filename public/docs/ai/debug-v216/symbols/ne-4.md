@@ -1,0 +1,18 @@
+# ne · NextStandInForTheScene – NextWord
+
+- `NextStandInForTheScene` — [Jondo.Unity.Server.Managers.EffectEngine.NextStandInForTheScene(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/EffectEngine.cs#L5537)
+- `NextStep` — [Jondo.Unity.Launcher.UI.SetupTexts.NextStep(Jondo.Unity.Launcher.UI.Language, string)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Launcher/UI/SetupTexts.cs#L543)
+- `NextTimedWaveAsync` — [Jondo.Unity.Server.Handlers.FightHandler.NextTimedWaveAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L14241)
+- `NextTo` — [Jondo.Unity.Server.Network.ControlApi.NextTo(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/ControlApiScenariosTymador.cs#L537)
+- `NextTurn` — [Jondo.Unity.World.Fights.FightInstance.NextTurn()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.World/Fights/FightInstance.cs#L2137)
+- `NextTurn` — [Jondo.Wakfu.Server.Fights.Fight.NextTurn()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Wakfu.Server/Fights/Fight.cs#L1191)
+- `NextTurnAsync` — [Jondo.Unity.Server.Dofus2.Dofus2Fight.NextTurnAsync()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Fight.cs#L636)
+- `NextUid` — [Jondo.Unity.Server.Handlers.NpcHandler.NextUid()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/NpcHandler.cs#L2977)
+- `NextUid` — [Jondo.Unity.Server.Managers.Lottery.NextUid()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Lottery.cs#L199)
+- `NextUid` — [Jondo.Wakfu.Server.Items.Belongings.NextUid()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Wakfu.Server/Items/Belongings.cs#L189)
+- `NextUid` — [Jondo.Wakfu.Server.Items.IWakfuItems.NextUid()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Wakfu.Server/Items/OwnedItem.cs#L66)
+- `NextUid` — [Jondo.Wakfu.Server.Items.SqliteItems.NextUid()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Wakfu.Server/Items/SqliteItems.cs#L51)
+- `NextWave` — [Jondo.Unity.Server.Handlers.DreamHandler.NextWave(Jondo.Unity.World.Fights.FightInstance)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/DreamHandler.cs#L1015)
+- `NextWeeklyLine` — [Jondo.Unity.Server.Network.GuildLogProtocol.NextWeeklyLine(long, string, int)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/GuildLogProtocol.cs#L91)
+- `NextWeeklyReset` — [Jondo.Unity.Server.Network.GuildProtocol.NextWeeklyReset(System.DateTime)](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/GuildProtocol.cs#L33)
+- `NextWord` — [Jondo.Fm.PythonRandom.NextWord()](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/ModSources/DynamicEconomy.Server/Jondo.Fm/PythonRandom.cs#L51)

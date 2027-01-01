@@ -1,0 +1,65 @@
+{
+  "version": "V216",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "profile": "default",
+  "configuration": "Debug",
+  "projects": 43,
+  "excluded": [
+    {
+      "project": "JondoFix/JondoFix.csproj",
+      "reason": "NET 6 client-mod scope; needs matching external client assemblies"
+    },
+    {
+      "project": "JondoModLoader/JondoModLoader.csproj",
+      "reason": "NET 6 client-mod scope; needs matching external client assemblies"
+    },
+    {
+      "project": "JondoOpenWorld/JondoOpenWorld.csproj",
+      "reason": "NET 6 client-mod scope; needs matching external client assemblies"
+    },
+    {
+      "project": "ModSources/Headhunters/Headhunters.csproj",
+      "reason": "NET 6 client-mod scope; needs matching external client assemblies"
+    },
+    {
+      "project": "ModSources/Heroes/Heroes.csproj",
+      "reason": "NET 6 client-mod scope; needs matching external client assemblies"
+    },
+    {
+      "project": "ModSources/NpcPortraits/NpcPortraits.csproj",
+      "reason": "NET 6 client-mod scope; needs matching external client assemblies"
+    },
+    {
+      "project": "ModSources/StuffHelper/StuffHelper.csproj",
+      "reason": "NET 6 client-mod scope; needs matching external client assemblies"
+    }
+  ],
+  "sourceFileOccurrences": 3492,
+  "declarationOccurrences": 97149,
+  "graphOccurrences": 721974,
+  "joinStats": {
+    "source": 394462,
+    "assembly": 327512,
+    "assemblyJoined": 286571,
+    "assemblyAmbiguous": 6,
+    "assemblyUnmapped": 40935
+  },
+  "unresolvedBreakdown": {
+    "nameof": 487,
+    "shell.CreateShortcut": 1,
+    "link.Save": 1,
+    "new T()": 3
+  },
+  "routeCount": 23,
+  "localizedCards": 69,
+  "graphCards": 23,
+  "rootCards": 147,
+  "methodLookupEntries": 23168,
+  "generatedFilesBeforeStatus": 1064,
+  "generatedBytes": {
+    ".md": 6600392,
+    ".json": 1283329
+  },
+  "unexecutedTests": true,
+  "sourceDocsVersion": "V212/V213; original claims retained, not newly verified for execution"
+}

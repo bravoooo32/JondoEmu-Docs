@@ -1,0 +1,18 @@
+# Method names starting with o
+
+- **ob** (50) — [Obey–ObserveBackend](ob-1.md) · [ObservePurchase–Obtaining](ob-2.md)
+- **oc** (14) — [Occupant–Ocupado](oc-1.md)
+- **od** (1) — [OddsOf–OddsOf](od-1.md)
+- **of** (392) — [Of–Of](of-1.md) · [Of–Of](of-2.md) · [Of–Of](of-3.md) · [Of–Of](of-4.md) · [Of–Of](of-5.md) · [Of–Of](of-6.md) · [Of–OfAccount](of-7.md) · [OfACity–Offered](of-8.md) · [Offered–OffsetOf](of-9.md) · [OffsetOf–OfWornItems](of-10.md)
+- **og** (4) — [Ogrines–OgrinesUsage](og-1.md)
+- **ok** (1) — [Ok–Ok](ok-1.md)
+- **ol** (4) — [OldCharacterReachesTheDofusariumAsync–OlvidarTodo](ol-1.md)
+- **on** (236) — [On–OnBomb](on-1.md) · [OnCaster–OnEnterWorldAsync](on-2.md) · [OneOrAll–OnKeyHandedOverAsync](on-3.md) · [OnLeaveWorldAsync–OnMapLoadedAsync](on-4.md) · [OnMapLoadedAsync–OnReplyChosenAsync](on-5.md) · [OnSale–OnWorldEntryAsync](on-6.md)
+- **op** (275) — [op_Addition–Open](op-1.md) · [Open–Open](op-2.md) · [Open–Open](op-3.md) · [Open–OpenAsync](op-4.md) · [OpenAsync–OpenedOf](op-5.md) · [OpenedOnItsFirstMove–Opens](op-6.md) · [Opens–OptionUpdate](op-7.md)
+- **or** (21) — [Or–Ornament](or-1.md)
+- **os** (1) — [OsamodasShare–OsamodasShare](os-1.md)
+- **ot** (11) — [Other–Otra](ot-1.md)
+- **ou** (32) — [Out–OutsideTheHole](ou-1.md)
+- **ov** (16) — [Over–Overrides](ov-1.md)
+- **ow** (74) — [Owe–OwnerOf](ow-1.md) · [OwnerOf–OwnZoneUtility](ow-2.md)
+- **oy** (1) — [OyukipocaPreyOf–OyukipocaPreyOf](oy-1.md)

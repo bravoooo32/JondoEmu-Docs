@@ -1,0 +1,488 @@
+{
+  "route": "quest-progress",
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "profile": "default",
+  "configuration": "Debug",
+  "scope": "All unambiguous declarations mapped from existing evidence; direct relationships only; no runtime validation. Counts refer to retained graph roles, not complete invocation coverage.",
+  "evidenceMapped": 3,
+  "evidenceTotal": 3,
+  "roots": [
+    {
+      "symbol": "M:Jondo.Unity.Server.Handlers.QuestHandler.ObjectiveAsync(Jondo.Unity.Server.Network.GameSession,System.Int32,System.Int32)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Handlers.QuestHandler.ObjectiveAsync(Jondo.Unity.Server.Network.GameSession, int, int)",
+      "path": "Jondo.Unity.Server/Handlers/QuestHandler.cs",
+      "line": 31,
+      "end": 45,
+      "incomingCount": 1,
+      "outgoingCount": 4,
+      "card": "quest-progress/01-objectiveasync.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/PlayerActionDispatch.cs",
+            "line": 55
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.PlayerActionDispatch.TryHandleAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameRequest,System.Int32,Jondo.Unity.Server.Network.GameEntryService)\u001fJondo.Unity.Server/Network/PlayerActionDispatch.cs:9:38",
+            "path": "Jondo.Unity.Server/Network/PlayerActionDispatch.cs",
+            "line": 9,
+            "name": "TryHandleAsync",
+            "display": "Jondo.Unity.Server.Network.PlayerActionDispatch.TryHandleAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameRequest, int, Jondo.Unity.Server.Network.GameEntryService)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.QuestHandler.ObjectiveAsync(Jondo.Unity.Server.Network.GameSession,System.Int32,System.Int32)\u001fJondo.Unity.Server/Handlers/QuestHandler.cs:31:34",
+            "path": "Jondo.Unity.Server/Handlers/QuestHandler.cs",
+            "line": 31,
+            "name": "ObjectiveAsync",
+            "display": "Jondo.Unity.Server.Handlers.QuestHandler.ObjectiveAsync(Jondo.Unity.Server.Network.GameSession, int, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.QuestHandler.ObjectiveAsync(Jondo.Unity.Server.Network.GameSession, int, int)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/QuestHandler.cs",
+            "line": 44
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.QuestHandler.ObjectiveAsync(Jondo.Unity.Server.Network.GameSession,System.Int32,System.Int32)\u001fJondo.Unity.Server/Handlers/QuestHandler.cs:31:34",
+            "path": "Jondo.Unity.Server/Handlers/QuestHandler.cs",
+            "line": 31,
+            "name": "ObjectiveAsync",
+            "display": "Jondo.Unity.Server.Handlers.QuestHandler.ObjectiveAsync(Jondo.Unity.Server.Network.GameSession, int, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Quests.TickAsync(Jondo.Unity.Server.Network.GameSession,System.Int32,System.Int32,System.Int32)\u001fJondo.Unity.Server/Managers/Quests.cs:3370:34",
+            "path": "Jondo.Unity.Server/Managers/Quests.cs",
+            "line": 3370,
+            "name": "TickAsync",
+            "display": "Jondo.Unity.Server.Managers.Quests.TickAsync(Jondo.Unity.Server.Network.GameSession, int, int, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Quests.TickAsync(Jondo.Unity.Server.Network.GameSession, int, int, int)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/QuestHandler.cs",
+            "line": 37
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.QuestHandler.ObjectiveAsync(Jondo.Unity.Server.Network.GameSession,System.Int32,System.Int32)\u001fJondo.Unity.Server/Handlers/QuestHandler.cs:31:34",
+            "path": "Jondo.Unity.Server/Handlers/QuestHandler.cs",
+            "line": 31,
+            "name": "ObjectiveAsync",
+            "display": "Jondo.Unity.Server.Handlers.QuestHandler.ObjectiveAsync(Jondo.Unity.Server.Network.GameSession, int, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.World/Jondo.Unity.World.csproj\u001fM:Jondo.Unity.World.Quests.QuestClaims.ClientMayClaim(Jondo.Unity.World.Quests.QuestObjective,Jondo.Unity.World.Quests.QuestBinding)\u001fJondo.Unity.World/Quests/QuestClaims.cs:31:28",
+            "path": "Jondo.Unity.World/Quests/QuestClaims.cs",
+            "line": 31,
+            "name": "ClientMayClaim",
+            "display": "Jondo.Unity.World.Quests.QuestClaims.ClientMayClaim(Jondo.Unity.World.Quests.QuestObjective?, Jondo.Unity.World.Quests.QuestBinding?)",
+            "project": "Jondo.Unity.World/Jondo.Unity.World.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.World.Quests.QuestClaims.ClientMayClaim(Jondo.Unity.World.Quests.QuestObjective?, Jondo.Unity.World.Quests.QuestBinding?)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/QuestHandler.cs",
+            "line": 37
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.QuestHandler.ObjectiveAsync(Jondo.Unity.Server.Network.GameSession,System.Int32,System.Int32)\u001fJondo.Unity.Server/Handlers/QuestHandler.cs:31:34",
+            "path": "Jondo.Unity.Server/Handlers/QuestHandler.cs",
+            "line": 31,
+            "name": "ObjectiveAsync",
+            "display": "Jondo.Unity.Server.Handlers.QuestHandler.ObjectiveAsync(Jondo.Unity.Server.Network.GameSession, int, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.World/Jondo.Unity.World.csproj\u001fM:Jondo.Unity.World.Quests.QuestCatalogue.Objective(System.Int32)\u001fJondo.Unity.World/Quests/QuestCatalogue.cs:411:32",
+            "path": "Jondo.Unity.World/Quests/QuestCatalogue.cs",
+            "line": 411,
+            "name": "Objective",
+            "display": "Jondo.Unity.World.Quests.QuestCatalogue.Objective(int)",
+            "project": "Jondo.Unity.World/Jondo.Unity.World.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.World.Quests.QuestCatalogue.Objective(int)",
+          "binding": "assembly-joined"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Network.QuestStateService.SendProgressAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameEvent)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Network.QuestStateService.SendProgressAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameEvent)",
+      "path": "Jondo.Unity.Server/Network/QuestStateService.cs",
+      "line": 38,
+      "end": 63,
+      "incomingCount": 7,
+      "outgoingCount": 5,
+      "card": "quest-progress/02-sendprogressasync.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server.Tests/MapInformationServiceTests.cs",
+            "line": 219
+          },
+          "from": {
+            "key": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj\u001fM:Jondo.Unity.Server.Tests.MapInformationServiceTests.Fight_quest_progress_is_replayed_after_map_and_before_arrival_hooks\u001fJondo.Unity.Server.Tests/MapInformationServiceTests.cs:211:23",
+            "path": "Jondo.Unity.Server.Tests/MapInformationServiceTests.cs",
+            "line": 211,
+            "name": "Fight_quest_progress_is_replayed_after_map_and_before_arrival_hooks",
+            "display": "Jondo.Unity.Server.Tests.MapInformationServiceTests.Fight_quest_progress_is_replayed_after_map_and_before_arrival_hooks()",
+            "project": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.QuestStateService.SendProgressAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameEvent)\u001fJondo.Unity.Server/Network/QuestStateService.cs:38:26",
+            "path": "Jondo.Unity.Server/Network/QuestStateService.cs",
+            "line": 38,
+            "name": "SendProgressAsync",
+            "display": "Jondo.Unity.Server.Network.QuestStateService.SendProgressAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameEvent)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.QuestStateService.SendProgressAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameEvent)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Quests.cs",
+            "line": 2736
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Quests.StartAsync(Jondo.Unity.Server.Network.GameSession,System.Int32,System.Boolean)\u001fJondo.Unity.Server/Managers/Quests.cs:2641:40",
+            "path": "Jondo.Unity.Server/Managers/Quests.cs",
+            "line": 2641,
+            "name": "StartAsync",
+            "display": "Jondo.Unity.Server.Managers.Quests.StartAsync(Jondo.Unity.Server.Network.GameSession, int, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.QuestStateService.SendProgressAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameEvent)\u001fJondo.Unity.Server/Network/QuestStateService.cs:38:26",
+            "path": "Jondo.Unity.Server/Network/QuestStateService.cs",
+            "line": 38,
+            "name": "SendProgressAsync",
+            "display": "Jondo.Unity.Server.Network.QuestStateService.SendProgressAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameEvent)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.QuestStateService.SendProgressAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameEvent)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Quests.cs",
+            "line": 2923
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Quests.SendStepAsync(Jondo.Unity.Server.Network.GameSession,System.Int32,System.Boolean)\u001fJondo.Unity.Server/Managers/Quests.cs:2895:34",
+            "path": "Jondo.Unity.Server/Managers/Quests.cs",
+            "line": 2895,
+            "name": "SendStepAsync",
+            "display": "Jondo.Unity.Server.Managers.Quests.SendStepAsync(Jondo.Unity.Server.Network.GameSession, int, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.QuestStateService.SendProgressAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameEvent)\u001fJondo.Unity.Server/Network/QuestStateService.cs:38:26",
+            "path": "Jondo.Unity.Server/Network/QuestStateService.cs",
+            "line": 38,
+            "name": "SendProgressAsync",
+            "display": "Jondo.Unity.Server.Network.QuestStateService.SendProgressAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameEvent)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.QuestStateService.SendProgressAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameEvent)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/QuestStateService.cs",
+            "line": 40
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.QuestStateService.SendProgressAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameEvent)\u001fJondo.Unity.Server/Network/QuestStateService.cs:38:26",
+            "path": "Jondo.Unity.Server/Network/QuestStateService.cs",
+            "line": 38,
+            "name": "SendProgressAsync",
+            "display": "Jondo.Unity.Server.Network.QuestStateService.SendProgressAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameEvent)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.GameSession.SendAsync(Jondo.Unity.Protocol.Game.GameEvent)\u001fJondo.Unity.Server/Network/GameSession.cs:152:27",
+            "path": "Jondo.Unity.Server/Network/GameSession.cs",
+            "line": 152,
+            "name": "SendAsync",
+            "display": "Jondo.Unity.Server.Network.GameSession.SendAsync(Jondo.Unity.Protocol.Game.GameEvent)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.GameSession.SendAsync(Jondo.Unity.Protocol.Game.GameEvent)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/QuestStateService.cs",
+            "line": 56
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.QuestStateService.SendProgressAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameEvent)\u001fJondo.Unity.Server/Network/QuestStateService.cs:38:26",
+            "path": "Jondo.Unity.Server/Network/QuestStateService.cs",
+            "line": 38,
+            "name": "SendProgressAsync",
+            "display": "Jondo.Unity.Server.Network.QuestStateService.SendProgressAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameEvent)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.SessionRegistry.StandsOnTheMap(Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Network/SessionRegistry.cs:244:28",
+            "path": "Jondo.Unity.Server/Network/SessionRegistry.cs",
+            "line": 244,
+            "name": "StandsOnTheMap",
+            "display": "Jondo.Unity.Server.Network.SessionRegistry.StandsOnTheMap(Jondo.Unity.Server.Network.GameSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.SessionRegistry.StandsOnTheMap(Jondo.Unity.Server.Network.GameSession)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Network/QuestStateService.cs",
+            "line": 56
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.QuestStateService.SendProgressAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Protocol.Game.GameEvent)\u001fJondo.Unity.Server/Network/QuestStateService.cs:38:26",
+            "path": "Jondo.Unity.Server/Network/QuestStateService.cs",
+            "line": 38,
+            "name": "SendProgressAsync",
+            "display": "Jondo.Unity.Server.Network.QuestStateService.SendProgressAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Protocol.Game.GameEvent)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.QuestStateService.InLiveFight(Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Network/QuestStateService.cs:35:25",
+            "path": "Jondo.Unity.Server/Network/QuestStateService.cs",
+            "line": 35,
+            "name": "InLiveFight",
+            "display": "Jondo.Unity.Server.Network.QuestStateService.InLiveFight(Jondo.Unity.Server.Network.GameSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.QuestStateService.InLiveFight(Jondo.Unity.Server.Network.GameSession)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.Quests.TickAsync(Jondo.Unity.Server.Network.GameSession,System.Int32,System.Int32,System.Int32)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.Quests.TickAsync(Jondo.Unity.Server.Network.GameSession, int, int, int)",
+      "path": "Jondo.Unity.Server/Managers/Quests.cs",
+      "line": 3370,
+      "end": 3407,
+      "incomingCount": 47,
+      "outgoingCount": 14,
+      "card": "quest-progress/03-tickasync.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/QuestHandler.cs",
+            "line": 44
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.QuestHandler.ObjectiveAsync(Jondo.Unity.Server.Network.GameSession,System.Int32,System.Int32)\u001fJondo.Unity.Server/Handlers/QuestHandler.cs:31:34",
+            "path": "Jondo.Unity.Server/Handlers/QuestHandler.cs",
+            "line": 31,
+            "name": "ObjectiveAsync",
+            "display": "Jondo.Unity.Server.Handlers.QuestHandler.ObjectiveAsync(Jondo.Unity.Server.Network.GameSession, int, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Quests.TickAsync(Jondo.Unity.Server.Network.GameSession,System.Int32,System.Int32,System.Int32)\u001fJondo.Unity.Server/Managers/Quests.cs:3370:34",
+            "path": "Jondo.Unity.Server/Managers/Quests.cs",
+            "line": 3370,
+            "name": "TickAsync",
+            "display": "Jondo.Unity.Server.Managers.Quests.TickAsync(Jondo.Unity.Server.Network.GameSession, int, int, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Quests.TickAsync(Jondo.Unity.Server.Network.GameSession, int, int, int)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+            "line": 391
+          },
+          "from": {
+            "key": "Jondo.Unity.Replay.Tests/Jondo.Unity.Replay.Tests.csproj\u001fM:Jondo.Unity.Replay.Tests.QuestReplay.PlayAsync(Jondo.Unity.World.Quests.Quest)\u001fJondo.Unity.Replay.Tests/QuestReplay.cs:318:37",
+            "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+            "line": 318,
+            "name": "PlayAsync",
+            "display": "Jondo.Unity.Replay.Tests.QuestReplay.PlayAsync(Jondo.Unity.World.Quests.Quest)",
+            "project": "Jondo.Unity.Replay.Tests/Jondo.Unity.Replay.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Quests.TickAsync(Jondo.Unity.Server.Network.GameSession,System.Int32,System.Int32,System.Int32)\u001fJondo.Unity.Server/Managers/Quests.cs:3370:34",
+            "path": "Jondo.Unity.Server/Managers/Quests.cs",
+            "line": 3370,
+            "name": "TickAsync",
+            "display": "Jondo.Unity.Server.Managers.Quests.TickAsync(Jondo.Unity.Server.Network.GameSession, int, int, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Quests.TickAsync(Jondo.Unity.Server.Network.GameSession, int, int, int)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Quests/AlmanaxOfferingTests.cs",
+            "line": 123
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Quests.AlmanaxOfferingTests.The_offering_goes_by_Ontoral_s_replies_the_altar_and_the_saint\u001fJondo.Unity.Tests/Quests/AlmanaxOfferingTests.cs:47:27",
+            "path": "Jondo.Unity.Tests/Quests/AlmanaxOfferingTests.cs",
+            "line": 47,
+            "name": "The_offering_goes_by_Ontoral_s_replies_the_altar_and_the_saint",
+            "display": "Jondo.Unity.Tests.Quests.AlmanaxOfferingTests.The_offering_goes_by_Ontoral_s_replies_the_altar_and_the_saint()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Quests.TickAsync(Jondo.Unity.Server.Network.GameSession,System.Int32,System.Int32,System.Int32)\u001fJondo.Unity.Server/Managers/Quests.cs:3370:34",
+            "path": "Jondo.Unity.Server/Managers/Quests.cs",
+            "line": 3370,
+            "name": "TickAsync",
+            "display": "Jondo.Unity.Server.Managers.Quests.TickAsync(Jondo.Unity.Server.Network.GameSession, int, int, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Quests.TickAsync(Jondo.Unity.Server.Network.GameSession, int, int, int)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Quests.cs",
+            "line": 3373
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Quests.TickAsync(Jondo.Unity.Server.Network.GameSession,System.Int32,System.Int32,System.Int32)\u001fJondo.Unity.Server/Managers/Quests.cs:3370:34",
+            "path": "Jondo.Unity.Server/Managers/Quests.cs",
+            "line": 3370,
+            "name": "TickAsync",
+            "display": "Jondo.Unity.Server.Managers.Quests.TickAsync(Jondo.Unity.Server.Network.GameSession, int, int, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Network/GameSession.cs:256:35",
+            "path": "Jondo.Unity.Server/Network/GameSession.cs",
+            "line": 256,
+            "name": "Push",
+            "display": "Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Network.SessionContext.Push(Jondo.Unity.Server.Network.GameSession)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Quests.cs",
+            "line": 3378
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Quests.TickAsync(Jondo.Unity.Server.Network.GameSession,System.Int32,System.Int32,System.Int32)\u001fJondo.Unity.Server/Managers/Quests.cs:3370:34",
+            "path": "Jondo.Unity.Server/Managers/Quests.cs",
+            "line": 3370,
+            "name": "TickAsync",
+            "display": "Jondo.Unity.Server.Managers.Quests.TickAsync(Jondo.Unity.Server.Network.GameSession, int, int, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.CriterionActors.TrackQuestNpcs(Jondo.Unity.Server.Network.GameSession)\u001fJondo.Unity.Server/Managers/CriterionActors.cs:88:42",
+            "path": "Jondo.Unity.Server/Managers/CriterionActors.cs",
+            "line": 88,
+            "name": "TrackQuestNpcs",
+            "display": "Jondo.Unity.Server.Managers.CriterionActors.TrackQuestNpcs(Jondo.Unity.Server.Network.GameSession)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.CriterionActors.TrackQuestNpcs(Jondo.Unity.Server.Network.GameSession)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/Quests.cs",
+            "line": 3382
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Quests.TickAsync(Jondo.Unity.Server.Network.GameSession,System.Int32,System.Int32,System.Int32)\u001fJondo.Unity.Server/Managers/Quests.cs:3370:34",
+            "path": "Jondo.Unity.Server/Managers/Quests.cs",
+            "line": 3370,
+            "name": "TickAsync",
+            "display": "Jondo.Unity.Server.Managers.Quests.TickAsync(Jondo.Unity.Server.Network.GameSession, int, int, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Quests.AfterMoveAsync(Jondo.Unity.Server.Network.GameSession,System.Int32,Jondo.Unity.World.Quests.QuestMove)\u001fJondo.Unity.Server/Managers/Quests.cs:3419:35",
+            "path": "Jondo.Unity.Server/Managers/Quests.cs",
+            "line": 3419,
+            "name": "AfterMoveAsync",
+            "display": "Jondo.Unity.Server.Managers.Quests.AfterMoveAsync(Jondo.Unity.Server.Network.GameSession, int, Jondo.Unity.World.Quests.QuestMove)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Quests.AfterMoveAsync(Jondo.Unity.Server.Network.GameSession, int, Jondo.Unity.World.Quests.QuestMove)",
+          "binding": "source"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,474 @@
+{
+  "route": "dungeon-archmonster",
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "profile": "default",
+  "configuration": "Debug",
+  "scope": "All unambiguous declarations mapped from existing evidence; direct relationships only; no runtime validation. Counts refer to retained graph roles, not complete invocation coverage.",
+  "evidenceMapped": 4,
+  "evidenceTotal": 4,
+  "roots": [
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.MobSpawnManager.RoomRoster(Jondo.Unity.Server.Managers.DungeonManager.Dungeon,System.Int64,System.Collections.Generic.IReadOnlyList{System.Int32},System.Collections.Generic.IReadOnlyList{System.Int32},System.Func{System.Int32,System.Boolean})",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.MobSpawnManager.RoomRoster(Jondo.Unity.Server.Managers.DungeonManager.Dungeon, long, System.Collections.Generic.IReadOnlyList<int>, System.Collections.Generic.IReadOnlyList<int>, System.Func<int, bool>)",
+      "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+      "line": 1033,
+      "end": 1045,
+      "incomingCount": 5,
+      "outgoingCount": 0,
+      "card": "dungeon-archmonster/01-roomroster.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 892
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.ComposeDungeonRoom(Jondo.Unity.Server.Managers.DungeonManager.Dungeon,System.Int32,System.Collections.Generic.IReadOnlyList{System.Int32},System.Int64,System.Nullable{System.Int32})\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:845:35",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 845,
+            "name": "ComposeDungeonRoom",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.ComposeDungeonRoom(Jondo.Unity.Server.Managers.DungeonManager.Dungeon, int, System.Collections.Generic.IReadOnlyList<int>, long, int?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.RoomRoster(Jondo.Unity.Server.Managers.DungeonManager.Dungeon,System.Int64,System.Collections.Generic.IReadOnlyList{System.Int32},System.Collections.Generic.IReadOnlyList{System.Int32},System.Func{System.Int32,System.Boolean})\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1033:35",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1033,
+            "name": "RoomRoster",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.RoomRoster(Jondo.Unity.Server.Managers.DungeonManager.Dungeon, long, System.Collections.Generic.IReadOnlyList<int>, System.Collections.Generic.IReadOnlyList<int>, System.Func<int, bool>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.RoomRoster(Jondo.Unity.Server.Managers.DungeonManager.Dungeon, long, System.Collections.Generic.IReadOnlyList<int>, System.Collections.Generic.IReadOnlyList<int>, System.Func<int, bool>)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/World/DungeonRoomRosterTests.cs",
+            "line": 31
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.World.DungeonRoomRosterTests.Another_dungeons_boss_in_the_subarea_stays_out\u001fJondo.Unity.Tests/World/DungeonRoomRosterTests.cs:29:21",
+            "path": "Jondo.Unity.Tests/World/DungeonRoomRosterTests.cs",
+            "line": 29,
+            "name": "Another_dungeons_boss_in_the_subarea_stays_out",
+            "display": "Jondo.Unity.Tests.World.DungeonRoomRosterTests.Another_dungeons_boss_in_the_subarea_stays_out()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.RoomRoster(Jondo.Unity.Server.Managers.DungeonManager.Dungeon,System.Int64,System.Collections.Generic.IReadOnlyList{System.Int32},System.Collections.Generic.IReadOnlyList{System.Int32},System.Func{System.Int32,System.Boolean})\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1033:35",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1033,
+            "name": "RoomRoster",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.RoomRoster(Jondo.Unity.Server.Managers.DungeonManager.Dungeon, long, System.Collections.Generic.IReadOnlyList<int>, System.Collections.Generic.IReadOnlyList<int>, System.Func<int, bool>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.RoomRoster(Jondo.Unity.Server.Managers.DungeonManager.Dungeon, long, System.Collections.Generic.IReadOnlyList<int>, System.Collections.Generic.IReadOnlyList<int>, System.Func<int, bool>)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/World/DungeonRoomRosterTests.cs",
+            "line": 40
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.World.DungeonRoomRosterTests.The_fallback_leaves_out_every_boss_too\u001fJondo.Unity.Tests/World/DungeonRoomRosterTests.cs:38:21",
+            "path": "Jondo.Unity.Tests/World/DungeonRoomRosterTests.cs",
+            "line": 38,
+            "name": "The_fallback_leaves_out_every_boss_too",
+            "display": "Jondo.Unity.Tests.World.DungeonRoomRosterTests.The_fallback_leaves_out_every_boss_too()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.RoomRoster(Jondo.Unity.Server.Managers.DungeonManager.Dungeon,System.Int64,System.Collections.Generic.IReadOnlyList{System.Int32},System.Collections.Generic.IReadOnlyList{System.Int32},System.Func{System.Int32,System.Boolean})\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1033:35",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1033,
+            "name": "RoomRoster",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.RoomRoster(Jondo.Unity.Server.Managers.DungeonManager.Dungeon, long, System.Collections.Generic.IReadOnlyList<int>, System.Collections.Generic.IReadOnlyList<int>, System.Func<int, bool>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.RoomRoster(Jondo.Unity.Server.Managers.DungeonManager.Dungeon, long, System.Collections.Generic.IReadOnlyList<int>, System.Collections.Generic.IReadOnlyList<int>, System.Func<int, bool>)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": []
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.MobSpawnManager.ComposeDungeonRoom(Jondo.Unity.Server.Managers.DungeonManager.Dungeon,System.Int32,System.Collections.Generic.IReadOnlyList{System.Int32},System.Int64,System.Nullable{System.Int32})",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.MobSpawnManager.ComposeDungeonRoom(Jondo.Unity.Server.Managers.DungeonManager.Dungeon, int, System.Collections.Generic.IReadOnlyList<int>, long, int?)",
+      "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+      "line": 845,
+      "end": 929,
+      "incomingCount": 7,
+      "outgoingCount": 39,
+      "card": "dungeon-archmonster/02-composedungeonroom.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Combat/WaveRowTests.cs",
+            "line": 324
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Combat.WaveRowTests.Room(System.Int32)\u001fJondo.Unity.Tests/Combat/WaveRowTests.cs:323:38",
+            "path": "Jondo.Unity.Tests/Combat/WaveRowTests.cs",
+            "line": 323,
+            "name": "Room",
+            "display": "Room(int)",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.ComposeDungeonRoom(Jondo.Unity.Server.Managers.DungeonManager.Dungeon,System.Int32,System.Collections.Generic.IReadOnlyList{System.Int32},System.Int64,System.Nullable{System.Int32})\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:845:35",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 845,
+            "name": "ComposeDungeonRoom",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.ComposeDungeonRoom(Jondo.Unity.Server.Managers.DungeonManager.Dungeon, int, System.Collections.Generic.IReadOnlyList<int>, long, int?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.ComposeDungeonRoom(Jondo.Unity.Server.Managers.DungeonManager.Dungeon, int, System.Collections.Generic.IReadOnlyList<int>, long, int?)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Combat/WaveRowTests.cs",
+            "line": 372
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Combat.WaveRowTests.A_dimension_dungeon_s_room_is_composed_as_before\u001fJondo.Unity.Tests/Combat/WaveRowTests.cs:362:21",
+            "path": "Jondo.Unity.Tests/Combat/WaveRowTests.cs",
+            "line": 362,
+            "name": "A_dimension_dungeon_s_room_is_composed_as_before",
+            "display": "Jondo.Unity.Tests.Combat.WaveRowTests.A_dimension_dungeon_s_room_is_composed_as_before()",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.ComposeDungeonRoom(Jondo.Unity.Server.Managers.DungeonManager.Dungeon,System.Int32,System.Collections.Generic.IReadOnlyList{System.Int32},System.Int64,System.Nullable{System.Int32})\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:845:35",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 845,
+            "name": "ComposeDungeonRoom",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.ComposeDungeonRoom(Jondo.Unity.Server.Managers.DungeonManager.Dungeon, int, System.Collections.Generic.IReadOnlyList<int>, long, int?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.ComposeDungeonRoom(Jondo.Unity.Server.Managers.DungeonManager.Dungeon, int, System.Collections.Generic.IReadOnlyList<int>, long, int?)",
+          "binding": "assembly-joined"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Tests/Combat/WaveRowTests.cs",
+            "line": 507
+          },
+          "from": {
+            "key": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj\u001fM:Jondo.Unity.Tests.Combat.WaveRowTests.Planned(System.Int32,System.Int64,System.Int32,System.Collections.Generic.IReadOnlyList{System.Int32})\u001fJondo.Unity.Tests/Combat/WaveRowTests.cs:502:79",
+            "path": "Jondo.Unity.Tests/Combat/WaveRowTests.cs",
+            "line": 502,
+            "name": "Planned",
+            "display": "Jondo.Unity.Tests.Combat.WaveRowTests.Planned(int, long, int, System.Collections.Generic.IReadOnlyList<int>)",
+            "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+            "test": true
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.ComposeDungeonRoom(Jondo.Unity.Server.Managers.DungeonManager.Dungeon,System.Int32,System.Collections.Generic.IReadOnlyList{System.Int32},System.Int64,System.Nullable{System.Int32})\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:845:35",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 845,
+            "name": "ComposeDungeonRoom",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.ComposeDungeonRoom(Jondo.Unity.Server.Managers.DungeonManager.Dungeon, int, System.Collections.Generic.IReadOnlyList<int>, long, int?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.ComposeDungeonRoom(Jondo.Unity.Server.Managers.DungeonManager.Dungeon, int, System.Collections.Generic.IReadOnlyList<int>, long, int?)",
+          "binding": "assembly-joined"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 892
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.ComposeDungeonRoom(Jondo.Unity.Server.Managers.DungeonManager.Dungeon,System.Int32,System.Collections.Generic.IReadOnlyList{System.Int32},System.Int64,System.Nullable{System.Int32})\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:845:35",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 845,
+            "name": "ComposeDungeonRoom",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.ComposeDungeonRoom(Jondo.Unity.Server.Managers.DungeonManager.Dungeon, int, System.Collections.Generic.IReadOnlyList<int>, long, int?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.RoomRoster(Jondo.Unity.Server.Managers.DungeonManager.Dungeon,System.Int64,System.Collections.Generic.IReadOnlyList{System.Int32},System.Collections.Generic.IReadOnlyList{System.Int32},System.Func{System.Int32,System.Boolean})\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:1033:35",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1033,
+            "name": "RoomRoster",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.RoomRoster(Jondo.Unity.Server.Managers.DungeonManager.Dungeon, long, System.Collections.Generic.IReadOnlyList<int>, System.Collections.Generic.IReadOnlyList<int>, System.Func<int, bool>)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.RoomRoster(Jondo.Unity.Server.Managers.DungeonManager.Dungeon, long, System.Collections.Generic.IReadOnlyList<int>, System.Collections.Generic.IReadOnlyList<int>, System.Func<int, bool>)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 850
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.ComposeDungeonRoom(Jondo.Unity.Server.Managers.DungeonManager.Dungeon,System.Int32,System.Collections.Generic.IReadOnlyList{System.Int32},System.Int64,System.Nullable{System.Int32})\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:845:35",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 845,
+            "name": "ComposeDungeonRoom",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.ComposeDungeonRoom(Jondo.Unity.Server.Managers.DungeonManager.Dungeon, int, System.Collections.Generic.IReadOnlyList<int>, long, int?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.MapManager.IsCellWalkable(System.Int64,System.Int32)\u001fJondo.Unity.Server/Managers/MapManager.cs:728:28",
+            "path": "Jondo.Unity.Server/Managers/MapManager.cs",
+            "line": 728,
+            "name": "IsCellWalkable",
+            "display": "Jondo.Unity.Server.MapManager.IsCellWalkable(long, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.MapManager.IsCellWalkable(long, int)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 852
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.ComposeDungeonRoom(Jondo.Unity.Server.Managers.DungeonManager.Dungeon,System.Int32,System.Collections.Generic.IReadOnlyList{System.Int32},System.Int64,System.Nullable{System.Int32})\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:845:35",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 845,
+            "name": "ComposeDungeonRoom",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.ComposeDungeonRoom(Jondo.Unity.Server.Managers.DungeonManager.Dungeon, int, System.Collections.Generic.IReadOnlyList<int>, long, int?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.AdventureMode.IsAdventureMap(System.Int64)\u001fJondo.Unity.Server/Managers/AdventureMode.cs:91:28",
+            "path": "Jondo.Unity.Server/Managers/AdventureMode.cs",
+            "line": 91,
+            "name": "IsAdventureMap",
+            "display": "Jondo.Unity.Server.Managers.AdventureMode.IsAdventureMap(long)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.AdventureMode.IsAdventureMap(long)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload?)",
+      "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+      "line": 427,
+      "end": 704,
+      "incomingCount": 2,
+      "outgoingCount": 64,
+      "card": "dungeon-archmonster/03-initializeandspawnall.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 425
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:424:28",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 424,
+            "name": "InitializeAndSpawnAll",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll()",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:427:30",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 427,
+            "name": "InitializeAndSpawnAll",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload?)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Program.cs",
+            "line": 164
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Program.StartServicesAndWaitAsync\u001fJondo.Unity.Server/Program.cs:125:35",
+            "path": "Jondo.Unity.Server/Program.cs",
+            "line": 125,
+            "name": "StartServicesAndWaitAsync",
+            "display": "Jondo.Unity.Server.Program.StartServicesAndWaitAsync()",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:427:30",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 427,
+            "name": "InitializeAndSpawnAll",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload?)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 429
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:427:30",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 427,
+            "name": "InitializeAndSpawnAll",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.StartupTimings.Begin(System.String)\u001fJondo.Unity.Server/Diagnostics/StartupTimings.cs:13:37",
+            "path": "Jondo.Unity.Server/Diagnostics/StartupTimings.cs",
+            "line": 13,
+            "name": "Begin",
+            "display": "Jondo.Unity.Server.StartupTimings.Begin(string)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.StartupTimings.Begin(string)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 440
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:427:30",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 427,
+            "name": "InitializeAndSpawnAll",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.StartupTimings.Mark(System.String,System.Nullable{System.Int64})\u001fJondo.Unity.Server/Diagnostics/StartupTimings.cs:28:19",
+            "path": "Jondo.Unity.Server/Diagnostics/StartupTimings.cs",
+            "line": 28,
+            "name": "Mark",
+            "display": "Jondo.Unity.Server.StartupTimings.Mark(string, long?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.StartupTimings.Mark(string, long?)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 441
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/MobSpawnManager.cs:427:30",
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 427,
+            "name": "InitializeAndSpawnAll",
+            "display": "Jondo.Unity.Server.Managers.MobSpawnManager.InitializeAndSpawnAll(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.MapManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload)\u001fJondo.Unity.Server/Managers/MapManager.cs:106:30",
+            "path": "Jondo.Unity.Server/Managers/MapManager.cs",
+            "line": 106,
+            "name": "Initialize",
+            "display": "Jondo.Unity.Server.MapManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.MapManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+          "binding": "source"
+        }
+      ]
+    },
+    {
+      "symbol": "M:Jondo.Unity.Server.Managers.Archimonsters.Is(System.Int32)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Managers.Archimonsters.Is(int)",
+      "path": "Jondo.Unity.Server/Managers/Archimonsters.cs",
+      "line": 56,
+      "end": 59,
+      "incomingCount": 6,
+      "outgoingCount": 0,
+      "card": "dungeon-archmonster/04-is.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/SoulCaptureHandler.cs",
+            "line": 207
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.SoulCaptureHandler.TryReleaseAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.Server.Managers.Equipment.Item)\u001fJondo.Unity.Server/Handlers/SoulCaptureHandler.cs:196:40",
+            "path": "Jondo.Unity.Server/Handlers/SoulCaptureHandler.cs",
+            "line": 196,
+            "name": "TryReleaseAsync",
+            "display": "Jondo.Unity.Server.Handlers.SoulCaptureHandler.TryReleaseAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.Archimonsters.Is(System.Int32)\u001fJondo.Unity.Server/Managers/Archimonsters.cs:56:28",
+            "path": "Jondo.Unity.Server/Managers/Archimonsters.cs",
+            "line": 56,
+            "name": "Is",
+            "display": "Jondo.Unity.Server.Managers.Archimonsters.Is(int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.Archimonsters.Is(int)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": []
+    }
+  ]
+}

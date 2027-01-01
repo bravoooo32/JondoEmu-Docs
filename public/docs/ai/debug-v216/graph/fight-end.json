@@ -1,0 +1,188 @@
+{
+  "route": "fight-end",
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "profile": "default",
+  "configuration": "Debug",
+  "scope": "All unambiguous declarations mapped from existing evidence; direct relationships only; no runtime validation. Counts refer to retained graph roles, not complete invocation coverage.",
+  "evidenceMapped": 1,
+  "evidenceTotal": 1,
+  "roots": [
+    {
+      "symbol": "M:Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)",
+      "assembly": "Jondo Server",
+      "display": "Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)",
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 14760,
+      "end": 14803,
+      "incomingCount": 6,
+      "outgoingCount": 23,
+      "card": "fight-end/01-endfightasync.md",
+      "incoming": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2281
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.FinishPendingFightAsync(Jondo.Unity.Server.Network.GameSession,Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:2275:41",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 2275,
+            "name": "FinishPendingFightAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.FinishPendingFightAsync(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14760:35",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14760,
+            "name": "EndFightAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14504
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.AcuseAsync(Jondo.Unity.World.Fights.FightInstance,System.Int32)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14499:35",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14499,
+            "name": "AcuseAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.AcuseAsync(Jondo.Unity.World.Fights.FightInstance, int)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14760:35",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14760,
+            "name": "EndFightAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14711
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.CheckFightOverAsync(System.Net.Sockets.NetworkStream,Jondo.Unity.World.Fights.FightInstance,System.Int32,System.Boolean,System.Boolean)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14673:42",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14673,
+            "name": "CheckFightOverAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.CheckFightOverAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, int, bool, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14760:35",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14760,
+            "name": "EndFightAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)",
+          "binding": "source"
+        }
+      ],
+      "outgoing": [
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14770
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14760:35",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14760,
+            "name": "EndFightAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.Publico(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:8448:42",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 8448,
+            "name": "Publico",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.Publico(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Handlers.FightHandler.Publico(Jondo.Unity.World.Fights.FightInstance)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14771
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14760:35",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14760,
+            "name": "EndFightAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.EpicMode.FightEndedAsync(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Managers/EpicMode.cs:101:26",
+            "path": "Jondo.Unity.Server/Managers/EpicMode.cs",
+            "line": 101,
+            "name": "FightEndedAsync",
+            "display": "Jondo.Unity.Server.Managers.EpicMode.FightEndedAsync(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.EpicMode.FightEndedAsync(Jondo.Unity.World.Fights.FightInstance)",
+          "binding": "source"
+        },
+        {
+          "role": "call",
+          "site": {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14772
+          },
+          "from": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)\u001fJondo.Unity.Server/Handlers/FightHandler.cs:14760:35",
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 14760,
+            "name": "EndFightAsync",
+            "display": "Jondo.Unity.Server.Handlers.FightHandler.EndFightAsync(Jondo.Unity.World.Fights.FightInstance)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "target": {
+            "key": "Jondo.Unity.Server/Jondo.Unity.Server.csproj\u001fM:Jondo.Unity.Server.Managers.GargandiasWeek.Finish(Jondo.Unity.World.Fights.FightInstance,System.Boolean)\u001fJondo.Unity.Server/Managers/GargandiasWeek.cs:33:26",
+            "path": "Jondo.Unity.Server/Managers/GargandiasWeek.cs",
+            "line": 33,
+            "name": "Finish",
+            "display": "Jondo.Unity.Server.Managers.GargandiasWeek.Finish(Jondo.Unity.World.Fights.FightInstance, bool)",
+            "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+            "test": false
+          },
+          "targetDisplay": "Jondo.Unity.Server.Managers.GargandiasWeek.Finish(Jondo.Unity.World.Fights.FightInstance, bool)",
+          "binding": "source"
+        }
+      ]
+    }
+  ]
+}
