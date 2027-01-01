@@ -1,0 +1,54 @@
+{
+  "table": "WakfuNationLinks",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "WakfuNationLinks",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 114,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuNationLinks",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.SqliteNations(string)",
+        "line": 100
+      }
+    },
+    {
+      "name": "WakfuNationLinks",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 298,
+      "test": false,
+      "fragment": "FROM WakfuNationLinks",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Links(int, bool)",
+        "line": 297
+      }
+    },
+    {
+      "name": "WakfuNationLinks",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 304,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuNationLinks",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Link(int, int, bool, int?)",
+        "line": 301
+      }
+    },
+    {
+      "name": "WakfuNationLinks",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 306,
+      "test": false,
+      "fragment": "DELETE FROM WakfuNationLinks",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Link(int, int, bool, int?)",
+        "line": 301
+      }
+    }
+  ]
+}

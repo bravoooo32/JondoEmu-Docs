@@ -1,0 +1,140 @@
+{
+  "name": "ShopReceipts",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Account",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Ticket",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Offer",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Character",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Price",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Created",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": "unixepoch()",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_ShopReceipts_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "Account",
+              "Ticket"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+          "line": 45,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ShopWallet(string, bool, bool)",
+            "line": 28
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "ShopReceipts",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 117,
+      "test": false,
+      "fragment": "FROM ShopReceipts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Exchange(Jondo.Wakfu.Server.Shop.ShopRequest)",
+        "line": 86
+      }
+    },
+    {
+      "name": "ShopReceipts",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 125,
+      "test": false,
+      "fragment": "INSERT INTO ShopReceipts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Exchange(Jondo.Wakfu.Server.Shop.ShopRequest)",
+        "line": 86
+      }
+    },
+    {
+      "name": "ShopReceipts",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 45,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS ShopReceipts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ShopWallet(string, bool, bool)",
+        "line": 28
+      }
+    },
+    {
+      "name": "ShopReceipts",
+      "operation": "INDEX",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 47,
+      "test": false,
+      "fragment": "CREATE UNIQUE INDEX IF NOT EXISTS FreeClaims ON ShopReceipts(Account,Offer)",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ShopWallet(string, bool, bool)",
+        "line": 28
+      }
+    }
+  ],
+  "fullReferences": "../references/shopreceipts.json",
+  "lifecycle": []
+}

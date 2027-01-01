@@ -1,0 +1,102 @@
+{
+  "table": "WakfuFeats",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "WakfuFeats",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Ladders/SqliteFeats.cs",
+      "line": 18,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuFeats",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Ladders.SqliteFeats.SqliteFeats(string)",
+        "line": 11
+      }
+    },
+    {
+      "name": "WakfuFeats",
+      "operation": "INDEX",
+      "path": "Jondo.Wakfu.Server/Ladders/SqliteFeats.cs",
+      "line": 24,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS WakfuFeatsByDungeon ON WakfuFeats (Dungeon, At)",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Ladders.SqliteFeats.SqliteFeats(string)",
+        "line": 11
+      }
+    },
+    {
+      "name": "WakfuFeats",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Ladders/SqliteFeats.cs",
+      "line": 35,
+      "test": false,
+      "fragment": "FROM WakfuFeats",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Ladders.SqliteFeats.Of(int, System.DateTimeOffset, System.DateTimeOffset)",
+        "line": 30
+      }
+    },
+    {
+      "name": "WakfuFeats",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Ladders/SqliteFeats.cs",
+      "line": 57,
+      "test": false,
+      "fragment": "FROM WakfuFeats",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Ladders.SqliteFeats.Accounts(string, params object[])",
+        "line": 53
+      }
+    },
+    {
+      "name": "WakfuFeats",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Ladders/SqliteFeats.cs",
+      "line": 71,
+      "test": false,
+      "fragment": "JOIN WakfuFeats",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Ladders.SqliteFeats.RecordsOf(long)",
+        "line": 68
+      }
+    },
+    {
+      "name": "WakfuFeats",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Ladders/SqliteFeats.cs",
+      "line": 83,
+      "test": false,
+      "fragment": "INSERT INTO WakfuFeats",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Ladders.SqliteFeats.Add(Jondo.Wakfu.Server.Ladders.DungeonFeat)",
+        "line": 79
+      }
+    },
+    {
+      "name": "WakfuFeats",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Ladders/SqliteFeats.cs",
+      "line": 107,
+      "test": false,
+      "fragment": "JOIN WakfuFeats",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Ladders.SqliteFeats.DoneBy(long, System.DateTimeOffset)",
+        "line": 103
+      }
+    },
+    {
+      "name": "WakfuFeats",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Ladders/SqliteFeats.cs",
+      "line": 123,
+      "test": false,
+      "fragment": "JOIN WakfuFeats",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Ladders.SqliteFeats.Unpaid(long, System.DateTimeOffset)",
+        "line": 115
+      }
+    }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "name": "MarketplaceSales",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "Id",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "House",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Gid",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Quantity",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Price",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "SellerAccountId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "BuyerCharacterId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "SoldAt",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": [
+      {
+        "name": "idx_marketplace_sales_gid",
+        "unique": false,
+        "origin": "c",
+        "partial": false,
+        "columns": [
+          "Gid"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "House",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Gid",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Quantity",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Price",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "SellerAccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "BuyerCharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "SoldAt",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+          "line": 216,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.MarketplaceListings.Open()",
+            "line": 194
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 17,
+  "sampleReferences": [
+    {
+      "name": "MarketplaceSales",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Bots/SimulatedPlayer.Gear.cs",
+      "line": 661,
+      "test": false,
+      "fragment": "FROM MarketplaceSales",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.SimulatedPlayer.ReferencePrice(int)",
+        "line": 647
+      }
+    },
+    {
+      "name": "MarketplaceSales",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 382,
+      "test": false,
+      "fragment": "FROM MarketplaceSales",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.AveragePrice(int)",
+        "line": 374
+      }
+    },
+    {
+      "name": "MarketplaceSales",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 410,
+      "test": false,
+      "fragment": "FROM MarketplaceSales",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.AveragePrices()",
+        "line": 401
+      }
+    },
+    {
+      "name": "MarketplaceSales",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 911,
+      "test": false,
+      "fragment": "DELETE FROM MarketplaceSales",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.Restore(Jondo.Unity.Server.Managers.MarketplaceListings.Listing, long)",
+        "line": 899
+      }
+    },
+    {
+      "name": "MarketplaceSales",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 1012,
+      "test": false,
+      "fragment": "DELETE FROM MarketplaceSales",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.EraseAccount(long)",
+        "line": 1003
+      }
+    },
+    {
+      "name": "MarketplaceSales",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 1102,
+      "test": false,
+      "fragment": "INSERT INTO MarketplaceSales",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.WriteSale(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, Jondo.Unity.Server.Managers.MarketplaceListings.Listing, long, System.DateTime)",
+        "line": 1097
+      }
+    },
+    {
+      "name": "MarketplaceSales",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 216,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS MarketplaceSales",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.Open()",
+        "line": 194
+      }
+    },
+    {
+      "name": "MarketplaceSales",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 226,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS idx_marketplace_sales_gid ON MarketplaceSales(Gid)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.Open()",
+        "line": 194
+      }
+    },
+    {
+      "name": "MarketplaceSales",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/MarketplaceSystemPurchaseTests.cs",
+      "line": 64,
+      "test": true,
+      "fragment": "DELETE FROM MarketplaceSales",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.MarketplaceSystemPurchaseTests.Quota_and_bank_payment_are_committed_with_the_listing_under_concurrent_buyback()",
+        "line": 13
+      }
+    },
+    {
+      "name": "MarketplaceSales",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/MarketplaceTests.cs",
+      "line": 430,
+      "test": true,
+      "fragment": "INSERT INTO MarketplaceSales",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.MarketplaceTests.Average_prices_reply_uses_the_owners_framed_codec_and_preserves_live_int64_prices(bool)",
+        "line": 419
+      }
+    },
+    {
+      "name": "MarketplaceSales",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/MarketplaceTests.cs",
+      "line": 462,
+      "test": true,
+      "fragment": "UPDATE MarketplaceSales",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.MarketplaceTests.Average_prices_reply_uses_the_owners_framed_codec_and_preserves_live_int64_prices(bool)",
+        "line": 419
+      }
+    }
+  ],
+  "fullReferences": "../references/marketplacesales.json",
+  "lifecycle": []
+}

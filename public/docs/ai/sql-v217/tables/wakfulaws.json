@@ -1,0 +1,121 @@
+{
+  "name": "WakfuLaws",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Nation",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Laws",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+          "line": 108,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Nations.SqliteNations.SqliteNations(string)",
+            "line": 100
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 6,
+  "sampleReferences": [
+    {
+      "name": "WakfuLaws",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 193,
+      "test": false,
+      "fragment": "FROM WakfuLaws",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Laws(int)",
+        "line": 193
+      }
+    },
+    {
+      "name": "WakfuLaws",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 313,
+      "test": false,
+      "fragment": "FROM WakfuLaws",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.LawsOfElection(int)",
+        "line": 313
+      }
+    },
+    {
+      "name": "WakfuLaws",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 310,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuLaws",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.SetLaws(int, System.Collections.Generic.IReadOnlyCollection<long>, System.DateTimeOffset)",
+        "line": 309
+      }
+    },
+    {
+      "name": "WakfuLaws",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 108,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuLaws",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.SqliteNations(string)",
+        "line": 100
+      }
+    },
+    {
+      "name": "WakfuLaws",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 117,
+      "test": false,
+      "fragment": "ALTER TABLE WakfuLaws",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.SqliteNations(string)",
+        "line": 100
+      }
+    },
+    {
+      "name": "WakfuLaws",
+      "operation": "MIGRATION",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 117,
+      "test": false,
+      "fragment": "ADD Election INTEGER NOT NULL DEFAULT 0",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.SqliteNations(string)",
+        "line": 100
+      }
+    }
+  ],
+  "fullReferences": "../references/wakfulaws.json",
+  "lifecycle": []
+}

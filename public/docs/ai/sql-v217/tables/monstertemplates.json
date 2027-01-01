@@ -1,0 +1,261 @@
+{
+  "name": "MonsterTemplates",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "Id",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "NameId",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Look",
+        "type": "TEXT",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Data",
+        "type": "TEXT",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": []
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Data",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/World/ArchmonsterTests.cs",
+          "line": 136,
+          "method": {
+            "name": "Jondo.Unity.Tests.World.ArchmonsterTests.Unload()",
+            "line": 130
+          },
+          "test": true
+        },
+        {
+          "path": "Jondo.Unity.Tests/World/RareMonsterTemplateTests.cs",
+          "line": 108,
+          "method": {
+            "name": "Jondo.Unity.Tests.World.RareMonsterTemplateTests.A_second_read_uses_the_current_world_and_templates_do_not_borrow_the_json_document()",
+            "line": 101
+          },
+          "test": true
+        },
+        {
+          "path": "Jondo.Unity.Tests/World/WantedMonsterTests.cs",
+          "line": 98,
+          "method": {
+            "name": "Jondo.Unity.Tests.World.WantedMonsterTests.Unload()",
+            "line": 92
+          },
+          "test": true
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "NameId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Look",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Data",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/World/MonsterCatalogueTests.cs",
+          "line": 78,
+          "method": {
+            "name": "Jondo.Unity.Tests.World.MonsterCatalogueTests.Missing_values_do_not_shift_grade_positions_or_enable_unwritten_conditions()",
+            "line": 71
+          },
+          "test": true
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Data",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/World/RareMonsterTemplateTests.cs",
+          "line": 73,
+          "method": {
+            "name": "Jondo.Unity.Tests.World.RareMonsterTemplateTests.Spawn_projection_preserves_64_bit_flags_and_skips_invalid_rows_without_losing_later_ones()",
+            "line": 66
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 23,
+  "sampleReferences": [
+    {
+      "name": "MonsterTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidEnclave.cs",
+      "line": 277,
+      "test": false,
+      "fragment": "FROM MonsterTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidEnclave.ReadColoured(int)",
+        "line": 268
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidEnclave.cs",
+      "line": 278,
+      "test": false,
+      "fragment": "FROM MonsterTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidEnclave.ReadColoured(int)",
+        "line": 268
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/MonsterCatalogue.cs",
+      "line": 63,
+      "test": false,
+      "fragment": "FROM MonsterTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MonsterCatalogue.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 59
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+      "line": 615,
+      "test": true,
+      "fragment": "FROM MonsterTemplates",
+      "method": null
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/MonsterDropGradeTests.cs",
+      "line": 105,
+      "test": true,
+      "fragment": "FROM MonsterTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.MonsterDropGradeTests.HasMonster(int)",
+        "line": 99
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/ArchmonsterTests.cs",
+      "line": 136,
+      "test": true,
+      "fragment": "CREATE TABLE MonsterTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ArchmonsterTests.Unload()",
+        "line": 130
+      }
+    }
+  ],
+  "fullReferences": "../references/monstertemplates.json",
+  "lifecycle": []
+}

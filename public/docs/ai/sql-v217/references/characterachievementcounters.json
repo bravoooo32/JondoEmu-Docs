@@ -1,0 +1,894 @@
+{
+  "table": "CharacterAchievementCounters",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5714,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureProgressionTables()",
+        "line": 5698
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5767,
+      "test": false,
+      "fragment": "FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.LoadAchievementCounters(long)",
+        "line": 5757
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5789,
+      "test": false,
+      "fragment": "INSERT INTO CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SaveAchievementCounter(long, string, long, long)",
+        "line": 5780
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/IvoryExchange.cs",
+      "line": 44,
+      "test": false,
+      "fragment": "UPDATE CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.IvoryExchange.Pay(Microsoft.Data.Sqlite.SqliteConnection, long, long[], long, int, string)",
+        "line": 35
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/OsatopiaTrack.cs",
+      "line": 62,
+      "test": false,
+      "fragment": "INSERT INTO CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.OsatopiaTrack.Pay(Microsoft.Data.Sqlite.SqliteConnection, long, Jondo.Unity.Server.Managers.OsatopiaTrack.Step, bool, long, string)",
+        "line": 51
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/OsatopiaTrack.cs",
+      "line": 65,
+      "test": false,
+      "fragment": "FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.OsatopiaTrack.Pay(Microsoft.Data.Sqlite.SqliteConnection, long, Jondo.Unity.Server.Managers.OsatopiaTrack.Step, bool, long, string)",
+        "line": 51
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/OsatopiaTrack.cs",
+      "line": 86,
+      "test": false,
+      "fragment": "INSERT INTO CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.OsatopiaTrack.PayLeague(Microsoft.Data.Sqlite.SqliteConnection, long, long, long, string, string)",
+        "line": 79
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/OsatopiaTrack.cs",
+      "line": 144,
+      "test": false,
+      "fragment": "INSERT INTO CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.OsatopiaTrack.ClaimMiaou(Microsoft.Data.Sqlite.SqliteConnection, long, long, int[], long, string)",
+        "line": 129
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/MiningWorkshopFlowTests.cs",
+      "line": 144,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.MiningWorkshopFlowTests.Clean(long)",
+        "line": 136
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/AlmanaxActivityVisibilityTests.cs",
+      "line": 164,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.AlmanaxActivityVisibilityTests.Clean()",
+        "line": 159
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/AlmanaxAuxiliaryFlowTests.cs",
+      "line": 43,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.AlmanaxAuxiliaryFlowTests.Clean()",
+        "line": 36
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/AlmanaxCalendarActivityTests.cs",
+      "line": 195,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.AlmanaxCalendarActivityTests.Clean()",
+        "line": 188
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/AlmanaxOfferingTests.cs",
+      "line": 41,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.AlmanaxOfferingTests.Clean()",
+        "line": 34
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/AlmanaxTreasureFlowTests.cs",
+      "line": 48,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.AlmanaxTreasureFlowTests.Clean()",
+        "line": 37
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/BrotherhoodLividHeartsTests.cs",
+      "line": 109,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.BrotherhoodLividHeartsTests.Clean()",
+        "line": 105
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/BrotherhoodNecronyxTests.cs",
+      "line": 70,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.BrotherhoodNecronyxTests.Clean()",
+        "line": 66
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/BrotherhoodOceanLootTests.cs",
+      "line": 58,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.BrotherhoodOceanLootTests.Clean()",
+        "line": 54
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/BrotherhoodQuestNpcVisibilityTests.cs",
+      "line": 91,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.BrotherhoodQuestNpcVisibilityTests.Clean()",
+        "line": 87
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/BrotherhoodShamanRitualTests.cs",
+      "line": 123,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.BrotherhoodShamanRitualTests.Clean()",
+        "line": 120
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/CrocabuliaEggQuestTests.cs",
+      "line": 138,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.CrocabuliaEggQuestTests.Clean()",
+        "line": 130
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/FrigostBountyPresentationTests.cs",
+      "line": 74,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.FrigostBountyPresentationTests.Clean(long)",
+        "line": 67
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/FrigostReviewMigrationTests.cs",
+      "line": 47,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.FrigostReviewMigrationTests.Clean(long)",
+        "line": 40
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/FrigostVaccinationQuestTests.cs",
+      "line": 119,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.FrigostVaccinationQuestTests.Clean()",
+        "line": 112
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/FrigostVillageOpinionsQuestTests.cs",
+      "line": 96,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.FrigostVillageOpinionsQuestTests.Clean()",
+        "line": 89
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/KraloveReportQuestTests.cs",
+      "line": 97,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.KraloveReportQuestTests.Clean()",
+        "line": 89
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/LinkedQuestDoneBeforeTests.cs",
+      "line": 86,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.LinkedQuestDoneBeforeTests.Clean()",
+        "line": 81
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/LostDreamTests.cs",
+      "line": 161,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.LostDreamTests.Clean()",
+        "line": 153
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/NewHeirTests.cs",
+      "line": 263,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.NewHeirTests.Clean()",
+        "line": 255
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/QuestCraftProgressTests.cs",
+      "line": 65,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.QuestCraftProgressTests.Clean()",
+        "line": 61
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/QuestTitleRewardTests.cs",
+      "line": 108,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.QuestTitleRewardTests.Clean()",
+        "line": 96
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/RebirthTests.cs",
+      "line": 181,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.RebirthTests.Clean()",
+        "line": 173
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/SharedReplyTests.cs",
+      "line": 56,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SharedReplyTests.Clean()",
+        "line": 48
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/SidimoteCandyTests.cs",
+      "line": 116,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SidimoteCandyTests.Clean()",
+        "line": 113
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/SidimoteCemeteryTests.cs",
+      "line": 232,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SidimoteCemeteryTests.Clean()",
+        "line": 229
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/SidimoteMemoryLaboratoryTests.cs",
+      "line": 153,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SidimoteMemoryLaboratoryTests.Clean()",
+        "line": 150
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/SleepingBeastTests.cs",
+      "line": 130,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SleepingBeastTests.Clean()",
+        "line": 122
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/SufokiaProfessionQuestTests.cs",
+      "line": 145,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SufokiaProfessionQuestTests.Clean()",
+        "line": 140
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TebesEvilForestTests.cs",
+      "line": 108,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesEvilForestTests.Clean()",
+        "line": 104
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TebesGisgoulWageQuestTests.cs",
+      "line": 111,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesGisgoulWageQuestTests.Clean()",
+        "line": 107
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TebesOcreAmberTests.cs",
+      "line": 379,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesOcreAmberTests.Clean()",
+        "line": 373
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TebesOtomaiAccessTests.cs",
+      "line": 143,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesOtomaiAccessTests.Clean()",
+        "line": 139
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TebesRiktusQuestTests.cs",
+      "line": 208,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesRiktusQuestTests.Clean()",
+        "line": 204
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TebesSidimoteChainTests.cs",
+      "line": 255,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesSidimoteChainTests.Clean()",
+        "line": 251
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TebesSidimoteCultTests.cs",
+      "line": 159,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesSidimoteCultTests.Clean()",
+        "line": 155
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+      "line": 15,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.LeagueNeedsTheFirstQuestAndFiveWinsAndPaysBothRewardsOnce()",
+        "line": 9
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+      "line": 45,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.MiaouNeedsAllOtherDistinctSpeciesOnTheCarriageMapAndCannotBeFarmed()",
+        "line": 39
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+      "line": 76,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.ProofFirstStillNeedsTheTrackAndEachClaimPaysOnlyOnce(int, int, int, int)",
+        "line": 64
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TimeBirdTests.cs",
+      "line": 157,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TimeBirdTests.Clean()",
+        "line": 149
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TutorialLineageTests.cs",
+      "line": 89,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TutorialLineageTests.Clean()",
+        "line": 81
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/ValoniaBoundedHarvestTests.cs",
+      "line": 87,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.ValoniaBoundedHarvestTests.Clean(long)",
+        "line": 83
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/VulkaniaBloodTests.cs",
+      "line": 118,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.VulkaniaBloodTests.Clean(long)",
+        "line": 112
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/VulkaniaClanTests.cs",
+      "line": 185,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.VulkaniaClanTests.Clean(long)",
+        "line": 179
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/VulkaniaHeroTests.cs",
+      "line": 276,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.VulkaniaHeroTests.Clean(long)",
+        "line": 270
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/VulkaniaInvestigationTests.cs",
+      "line": 307,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.VulkaniaInvestigationTests.Clean(long)",
+        "line": 301
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/VulkaniaSafariTests.cs",
+      "line": 183,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.VulkaniaSafariTests.Clean(long)",
+        "line": 177
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/VulkaniaShellTests.cs",
+      "line": 163,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.VulkaniaShellTests.Clean(long)",
+        "line": 157
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/WalkingOnEggsTests.cs",
+      "line": 319,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.WalkingOnEggsTests.ClearCharacter()",
+        "line": 312
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/WantedHarebourgTests.cs",
+      "line": 99,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.WantedHarebourgTests.ClearCharacterProgress()",
+        "line": 91
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/WantedNoticeHandInTests.cs",
+      "line": 175,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.WantedNoticeHandInTests.Clear(long)",
+        "line": 167
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/WillfreyDaggerReturnTests.cs",
+      "line": 94,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.WillfreyDaggerReturnTests.Clean()",
+        "line": 86
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/XeloriumFraktalLootTests.cs",
+      "line": 64,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.XeloriumFraktalLootTests.Clean()",
+        "line": 60
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/XeloriumHourglassLootTests.cs",
+      "line": 58,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.XeloriumHourglassLootTests.Clean()",
+        "line": 54
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/AchievementStateFlowTests.cs",
+      "line": 353,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.AchievementStateFlowTests.Clear()",
+        "line": 349
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/CompanionAchievementsTests.cs",
+      "line": 32,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.CompanionAchievementsTests.Forget()",
+        "line": 24
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/EmoteLearningFlowTests.cs",
+      "line": 133,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.EmoteLearningFlowTests.Clean(long)",
+        "line": 123
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/ProgressionFlowTests.cs",
+      "line": 49,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.ProgressionFlowTests.Forget()",
+        "line": 41
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/ProgressionPersistenceTests.cs",
+      "line": 33,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.ProgressionPersistenceTests.Forget()",
+        "line": 25
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/IvoryExchangeTests.cs",
+      "line": 32,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.IvoryExchangeTests.World()",
+        "line": 27
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/IvoryExchangeTests.cs",
+      "line": 33,
+      "test": true,
+      "fragment": "INSERT INTO CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.IvoryExchangeTests.World()",
+        "line": 27
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/IvoryExchangeTests.cs",
+      "line": 55,
+      "test": true,
+      "fragment": "FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.IvoryExchangeTests.CompleteRegionalLotsOnlyAndNoReplay()",
+        "line": 46
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/IvoryExchangeTests.cs",
+      "line": 56,
+      "test": true,
+      "fragment": "FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.IvoryExchangeTests.CompleteRegionalLotsOnlyAndNoReplay()",
+        "line": 46
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/IvoryExchangeTests.cs",
+      "line": 66,
+      "test": true,
+      "fragment": "FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.IvoryExchangeTests.StaleBalanceAndWrongStackRollBackTheWholeExchange()",
+        "line": 60
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/ValoniaAfterClickFightTests.cs",
+      "line": 355,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ValoniaAfterClickFightTests.Clean()",
+        "line": 349
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/ValoniaFollowerHarvestTests.cs",
+      "line": 391,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ValoniaFollowerHarvestTests.Fixture.Dispose()",
+        "line": 372
+      }
+    }
+  ]
+}

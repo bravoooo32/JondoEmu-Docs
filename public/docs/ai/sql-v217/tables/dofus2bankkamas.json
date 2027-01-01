@@ -1,0 +1,154 @@
+{
+  "name": "Dofus2BankKamas",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Kamas",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs",
+          "line": 221,
+          "method": null,
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Kamas",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+          "line": 82,
+          "method": null,
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 10,
+  "sampleReferences": [
+    {
+      "name": "Dofus2BankKamas",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Bank.cs",
+      "line": 22,
+      "test": false,
+      "fragment": "FROM Dofus2BankKamas",
+      "method": null
+    },
+    {
+      "name": "Dofus2BankKamas",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Bank.cs",
+      "line": 29,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Dofus2BankKamas",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Bank.Vault.Pay(long)",
+        "line": 24
+      }
+    },
+    {
+      "name": "Dofus2BankKamas",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2WorldMove.cs",
+      "line": 279,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2BankKamas",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2WorldMove.Joining.Pay(long, long)",
+        "line": 275
+      }
+    },
+    {
+      "name": "Dofus2BankKamas",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs",
+      "line": 221,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2BankKamas",
+      "method": null
+    },
+    {
+      "name": "Dofus2BankKamas",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2CommerceTests.cs",
+      "line": 166,
+      "test": true,
+      "fragment": "DELETE FROM Dofus2BankKamas",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2CommerceTests.Dispose()",
+        "line": 154
+      }
+    },
+    {
+      "name": "Dofus2BankKamas",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2EstatesFlowTests.cs",
+      "line": 389,
+      "test": true,
+      "fragment": "FROM Dofus2BankKamas",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2EstatesFlowTests.Banked(long)",
+        "line": 389
+      }
+    },
+    {
+      "name": "Dofus2BankKamas",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 82,
+      "test": true,
+      "fragment": "CREATE TABLE Dofus2BankKamas",
+      "method": null
+    }
+  ],
+  "fullReferences": "../references/dofus2bankkamas.json",
+  "lifecycle": []
+}

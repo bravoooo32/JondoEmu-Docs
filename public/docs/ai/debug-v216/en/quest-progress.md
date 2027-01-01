@@ -15,6 +15,10 @@ Candidate tests not run:
 
 Data: content/quests/objectives.json; world.db: CharacterQuests.
 
+SQL V217: [CharacterQuests](../../sql-v217/tables/characterquests.md)
+
+
+
 V212 detailed guide: [V212](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/topics/en/diag-quest-stuck.md).
 
 [V214 impact (optional)](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/impact/topics/quest-progress.json).

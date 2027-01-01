@@ -1,0 +1,85 @@
+{
+  "name": "Dofus2ChatChannels",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Off",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Dofus2/Dofus2ChatChannels.cs",
+          "line": 46,
+          "method": {
+            "name": "Jondo.Unity.Server.Dofus2.Dofus2ChatChannels.Connect()",
+            "line": 41
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "Dofus2ChatChannels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2ChatChannels.cs",
+      "line": 57,
+      "test": false,
+      "fragment": "FROM Dofus2ChatChannels",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2ChatChannels.Read(long)",
+        "line": 51
+      }
+    },
+    {
+      "name": "Dofus2ChatChannels",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2ChatChannels.cs",
+      "line": 67,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Dofus2ChatChannels",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2ChatChannels.Write(long, System.Collections.Generic.HashSet<uint>)",
+        "line": 63
+      }
+    },
+    {
+      "name": "Dofus2ChatChannels",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2ChatChannels.cs",
+      "line": 46,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2ChatChannels",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2ChatChannels.Connect()",
+        "line": 41
+      }
+    }
+  ],
+  "fullReferences": "../references/dofus2chatchannels.json",
+  "lifecycle": []
+}

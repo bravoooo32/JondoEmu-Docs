@@ -1,0 +1,402 @@
+{
+  "table": "SpellLevels",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 11456,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.SeVaAlCruzarlo(Jondo.Unity.World.Fights.Buff)",
+        "line": 11445
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 11471,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.SeVaAlCruzarlo(Jondo.Unity.World.Fights.Buff)",
+        "line": 11445
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 15441,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.LimitesDe(int, int)",
+        "line": 15423
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 15495,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.LimitesDeGrado(int, int)",
+        "line": 15478
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Handlers/TaxCollectorEquipmentHandler.cs",
+      "line": 267,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.TaxCollectorHandler.SpellOfLevel(int)",
+        "line": 255
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 637,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS idx_spelllevels_hechizo ON SpellLevels(SpellId, Grade)",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 638,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS idx_spelllevels_nivel ON SpellLevels(SpellId, MinPlayerLevel)",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 684,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4675,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureSpellsSeeded(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 4607
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4798,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.ExistingSpellGrade(Microsoft.Data.Sqlite.SqliteConnection, int, int)",
+        "line": 4790
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 6547,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.LeerHechizoDeLaBase(int, int)",
+        "line": 6541
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 6743,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.GetSpellMinPlayerLevel(int)",
+        "line": 6736
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DreamSpells.cs",
+      "line": 94,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DreamSpells.LevelOf(int)",
+        "line": 86
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DreamSpells.cs",
+      "line": 122,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DreamSpells.FirstLevelOf(int)",
+        "line": 120
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidEfedra.cs",
+      "line": 484,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidEfedra.SpellOfLevel(int)",
+        "line": 484
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidEfedra.cs",
+      "line": 488,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidEfedra.WaysOf(int)",
+        "line": 487
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidEfedra.cs",
+      "line": 489,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidEfedra.WaysOf(int)",
+        "line": 487
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/LearnedSpells.cs",
+      "line": 178,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.LearnedSpells.SpellOfLevel(long)",
+        "line": 172
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/PlayerSpells.cs",
+      "line": 74,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.PlayerSpells.Load()",
+        "line": 40
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/PlayerSpells.cs",
+      "line": 95,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.PlayerSpells.Load()",
+        "line": 40
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/SpellCriteria.cs",
+      "line": 163,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SpellCriteria.Load()",
+        "line": 150
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/SpellEffects.cs",
+      "line": 332,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SpellEffects.CapsOneOnEveryGrade(int, int)",
+        "line": 324
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/SpellEffects.cs",
+      "line": 478,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SpellEffects.GoesThroughPrisons(int, int)",
+        "line": 462
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/SpellEffects.cs",
+      "line": 577,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SpellEffects.Leer(int, int)",
+        "line": 543
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/SpellEffects.cs",
+      "line": 783,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SpellEffects.GradoDe(int, int)",
+        "line": 776
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/SpellTable.cs",
+      "line": 110,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SpellTable.LoadGrades()",
+        "line": 102
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Summons.cs",
+      "line": 606,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Summons.HechizoDe(Microsoft.Data.Sqlite.SqliteConnection, int)",
+        "line": 602
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/SpellCatalogue.cs",
+      "line": 205,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.SpellCatalogue.Dead()",
+        "line": 192
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/SpellCatalogue.cs",
+      "line": 277,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.SpellCatalogue.All()",
+        "line": 267
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/SpellCatalogue.cs",
+      "line": 399,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.SpellCatalogue.Level(int, int)",
+        "line": 391
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Combat/ChallengeInvalidationTests.cs",
+      "line": 202,
+      "test": true,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ChallengeInvalidationTests.Every_2877_row_of_the_data_fails_the_challenge_it_names()",
+        "line": 191
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Combat/DreamSpellTests.cs",
+      "line": 87,
+      "test": true,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DreamSpellTests.GradeOneOf(int)",
+        "line": 82
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Combat/ShieldTests.cs",
+      "line": 72,
+      "test": true,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ShieldTests.Every_catalogue_shield_row_works_at_every_spell_grade()",
+        "line": 64
+      }
+    }
+  ]
+}

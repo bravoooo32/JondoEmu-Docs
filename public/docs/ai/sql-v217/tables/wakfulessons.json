@@ -1,0 +1,105 @@
+{
+  "name": "WakfuLessons",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Account",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Lesson",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_WakfuLessons_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "Account",
+              "Lesson",
+              "Id"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Looks/SqliteLooks.cs",
+          "line": 52,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Looks.SqliteLooks.SqliteLooks(string)",
+            "line": 48
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "WakfuLessons",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Looks/SqliteLooks.cs",
+      "line": 60,
+      "test": false,
+      "fragment": "FROM WakfuLessons",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Looks.SqliteLooks.Learnt(long, Jondo.Wakfu.Server.Looks.Lesson)",
+        "line": 59
+      }
+    },
+    {
+      "name": "WakfuLessons",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Looks/SqliteLooks.cs",
+      "line": 63,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO WakfuLessons",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Looks.SqliteLooks.Learn(long, Jondo.Wakfu.Server.Looks.Lesson, int)",
+        "line": 62
+      }
+    },
+    {
+      "name": "WakfuLessons",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Looks/SqliteLooks.cs",
+      "line": 52,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuLessons",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Looks.SqliteLooks.SqliteLooks(string)",
+        "line": 48
+      }
+    }
+  ],
+  "fullReferences": "../references/wakfulessons.json",
+  "lifecycle": []
+}

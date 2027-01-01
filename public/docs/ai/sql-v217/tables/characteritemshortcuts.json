@@ -1,0 +1,291 @@
+{
+  "name": "CharacterItemShortcuts",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Slot",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Kind",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ItemGid",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ItemUid",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "PresetUuid",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "SpellId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "SmileyId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "EmoteId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Enable",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ObjectGid",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "OutfitUuid",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterItemShortcuts_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "Slot"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Database/ShortcutRows.cs",
+          "line": 10,
+          "method": null,
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Slot",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Shortcut",
+            "type": "BLOB",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterItemShortcuts_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "Slot"
+            ]
+          }
+        ]
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server.Tests/ShortcutRowsMigrationTests.cs",
+          "line": 13,
+          "method": null,
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 13,
+  "sampleReferences": [
+    {
+      "name": "CharacterItemShortcuts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Database/Migrations/ShortcutRowsMigration.cs",
+      "line": 47,
+      "test": false,
+      "fragment": "FROM CharacterItemShortcuts",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.ShortcutRowsMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 10
+      }
+    },
+    {
+      "name": "CharacterItemShortcuts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Database/ShortcutRows.cs",
+      "line": 58,
+      "test": false,
+      "fragment": "FROM CharacterItemShortcuts",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.ShortcutRows.Read(Microsoft.Data.Sqlite.SqliteConnection, long, Microsoft.Data.Sqlite.SqliteTransaction?)",
+        "line": 52
+      }
+    },
+    {
+      "name": "CharacterItemShortcuts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Database/ShortcutRows.cs",
+      "line": 42,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO CharacterItemShortcuts",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.ShortcutRows.Put(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long, Jondo.Unity.Protocol.Game.Shortcut)",
+        "line": 26
+      }
+    },
+    {
+      "name": "CharacterItemShortcuts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ItemShortcuts.cs",
+      "line": 75,
+      "test": false,
+      "fragment": "DELETE FROM CharacterItemShortcuts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ItemShortcuts.Delete(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long, int?)",
+        "line": 71
+      }
+    },
+    {
+      "name": "CharacterItemShortcuts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Database/Migrations/ShortcutRowsMigration.cs",
+      "line": 26,
+      "test": false,
+      "fragment": "ALTER TABLE CharacterItemShortcuts",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.ShortcutRowsMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 10
+      }
+    },
+    {
+      "name": "CharacterItemShortcuts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Database/ShortcutRows.cs",
+      "line": 10,
+      "test": false,
+      "fragment": "CREATE TABLE CharacterItemShortcuts",
+      "method": null
+    },
+    {
+      "name": "CharacterItemShortcuts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ShortcutRowsMigrationTests.cs",
+      "line": 13,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterItemShortcuts",
+      "method": null
+    },
+    {
+      "name": "CharacterItemShortcuts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShortcutRowsMigrationTests.cs",
+      "line": 24,
+      "test": true,
+      "fragment": "INSERT INTO CharacterItemShortcuts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShortcutRowsMigrationTests.Both_profiles_upgrade_the_same_historical_bytes_to_the_same_ordered_bars()",
+        "line": 17
+      }
+    },
+    {
+      "name": "CharacterItemShortcuts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShortcutRowsMigrationTests.cs",
+      "line": 51,
+      "test": true,
+      "fragment": "INSERT INTO CharacterItemShortcuts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShortcutRowsMigrationTests.Bad_second_slot_preserves_original_bytes_and_ledger_for_retry(string)",
+        "line": 40
+      }
+    }
+  ],
+  "fullReferences": "../references/characteritemshortcuts.json",
+  "lifecycle": []
+}

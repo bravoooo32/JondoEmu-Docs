@@ -1,0 +1,236 @@
+{
+  "name": "NpcSpawns",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "Id",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "MapId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "NpcId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "CellId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Orientation",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "BoneId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Look",
+        "type": "TEXT",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": []
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "MapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "NpcId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CellId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Orientation",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "BoneId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Look",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+          "line": 583,
+          "method": {
+            "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "line": 23
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "name": "NpcSpawns",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 6775,
+      "test": false,
+      "fragment": "FROM NpcSpawns",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.GetMapWithMostNpcSpawns()",
+        "line": 6766
+      }
+    },
+    {
+      "name": "NpcSpawns",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+      "line": 222,
+      "test": false,
+      "fragment": "FROM NpcSpawns",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Npcs.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 218
+      }
+    },
+    {
+      "name": "NpcSpawns",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 646,
+      "test": false,
+      "fragment": "DELETE FROM NpcSpawns",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "NpcSpawns",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 583,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS NpcSpawns",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "NpcSpawns",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/ContributorStatuesTests.cs",
+      "line": 35,
+      "test": true,
+      "fragment": "FROM NpcSpawns",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ContributorStatuesTests.Placed()",
+        "line": 28
+      }
+    }
+  ],
+  "fullReferences": "../references/npcspawns.json",
+  "lifecycle": [
+    {
+      "text": "Static SQL rows load into the in-memory map index; absorbed vendors are skipped; Vendors.PlacementOf may override cell and orientation.",
+      "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+      "line": 218
+    },
+    {
+      "text": "The manager also loads placements from content layers; rows are not limited to NpcSpawns. Authored placements may coexist with SQL rows; non-authored placements on maps already populated by SQL are skipped.",
+      "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+      "line": 351
+    },
+    {
+      "text": "Content placements are checked against NpcTemplates and MapPositions when the sets are available.",
+      "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+      "line": 373
+    },
+    {
+      "text": "Authored and official content paths: content/npcs/spawns.json and content/npcs/official.json; measured layer datos/npcs_reales.json. Check the content source before editing SQLite.",
+      "path": "Jondo.Unity.World/Content/NpcSpawnContent.cs",
+      "line": 104
+    },
+    {
+      "text": "A particular historical SQL row is deleted by startup initialization. Inspect startup migrations/seeding before editing a placement; restart/reload is required to rebuild the cached index.",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 642
+    }
+  ]
+}

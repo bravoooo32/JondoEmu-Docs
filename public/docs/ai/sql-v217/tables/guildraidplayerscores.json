@@ -1,0 +1,113 @@
+{
+  "name": "GuildRaidPlayerScores",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Week",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "RaidId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          },
+          {
+            "name": "Best",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_GuildRaidPlayerScores_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "Week",
+              "RaidId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/GuildRaidRewards.cs",
+          "line": 42,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.GuildRaidRewards.Open()",
+            "line": 36
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "GuildRaidPlayerScores",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidRewards.cs",
+      "line": 65,
+      "test": false,
+      "fragment": "FROM GuildRaidPlayerScores",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidRewards.BestScores(long, System.DateTimeOffset)",
+        "line": 61
+      }
+    },
+    {
+      "name": "GuildRaidPlayerScores",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidRewards.cs",
+      "line": 90,
+      "test": false,
+      "fragment": "INSERT INTO GuildRaidPlayerScores",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidRewards.RecordRun(long, int, long, System.DateTimeOffset)",
+        "line": 82
+      }
+    },
+    {
+      "name": "GuildRaidPlayerScores",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidRewards.cs",
+      "line": 42,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildRaidPlayerScores",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidRewards.Open()",
+        "line": 36
+      }
+    }
+  ],
+  "fullReferences": "../references/guildraidplayerscores.json",
+  "lifecycle": []
+}

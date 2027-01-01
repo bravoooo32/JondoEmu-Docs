@@ -1,0 +1,402 @@
+{
+  "name": "Servers",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "Id",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "Name",
+        "type": "TEXT",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Type",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "1",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Status",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "3",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Joinable",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "IsDefault",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": []
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Name",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Type",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "1",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Status",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "3",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Joinable",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "IsDefault",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+          "line": 180,
+          "method": {
+            "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "line": 23
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Name",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Type",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Status",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Joinable",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "IsDefault",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+          "line": 207,
+          "method": {
+            "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.CreateWorld()",
+            "line": 202
+          },
+          "test": true
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Name",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Type",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "1",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Status",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "3",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Joinable",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "IsDefault",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Sessions/ServerIdMigrationTests.cs",
+          "line": 20,
+          "method": {
+            "name": "Jondo.Unity.Tests.Sessions.ServerIdMigrationTests.World()",
+            "line": 14
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 31,
+  "sampleReferences": [
+    {
+      "name": "Servers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 2086,
+      "test": false,
+      "fragment": "FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SeedServers(Microsoft.Data.Sqlite.SqliteConnection, int, bool)",
+        "line": 2077
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 2224,
+      "test": false,
+      "fragment": "FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.GetServers()",
+        "line": 2214
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 2110,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SeedServers(Microsoft.Data.Sqlite.SqliteConnection, int, bool)",
+        "line": 2077
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 2125,
+      "test": false,
+      "fragment": "UPDATE Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SeedServers(Microsoft.Data.Sqlite.SqliteConnection, int, bool)",
+        "line": 2077
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 2127,
+      "test": false,
+      "fragment": "UPDATE Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SeedServers(Microsoft.Data.Sqlite.SqliteConnection, int, bool)",
+        "line": 2077
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 180,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 201,
+      "test": false,
+      "fragment": "ALTER TABLE Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 201,
+      "test": false,
+      "fragment": "ADD COLUMN {column}",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 70,
+      "test": true,
+      "fragment": "FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_characters_exchange_archives_and_pending_quotes_atomically()",
+        "line": 26
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 71,
+      "test": true,
+      "fragment": "FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_characters_exchange_archives_and_pending_quotes_atomically()",
+        "line": 26
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 112,
+      "test": true,
+      "fragment": "FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_the_jobs_and_the_bank_of_an_account()",
+        "line": 85
+      }
+    }
+  ],
+  "fullReferences": "../references/servers.json",
+  "lifecycle": []
+}

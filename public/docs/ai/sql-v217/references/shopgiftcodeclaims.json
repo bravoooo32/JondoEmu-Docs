@@ -1,0 +1,54 @@
+{
+  "table": "ShopGiftCodeClaims",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "ShopGiftCodeClaims",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs",
+      "line": 65,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS ShopGiftCodeClaims",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopGiftCodeStore.EnsureSchema()",
+        "line": 44
+      }
+    },
+    {
+      "name": "ShopGiftCodeClaims",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs",
+      "line": 69,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_ShopGiftCodeClaims_Account ON ShopGiftCodeClaims(AccountId)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopGiftCodeStore.EnsureSchema()",
+        "line": 44
+      }
+    },
+    {
+      "name": "ShopGiftCodeClaims",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs",
+      "line": 153,
+      "test": false,
+      "fragment": "FROM ShopGiftCodeClaims",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopGiftCodeStore.Redeem(long, string?)",
+        "line": 139
+      }
+    },
+    {
+      "name": "ShopGiftCodeClaims",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs",
+      "line": 189,
+      "test": false,
+      "fragment": "INSERT INTO ShopGiftCodeClaims",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopGiftCodeStore.Redeem(long, string?)",
+        "line": 139
+      }
+    }
+  ]
+}

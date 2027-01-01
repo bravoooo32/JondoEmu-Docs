@@ -1,0 +1,42 @@
+{
+  "table": "CharacterOrnaments36",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterOrnaments36",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/EarnedWardrobe.cs",
+      "line": 34,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterOrnaments36",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EarnedWardrobe.Grant(long, System.Collections.Generic.IEnumerable<int>)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterOrnaments36",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/EarnedWardrobe.cs",
+      "line": 37,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO CharacterOrnaments36",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EarnedWardrobe.Grant(long, System.Collections.Generic.IEnumerable<int>)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterOrnaments36",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/EarnedWardrobe.cs",
+      "line": 91,
+      "test": false,
+      "fragment": "FROM CharacterOrnaments36",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EarnedWardrobe.Read(Microsoft.Data.Sqlite.SqliteConnection, long, System.DateTimeOffset)",
+        "line": 72
+      }
+    }
+  ]
+}

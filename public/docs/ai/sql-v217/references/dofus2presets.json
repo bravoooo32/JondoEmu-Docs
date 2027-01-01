@@ -1,0 +1,87 @@
+{
+  "table": "Dofus2Presets",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Dofus2Presets",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Presets.cs",
+      "line": 38,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Presets",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Presets.Open()",
+        "line": 33
+      }
+    },
+    {
+      "name": "Dofus2Presets",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Presets.cs",
+      "line": 49,
+      "test": false,
+      "fragment": "FROM Dofus2Presets",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Presets.Of(Jondo.Unity.Server.Dofus2.Dofus2Player)",
+        "line": 44
+      }
+    },
+    {
+      "name": "Dofus2Presets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Presets.cs",
+      "line": 70,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Dofus2Presets",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Presets.Save(Jondo.Unity.Server.Dofus2.Dofus2Player, Jondo.Unity.Server.Dofus2.Dofus2Presets.Kept)",
+        "line": 65
+      }
+    },
+    {
+      "name": "Dofus2Presets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Presets.cs",
+      "line": 131,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2Presets",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Presets.DeleteAsync(Jondo.Unity.Server.Dofus2.Dofus2Player, int)",
+        "line": 121
+      }
+    },
+    {
+      "name": "Dofus2Presets",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 79,
+      "test": true,
+      "fragment": "CREATE TABLE Dofus2Presets",
+      "method": null
+    },
+    {
+      "name": "Dofus2Presets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 127,
+      "test": true,
+      "fragment": "INSERT INTO Dofus2Presets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    },
+    {
+      "name": "Dofus2Presets",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 246,
+      "test": true,
+      "fragment": "FROM Dofus2Presets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_players_of_a_second_world_join_those_of_the_first()",
+        "line": 217
+      }
+    }
+  ]
+}

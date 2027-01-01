@@ -1,0 +1,138 @@
+{
+  "table": "HouseChestCodes",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "HouseChestCodes",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 196,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS HouseChestCodes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    },
+    {
+      "name": "HouseChestCodes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 244,
+      "test": false,
+      "fragment": "FROM HouseChestCodes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    },
+    {
+      "name": "HouseChestCodes",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 245,
+      "test": false,
+      "fragment": "DROP TABLE HouseChestCodes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    },
+    {
+      "name": "HouseChestCodes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 315,
+      "test": false,
+      "fragment": "UPDATE OR IGNORE HouseChestCodes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.MoveToTheirDoors()",
+        "line": 291
+      }
+    },
+    {
+      "name": "HouseChestCodes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 316,
+      "test": false,
+      "fragment": "DELETE FROM HouseChestCodes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.MoveToTheirDoors()",
+        "line": 291
+      }
+    },
+    {
+      "name": "HouseChestCodes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 501,
+      "test": false,
+      "fragment": "FROM HouseChestCodes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.ChestCodeOf(long, int, int, int)",
+        "line": 493
+      }
+    },
+    {
+      "name": "HouseChestCodes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 633,
+      "test": false,
+      "fragment": "DELETE FROM HouseChestCodes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.SetChestCodeAsync(long, int, int, int, long, string)",
+        "line": 616
+      }
+    },
+    {
+      "name": "HouseChestCodes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 634,
+      "test": false,
+      "fragment": "INSERT INTO HouseChestCodes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.SetChestCodeAsync(long, int, int, int, long, string)",
+        "line": 616
+      }
+    },
+    {
+      "name": "HouseChestCodes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 767,
+      "test": false,
+      "fragment": "DELETE FROM HouseChestCodes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.BuyAsync(long, int, int, long, long, long, long, long)",
+        "line": 738
+      }
+    },
+    {
+      "name": "HouseChestCodes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 896,
+      "test": false,
+      "fragment": "DELETE FROM HouseChestCodes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.Forget(long, int)",
+        "line": 881
+      }
+    },
+    {
+      "name": "HouseChestCodes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/HouseStreetTests.cs",
+      "line": 236,
+      "test": true,
+      "fragment": "INSERT INTO HouseChestCodes",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.HouseStreetTests.A_house_saved_under_its_second_door_moves_and_keeps_its_street()",
+        "line": 220
+      }
+    }
+  ]
+}

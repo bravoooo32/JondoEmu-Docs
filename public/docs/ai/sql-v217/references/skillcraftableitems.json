@@ -1,0 +1,18 @@
+{
+  "table": "SkillCraftableItems",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "SkillCraftableItems",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1048,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS SkillCraftableItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureProfessionCatalogSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1019
+      }
+    }
+  ]
+}

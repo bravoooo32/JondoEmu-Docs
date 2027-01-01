@@ -1,0 +1,213 @@
+{
+  "name": "Subareas",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "Id",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "Monsters",
+        "type": "TEXT",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": []
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Monsters",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+          "line": 659,
+          "method": {
+            "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "line": 23
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Monsters",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/World/SubareaGroupSeedTests.cs",
+          "line": 18,
+          "method": {
+            "name": "Jondo.Unity.Tests.World.SubareaGroupSeedTests.Only_a_subarea_without_a_single_group_is_given_some()",
+            "line": 11
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 9,
+  "sampleReferences": [
+    {
+      "name": "Subareas",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1302,
+      "test": false,
+      "fragment": "FROM Subareas",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SubareasWithoutGroups(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1297
+      }
+    },
+    {
+      "name": "Subareas",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1356,
+      "test": false,
+      "fragment": "FROM Subareas",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.PopulateMapMobs(Microsoft.Data.Sqlite.SqliteConnection, System.Collections.Generic.IReadOnlySet<int>?)",
+        "line": 1314
+      }
+    },
+    {
+      "name": "Subareas",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DungeonManager.cs",
+      "line": 376,
+      "test": false,
+      "fragment": "JOIN Subareas",
+      "method": {
+        "name": "RosterOf(long)",
+        "line": 373
+      }
+    },
+    {
+      "name": "Subareas",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1245,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Subareas",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 1163
+      }
+    },
+    {
+      "name": "Subareas",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4554,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Subareas",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.PopulateMonstersFromJSON(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 4454
+      }
+    },
+    {
+      "name": "Subareas",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 659,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Subareas",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "Subareas",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/SubareaGroupSeedTests.cs",
+      "line": 18,
+      "test": true,
+      "fragment": "CREATE TABLE Subareas",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.SubareaGroupSeedTests.Only_a_subarea_without_a_single_group_is_given_some()",
+        "line": 11
+      }
+    },
+    {
+      "name": "Subareas",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/SubareaGroupSeedTests.cs",
+      "line": 22,
+      "test": true,
+      "fragment": "INSERT INTO Subareas",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.SubareaGroupSeedTests.Only_a_subarea_without_a_single_group_is_given_some()",
+        "line": 11
+      }
+    }
+  ],
+  "fullReferences": "../references/subareas.json",
+  "lifecycle": [
+    {
+      "text": "PopulateMapMobs reads Id and Monsters; Monsters is parsed as a JSON list or object with an Array property. Empty/invalid rosters lead to no group in the map iteration.",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1356
+    },
+    {
+      "text": "Existing MapMobs rows suppress a general reseed; changing a roster does not automatically replace existing persisted groups.",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1163
+    }
+  ]
+}

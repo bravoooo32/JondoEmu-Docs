@@ -1,0 +1,42 @@
+{
+  "table": "GuildProfiles",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "GuildProfiles",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 266,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildProfiles",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    },
+    {
+      "name": "GuildProfiles",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 908,
+      "test": false,
+      "fragment": "FROM GuildProfiles",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.ProfileOf(long)",
+        "line": 904
+      }
+    },
+    {
+      "name": "GuildProfiles",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 928,
+      "test": false,
+      "fragment": "INSERT INTO GuildProfiles",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.SaveProfile(Jondo.Unity.Server.Managers.GuildStore.Profile)",
+        "line": 923
+      }
+    }
+  ]
+}

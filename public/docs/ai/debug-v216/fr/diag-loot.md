@@ -29,6 +29,8 @@ Un objet ne tombe pas, son taux semble faux ou son attribution est incorrecte.
 ## Données et stockage
 —
 
+SQL V217: [CharacterItems](../../sql-v217/tables/characteritems.md) · [ItemTemplates](../../sql-v217/tables/itemtemplates.md)
+
 
 ## Tests candidats (non exécutés)
 - [Jondo.Unity.Tests/Economy/MonsterDropGradeTests.cs:42](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Economy/MonsterDropGradeTests.cs#L42) — The_array_gives

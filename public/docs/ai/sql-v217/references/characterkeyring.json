@@ -1,0 +1,90 @@
+{
+  "table": "CharacterKeyring",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterKeyring",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DungeonKeyring.cs",
+      "line": 45,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterKeyring",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DungeonKeyring.EnsureTable(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 41
+      }
+    },
+    {
+      "name": "CharacterKeyring",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DungeonKeyring.cs",
+      "line": 91,
+      "test": false,
+      "fragment": "FROM CharacterKeyring",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DungeonKeyring.FreeEntryLeft(long, int, System.DateTime)",
+        "line": 80
+      }
+    },
+    {
+      "name": "CharacterKeyring",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DungeonKeyring.cs",
+      "line": 115,
+      "test": false,
+      "fragment": "FROM CharacterKeyring",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DungeonKeyring.SpentDungeons(long, System.DateTime)",
+        "line": 106
+      }
+    },
+    {
+      "name": "CharacterKeyring",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DungeonKeyring.cs",
+      "line": 136,
+      "test": false,
+      "fragment": "DELETE FROM CharacterKeyring",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DungeonKeyring.RestoreFreeEntry(long, int)",
+        "line": 130
+      }
+    },
+    {
+      "name": "CharacterKeyring",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DungeonKeyring.cs",
+      "line": 155,
+      "test": false,
+      "fragment": "INSERT INTO CharacterKeyring",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DungeonKeyring.SpendFreeEntry(long, int, System.DateTime)",
+        "line": 143
+      }
+    },
+    {
+      "name": "CharacterKeyring",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DungeonKeyring.cs",
+      "line": 179,
+      "test": false,
+      "fragment": "INSERT INTO CharacterKeyring",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DungeonKeyring.TrySpendFreeEntry(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, int, System.DateTime)",
+        "line": 171
+      }
+    },
+    {
+      "name": "CharacterKeyring",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/DungeonSessionTests.cs",
+      "line": 128,
+      "test": true,
+      "fragment": "DELETE FROM CharacterKeyring",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.DungeonSessionTests.Keyring_use_is_weekly_per_character_and_does_not_consume_the_ring()",
+        "line": 100
+      }
+    }
+  ]
+}

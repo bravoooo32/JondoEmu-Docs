@@ -16,6 +16,10 @@ Pruebas candidatas no ejecutadas:
 
 Datos: datos/interactive_elements.json; datos/tipos_interactivos_3.6.10.10.json; world.db: StorageItems.
 
+SQL V217: [StorageItems](../../sql-v217/tables/storageitems.md)
+
+
+
 Guía detallada V212: [V212](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/topics/es/debug-world.md).
 
 [Impacto V214 (opcional)](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/impact/topics/interactive-bin.json).

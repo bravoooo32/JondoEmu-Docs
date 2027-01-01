@@ -1,0 +1,157 @@
+{
+  "name": "ShopGifts",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Account",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Offer",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Item",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Quantity",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+          "line": 41,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ShopWallet(string, bool, bool)",
+            "line": 28
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 7,
+  "sampleReferences": [
+    {
+      "name": "ShopGifts",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.Gifts.cs",
+      "line": 20,
+      "test": false,
+      "fragment": "FROM ShopGifts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.GiftsOf(Jondo.Wakfu.Server.WakfuConnection)",
+        "line": 12
+      }
+    },
+    {
+      "name": "ShopGifts",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.Gifts.cs",
+      "line": 49,
+      "test": false,
+      "fragment": "FROM ShopGifts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.TakeGift(long, string, bool)",
+        "line": 35
+      }
+    },
+    {
+      "name": "ShopGifts",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 168,
+      "test": false,
+      "fragment": "INSERT INTO ShopGifts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Exchange(Jondo.Wakfu.Server.Shop.ShopRequest)",
+        "line": 86
+      }
+    },
+    {
+      "name": "ShopGifts",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.Gifts.cs",
+      "line": 60,
+      "test": false,
+      "fragment": "UPDATE ShopGifts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.TakeGift(long, string, bool)",
+        "line": 35
+      }
+    },
+    {
+      "name": "ShopGifts",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.Gifts.cs",
+      "line": 60,
+      "test": false,
+      "fragment": "DELETE FROM ShopGifts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.TakeGift(long, string, bool)",
+        "line": 35
+      }
+    },
+    {
+      "name": "ShopGifts",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 41,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS ShopGifts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ShopWallet(string, bool, bool)",
+        "line": 28
+      }
+    },
+    {
+      "name": "ShopGifts",
+      "operation": "INDEX",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 42,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS ShopGiftsOf ON ShopGifts(Account)",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ShopWallet(string, bool, bool)",
+        "line": 28
+      }
+    }
+  ],
+  "fullReferences": "../references/shopgifts.json",
+  "lifecycle": []
+}

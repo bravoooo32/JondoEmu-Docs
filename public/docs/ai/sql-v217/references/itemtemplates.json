@@ -1,0 +1,606 @@
+{
+  "table": "ItemTemplates",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+      "line": 2159,
+      "test": true,
+      "fragment": "FROM ItemTemplates",
+      "method": null
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+      "line": 2631,
+      "test": true,
+      "fragment": "FROM ItemTemplates",
+      "method": null
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Bots/Outfitter.cs",
+      "line": 161,
+      "test": false,
+      "fragment": "JOIN ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.Outfitter.ReadCraftable()",
+        "line": 153
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Bots/Outfitter.cs",
+      "line": 189,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.Outfitter.ReadPrice(int)",
+        "line": 182
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Bots/Outfitter.cs",
+      "line": 214,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.Outfitter.ReadPiece(int)",
+        "line": 207
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Bots/SimulatedPlayer.Appearance.cs",
+      "line": 28,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": null
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Bots/SimulatedPlayer.Appearance.cs",
+      "line": 131,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": null
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Handlers/GuildChestHandler.cs",
+      "line": 293,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.GuildChestHandler.ItemTypeOf(int)",
+        "line": 286
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Breaking.cs",
+      "line": 260,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Breaking.BaseRunes()",
+        "line": 249
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/CharacterStatistics.cs",
+      "line": 105,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterStatistics.ItemName(long)",
+        "line": 104
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Companions.cs",
+      "line": 153,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Companions.ReadSignHolders()",
+        "line": 145
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 3717,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EffectsOfTemplate(Microsoft.Data.Sqlite.SqliteConnection, int)",
+        "line": 3708
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 3770,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.ItemLevelRequirement(int)",
+        "line": 3760
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 3803,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.TryGetItemTemplateEffects(int, out string)",
+        "line": 3792
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4223,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.LeerPesoDeLaBase(int)",
+        "line": 4217
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4289,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.GetItemTemplatePossibleEffects(int)",
+        "line": 4281
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4336,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.GetItemTemplateCriterion(int, string)",
+        "line": 4329
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4361,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.GetItemTemplateType(int)",
+        "line": 4354
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4380,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.ItemTemplatesOfType(int)",
+        "line": 4372
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5168,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.WeaponFromTemplate(int, string?)",
+        "line": 5162
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/EffectFields.cs",
+      "line": 112,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectFields.Initialize()",
+        "line": 66
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Forgemagic.cs",
+      "line": 213,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Forgemagic.ReadTemplate(int)",
+        "line": 206
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Mounts.cs",
+      "line": 283,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Mounts.AprenderAspectosPorTipo()",
+        "line": 270
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Mounts.cs",
+      "line": 360,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Mounts.TypeOf(int)",
+        "line": 349
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/NpcShops.cs",
+      "line": 236,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.NpcShops.LoadEffects(System.Collections.Generic.HashSet<int>)",
+        "line": 211
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/NpcShops.cs",
+      "line": 376,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.NpcShops.KnownItems()",
+        "line": 370
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/NpcShops.cs",
+      "line": 495,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.NpcShops.TemplatePriceOf(int)",
+        "line": 487
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/RaidTreasures.cs",
+      "line": 122,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.RaidTreasures.Read()",
+        "line": 93
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/RandomLoot.cs",
+      "line": 151,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.RandomLoot.ReadCandidates()",
+        "line": 142
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Recycling.cs",
+      "line": 177,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Recycling.Read(int)",
+        "line": 169
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ResourceProtectors.cs",
+      "line": 126,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ResourceProtectors.Load()",
+        "line": 105
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/TokenShops.cs",
+      "line": 191,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TokenShops.LoadItemTypes()",
+        "line": 173
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Mods/AscensionMod.cs",
+      "line": 32,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Mods.AscensionMod.Install(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 27
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Mods/AscensionMod.cs",
+      "line": 36,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Mods.AscensionMod.Install(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 27
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Mods/AscensionMod.cs",
+      "line": 37,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Mods.AscensionMod.Install(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 27
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Mods/ItemWorld.cs",
+      "line": 139,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Mods.ItemWorld.Runes()",
+        "line": 132
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Network/ControlApiItems.cs",
+      "line": 32,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.ItemOf(int)",
+        "line": 27
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Network/ControlApiItems.cs",
+      "line": 61,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.TestItemList(string)",
+        "line": 54
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Network/WebApi.cs",
+      "line": 303,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.WebApi.Templates(System.Collections.Generic.IEnumerable<int>)",
+        "line": 295
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/NpcDetail.cs",
+      "line": 237,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.NpcDetails.ItemNames()",
+        "line": 227
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Combat/WeaponCatalogueTests.cs",
+      "line": 53,
+      "test": true,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.WeaponCatalogueTests.Catalogue()",
+        "line": 32
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Content/LockOfHairTests.cs",
+      "line": 29,
+      "test": true,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.Content.LockOfHairTests.Every_class_has_its_own_lock_of_hair()",
+        "line": 15
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/RecyclingTests.cs",
+      "line": 46,
+      "test": true,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.RecyclingTests.Worth(int)",
+        "line": 41
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopOfficialCatalogTests.cs",
+      "line": 30,
+      "test": true,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopOfficialCatalogTests.The_shipped_catalogue_has_only_real_deliverable_templates_and_attributed_prices()",
+        "line": 22
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Movement/MappedWorldMovementTests.cs",
+      "line": 223,
+      "test": true,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.Movement.MappedWorldMovementTests.ItemOf(int)",
+        "line": 218
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/CollectorPrismPresenceTests.cs",
+      "line": 328,
+      "test": true,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.CollectorPrismPresenceTests.PlacementTemplate(bool, int)",
+        "line": 322
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/LootBoxTests.cs",
+      "line": 62,
+      "test": true,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.LootBoxTests.Every_box_opens_or_says_it_does_not()",
+        "line": 55
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "ModSources/DynamicEconomy.Server/Jondo.DynamicEconomy.Server/NativeMarket.cs",
+      "line": 136,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.DynamicEconomy.Server.NativeMarket.ResourceTemplates()",
+        "line": 130
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "ModSources/DynamicEconomy.Server/Jondo.DynamicEconomy.Server/NativeMarket.cs",
+      "line": 188,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.DynamicEconomy.Server.NativeMarket.LotSources()",
+        "line": 171
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "ModSources/DynamicEconomy.Server/Jondo.DynamicEconomy.Server/NativeMarket.cs",
+      "line": 190,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.DynamicEconomy.Server.NativeMarket.LotSources()",
+        "line": 171
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "ModSources/DynamicEconomy.Server/Jondo.DynamicEconomy.Server/NativeMarket.cs",
+      "line": 197,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.DynamicEconomy.Server.NativeMarket.LotSources()",
+        "line": 171
+      }
+    }
+  ]
+}

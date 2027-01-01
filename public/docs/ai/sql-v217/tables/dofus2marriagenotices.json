@@ -1,0 +1,97 @@
+{
+  "name": "Dofus2MarriageNotices",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Name",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Dofus2/Dofus2MarriageStore.cs",
+          "line": 18,
+          "method": {
+            "name": "Jondo.Unity.Server.Dofus2.Dofus2MarriageStore.All()",
+            "line": 12
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "Dofus2MarriageNotices",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2MarriageStore.cs",
+      "line": 82,
+      "test": false,
+      "fragment": "FROM Dofus2MarriageNotices",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2MarriageStore.Notice(long)",
+        "line": 77
+      }
+    },
+    {
+      "name": "Dofus2MarriageNotices",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2MarriageStore.cs",
+      "line": 72,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Dofus2MarriageNotices",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2MarriageStore.TellLater(long, string)",
+        "line": 67
+      }
+    },
+    {
+      "name": "Dofus2MarriageNotices",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2MarriageStore.cs",
+      "line": 83,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2MarriageNotices",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2MarriageStore.Notice(long)",
+        "line": 77
+      }
+    },
+    {
+      "name": "Dofus2MarriageNotices",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2MarriageStore.cs",
+      "line": 18,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2MarriageNotices",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2MarriageStore.All()",
+        "line": 12
+      }
+    }
+  ],
+  "fullReferences": "../references/dofus2marriagenotices.json",
+  "lifecycle": []
+}

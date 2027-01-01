@@ -1,0 +1,145 @@
+{
+  "name": "AccountHavenBagAccess",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Rooms",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/HavenBagAccess.cs",
+          "line": 19,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.HavenBagAccess.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 15
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 8,
+  "sampleReferences": [
+    {
+      "name": "AccountHavenBagAccess",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HavenBagAccess.cs",
+      "line": 135,
+      "test": false,
+      "fragment": "FROM AccountHavenBagAccess",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagAccess.RoomsFor(long)",
+        "line": 125
+      }
+    },
+    {
+      "name": "AccountHavenBagAccess",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HavenBagAccess.cs",
+      "line": 54,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO AccountHavenBagAccess",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagAccess.EnsureAccount(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long)",
+        "line": 50
+      }
+    },
+    {
+      "name": "AccountHavenBagAccess",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HavenBagAccess.cs",
+      "line": 65,
+      "test": false,
+      "fragment": "UPDATE AccountHavenBagAccess",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagAccess.EnsureAccount(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long)",
+        "line": 50
+      }
+    },
+    {
+      "name": "AccountHavenBagAccess",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HavenBagAccess.cs",
+      "line": 111,
+      "test": false,
+      "fragment": "UPDATE AccountHavenBagAccess",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagAccess.GrantRooms(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, int)",
+        "line": 106
+      }
+    },
+    {
+      "name": "AccountHavenBagAccess",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/HavenBagAccess.cs",
+      "line": 19,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountHavenBagAccess",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagAccess.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 15
+      }
+    },
+    {
+      "name": "AccountHavenBagAccess",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 441,
+      "test": true,
+      "fragment": "FROM AccountHavenBagAccess",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Haven_bag_unlocks_import_existing_decorations_and_refuse_a_second_theme_purchase()",
+        "line": 424
+      }
+    },
+    {
+      "name": "AccountHavenBagAccess",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 459,
+      "test": true,
+      "fragment": "FROM AccountHavenBagAccess",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Haven_bag_rooms_start_at_two_are_account_wide_and_never_exceed_twenty()",
+        "line": 452
+      }
+    },
+    {
+      "name": "AccountHavenBagAccess",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/ShopHavenBagTests.cs",
+      "line": 41,
+      "test": true,
+      "fragment": "DELETE FROM AccountHavenBagAccess",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ShopHavenBagTests.Cleanup(params long[])",
+        "line": 33
+      }
+    }
+  ],
+  "fullReferences": "../references/accounthavenbagaccess.json",
+  "lifecycle": []
+}

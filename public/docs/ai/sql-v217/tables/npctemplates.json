@@ -1,0 +1,121 @@
+{
+  "name": "NpcTemplates",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "Id",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "NameId",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Look",
+        "type": "TEXT",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Data",
+        "type": "TEXT",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": []
+  },
+  "codeVariants": [],
+  "referenceCount": 20,
+  "sampleReferences": [
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Handlers/AlmanaxOfferingHandler.cs",
+      "line": 400,
+      "test": false,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.AlmanaxOfferingHandler.NameOf(int)",
+        "line": 393
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/NpcFights.cs",
+      "line": 476,
+      "test": false,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.NpcFights.WorldIds.Read()",
+        "line": 465
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+      "line": 284,
+      "test": false,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Npcs.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 218
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Studio/StudioLanguageTests.cs",
+      "line": 49,
+      "test": true,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.Studio.StudioLanguageTests.Dialogue_catalogue_follows_language_without_discarding_unsaved_changes()",
+        "line": 39
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/AbsentNpcPlacementTests.cs",
+      "line": 27,
+      "test": true,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.AbsentNpcPlacementTests.A_placement_whose_npc_or_map_this_world_lacks_is_left_out()",
+        "line": 19
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/ContributorStatuesTests.cs",
+      "line": 56,
+      "test": true,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ContributorStatuesTests.TemplateEntries(string)",
+        "line": 50
+      }
+    }
+  ],
+  "fullReferences": "../references/npctemplates.json",
+  "lifecycle": []
+}

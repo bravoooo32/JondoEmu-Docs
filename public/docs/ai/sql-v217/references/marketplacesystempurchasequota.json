@@ -1,0 +1,66 @@
+{
+  "table": "MarketplaceSystemPurchaseQuota",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "MarketplaceSystemPurchaseQuota",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 227,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS MarketplaceSystemPurchaseQuota",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.Open()",
+        "line": 194
+      }
+    },
+    {
+      "name": "MarketplaceSystemPurchaseQuota",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 235,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS idx_marketplace_system_quota ON MarketplaceSystemPurchaseQuota(BuyerCharacterId, House, SellerAccountId, Purpose, At)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.Open()",
+        "line": 194
+      }
+    },
+    {
+      "name": "MarketplaceSystemPurchaseQuota",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 696,
+      "test": false,
+      "fragment": "FROM MarketplaceSystemPurchaseQuota",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.PurchaseCount(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long, int, long, string, System.DateTimeOffset)",
+        "line": 691
+      }
+    },
+    {
+      "name": "MarketplaceSystemPurchaseQuota",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 745,
+      "test": false,
+      "fragment": "INSERT INTO MarketplaceSystemPurchaseQuota",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.UsePurchaseQuota(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, Jondo.Unity.Server.Managers.MarketplaceListings.Listing, Jondo.Unity.ServerMods.MarketplacePurchaseQuota, System.DateTime)",
+        "line": 737
+      }
+    },
+    {
+      "name": "MarketplaceSystemPurchaseQuota",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/MarketplaceSystemPurchaseTests.cs",
+      "line": 63,
+      "test": true,
+      "fragment": "DELETE FROM MarketplaceSystemPurchaseQuota",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.MarketplaceSystemPurchaseTests.Quota_and_bank_payment_are_committed_with_the_listing_under_concurrent_buyback()",
+        "line": 13
+      }
+    }
+  ]
+}

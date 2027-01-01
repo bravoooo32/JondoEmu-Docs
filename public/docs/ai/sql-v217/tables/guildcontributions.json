@@ -1,0 +1,168 @@
+{
+  "name": "GuildContributions",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "CharacterId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "Week",
+        "type": "TEXT",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 2,
+        "hidden": 0
+      },
+      {
+        "name": "Done",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_GuildContributions_1",
+        "unique": true,
+        "origin": "pk",
+        "partial": false,
+        "columns": [
+          "CharacterId",
+          "Week"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Week",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Done",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_GuildContributions_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "Week"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+          "line": 233,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 139
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "name": "GuildContributions",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 649,
+      "test": false,
+      "fragment": "FROM GuildContributions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.ContributedBy(long)",
+        "line": 645
+      }
+    },
+    {
+      "name": "GuildContributions",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1092,
+      "test": false,
+      "fragment": "FROM GuildContributions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.ContributionsLeft(long)",
+        "line": 1088
+      }
+    },
+    {
+      "name": "GuildContributions",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1110,
+      "test": false,
+      "fragment": "INSERT INTO GuildContributions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.Contribute(long, long)",
+        "line": 1104
+      }
+    },
+    {
+      "name": "GuildContributions",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 233,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildContributions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    },
+    {
+      "name": "GuildContributions",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/GuildStateFlowTests.cs",
+      "line": 398,
+      "test": true,
+      "fragment": "UPDATE GuildContributions",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildStateFlowTests.Oversized_persisted_contribution_totals_fail_instead_of_wrapping()",
+        "line": 390
+      }
+    }
+  ],
+  "fullReferences": "../references/guildcontributions.json",
+  "lifecycle": []
+}

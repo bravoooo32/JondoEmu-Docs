@@ -1,0 +1,128 @@
+{
+  "name": "WakfuTraits",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Character",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Name",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Value",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_WakfuTraits_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "Character",
+              "Name"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Characters/Traits.cs",
+          "line": 43,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Characters.SqliteTraits.SqliteTraits(string)",
+            "line": 38
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "name": "WakfuTraits",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Characters/Traits.cs",
+      "line": 51,
+      "test": false,
+      "fragment": "FROM WakfuTraits",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Characters.SqliteTraits.Of(long, string)",
+        "line": 47
+      }
+    },
+    {
+      "name": "WakfuTraits",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Characters/Traits.cs",
+      "line": 82,
+      "test": false,
+      "fragment": "FROM WakfuTraits",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Characters.SqliteTraits.Starting(long, string)",
+        "line": 78
+      }
+    },
+    {
+      "name": "WakfuTraits",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Characters/Traits.cs",
+      "line": 61,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuTraits",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Characters.SqliteTraits.Set(long, string, long)",
+        "line": 57
+      }
+    },
+    {
+      "name": "WakfuTraits",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Characters/Traits.cs",
+      "line": 72,
+      "test": false,
+      "fragment": "DELETE FROM WakfuTraits",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Characters.SqliteTraits.Forget(long, string)",
+        "line": 68
+      }
+    },
+    {
+      "name": "WakfuTraits",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Characters/Traits.cs",
+      "line": 43,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuTraits",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Characters.SqliteTraits.SqliteTraits(string)",
+        "line": 38
+      }
+    }
+  ],
+  "fullReferences": "../references/wakfutraits.json",
+  "lifecycle": []
+}

@@ -1,0 +1,66 @@
+{
+  "table": "WakfuLivingRares",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "WakfuLivingRares",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteLands.cs",
+      "line": 74,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuLivingRares",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteLands.SqliteLands(string)",
+        "line": 68
+      }
+    },
+    {
+      "name": "WakfuLivingRares",
+      "operation": "INDEX",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteLands.cs",
+      "line": 75,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS WakfuLivingWorld ON WakfuLivingRares(World)",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteLands.SqliteLands(string)",
+        "line": 68
+      }
+    },
+    {
+      "name": "WakfuLivingRares",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteLands.cs",
+      "line": 114,
+      "test": false,
+      "fragment": "INSERT INTO WakfuLivingRares",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteLands.SaveLiving(long, string)",
+        "line": 110
+      }
+    },
+    {
+      "name": "WakfuLivingRares",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteLands.cs",
+      "line": 124,
+      "test": false,
+      "fragment": "DELETE FROM WakfuLivingRares",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteLands.RemoveLiving(long)",
+        "line": 120
+      }
+    },
+    {
+      "name": "WakfuLivingRares",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteLands.cs",
+      "line": 133,
+      "test": false,
+      "fragment": "FROM WakfuLivingRares",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteLands.Living(long)",
+        "line": 129
+      }
+    }
+  ]
+}

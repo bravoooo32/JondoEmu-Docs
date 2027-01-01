@@ -1,0 +1,134 @@
+{
+  "name": "ShopGiftCodeClaims",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Digest",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "GiftId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ClaimedUtc",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [
+          {
+            "id": 0,
+            "seq": 0,
+            "table": "ShopGiftCodes",
+            "from": "Digest",
+            "to": "Digest",
+            "onUpdate": "NO ACTION",
+            "onDelete": "NO ACTION"
+          }
+        ],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_ShopGiftCodeClaims_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "Digest",
+              "AccountId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs",
+          "line": 65,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.ShopGiftCodeStore.EnsureSchema()",
+            "line": 44
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "ShopGiftCodeClaims",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs",
+      "line": 153,
+      "test": false,
+      "fragment": "FROM ShopGiftCodeClaims",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopGiftCodeStore.Redeem(long, string?)",
+        "line": 139
+      }
+    },
+    {
+      "name": "ShopGiftCodeClaims",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs",
+      "line": 189,
+      "test": false,
+      "fragment": "INSERT INTO ShopGiftCodeClaims",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopGiftCodeStore.Redeem(long, string?)",
+        "line": 139
+      }
+    },
+    {
+      "name": "ShopGiftCodeClaims",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs",
+      "line": 65,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS ShopGiftCodeClaims",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopGiftCodeStore.EnsureSchema()",
+        "line": 44
+      }
+    },
+    {
+      "name": "ShopGiftCodeClaims",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs",
+      "line": 69,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_ShopGiftCodeClaims_Account ON ShopGiftCodeClaims(AccountId)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopGiftCodeStore.EnsureSchema()",
+        "line": 44
+      }
+    }
+  ],
+  "fullReferences": "../references/shopgiftcodeclaims.json",
+  "lifecycle": []
+}

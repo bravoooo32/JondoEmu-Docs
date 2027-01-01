@@ -29,6 +29,8 @@ Un objeto no cae, la tasa parece incorrecta o se asigna a otro personaje.
 ## Datos y persistencia
 —
 
+SQL V217: [CharacterItems](../../sql-v217/tables/characteritems.md) · [ItemTemplates](../../sql-v217/tables/itemtemplates.md)
+
 
 ## Pruebas candidatas (no ejecutadas)
 - [Jondo.Unity.Tests/Economy/MonsterDropGradeTests.cs:42](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Economy/MonsterDropGradeTests.cs#L42) — The_array_gives

@@ -1,0 +1,77 @@
+{
+  "name": "MapTemplates",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "Id",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "SubAreaId",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Data",
+        "type": "TEXT",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": []
+  },
+  "codeVariants": [],
+  "referenceCount": 6,
+  "sampleReferences": [
+    {
+      "name": "MapTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/MapManager.cs",
+      "line": 249,
+      "test": false,
+      "fragment": "JOIN MapTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.MapManager.Load(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 232
+      }
+    },
+    {
+      "name": "MapTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+      "line": 43,
+      "test": false,
+      "fragment": "FROM MapTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MobSpawnManager.LoadIncarnam(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 37
+      }
+    },
+    {
+      "name": "MapTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+      "line": 114,
+      "test": false,
+      "fragment": "FROM MapTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MobSpawnManager.MapasSinMonstruos(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 74
+      }
+    }
+  ],
+  "fullReferences": "../references/maptemplates.json",
+  "lifecycle": []
+}

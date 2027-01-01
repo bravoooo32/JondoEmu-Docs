@@ -1,0 +1,116 @@
+{
+  "name": "Dofus2AlignClocks",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "QuestId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Since",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_Dofus2AlignClocks_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "QuestId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Dofus2/Dofus2AlignQuests.cs",
+          "line": 123,
+          "method": {
+            "name": "Jondo.Unity.Server.Dofus2.Dofus2AlignQuests.Connect()",
+            "line": 123
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "Dofus2AlignClocks",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2AlignQuests.cs",
+      "line": 100,
+      "test": false,
+      "fragment": "FROM Dofus2AlignClocks",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2AlignQuests.ClocksOf(long)",
+        "line": 95
+      }
+    },
+    {
+      "name": "Dofus2AlignClocks",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2AlignQuests.cs",
+      "line": 115,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2AlignClocks",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2AlignQuests.Clock(long, int, System.DateTime?)",
+        "line": 108
+      }
+    },
+    {
+      "name": "Dofus2AlignClocks",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2AlignQuests.cs",
+      "line": 116,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Dofus2AlignClocks",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2AlignQuests.Clock(long, int, System.DateTime?)",
+        "line": 108
+      }
+    },
+    {
+      "name": "Dofus2AlignClocks",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2AlignQuests.cs",
+      "line": 123,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2AlignClocks",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2AlignQuests.Connect()",
+        "line": 123
+      }
+    }
+  ],
+  "fullReferences": "../references/dofus2alignclocks.json",
+  "lifecycle": []
+}

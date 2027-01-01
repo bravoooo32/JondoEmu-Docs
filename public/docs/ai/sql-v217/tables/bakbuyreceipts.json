@@ -1,0 +1,244 @@
+{
+  "name": "BakBuyReceipts",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "ServerId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Side",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          },
+          {
+            "name": "Ogrines",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 4,
+            "hidden": 0
+          },
+          {
+            "name": "Kamas",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 5,
+            "hidden": 0
+          },
+          {
+            "name": "Rate",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 6,
+            "hidden": 0
+          },
+          {
+            "name": "CreatedUtc",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Receipt",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_BakBuyReceipts_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "AccountId",
+              "ServerId",
+              "Side",
+              "Ogrines",
+              "Kamas",
+              "Rate"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+          "line": 119,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.BakExchangeStore.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 84
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "ServerId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Receipt",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+          "line": 215,
+          "method": {
+            "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.CreateWorld()",
+            "line": 202
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 11,
+  "sampleReferences": [
+    {
+      "name": "BakBuyReceipts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 41,
+      "test": false,
+      "fragment": "FROM BakBuyReceipts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.MigrateServerReceipts(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, int, int)",
+        "line": 30
+      }
+    },
+    {
+      "name": "BakBuyReceipts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 502,
+      "test": false,
+      "fragment": "FROM BakBuyReceipts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.Buy(long, long, bool, long, long, long, long)",
+        "line": 490
+      }
+    },
+    {
+      "name": "BakBuyReceipts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 60,
+      "test": false,
+      "fragment": "UPDATE BakBuyReceipts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.MigrateServerReceipts(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, int, int)",
+        "line": 30
+      }
+    },
+    {
+      "name": "BakBuyReceipts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 579,
+      "test": false,
+      "fragment": "INSERT INTO BakBuyReceipts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.Buy(long, long, bool, long, long, long, long)",
+        "line": 490
+      }
+    },
+    {
+      "name": "BakBuyReceipts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 119,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS BakBuyReceipts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 84
+      }
+    },
+    {
+      "name": "BakBuyReceipts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 51,
+      "test": true,
+      "fragment": "INSERT INTO BakBuyReceipts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_characters_exchange_archives_and_pending_quotes_atomically()",
+        "line": 26
+      }
+    },
+    {
+      "name": "BakBuyReceipts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 69,
+      "test": true,
+      "fragment": "FROM BakBuyReceipts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_characters_exchange_archives_and_pending_quotes_atomically()",
+        "line": 26
+      }
+    },
+    {
+      "name": "BakBuyReceipts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 172,
+      "test": true,
+      "fragment": "INSERT INTO BakBuyReceipts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Corrupt_receipt_rolls_back_preceding_archive_changes()",
+        "line": 161
+      }
+    }
+  ],
+  "fullReferences": "../references/bakbuyreceipts.json",
+  "lifecycle": []
+}

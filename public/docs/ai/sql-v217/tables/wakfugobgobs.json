@@ -1,0 +1,132 @@
+{
+  "name": "WakfuGobgobs",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Character",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Place",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Kind",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Name",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Chosen",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_WakfuGobgobs_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "Character",
+              "Place"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Gobgobs/SqliteGobgobs.cs",
+          "line": 20,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Gobgobs.SqliteGobgobs.SqliteGobgobs(string)",
+            "line": 16
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "WakfuGobgobs",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Gobgobs/SqliteGobgobs.cs",
+      "line": 27,
+      "test": false,
+      "fragment": "FROM WakfuGobgobs",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Gobgobs.SqliteGobgobs.Of(long)",
+        "line": 23
+      }
+    },
+    {
+      "name": "WakfuGobgobs",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Gobgobs/SqliteGobgobs.cs",
+      "line": 46,
+      "test": false,
+      "fragment": "DELETE FROM WakfuGobgobs",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Gobgobs.SqliteGobgobs.Save(long, System.Collections.Generic.IReadOnlyList<Jondo.Wakfu.Server.Gobgobs.Captive>, int)",
+        "line": 42
+      }
+    },
+    {
+      "name": "WakfuGobgobs",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Gobgobs/SqliteGobgobs.cs",
+      "line": 48,
+      "test": false,
+      "fragment": "INSERT INTO WakfuGobgobs",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Gobgobs.SqliteGobgobs.Save(long, System.Collections.Generic.IReadOnlyList<Jondo.Wakfu.Server.Gobgobs.Captive>, int)",
+        "line": 42
+      }
+    },
+    {
+      "name": "WakfuGobgobs",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Gobgobs/SqliteGobgobs.cs",
+      "line": 20,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuGobgobs",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Gobgobs.SqliteGobgobs.SqliteGobgobs(string)",
+        "line": 16
+      }
+    }
+  ],
+  "fullReferences": "../references/wakfugobgobs.json",
+  "lifecycle": []
+}

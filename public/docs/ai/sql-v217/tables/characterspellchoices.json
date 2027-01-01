@@ -1,0 +1,248 @@
+{
+  "name": "CharacterSpellChoices",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "CharacterId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "PairId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 2,
+        "hidden": 0
+      },
+      {
+        "name": "SpellId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_CharacterSpellChoices_1",
+        "unique": true,
+        "origin": "pk",
+        "partial": false,
+        "columns": [
+          "CharacterId",
+          "PairId"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "PairId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "SpellId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterSpellChoices_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "PairId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+          "line": 358,
+          "method": {
+            "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "line": 23
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "PairId",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "SpellId",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Economy/AscensionSeedTests.cs",
+          "line": 64,
+          "method": {
+            "name": "Jondo.Unity.Tests.Economy.AscensionSeedTests.Only_one_owned_seed_is_spent_and_old_gear_survives()",
+            "line": 53
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 8,
+  "sampleReferences": [
+    {
+      "name": "CharacterSpellChoices",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/SpellChoices.cs",
+      "line": 43,
+      "test": false,
+      "fragment": "FROM CharacterSpellChoices",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SpellChoices.LoadFrom(long)",
+        "line": 30
+      }
+    },
+    {
+      "name": "CharacterSpellChoices",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/SpellChoices.cs",
+      "line": 82,
+      "test": false,
+      "fragment": "INSERT INTO CharacterSpellChoices",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SpellChoices.Choose(int)",
+        "line": 76
+      }
+    },
+    {
+      "name": "CharacterSpellChoices",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Mods/AscensionMod.cs",
+      "line": 147,
+      "test": false,
+      "fragment": "DELETE FROM CharacterSpellChoices",
+      "method": {
+        "name": "Jondo.Unity.Server.Mods.AscensionMod.Redeem(Microsoft.Data.Sqlite.SqliteConnection, long, long, int, int, long, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Mods.AscensionMod.Reward>, System.Collections.Generic.IReadOnlyList<(int Pair, int Spell)>)",
+        "line": 120
+      }
+    },
+    {
+      "name": "CharacterSpellChoices",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Mods/AscensionMod.cs",
+      "line": 151,
+      "test": false,
+      "fragment": "INSERT INTO CharacterSpellChoices",
+      "method": {
+        "name": "Jondo.Unity.Server.Mods.AscensionMod.Redeem(Microsoft.Data.Sqlite.SqliteConnection, long, long, int, int, long, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Mods.AscensionMod.Reward>, System.Collections.Generic.IReadOnlyList<(int Pair, int Spell)>)",
+        "line": 120
+      }
+    },
+    {
+      "name": "CharacterSpellChoices",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 358,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterSpellChoices",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterSpellChoices",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Economy/AscensionSeedTests.cs",
+      "line": 64,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterSpellChoices",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.AscensionSeedTests.Only_one_owned_seed_is_spent_and_old_gear_survives()",
+        "line": 53
+      }
+    },
+    {
+      "name": "CharacterSpellChoices",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Social/ShopRemodelTests.cs",
+      "line": 37,
+      "test": true,
+      "fragment": "INSERT INTO CharacterSpellChoices",
+      "method": {
+        "name": "Jondo.Unity.Tests.Social.ShopRemodelTests.Class_change_keeps_progression_scrolls_inventory_and_palettes_but_resets_class_state(int)",
+        "line": 19
+      }
+    },
+    {
+      "name": "CharacterSpellChoices",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Social/ShopRemodelTests.cs",
+      "line": 259,
+      "test": true,
+      "fragment": "INSERT INTO CharacterSpellChoices",
+      "method": {
+        "name": "Jondo.Unity.Tests.Social.ShopRemodelTests.Name_potion_requires_native_name_selection_and_preserves_every_other_field()",
+        "line": 248
+      }
+    }
+  ],
+  "fullReferences": "../references/characterspellchoices.json",
+  "lifecycle": []
+}

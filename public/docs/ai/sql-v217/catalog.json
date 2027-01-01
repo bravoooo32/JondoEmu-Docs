@@ -1,0 +1,2747 @@
+[
+  {
+    "name": "AccountAchievementWarnings",
+    "key": "accountachievementwarnings",
+    "status": "code-ddl",
+    "columns": 1,
+    "refs": 1,
+    "methods": 1,
+    "variants": 1
+  },
+  {
+    "name": "AccountAppearanceUnlocks",
+    "key": "accountappearanceunlocks",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "AccountCharacterSlots",
+    "key": "accountcharacterslots",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "AccountConnectionWarnings",
+    "key": "accountconnectionwarnings",
+    "status": "code-ddl",
+    "columns": 1,
+    "refs": 1,
+    "methods": 1,
+    "variants": 1
+  },
+  {
+    "name": "AccountContacts",
+    "key": "accountcontacts",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 8,
+    "methods": 7,
+    "variants": 2
+  },
+  {
+    "name": "AccountCosmetics",
+    "key": "accountcosmetics",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 7,
+    "methods": 7,
+    "variants": 1
+  },
+  {
+    "name": "AccountGiftClaims",
+    "key": "accountgiftclaims",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "AccountGifts",
+    "key": "accountgifts",
+    "status": "code-ddl",
+    "columns": 7,
+    "refs": 33,
+    "methods": 33,
+    "variants": 2
+  },
+  {
+    "name": "AccountHavenBagAccess",
+    "key": "accounthavenbagaccess",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 8,
+    "methods": 8,
+    "variants": 1
+  },
+  {
+    "name": "AccountHavenBagLottery",
+    "key": "accounthavenbaglottery",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 6,
+    "methods": 6,
+    "variants": 1
+  },
+  {
+    "name": "AccountHavenBagThemes",
+    "key": "accounthavenbagthemes",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 9,
+    "methods": 9,
+    "variants": 1
+  },
+  {
+    "name": "AccountJobs",
+    "key": "accountjobs",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 18,
+    "methods": 18,
+    "variants": 2
+  },
+  {
+    "name": "AccountPermanentDeathWarnings",
+    "key": "accountpermanentdeathwarnings",
+    "status": "code-ddl",
+    "columns": 1,
+    "refs": 1,
+    "methods": 1,
+    "variants": 1
+  },
+  {
+    "name": "AccountPublicIdentities",
+    "key": "accountpublicidentities",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 11,
+    "methods": 11,
+    "variants": 1
+  },
+  {
+    "name": "Accounts",
+    "key": "accounts",
+    "status": "code-ddl",
+    "columns": 6,
+    "refs": 61,
+    "methods": 58,
+    "variants": 3
+  },
+  {
+    "name": "AccountServiceQuotes",
+    "key": "accountservicequotes",
+    "status": "code-ddl",
+    "columns": 13,
+    "refs": 14,
+    "methods": 14,
+    "variants": 2
+  },
+  {
+    "name": "AccountServiceReceipts",
+    "key": "accountservicereceipts",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 12,
+    "methods": 12,
+    "variants": 1
+  },
+  {
+    "name": "AccountShopSubscriptions",
+    "key": "accountshopsubscriptions",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "AccountShopWallets",
+    "key": "accountshopwallets",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 31,
+    "methods": 31,
+    "variants": 2
+  },
+  {
+    "name": "AccountVeteranRewards",
+    "key": "accountveteranrewards",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "AllianceApplications",
+    "key": "allianceapplications",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 7,
+    "methods": 7,
+    "variants": 1
+  },
+  {
+    "name": "AllianceAvaFighters",
+    "key": "allianceavafighters",
+    "status": "code-ddl",
+    "columns": 1,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "AllianceConnectionWarnings",
+    "key": "allianceconnectionwarnings",
+    "status": "code-ddl",
+    "columns": 1,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "AllianceMembers",
+    "key": "alliancemembers",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 9,
+    "methods": 9,
+    "variants": 1
+  },
+  {
+    "name": "AllianceNotices",
+    "key": "alliancenotices",
+    "status": "code-ddl",
+    "columns": 6,
+    "refs": 5,
+    "methods": 5,
+    "variants": 1
+  },
+  {
+    "name": "AllianceNuggetPots",
+    "key": "alliancenuggetpots",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 5,
+    "methods": 5,
+    "variants": 1
+  },
+  {
+    "name": "AllianceProfiles",
+    "key": "allianceprofiles",
+    "status": "code-ddl",
+    "columns": 8,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "AllianceRanks",
+    "key": "allianceranks",
+    "status": "code-ddl",
+    "columns": 7,
+    "refs": 8,
+    "methods": 8,
+    "variants": 1
+  },
+  {
+    "name": "Alliances",
+    "key": "alliances",
+    "status": "code-ddl",
+    "columns": 10,
+    "refs": 8,
+    "methods": 8,
+    "variants": 1
+  },
+  {
+    "name": "AllianceTaxCollectorSpells",
+    "key": "alliancetaxcollectorspells",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 1,
+    "methods": 1,
+    "variants": 1
+  },
+  {
+    "name": "AnkamaFriendInvites",
+    "key": "ankamafriendinvites",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "AnkamaFriendships",
+    "key": "ankamafriendships",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "BakBids",
+    "key": "bakbids",
+    "status": "code-ddl",
+    "columns": 10,
+    "refs": 18,
+    "methods": 18,
+    "variants": 2
+  },
+  {
+    "name": "BakBuyReceipts",
+    "key": "bakbuyreceipts",
+    "status": "code-ddl",
+    "columns": 8,
+    "refs": 11,
+    "methods": 11,
+    "variants": 2
+  },
+  {
+    "name": "BakKamaBuffers",
+    "key": "bakkamabuffers",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 7,
+    "methods": 7,
+    "variants": 2
+  },
+  {
+    "name": "BakLinkedOgrineLots",
+    "key": "baklinkedogrinelots",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 17,
+    "methods": 17,
+    "variants": 1
+  },
+  {
+    "name": "BakSales",
+    "key": "baksales",
+    "status": "code-ddl",
+    "columns": 8,
+    "refs": 14,
+    "methods": 14,
+    "variants": 2
+  },
+  {
+    "name": "BankAccounts",
+    "key": "bankaccounts",
+    "status": "bundled-world",
+    "columns": 2,
+    "refs": 21,
+    "methods": 21,
+    "variants": 3
+  },
+  {
+    "name": "BankAccountsByServer",
+    "key": "bankaccountsbyserver",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "BankItems",
+    "key": "bankitems",
+    "status": "bundled-world",
+    "columns": 5,
+    "refs": 37,
+    "methods": 36,
+    "variants": 3
+  },
+  {
+    "name": "Bans",
+    "key": "bans",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "BreakingCoefficients",
+    "key": "breakingcoefficients",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "CharacterAchievementCounters",
+    "key": "characterachievementcounters",
+    "status": "bundled-world",
+    "columns": 4,
+    "refs": 74,
+    "methods": 74,
+    "variants": 4
+  },
+  {
+    "name": "CharacterAchievements",
+    "key": "characterachievements",
+    "status": "bundled-world",
+    "columns": 3,
+    "refs": 17,
+    "methods": 16,
+    "variants": 1
+  },
+  {
+    "name": "CharacterAlignments",
+    "key": "characteralignments",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 14,
+    "methods": 13,
+    "variants": 2
+  },
+  {
+    "name": "CharacterAlterations",
+    "key": "characteralterations",
+    "status": "code-ddl",
+    "columns": 7,
+    "refs": 5,
+    "methods": 5,
+    "variants": 1
+  },
+  {
+    "name": "CharacterAppearance",
+    "key": "characterappearance",
+    "status": "bundled-world",
+    "columns": 5,
+    "refs": 9,
+    "methods": 9,
+    "variants": 1
+  },
+  {
+    "name": "CharacterCardSettings",
+    "key": "charactercardsettings",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "CharacterChallenges",
+    "key": "characterchallenges",
+    "status": "bundled-world",
+    "columns": 2,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "CharacterColorPalettes",
+    "key": "charactercolorpalettes",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "CharacterColors",
+    "key": "charactercolors",
+    "status": "test-only",
+    "columns": 2,
+    "refs": 6,
+    "methods": 6,
+    "variants": 1
+  },
+  {
+    "name": "CharacterColorSlots",
+    "key": "charactercolorslots",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 5,
+    "methods": 5,
+    "variants": 1
+  },
+  {
+    "name": "CharacterCrafterSettings",
+    "key": "charactercraftersettings",
+    "status": "bundled-world",
+    "columns": 5,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "CharacterDreams",
+    "key": "characterdreams",
+    "status": "bundled-world",
+    "columns": 3,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "CharacterDungeonHubWins",
+    "key": "characterdungeonhubwins",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "CharacterDungeonProgress",
+    "key": "characterdungeonprogress",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "CharacterDungeonPuddles",
+    "key": "characterdungeonpuddles",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "CharacterElements",
+    "key": "characterelements",
+    "status": "bundled-world",
+    "columns": 2,
+    "refs": 69,
+    "methods": 69,
+    "variants": 2
+  },
+  {
+    "name": "CharacterEmotes",
+    "key": "characteremotes",
+    "status": "bundled-world",
+    "columns": 2,
+    "refs": 18,
+    "methods": 16,
+    "variants": 2
+  },
+  {
+    "name": "CharacterEnergy",
+    "key": "characterenergy",
+    "status": "bundled-world",
+    "columns": 2,
+    "refs": 7,
+    "methods": 7,
+    "variants": 2
+  },
+  {
+    "name": "CharacterEpicDeaths",
+    "key": "characterepicdeaths",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "CharacterExpeditionHall",
+    "key": "characterexpeditionhall",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "CharacterExpeditionLoot",
+    "key": "characterexpeditionloot",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 2,
+    "methods": 2,
+    "variants": 1
+  },
+  {
+    "name": "CharacterExperienceLimit",
+    "key": "characterexperiencelimit",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "CharacterFollowedQuests",
+    "key": "characterfollowedquests",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 6,
+    "methods": 6,
+    "variants": 1
+  },
+  {
+    "name": "CharacterInventoryBoxes",
+    "key": "characterinventoryboxes",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 9,
+    "methods": 9,
+    "variants": 1
+  },
+  {
+    "name": "CharacterInventoryBoxItems",
+    "key": "characterinventoryboxitems",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 9,
+    "methods": 9,
+    "variants": 1
+  },
+  {
+    "name": "CharacterItems",
+    "key": "characteritems",
+    "status": "bundled-world",
+    "columns": 7,
+    "refs": 281,
+    "methods": 279,
+    "variants": 6
+  },
+  {
+    "name": "CharacterItemShortcuts",
+    "key": "characteritemshortcuts",
+    "status": "code-ddl",
+    "columns": 12,
+    "refs": 13,
+    "methods": 11,
+    "variants": 2
+  },
+  {
+    "name": "CharacterJobs",
+    "key": "characterjobs",
+    "status": "bundled-world",
+    "columns": 3,
+    "refs": 9,
+    "methods": 9,
+    "variants": 3
+  },
+  {
+    "name": "CharacterKeyring",
+    "key": "characterkeyring",
+    "status": "bundled-world",
+    "columns": 3,
+    "refs": 7,
+    "methods": 7,
+    "variants": 1
+  },
+  {
+    "name": "CharacterLearnedSpells",
+    "key": "characterlearnedspells",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "CharacterLineageExperience",
+    "key": "characterlineageexperience",
+    "status": "test-only",
+    "columns": 3,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "CharacterLineages",
+    "key": "characterlineages",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 17,
+    "methods": 17,
+    "variants": 2
+  },
+  {
+    "name": "CharacterLockedActivities",
+    "key": "characterlockedactivities",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "CharacterMercenaryWeeks",
+    "key": "charactermercenaryweeks",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 2,
+    "methods": 2,
+    "variants": 1
+  },
+  {
+    "name": "CharacterOrnaments36",
+    "key": "characterornaments36",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "CharacterOutfits",
+    "key": "characteroutfits",
+    "status": "code-ddl",
+    "columns": 8,
+    "refs": 7,
+    "methods": 7,
+    "variants": 1
+  },
+  {
+    "name": "CharacterPaddocks",
+    "key": "characterpaddocks",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "CharacterPendingChanges",
+    "key": "characterpendingchanges",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "CharacterPresets",
+    "key": "characterpresets",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 12,
+    "methods": 12,
+    "variants": 2
+  },
+  {
+    "name": "CharacterQuests",
+    "key": "characterquests",
+    "status": "bundled-world",
+    "columns": 5,
+    "refs": 127,
+    "methods": 126,
+    "variants": 3
+  },
+  {
+    "name": "CharacterRides",
+    "key": "characterrides",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 8,
+    "methods": 8,
+    "variants": 1
+  },
+  {
+    "name": "Characters",
+    "key": "characters",
+    "status": "bundled-world",
+    "columns": 30,
+    "refs": 280,
+    "methods": 260,
+    "variants": 19
+  },
+  {
+    "name": "CharacterSavedPositions",
+    "key": "charactersavedpositions",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "CharacterSpellBar",
+    "key": "characterspellbar",
+    "status": "bundled-world",
+    "columns": 3,
+    "refs": 17,
+    "methods": 17,
+    "variants": 3
+  },
+  {
+    "name": "CharacterSpellBarLevel",
+    "key": "characterspellbarlevel",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 8,
+    "methods": 8,
+    "variants": 3
+  },
+  {
+    "name": "CharacterSpellChoices",
+    "key": "characterspellchoices",
+    "status": "bundled-world",
+    "columns": 3,
+    "refs": 8,
+    "methods": 8,
+    "variants": 2
+  },
+  {
+    "name": "CharacterStatistics",
+    "key": "characterstatistics",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 7,
+    "methods": 7,
+    "variants": 1
+  },
+  {
+    "name": "CharacterTitles",
+    "key": "charactertitles",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 13,
+    "methods": 13,
+    "variants": 2
+  },
+  {
+    "name": "CharacterTreasureDays",
+    "key": "charactertreasuredays",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "CharacterTreasureHunts",
+    "key": "charactertreasurehunts",
+    "status": "code-ddl",
+    "columns": 10,
+    "refs": 6,
+    "methods": 6,
+    "variants": 1
+  },
+  {
+    "name": "CharacterWardrobe",
+    "key": "characterwardrobe",
+    "status": "bundled-world",
+    "columns": 3,
+    "refs": 25,
+    "methods": 25,
+    "variants": 1
+  },
+  {
+    "name": "CharacterZaapDiscoveries",
+    "key": "characterzaapdiscoveries",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 8,
+    "methods": 7,
+    "variants": 2
+  },
+  {
+    "name": "DeletedCharacterArchives",
+    "key": "deletedcharacterarchives",
+    "status": "code-ddl",
+    "columns": 14,
+    "refs": 19,
+    "methods": 19,
+    "variants": 1
+  },
+  {
+    "name": "Dofus2AlignClocks",
+    "key": "dofus2alignclocks",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "Dofus2Arena",
+    "key": "dofus2arena",
+    "status": "code-ddl",
+    "columns": 7,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "Dofus2BankKamas",
+    "key": "dofus2bankkamas",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 10,
+    "methods": 7,
+    "variants": 2
+  },
+  {
+    "name": "Dofus2BidLots",
+    "key": "dofus2bidlots",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 9,
+    "methods": 7,
+    "variants": 2
+  },
+  {
+    "name": "Dofus2BidPrices",
+    "key": "dofus2bidprices",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 6,
+    "methods": 5,
+    "variants": 1
+  },
+  {
+    "name": "Dofus2CharacterChanges",
+    "key": "dofus2characterchanges",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "Dofus2Characters",
+    "key": "dofus2characters",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 9,
+    "methods": 8,
+    "variants": 2
+  },
+  {
+    "name": "Dofus2ChatChannels",
+    "key": "dofus2chatchannels",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "Dofus2CommerceNews",
+    "key": "dofus2commercenews",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 9,
+    "methods": 7,
+    "variants": 2
+  },
+  {
+    "name": "Dofus2Dopeuls",
+    "key": "dofus2dopeuls",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "Dofus2Extras",
+    "key": "dofus2extras",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "Dofus2Gifts",
+    "key": "dofus2gifts",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 4,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "Dofus2GuildCollectors",
+    "key": "dofus2guildcollectors",
+    "status": "code-ddl",
+    "columns": 13,
+    "refs": 5,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "Dofus2GuildHires",
+    "key": "dofus2guildhires",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 4,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "Dofus2GuildMembers",
+    "key": "dofus2guildmembers",
+    "status": "code-ddl",
+    "columns": 8,
+    "refs": 10,
+    "methods": 8,
+    "variants": 2
+  },
+  {
+    "name": "Dofus2Guilds",
+    "key": "dofus2guilds",
+    "status": "code-ddl",
+    "columns": 14,
+    "refs": 7,
+    "methods": 5,
+    "variants": 2
+  },
+  {
+    "name": "Dofus2HouseChests",
+    "key": "dofus2housechests",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 12,
+    "methods": 10,
+    "variants": 2
+  },
+  {
+    "name": "Dofus2Houses",
+    "key": "dofus2houses",
+    "status": "code-ddl",
+    "columns": 8,
+    "refs": 10,
+    "methods": 7,
+    "variants": 2
+  },
+  {
+    "name": "Dofus2HouseVisits",
+    "key": "dofus2housevisits",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 4,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "Dofus2Items",
+    "key": "dofus2items",
+    "status": "code-ddl",
+    "columns": 6,
+    "refs": 29,
+    "methods": 26,
+    "variants": 2
+  },
+  {
+    "name": "Dofus2Jobs",
+    "key": "dofus2jobs",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 7,
+    "methods": 5,
+    "variants": 2
+  },
+  {
+    "name": "Dofus2LevelWarnings",
+    "key": "dofus2levelwarnings",
+    "status": "code-ddl",
+    "columns": 1,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "Dofus2MarriageNotices",
+    "key": "dofus2marriagenotices",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "Dofus2Marriages",
+    "key": "dofus2marriages",
+    "status": "code-ddl",
+    "columns": 8,
+    "refs": 8,
+    "methods": 7,
+    "variants": 2
+  },
+  {
+    "name": "Dofus2Merchants",
+    "key": "dofus2merchants",
+    "status": "code-ddl",
+    "columns": 11,
+    "refs": 13,
+    "methods": 10,
+    "variants": 2
+  },
+  {
+    "name": "Dofus2MerchantStock",
+    "key": "dofus2merchantstock",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 9,
+    "methods": 7,
+    "variants": 2
+  },
+  {
+    "name": "Dofus2Mounts",
+    "key": "dofus2mounts",
+    "status": "code-ddl",
+    "columns": 6,
+    "refs": 19,
+    "methods": 15,
+    "variants": 2
+  },
+  {
+    "name": "Dofus2Notices",
+    "key": "dofus2notices",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "Dofus2OrdersLeft",
+    "key": "dofus2ordersleft",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "Dofus2PaddockObjects",
+    "key": "dofus2paddockobjects",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 4,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "Dofus2Paddocks",
+    "key": "dofus2paddocks",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 4,
+    "methods": 2,
+    "variants": 1
+  },
+  {
+    "name": "Dofus2Presents",
+    "key": "dofus2presents",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 10,
+    "methods": 9,
+    "variants": 2
+  },
+  {
+    "name": "Dofus2Presets",
+    "key": "dofus2presets",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 7,
+    "methods": 6,
+    "variants": 2
+  },
+  {
+    "name": "Dofus2Prisms",
+    "key": "dofus2prisms",
+    "status": "code-ddl",
+    "columns": 7,
+    "refs": 4,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "Dofus2Progress",
+    "key": "dofus2progress",
+    "status": "code-ddl",
+    "columns": 12,
+    "refs": 10,
+    "methods": 8,
+    "variants": 2
+  },
+  {
+    "name": "Dofus2QuestMemory",
+    "key": "dofus2questmemory",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "Dofus2Quests",
+    "key": "dofus2quests",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 8,
+    "methods": 7,
+    "variants": 2
+  },
+  {
+    "name": "Dofus2Reports",
+    "key": "dofus2reports",
+    "status": "code-ddl",
+    "columns": 10,
+    "refs": 7,
+    "methods": 7,
+    "variants": 1
+  },
+  {
+    "name": "Dofus2Riders",
+    "key": "dofus2riders",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 4,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "Dofus2SavePoints",
+    "key": "dofus2savepoints",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "Dofus2Shortcuts",
+    "key": "dofus2shortcuts",
+    "status": "code-ddl",
+    "columns": 6,
+    "refs": 8,
+    "methods": 7,
+    "variants": 2
+  },
+  {
+    "name": "Dofus2Signatures",
+    "key": "dofus2signatures",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 11,
+    "methods": 9,
+    "variants": 2
+  },
+  {
+    "name": "Dofus2Souls",
+    "key": "dofus2souls",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 7,
+    "methods": 6,
+    "variants": 2
+  },
+  {
+    "name": "DreamRecords",
+    "key": "dreamrecords",
+    "status": "code-ddl",
+    "columns": 6,
+    "refs": 5,
+    "methods": 5,
+    "variants": 1
+  },
+  {
+    "name": "DungeonRooms",
+    "key": "dungeonrooms",
+    "status": "bundled-world",
+    "columns": 3,
+    "refs": 6,
+    "methods": 6,
+    "variants": 1
+  },
+  {
+    "name": "Dungeons",
+    "key": "dungeons",
+    "status": "bundled-world",
+    "columns": 8,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "Effects",
+    "key": "effects",
+    "status": "bundled-world",
+    "columns": 14,
+    "refs": 18,
+    "methods": 18,
+    "variants": 1
+  },
+  {
+    "name": "ExternalData",
+    "key": "externaldata",
+    "status": "test-only",
+    "columns": 1,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "GroupsById",
+    "key": "groupsbyid",
+    "status": "test-only",
+    "columns": 5,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "GuildAcknowledgments",
+    "key": "guildacknowledgments",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "GuildActivityWeeks",
+    "key": "guildactivityweeks",
+    "status": "code-ddl",
+    "columns": 7,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "GuildApplications",
+    "key": "guildapplications",
+    "status": "bundled-world",
+    "columns": 4,
+    "refs": 6,
+    "methods": 6,
+    "variants": 1
+  },
+  {
+    "name": "GuildContributions",
+    "key": "guildcontributions",
+    "status": "bundled-world",
+    "columns": 3,
+    "refs": 5,
+    "methods": 5,
+    "variants": 1
+  },
+  {
+    "name": "GuildHallChoices",
+    "key": "guildhallchoices",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "GuildLog",
+    "key": "guildlog",
+    "status": "bundled-world",
+    "columns": 6,
+    "refs": 6,
+    "methods": 6,
+    "variants": 1
+  },
+  {
+    "name": "GuildMembers",
+    "key": "guildmembers",
+    "status": "bundled-world",
+    "columns": 7,
+    "refs": 19,
+    "methods": 19,
+    "variants": 2
+  },
+  {
+    "name": "GuildMissionDraws",
+    "key": "guildmissiondraws",
+    "status": "code-ddl",
+    "columns": 6,
+    "refs": 5,
+    "methods": 5,
+    "variants": 1
+  },
+  {
+    "name": "GuildMissionInterest",
+    "key": "guildmissioninterest",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 5,
+    "methods": 5,
+    "variants": 1
+  },
+  {
+    "name": "GuildMissionProgress",
+    "key": "guildmissionprogress",
+    "status": "code-ddl",
+    "columns": 6,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "GuildMissionRerolls",
+    "key": "guildmissionrerolls",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "GuildNotices",
+    "key": "guildnotices",
+    "status": "code-ddl",
+    "columns": 6,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "GuildOracles",
+    "key": "guildoracles",
+    "status": "bundled-world",
+    "columns": 3,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "GuildOwnedRaids",
+    "key": "guildownedraids",
+    "status": "bundled-world",
+    "columns": 3,
+    "refs": 0,
+    "methods": 0,
+    "variants": 0
+  },
+  {
+    "name": "GuildProfiles",
+    "key": "guildprofiles",
+    "status": "bundled-world",
+    "columns": 9,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "GuildRaidBlocked",
+    "key": "guildraidblocked",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "GuildRaidClaims",
+    "key": "guildraidclaims",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "GuildRaidLadderPaid",
+    "key": "guildraidladderpaid",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 2,
+    "methods": 2,
+    "variants": 1
+  },
+  {
+    "name": "GuildRaidParticipants",
+    "key": "guildraidparticipants",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "GuildRaidPlayerScores",
+    "key": "guildraidplayerscores",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "GuildRaids",
+    "key": "guildraids",
+    "status": "code-ddl",
+    "columns": 12,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "GuildRaidScores",
+    "key": "guildraidscores",
+    "status": "bundled-world",
+    "columns": 6,
+    "refs": 8,
+    "methods": 8,
+    "variants": 1
+  },
+  {
+    "name": "GuildRanks",
+    "key": "guildranks",
+    "status": "bundled-world",
+    "columns": 7,
+    "refs": 6,
+    "methods": 6,
+    "variants": 1
+  },
+  {
+    "name": "Guilds",
+    "key": "guilds",
+    "status": "bundled-world",
+    "columns": 10,
+    "refs": 18,
+    "methods": 18,
+    "variants": 1
+  },
+  {
+    "name": "GuildTokenWeeks",
+    "key": "guildtokenweeks",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "HavenBag",
+    "key": "havenbag",
+    "status": "bundled-world",
+    "columns": 2,
+    "refs": 14,
+    "methods": 14,
+    "variants": 2
+  },
+  {
+    "name": "HavenBagChest",
+    "key": "havenbagchest",
+    "status": "bundled-world",
+    "columns": 5,
+    "refs": 8,
+    "methods": 8,
+    "variants": 1
+  },
+  {
+    "name": "HavenBagFurniture",
+    "key": "havenbagfurniture",
+    "status": "bundled-world",
+    "columns": 5,
+    "refs": 13,
+    "methods": 13,
+    "variants": 3
+  },
+  {
+    "name": "HavenBagRooms",
+    "key": "havenbagrooms",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 9,
+    "methods": 9,
+    "variants": 2
+  },
+  {
+    "name": "HeadHunters",
+    "key": "headhunters",
+    "status": "code-ddl",
+    "columns": 7,
+    "refs": 5,
+    "methods": 0,
+    "variants": 1
+  },
+  {
+    "name": "HeadHuntOrders",
+    "key": "headhuntorders",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 6,
+    "methods": 0,
+    "variants": 1
+  },
+  {
+    "name": "HouseChestCodes",
+    "key": "housechestcodes",
+    "status": "bundled-world",
+    "columns": 4,
+    "refs": 11,
+    "methods": 11,
+    "variants": 1
+  },
+  {
+    "name": "HouseChestCodesByCopy",
+    "key": "housechestcodesbycopy",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "Houses",
+    "key": "houses",
+    "status": "bundled-world",
+    "columns": 5,
+    "refs": 37,
+    "methods": 37,
+    "variants": 2
+  },
+  {
+    "name": "HousesByCopy",
+    "key": "housesbycopy",
+    "status": "code-ddl",
+    "columns": 9,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "InteractiveTeleports",
+    "key": "interactiveteleports",
+    "status": "bundled-world",
+    "columns": 12,
+    "refs": 16,
+    "methods": 16,
+    "variants": 2
+  },
+  {
+    "name": "ItemEffects",
+    "key": "itemeffects",
+    "status": "bundled-world",
+    "columns": 5,
+    "refs": 8,
+    "methods": 8,
+    "variants": 0
+  },
+  {
+    "name": "ItemTemplates",
+    "key": "itemtemplates",
+    "status": "bundled-world",
+    "columns": 4,
+    "refs": 51,
+    "methods": 47,
+    "variants": 0
+  },
+  {
+    "name": "Jail",
+    "key": "jail",
+    "status": "code-ddl",
+    "columns": 6,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "Jobs",
+    "key": "jobs",
+    "status": "bundled-world",
+    "columns": 4,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "JondoMigrations",
+    "key": "jondomigrations",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 36,
+    "methods": 34,
+    "variants": 2
+  },
+  {
+    "name": "Kept",
+    "key": "kept",
+    "status": "test-only",
+    "columns": 1,
+    "refs": 1,
+    "methods": 1,
+    "variants": 1
+  },
+  {
+    "name": "KoliseoPodiums",
+    "key": "koliseopodiums",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 5,
+    "methods": 5,
+    "variants": 2
+  },
+  {
+    "name": "KoliseoRatings",
+    "key": "koliseoratings",
+    "status": "bundled-world",
+    "columns": 12,
+    "refs": 17,
+    "methods": 17,
+    "variants": 4
+  },
+  {
+    "name": "KoliseoSeasons",
+    "key": "koliseoseasons",
+    "status": "bundled-world",
+    "columns": 2,
+    "refs": 10,
+    "methods": 10,
+    "variants": 2
+  },
+  {
+    "name": "MapMobs",
+    "key": "mapmobs",
+    "status": "bundled-world",
+    "columns": 5,
+    "refs": 19,
+    "methods": 19,
+    "variants": 2
+  },
+  {
+    "name": "MapPositions",
+    "key": "mappositions",
+    "status": "bundled-world",
+    "columns": 6,
+    "refs": 15,
+    "methods": 15,
+    "variants": 1
+  },
+  {
+    "name": "MapScrolls",
+    "key": "mapscrolls",
+    "status": "bundled-world",
+    "columns": 5,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "MapSubareas",
+    "key": "mapsubareas",
+    "status": "bundled-world",
+    "columns": 2,
+    "refs": 13,
+    "methods": 13,
+    "variants": 2
+  },
+  {
+    "name": "MapTemplates",
+    "key": "maptemplates",
+    "status": "bundled-world",
+    "columns": 3,
+    "refs": 6,
+    "methods": 6,
+    "variants": 0
+  },
+  {
+    "name": "MarketplaceHistory",
+    "key": "marketplacehistory",
+    "status": "bundled-world",
+    "columns": 9,
+    "refs": 8,
+    "methods": 8,
+    "variants": 1
+  },
+  {
+    "name": "MarketplaceListings",
+    "key": "marketplacelistings",
+    "status": "bundled-world",
+    "columns": 11,
+    "refs": 11,
+    "methods": 11,
+    "variants": 1
+  },
+  {
+    "name": "MarketplaceSales",
+    "key": "marketplacesales",
+    "status": "bundled-world",
+    "columns": 8,
+    "refs": 17,
+    "methods": 17,
+    "variants": 1
+  },
+  {
+    "name": "MarketplaceSystemPurchaseQuota",
+    "key": "marketplacesystempurchasequota",
+    "status": "code-ddl",
+    "columns": 6,
+    "refs": 5,
+    "methods": 5,
+    "variants": 1
+  },
+  {
+    "name": "Marriages",
+    "key": "marriages",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 6,
+    "methods": 6,
+    "variants": 1
+  },
+  {
+    "name": "Monsters",
+    "key": "monsters",
+    "status": "bundled-world",
+    "columns": 5,
+    "refs": 19,
+    "methods": 18,
+    "variants": 2
+  },
+  {
+    "name": "MonsterTemplates",
+    "key": "monstertemplates",
+    "status": "bundled-world",
+    "columns": 4,
+    "refs": 23,
+    "methods": 22,
+    "variants": 3
+  },
+  {
+    "name": "NpcSpawns",
+    "key": "npcspawns",
+    "status": "bundled-world",
+    "columns": 7,
+    "refs": 5,
+    "methods": 5,
+    "variants": 1
+  },
+  {
+    "name": "NpcTemplates",
+    "key": "npctemplates",
+    "status": "bundled-world",
+    "columns": 4,
+    "refs": 20,
+    "methods": 20,
+    "variants": 0
+  },
+  {
+    "name": "PaquetesSinAtender",
+    "key": "paquetessinatender",
+    "status": "code-ddl",
+    "columns": 13,
+    "refs": 6,
+    "methods": 6,
+    "variants": 1
+  },
+  {
+    "name": "PlayerbotNameMigration",
+    "key": "playerbotnamemigration",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 2,
+    "methods": 2,
+    "variants": 1
+  },
+  {
+    "name": "PlayerbotStarterKit",
+    "key": "playerbotstarterkit",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "PlayerbotStarterKitItems",
+    "key": "playerbotstarterkititems",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "PrismNuggets",
+    "key": "prismnuggets",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 7,
+    "methods": 7,
+    "variants": 1
+  },
+  {
+    "name": "PrismPriorities36",
+    "key": "prismpriorities36",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "Prisms",
+    "key": "prisms",
+    "status": "code-ddl",
+    "columns": 11,
+    "refs": 11,
+    "methods": 11,
+    "variants": 2
+  },
+  {
+    "name": "RaidBestTeam36",
+    "key": "raidbestteam36",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 3,
+    "methods": 2,
+    "variants": 1
+  },
+  {
+    "name": "RaidPodium36",
+    "key": "raidpodium36",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 7,
+    "methods": 7,
+    "variants": 2
+  },
+  {
+    "name": "RecipeIngredients",
+    "key": "recipeingredients",
+    "status": "bundled-world",
+    "columns": 4,
+    "refs": 5,
+    "methods": 5,
+    "variants": 1
+  },
+  {
+    "name": "Recipes",
+    "key": "recipes",
+    "status": "bundled-world",
+    "columns": 6,
+    "refs": 6,
+    "methods": 6,
+    "variants": 1
+  },
+  {
+    "name": "ResourceAges",
+    "key": "resourceages",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "RetiredCharacterIds",
+    "key": "retiredcharacterids",
+    "status": "test-only",
+    "columns": 1,
+    "refs": 8,
+    "methods": 6,
+    "variants": 1
+  },
+  {
+    "name": "RowsOfMonsters",
+    "key": "rowsofmonsters",
+    "status": "test-only",
+    "columns": 4,
+    "refs": 7,
+    "methods": 7,
+    "variants": 2
+  },
+  {
+    "name": "Sample",
+    "key": "sample",
+    "status": "test-only",
+    "columns": 1,
+    "refs": 8,
+    "methods": 8,
+    "variants": 1
+  },
+  {
+    "name": "Servers",
+    "key": "servers",
+    "status": "bundled-world",
+    "columns": 6,
+    "refs": 31,
+    "methods": 31,
+    "variants": 3
+  },
+  {
+    "name": "ShopBalances",
+    "key": "shopbalances",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 6,
+    "methods": 6,
+    "variants": 1
+  },
+  {
+    "name": "ShopBenefits",
+    "key": "shopbenefits",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "ShopCarts",
+    "key": "shopcarts",
+    "status": "code-ddl",
+    "columns": 8,
+    "refs": 10,
+    "methods": 10,
+    "variants": 1
+  },
+  {
+    "name": "ShopGiftCodeClaims",
+    "key": "shopgiftcodeclaims",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "ShopGiftCodes",
+    "key": "shopgiftcodes",
+    "status": "code-ddl",
+    "columns": 8,
+    "refs": 7,
+    "methods": 7,
+    "variants": 1
+  },
+  {
+    "name": "ShopGifts",
+    "key": "shopgifts",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 7,
+    "methods": 7,
+    "variants": 1
+  },
+  {
+    "name": "ShopOrderLines",
+    "key": "shoporderlines",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 6,
+    "methods": 6,
+    "variants": 1
+  },
+  {
+    "name": "ShopOrders",
+    "key": "shoporders",
+    "status": "code-ddl",
+    "columns": 9,
+    "refs": 14,
+    "methods": 14,
+    "variants": 1
+  },
+  {
+    "name": "ShopReceipts",
+    "key": "shopreceipts",
+    "status": "code-ddl",
+    "columns": 6,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "ShopReloads",
+    "key": "shopreloads",
+    "status": "code-ddl",
+    "columns": 6,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "ShopSeedClaims",
+    "key": "shopseedclaims",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 7,
+    "methods": 5,
+    "variants": 2
+  },
+  {
+    "name": "ShopSeeds",
+    "key": "shopseeds",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 12,
+    "methods": 8,
+    "variants": 2
+  },
+  {
+    "name": "ShopStones",
+    "key": "shopstones",
+    "status": "code-ddl",
+    "columns": 8,
+    "refs": 8,
+    "methods": 8,
+    "variants": 1
+  },
+  {
+    "name": "SkillCraftableItems",
+    "key": "skillcraftableitems",
+    "status": "bundled-world",
+    "columns": 3,
+    "refs": 1,
+    "methods": 1,
+    "variants": 1
+  },
+  {
+    "name": "SkillModifiableItemTypes",
+    "key": "skillmodifiableitemtypes",
+    "status": "bundled-world",
+    "columns": 3,
+    "refs": 1,
+    "methods": 1,
+    "variants": 1
+  },
+  {
+    "name": "Skills",
+    "key": "skills",
+    "status": "bundled-world",
+    "columns": 14,
+    "refs": 7,
+    "methods": 7,
+    "variants": 1
+  },
+  {
+    "name": "SpellLevels",
+    "key": "spelllevels",
+    "status": "bundled-world",
+    "columns": 25,
+    "refs": 33,
+    "methods": 33,
+    "variants": 1
+  },
+  {
+    "name": "Spells",
+    "key": "spells",
+    "status": "bundled-world",
+    "columns": 5,
+    "refs": 11,
+    "methods": 11,
+    "variants": 2
+  },
+  {
+    "name": "SpellTemplates",
+    "key": "spelltemplates",
+    "status": "bundled-world",
+    "columns": 3,
+    "refs": 4,
+    "methods": 4,
+    "variants": 0
+  },
+  {
+    "name": "SpellVariants",
+    "key": "spellvariants",
+    "status": "bundled-world",
+    "columns": 2,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "StorageItems",
+    "key": "storageitems",
+    "status": "bundled-world",
+    "columns": 5,
+    "refs": 7,
+    "methods": 7,
+    "variants": 1
+  },
+  {
+    "name": "Subareas",
+    "key": "subareas",
+    "status": "bundled-world",
+    "columns": 2,
+    "refs": 9,
+    "methods": 9,
+    "variants": 2
+  },
+  {
+    "name": "SubAreaTemplates",
+    "key": "subareatemplates",
+    "status": "bundled-world",
+    "columns": 3,
+    "refs": 8,
+    "methods": 8,
+    "variants": 1
+  },
+  {
+    "name": "TaxCollectorAbsences",
+    "key": "taxcollectorabsences",
+    "status": "code-ddl",
+    "columns": 9,
+    "refs": 5,
+    "methods": 5,
+    "variants": 1
+  },
+  {
+    "name": "TaxCollectorItems",
+    "key": "taxcollectoritems",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "TaxCollectors",
+    "key": "taxcollectors",
+    "status": "code-ddl",
+    "columns": 12,
+    "refs": 6,
+    "methods": 6,
+    "variants": 1
+  },
+  {
+    "name": "TaxCollectorSpells",
+    "key": "taxcollectorspells",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 2,
+    "methods": 2,
+    "variants": 1
+  },
+  {
+    "name": "TitanMembers",
+    "key": "titanmembers",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "TitanPrizes",
+    "key": "titanprizes",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 6,
+    "methods": 6,
+    "variants": 2
+  },
+  {
+    "name": "TitanTeams",
+    "key": "titanteams",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "Translations",
+    "key": "translations",
+    "status": "bundled-world",
+    "columns": 2,
+    "refs": 36,
+    "methods": 35,
+    "variants": 1
+  },
+  {
+    "name": "WakfuAccountRewards",
+    "key": "wakfuaccountrewards",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "WakfuArtisans",
+    "key": "wakfuartisans",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "WakfuBallots",
+    "key": "wakfuballots",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 5,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "WakfuBuilds",
+    "key": "wakfubuilds",
+    "status": "code-ddl",
+    "columns": 11,
+    "refs": 11,
+    "methods": 9,
+    "variants": 2
+  },
+  {
+    "name": "WakfuCandidates",
+    "key": "wakfucandidates",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 6,
+    "methods": 6,
+    "variants": 1
+  },
+  {
+    "name": "WakfuCharacters",
+    "key": "wakfucharacters",
+    "status": "code-ddl",
+    "columns": 15,
+    "refs": 17,
+    "methods": 14,
+    "variants": 2
+  },
+  {
+    "name": "WakfuChestFeats",
+    "key": "wakfuchestfeats",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "WakfuChestTabs",
+    "key": "wakfuchesttabs",
+    "status": "code-ddl",
+    "columns": 6,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "WakfuCitizens",
+    "key": "wakfucitizens",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 6,
+    "methods": 6,
+    "variants": 1
+  },
+  {
+    "name": "WakfuCompanions",
+    "key": "wakfucompanions",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 6,
+    "methods": 6,
+    "variants": 1
+  },
+  {
+    "name": "WakfuConquests",
+    "key": "wakfuconquests",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "WakfuContactNotes",
+    "key": "wakfucontactnotes",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "WakfuContacts",
+    "key": "wakfucontacts",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "WakfuCopiedBuilds",
+    "key": "wakfucopiedbuilds",
+    "status": "code-ddl",
+    "columns": 1,
+    "refs": 2,
+    "methods": 2,
+    "variants": 1
+  },
+  {
+    "name": "WakfuCraftFees",
+    "key": "wakfucraftfees",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "WakfuCrafts",
+    "key": "wakfucrafts",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "WakfuDeals",
+    "key": "wakfudeals",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 5,
+    "methods": 5,
+    "variants": 1
+  },
+  {
+    "name": "WakfuEconomy",
+    "key": "wakfueconomy",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "WakfuFeatMembers",
+    "key": "wakfufeatmembers",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 5,
+    "methods": 5,
+    "variants": 1
+  },
+  {
+    "name": "WakfuFeats",
+    "key": "wakfufeats",
+    "status": "code-ddl",
+    "columns": 7,
+    "refs": 8,
+    "methods": 8,
+    "variants": 1
+  },
+  {
+    "name": "WakfuFurniture",
+    "key": "wakfufurniture",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "WakfuGobgobs",
+    "key": "wakfugobgobs",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "WakfuGovernors",
+    "key": "wakfugovernors",
+    "status": "code-ddl",
+    "columns": 5,
+    "refs": 13,
+    "methods": 12,
+    "variants": 1
+  },
+  {
+    "name": "WakfuGround",
+    "key": "wakfuground",
+    "status": "code-ddl",
+    "columns": 9,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "WakfuGuilds",
+    "key": "wakfuguilds",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 5,
+    "methods": 5,
+    "variants": 1
+  },
+  {
+    "name": "WakfuHavenBags",
+    "key": "wakfuhavenbags",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "WakfuHavenWorlds",
+    "key": "wakfuhavenworlds",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "WakfuItems",
+    "key": "wakfuitems",
+    "status": "code-ddl",
+    "columns": 10,
+    "refs": 13,
+    "methods": 12,
+    "variants": 1
+  },
+  {
+    "name": "WakfuLands",
+    "key": "wakfulands",
+    "status": "code-ddl",
+    "columns": 12,
+    "refs": 8,
+    "methods": 6,
+    "variants": 2
+  },
+  {
+    "name": "WakfuLaws",
+    "key": "wakfulaws",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 6,
+    "methods": 6,
+    "variants": 1
+  },
+  {
+    "name": "WakfuLessons",
+    "key": "wakfulessons",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "WakfuLivingRares",
+    "key": "wakfulivingrares",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 5,
+    "methods": 5,
+    "variants": 1
+  },
+  {
+    "name": "WakfuMerits",
+    "key": "wakfumerits",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "WakfuMinisters",
+    "key": "wakfuministers",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 11,
+    "methods": 11,
+    "variants": 1
+  },
+  {
+    "name": "WakfuNationLinks",
+    "key": "wakfunationlinks",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "WakfuOgrest",
+    "key": "wakfuogrest",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "WakfuOgrestRuns",
+    "key": "wakfuogrestruns",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "WakfuOpinions",
+    "key": "wakfuopinions",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 8,
+    "methods": 7,
+    "variants": 1
+  },
+  {
+    "name": "WakfuPacts",
+    "key": "wakfupacts",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "WakfuPlayed",
+    "key": "wakfuplayed",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "WakfuPresets",
+    "key": "wakfupresets",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "WakfuPresetsInUse",
+    "key": "wakfupresetsinuse",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 5,
+    "methods": 5,
+    "variants": 1
+  },
+  {
+    "name": "WakfuPrizes",
+    "key": "wakfuprizes",
+    "status": "code-ddl",
+    "columns": 7,
+    "refs": 7,
+    "methods": 7,
+    "variants": 1
+  },
+  {
+    "name": "WakfuPurses",
+    "key": "wakfupurses",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 8,
+    "methods": 8,
+    "variants": 1
+  },
+  {
+    "name": "WakfuQuests",
+    "key": "wakfuquests",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "WakfuRanches",
+    "key": "wakfuranches",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "WakfuRareTimers",
+    "key": "wakfuraretimers",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "WakfuRecalls",
+    "key": "wakfurecalls",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "WakfuSeasonAwards",
+    "key": "wakfuseasonawards",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "WakfuSecured",
+    "key": "wakfusecured",
+    "status": "code-ddl",
+    "columns": 2,
+    "refs": 3,
+    "methods": 3,
+    "variants": 1
+  },
+  {
+    "name": "WakfuShortcuts",
+    "key": "wakfushortcuts",
+    "status": "code-ddl",
+    "columns": 6,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "WakfuTraits",
+    "key": "wakfutraits",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 5,
+    "methods": 5,
+    "variants": 1
+  },
+  {
+    "name": "WakfuUnseen",
+    "key": "wakfuunseen",
+    "status": "code-ddl",
+    "columns": 3,
+    "refs": 4,
+    "methods": 4,
+    "variants": 1
+  },
+  {
+    "name": "WebSessions",
+    "key": "websessions",
+    "status": "code-ddl",
+    "columns": 4,
+    "refs": 12,
+    "methods": 12,
+    "variants": 1
+  },
+  {
+    "name": "Words",
+    "key": "words",
+    "status": "test-only",
+    "columns": 2,
+    "refs": 7,
+    "methods": 7,
+    "variants": 2
+  }
+]

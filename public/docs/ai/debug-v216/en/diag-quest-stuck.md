@@ -26,6 +26,8 @@ An objective stays active after an action, fight or dialogue; the journal fails 
 ## Data and persistence
 —
 
+SQL V217: [CharacterQuests](../../sql-v217/tables/characterquests.md)
+
 
 ## Candidate tests (not executed)
 - [Jondo.Unity.Tests/Quests/QuestStateFlowTests.cs:181](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Quests/QuestStateFlowTests.cs#L181) — Woodcutter_victory

@@ -1,0 +1,51 @@
+{
+  "table": "Dofus2PaddockObjects",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Dofus2PaddockObjects",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs",
+      "line": 161,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2PaddockObjects",
+      "method": null
+    },
+    {
+      "name": "Dofus2PaddockObjects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2PaddockStore.cs",
+      "line": 70,
+      "test": false,
+      "fragment": "FROM Dofus2PaddockObjects",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2PaddockStore.ObjectsOn(long)",
+        "line": 68
+      }
+    },
+    {
+      "name": "Dofus2PaddockObjects",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2PaddockStore.cs",
+      "line": 106,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Dofus2PaddockObjects",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2PaddockStore.Save(Jondo.Unity.Server.Dofus2.PaddockObject)",
+        "line": 103
+      }
+    },
+    {
+      "name": "Dofus2PaddockObjects",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2PaddockStore.cs",
+      "line": 111,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2PaddockObjects",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2PaddockStore.RemoveObject(long, int)",
+        "line": 110
+      }
+    }
+  ]
+}

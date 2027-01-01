@@ -1,0 +1,30 @@
+{
+  "table": "PlayerbotNameMigration",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "PlayerbotNameMigration",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Bots/PlayerbotNameMigration.cs",
+      "line": 48,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS PlayerbotNameMigration",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.PlayerbotNameMigration.Rename(int, long, long, string, string)",
+        "line": 38
+      }
+    },
+    {
+      "name": "PlayerbotNameMigration",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Bots/PlayerbotNameMigration.cs",
+      "line": 57,
+      "test": false,
+      "fragment": "INSERT INTO PlayerbotNameMigration",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.PlayerbotNameMigration.Rename(int, long, long, string, string)",
+        "line": 38
+      }
+    }
+  ]
+}

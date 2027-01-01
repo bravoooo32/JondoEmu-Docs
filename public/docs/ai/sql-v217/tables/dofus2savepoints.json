@@ -1,0 +1,85 @@
+{
+  "name": "Dofus2SavePoints",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "MapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Dofus2/Dofus2Interactives.cs",
+          "line": 429,
+          "method": {
+            "name": "Jondo.Unity.Server.Dofus2.Dofus2Interactives.Connect()",
+            "line": 424
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "Dofus2SavePoints",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Interactives.cs",
+      "line": 440,
+      "test": false,
+      "fragment": "FROM Dofus2SavePoints",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Interactives.LoadSavePoints()",
+        "line": 434
+      }
+    },
+    {
+      "name": "Dofus2SavePoints",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Interactives.cs",
+      "line": 454,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2SavePoints",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Interactives.StoreSavePoint(long, long)",
+        "line": 450
+      }
+    },
+    {
+      "name": "Dofus2SavePoints",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Interactives.cs",
+      "line": 429,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2SavePoints",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Interactives.Connect()",
+        "line": 424
+      }
+    }
+  ],
+  "fullReferences": "../references/dofus2savepoints.json",
+  "lifecycle": []
+}

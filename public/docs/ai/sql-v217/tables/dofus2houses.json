@@ -1,0 +1,274 @@
+{
+  "name": "Dofus2Houses",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "HouseId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Owner",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Price",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Code",
+            "type": "TEXT",
+            "notNull": true,
+            "default": "''",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "GuildId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "GuildRights",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs",
+          "line": 154,
+          "method": null,
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "HouseId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Owner",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Price",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Code",
+            "type": "TEXT",
+            "notNull": true,
+            "default": "''",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "GuildId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "GuildRights",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+          "line": 87,
+          "method": null,
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 10,
+  "sampleReferences": [
+    {
+      "name": "Dofus2Houses",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2HouseStore.cs",
+      "line": 42,
+      "test": false,
+      "fragment": "FROM Dofus2Houses",
+      "method": null
+    },
+    {
+      "name": "Dofus2Houses",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2WorldMove.cs",
+      "line": 251,
+      "test": false,
+      "fragment": "FROM Dofus2Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2WorldMove.Joining.BringHouses()",
+        "line": 244
+      }
+    },
+    {
+      "name": "Dofus2Houses",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2WorldMove.cs",
+      "line": 333,
+      "test": false,
+      "fragment": "FROM Dofus2Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2WorldMove.Joining.HolderOf(System.Collections.Generic.Dictionary<string, object?>)",
+        "line": 325
+      }
+    },
+    {
+      "name": "Dofus2Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2HouseStore.cs",
+      "line": 83,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Dofus2Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2HouseStore.Save(Jondo.Unity.Server.Dofus2.HouseDeed)",
+        "line": 81
+      }
+    },
+    {
+      "name": "Dofus2Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2HouseStore.cs",
+      "line": 91,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2HouseStore.Remove(int)",
+        "line": 89
+      }
+    },
+    {
+      "name": "Dofus2Houses",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs",
+      "line": 154,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Houses",
+      "method": null
+    },
+    {
+      "name": "Dofus2Houses",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 87,
+      "test": true,
+      "fragment": "CREATE TABLE Dofus2Houses",
+      "method": null
+    },
+    {
+      "name": "Dofus2Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 134,
+      "test": true,
+      "fragment": "INSERT INTO Dofus2Houses",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    },
+    {
+      "name": "Dofus2Houses",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 270,
+      "test": true,
+      "fragment": "FROM Dofus2Houses",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_players_of_a_second_world_join_those_of_the_first()",
+        "line": 217
+      }
+    }
+  ],
+  "fullReferences": "../references/dofus2houses.json",
+  "lifecycle": []
+}

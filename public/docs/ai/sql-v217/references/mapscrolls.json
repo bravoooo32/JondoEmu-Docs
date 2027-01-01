@@ -1,0 +1,54 @@
+{
+  "table": "MapScrolls",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "MapScrolls",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 600,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS MapScrolls",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "MapScrolls",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DungeonManager.cs",
+      "line": 467,
+      "test": false,
+      "fragment": "FROM MapScrolls",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DungeonManager.OrderRooms()",
+        "line": 455
+      }
+    },
+    {
+      "name": "MapScrolls",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidSanctuary.cs",
+      "line": 136,
+      "test": false,
+      "fragment": "FROM MapScrolls",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidSanctuary.EdgesOf(long)",
+        "line": 130
+      }
+    },
+    {
+      "name": "MapScrolls",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/MapManager.cs",
+      "line": 298,
+      "test": false,
+      "fragment": "FROM MapScrolls",
+      "method": {
+        "name": "Jondo.Unity.Server.MapManager.Load(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 232
+      }
+    }
+  ]
+}

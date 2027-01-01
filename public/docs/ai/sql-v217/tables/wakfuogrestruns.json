@@ -1,0 +1,85 @@
+{
+  "name": "WakfuOgrestRuns",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Feat",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Score",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Ladders/SqliteFeats.cs",
+          "line": 20,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Ladders.SqliteFeats.SqliteFeats(string)",
+            "line": 11
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "WakfuOgrestRuns",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Ladders/SqliteFeats.cs",
+      "line": 35,
+      "test": false,
+      "fragment": "JOIN WakfuOgrestRuns",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Ladders.SqliteFeats.Of(int, System.DateTimeOffset, System.DateTimeOffset)",
+        "line": 30
+      }
+    },
+    {
+      "name": "WakfuOgrestRuns",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Ladders/SqliteFeats.cs",
+      "line": 88,
+      "test": false,
+      "fragment": "INSERT INTO WakfuOgrestRuns",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Ladders.SqliteFeats.Add(Jondo.Wakfu.Server.Ladders.DungeonFeat)",
+        "line": 79
+      }
+    },
+    {
+      "name": "WakfuOgrestRuns",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Ladders/SqliteFeats.cs",
+      "line": 20,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuOgrestRuns",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Ladders.SqliteFeats.SqliteFeats(string)",
+        "line": 11
+      }
+    }
+  ],
+  "fullReferences": "../references/wakfuogrestruns.json",
+  "lifecycle": []
+}

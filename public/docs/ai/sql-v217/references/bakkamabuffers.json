@@ -1,0 +1,90 @@
+{
+  "table": "BakKamaBuffers",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "BakKamaBuffers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 33,
+      "test": true,
+      "fragment": "INSERT INTO BakKamaBuffers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_characters_exchange_archives_and_pending_quotes_atomically()",
+        "line": 26
+      }
+    },
+    {
+      "name": "BakKamaBuffers",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 212,
+      "test": true,
+      "fragment": "CREATE TABLE BakKamaBuffers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.CreateWorld()",
+        "line": 202
+      }
+    },
+    {
+      "name": "BakKamaBuffers",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 92,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS BakKamaBuffers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 84
+      }
+    },
+    {
+      "name": "BakKamaBuffers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 314,
+      "test": false,
+      "fragment": "FROM BakKamaBuffers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.LoadBuffer(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long, long)",
+        "line": 310
+      }
+    },
+    {
+      "name": "BakKamaBuffers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 326,
+      "test": false,
+      "fragment": "INSERT INTO BakKamaBuffers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.CreditKamas(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long, long)",
+        "line": 321
+      }
+    },
+    {
+      "name": "BakKamaBuffers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 338,
+      "test": false,
+      "fragment": "UPDATE BakKamaBuffers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.DebitKamas(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long, long)",
+        "line": 333
+      }
+    },
+    {
+      "name": "BakKamaBuffers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/BakNativeInGameEconomyTests.cs",
+      "line": 46,
+      "test": true,
+      "fragment": "DELETE FROM BakKamaBuffers",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakNativeInGameEconomyTests.Dispose()",
+        "line": 30
+      }
+    }
+  ]
+}

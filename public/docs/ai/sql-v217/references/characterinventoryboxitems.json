@@ -1,0 +1,114 @@
+{
+  "table": "CharacterInventoryBoxItems",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterInventoryBoxItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/InventoryBoxesMigrationTests.cs",
+      "line": 26,
+      "test": true,
+      "fragment": "INSERT INTO CharacterInventoryBoxItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.InventoryBoxesMigrationTests.An_item_deleted_by_any_statement_leaves_its_boxes_and_one_only_changed_stays()",
+        "line": 20
+      }
+    },
+    {
+      "name": "CharacterInventoryBoxItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/InventoryBoxesMigrationTests.cs",
+      "line": 29,
+      "test": true,
+      "fragment": "FROM CharacterInventoryBoxItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.InventoryBoxesMigrationTests.An_item_deleted_by_any_statement_leaves_its_boxes_and_one_only_changed_stays()",
+        "line": 20
+      }
+    },
+    {
+      "name": "CharacterInventoryBoxItems",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Database/Migrations/InventoryBoxesMigration.cs",
+      "line": 39,
+      "test": false,
+      "fragment": "CREATE TABLE CharacterInventoryBoxItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.InventoryBoxesMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 16
+      }
+    },
+    {
+      "name": "CharacterInventoryBoxItems",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Database/Migrations/InventoryBoxesMigration.cs",
+      "line": 44,
+      "test": false,
+      "fragment": "CREATE INDEX idx_inventory_box_items_character ON CharacterInventoryBoxItems(CharacterId)",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.InventoryBoxesMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 16
+      }
+    },
+    {
+      "name": "CharacterInventoryBoxItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Database/Migrations/InventoryBoxesMigration.cs",
+      "line": 47,
+      "test": false,
+      "fragment": "DELETE FROM CharacterInventoryBoxItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.InventoryBoxesMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 16
+      }
+    },
+    {
+      "name": "CharacterInventoryBoxItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/InventoryBoxes.cs",
+      "line": 30,
+      "test": false,
+      "fragment": "JOIN CharacterInventoryBoxItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.InventoryBoxes.Of(long)",
+        "line": 21
+      }
+    },
+    {
+      "name": "CharacterInventoryBoxItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/InventoryBoxes.cs",
+      "line": 83,
+      "test": false,
+      "fragment": "DELETE FROM CharacterInventoryBoxItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.InventoryBoxes.Delete(long, string)",
+        "line": 79
+      }
+    },
+    {
+      "name": "CharacterInventoryBoxItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/InventoryBoxes.cs",
+      "line": 94,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO CharacterInventoryBoxItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.InventoryBoxes.Put(long, System.Collections.Generic.IEnumerable<(int Item, string Box)>)",
+        "line": 93
+      }
+    },
+    {
+      "name": "CharacterInventoryBoxItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/InventoryBoxes.cs",
+      "line": 98,
+      "test": false,
+      "fragment": "DELETE FROM CharacterInventoryBoxItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.InventoryBoxes.Take(long, System.Collections.Generic.IEnumerable<(int Item, string Box)>)",
+        "line": 97
+      }
+    }
+  ]
+}

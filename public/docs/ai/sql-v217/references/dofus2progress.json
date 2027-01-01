@@ -1,0 +1,120 @@
+{
+  "table": "Dofus2Progress",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Dofus2Progress",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Progress.cs",
+      "line": 42,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Progress",
+      "method": null
+    },
+    {
+      "name": "Dofus2Progress",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Progress.cs",
+      "line": 64,
+      "test": false,
+      "fragment": "FROM Dofus2Progress",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Progress.Of(Jondo.Unity.Server.DbCharacter)",
+        "line": 56
+      }
+    },
+    {
+      "name": "Dofus2Progress",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Progress.cs",
+      "line": 108,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2Progress",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Progress.Save()",
+        "line": 101
+      }
+    },
+    {
+      "name": "Dofus2Progress",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Progress.cs",
+      "line": 137,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2Progress",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Progress.Delete(long)",
+        "line": 130
+      }
+    },
+    {
+      "name": "Dofus2Progress",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2CommerceTests.cs",
+      "line": 170,
+      "test": true,
+      "fragment": "DELETE FROM Dofus2Progress",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2CommerceTests.Dispose()",
+        "line": 154
+      }
+    },
+    {
+      "name": "Dofus2Progress",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2CommerceTests.cs",
+      "line": 603,
+      "test": true,
+      "fragment": "FROM Dofus2Progress",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2CommerceTests.Goods(Jondo.Unity.Tests.Dofus2.Dofus2CommerceTests.Client)",
+        "line": 595
+      }
+    },
+    {
+      "name": "Dofus2Progress",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2EstateSeat.cs",
+      "line": 160,
+      "test": true,
+      "fragment": "DELETE FROM Dofus2Progress",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.EstateSeat.Dispose()",
+        "line": 155
+      }
+    },
+    {
+      "name": "Dofus2Progress",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 72,
+      "test": true,
+      "fragment": "CREATE TABLE Dofus2Progress",
+      "method": null
+    },
+    {
+      "name": "Dofus2Progress",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 123,
+      "test": true,
+      "fragment": "INSERT INTO Dofus2Progress",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    },
+    {
+      "name": "Dofus2Progress",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 237,
+      "test": true,
+      "fragment": "FROM Dofus2Progress",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_players_of_a_second_world_join_those_of_the_first()",
+        "line": 217
+      }
+    }
+  ]
+}

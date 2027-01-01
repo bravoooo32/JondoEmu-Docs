@@ -1,0 +1,30 @@
+{
+  "table": "WakfuCopiedBuilds",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "WakfuCopiedBuilds",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Builds/SqliteBuilds.cs",
+      "line": 29,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuCopiedBuilds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Builds.SqliteBuilds.SqliteBuilds(string)",
+        "line": 11
+      }
+    },
+    {
+      "name": "WakfuCopiedBuilds",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Builds/SqliteBuilds.cs",
+      "line": 106,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO WakfuCopiedBuilds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Builds.SqliteBuilds.MarkCopied(long)",
+        "line": 106
+      }
+    }
+  ]
+}

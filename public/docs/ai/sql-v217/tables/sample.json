@@ -1,0 +1,86 @@
+{
+  "name": "Sample",
+  "status": "test-only",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Value",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Security/DatabaseBackupsTests.cs",
+          "line": 128,
+          "method": {
+            "name": "Jondo.Unity.Tests.Security.DatabaseBackupsTests.Committed_wal_pages_are_present_in_the_snapshot()",
+            "line": 115
+          },
+          "test": true
+        },
+        {
+          "path": "Jondo.Unity.Tests/Security/DatabaseBackupsTests.cs",
+          "line": 182,
+          "method": {
+            "name": "Jondo.Unity.Tests.Security.DatabaseBackupsTests.CreateDatabase(string, string, string)",
+            "line": 176
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 8,
+  "sampleReferences": [
+    {
+      "name": "Sample",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Security/DatabaseBackupsTests.cs",
+      "line": 45,
+      "test": true,
+      "fragment": "FROM Sample",
+      "method": {
+        "name": "Jondo.Unity.Tests.Security.DatabaseBackupsTests.A_backup_set_is_consistent_and_carries_a_manifest()",
+        "line": 14
+      }
+    },
+    {
+      "name": "Sample",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Security/DatabaseBackupsTests.cs",
+      "line": 66,
+      "test": true,
+      "fragment": "UPDATE Sample",
+      "method": {
+        "name": "Jondo.Unity.Tests.Security.DatabaseBackupsTests.A_backup_waits_for_a_write_in_progress()",
+        "line": 55
+      }
+    },
+    {
+      "name": "Sample",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Security/DatabaseBackupsTests.cs",
+      "line": 76,
+      "test": true,
+      "fragment": "FROM Sample",
+      "method": {
+        "name": "Jondo.Unity.Tests.Security.DatabaseBackupsTests.A_backup_waits_for_a_write_in_progress()",
+        "line": 55
+      }
+    }
+  ],
+  "fullReferences": "../references/sample.json",
+  "lifecycle": []
+}

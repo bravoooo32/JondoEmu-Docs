@@ -1,0 +1,324 @@
+{
+  "name": "CharacterSpellBar",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "CharacterId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "Slot",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 2,
+        "hidden": 0
+      },
+      {
+        "name": "SpellId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_CharacterSpellBar_1",
+        "unique": true,
+        "origin": "pk",
+        "partial": false,
+        "columns": [
+          "CharacterId",
+          "Slot"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Slot",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "SpellId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterSpellBar_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "Slot"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+          "line": 513,
+          "method": {
+            "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "line": 23
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Slot",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "SpellId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterSpellBar_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "Slot"
+            ]
+          }
+        ]
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server.Tests/WeaponOnSpellBarMigrationTests.cs",
+          "line": 48,
+          "method": {
+            "name": "Jondo.Unity.Server.Tests.WeaponOnSpellBarMigrationTests.Open()",
+            "line": 43
+          },
+          "test": true
+        },
+        {
+          "path": "Jondo.Unity.Server.Tests/WeaponShortcutBarTests.cs",
+          "line": 22,
+          "method": {
+            "name": "Jondo.Unity.Server.Tests.WeaponShortcutBarTests.WeaponShortcutBarTests()",
+            "line": 16
+          },
+          "test": true
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Slot",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "SpellId",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Economy/AscensionSeedTests.cs",
+          "line": 65,
+          "method": {
+            "name": "Jondo.Unity.Tests.Economy.AscensionSeedTests.Only_one_owned_seed_is_spent_and_old_gear_survives()",
+            "line": 53
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 17,
+  "sampleReferences": [
+    {
+      "name": "CharacterSpellBar",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Database/Migrations/WeaponOnSpellBarMigration.cs",
+      "line": 38,
+      "test": false,
+      "fragment": "FROM CharacterSpellBar",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.WeaponOnSpellBarMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 19
+      }
+    },
+    {
+      "name": "CharacterSpellBar",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/SpellChoices.cs",
+      "line": 51,
+      "test": false,
+      "fragment": "FROM CharacterSpellBar",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SpellChoices.LoadFrom(long)",
+        "line": 30
+      }
+    },
+    {
+      "name": "CharacterSpellBar",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Database/Migrations/WeaponOnSpellBarMigration.cs",
+      "line": 49,
+      "test": false,
+      "fragment": "INSERT INTO CharacterSpellBar",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.WeaponOnSpellBarMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 19
+      }
+    },
+    {
+      "name": "CharacterSpellBar",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/SpellChoices.cs",
+      "line": 104,
+      "test": false,
+      "fragment": "INSERT INTO CharacterSpellBar",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SpellChoices.PutInBar(int, int)",
+        "line": 101
+      }
+    },
+    {
+      "name": "CharacterSpellBar",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/SpellChoices.cs",
+      "line": 113,
+      "test": false,
+      "fragment": "DELETE FROM CharacterSpellBar",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SpellChoices.RemoveFromBar(int)",
+        "line": 110
+      }
+    },
+    {
+      "name": "CharacterSpellBar",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 513,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterSpellBar",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterSpellBar",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/WeaponOnSpellBarMigrationTests.cs",
+      "line": 40,
+      "test": true,
+      "fragment": "FROM CharacterSpellBar",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.WeaponOnSpellBarMigrationTests.A_bar_that_already_has_the_weapon_is_left_alone_and_the_second_run_does_nothing()",
+        "line": 27
+      }
+    },
+    {
+      "name": "CharacterSpellBar",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/WeaponOnSpellBarMigrationTests.cs",
+      "line": 48,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterSpellBar",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.WeaponOnSpellBarMigrationTests.Open()",
+        "line": 43
+      }
+    },
+    {
+      "name": "CharacterSpellBar",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/WeaponOnSpellBarMigrationTests.cs",
+      "line": 57,
+      "test": true,
+      "fragment": "INSERT INTO CharacterSpellBar",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.WeaponOnSpellBarMigrationTests.Put(Microsoft.Data.Sqlite.SqliteConnection, long, int, int)",
+        "line": 54
+      }
+    }
+  ],
+  "fullReferences": "../references/characterspellbar.json",
+  "lifecycle": []
+}

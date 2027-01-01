@@ -1,0 +1,138 @@
+{
+  "table": "MarketplaceListings",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "MarketplaceListings",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 161,
+      "test": false,
+      "fragment": "FROM MarketplaceListings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.Load()",
+        "line": 148
+      }
+    },
+    {
+      "name": "MarketplaceListings",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 201,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS MarketplaceListings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.Open()",
+        "line": 194
+      }
+    },
+    {
+      "name": "MarketplaceListings",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 214,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS idx_marketplace_listings_seller ON MarketplaceListings(SellerAccountId, House)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.Open()",
+        "line": 194
+      }
+    },
+    {
+      "name": "MarketplaceListings",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 483,
+      "test": false,
+      "fragment": "INSERT INTO MarketplaceListings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.Add(Jondo.Unity.Server.Managers.Marketplaces.House, long, long, int, int, int, string, long, System.DateTime)",
+        "line": 468
+      }
+    },
+    {
+      "name": "MarketplaceListings",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 563,
+      "test": false,
+      "fragment": "INSERT INTO MarketplaceListings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.AddMany(System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.MarketplaceListings.NewLot>, System.DateTime)",
+        "line": 548
+      }
+    },
+    {
+      "name": "MarketplaceListings",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 631,
+      "test": false,
+      "fragment": "DELETE FROM MarketplaceListings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.WithdrawMany(long, System.Collections.Generic.IReadOnlyList<int>)",
+        "line": 617
+      }
+    },
+    {
+      "name": "MarketplaceListings",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 725,
+      "test": false,
+      "fragment": "DELETE FROM MarketplaceListings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.BuyAndPayForMarket(int, long, Jondo.Unity.ServerMods.MarketplaceSeller, System.DateTime, Jondo.Unity.ServerMods.MarketplacePurchaseQuota?)",
+        "line": 706
+      }
+    },
+    {
+      "name": "MarketplaceListings",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 803,
+      "test": false,
+      "fragment": "UPDATE MarketplaceListings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.ChangePrice(Jondo.Unity.Server.Managers.Marketplaces.House, long, int, long)",
+        "line": 791
+      }
+    },
+    {
+      "name": "MarketplaceListings",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 908,
+      "test": false,
+      "fragment": "INSERT INTO MarketplaceListings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.Restore(Jondo.Unity.Server.Managers.MarketplaceListings.Listing, long)",
+        "line": 899
+      }
+    },
+    {
+      "name": "MarketplaceListings",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 1011,
+      "test": false,
+      "fragment": "DELETE FROM MarketplaceListings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.EraseAccount(long)",
+        "line": 1003
+      }
+    },
+    {
+      "name": "MarketplaceListings",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 1033,
+      "test": false,
+      "fragment": "DELETE FROM MarketplaceListings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.Delete(int)",
+        "line": 1027
+      }
+    }
+  ]
+}

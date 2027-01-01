@@ -1,0 +1,729 @@
+{
+  "table": "Accounts",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Accounts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 47,
+      "test": true,
+      "fragment": "CREATE TABLE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+        "line": 21
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 48,
+      "test": true,
+      "fragment": "INSERT INTO Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+        "line": 21
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 135,
+      "test": true,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Nickname_payment_is_atomic_and_changes_only_public_identity(string, long, long)",
+        "line": 118
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 329,
+      "test": false,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.AccountName(long)",
+        "line": 322
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 357,
+      "test": false,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.ValidateNickname(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, string, string, System.DateTimeOffset, bool)",
+        "line": 334
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 807,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 840,
+      "test": false,
+      "fragment": "ALTER TABLE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 840,
+      "test": false,
+      "fragment": "ADD Role INTEGER NOT NULL DEFAULT 1",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 876,
+      "test": false,
+      "fragment": "UPDATE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 883,
+      "test": false,
+      "fragment": "UPDATE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 907,
+      "test": false,
+      "fragment": "ALTER TABLE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 907,
+      "test": false,
+      "fragment": "ADD GameToken TEXT",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 938,
+      "test": false,
+      "fragment": "ALTER TABLE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 938,
+      "test": false,
+      "fragment": "ADD LauncherToken TEXT",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 968,
+      "test": false,
+      "fragment": "ALTER TABLE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 968,
+      "test": false,
+      "fragment": "ADD SubscriptionEnd TEXT",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 978,
+      "test": false,
+      "fragment": "UPDATE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1002,
+      "test": false,
+      "fragment": "UPDATE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1479,
+      "test": false,
+      "fragment": "ALTER TABLE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureActiveColumn(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1473
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1479,
+      "test": false,
+      "fragment": "ADD Active INTEGER NOT NULL DEFAULT 1",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureActiveColumn(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1473
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1493,
+      "test": false,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.IsAccountActive(long)",
+        "line": 1485
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1514,
+      "test": false,
+      "fragment": "UPDATE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SetAccountActive(long, bool)",
+        "line": 1508
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1515,
+      "test": false,
+      "fragment": "UPDATE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SetAccountActive(long, bool)",
+        "line": 1508
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1562,
+      "test": false,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.ValidateAccountCredentials(string, string, string, out Jondo.Unity.Server.DatabaseManager.DbAccount?, out string)",
+        "line": 1520
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1623,
+      "test": false,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.TryGetAccountRole(long, out int)",
+        "line": 1614
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1646,
+      "test": false,
+      "fragment": "UPDATE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SetAccountRole(string, int, out int)",
+        "line": 1638
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1674,
+      "test": false,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.HasTestPassword(long)",
+        "line": 1669
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1686,
+      "test": false,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.AccountExists(string)",
+        "line": 1681
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1697,
+      "test": false,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.AccountIdOf(string)",
+        "line": 1692
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1713,
+      "test": false,
+      "fragment": "UPDATE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.ChangePassword(long, string)",
+        "line": 1708
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1762,
+      "test": false,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.RegisterNewAccount(string, string, string, string, out string, long, bool)",
+        "line": 1726
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1777,
+      "test": false,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.RegisterNewAccount(string, string, string, string, out string, long, bool)",
+        "line": 1726
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1784,
+      "test": false,
+      "fragment": "INSERT INTO Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.RegisterNewAccount(string, string, string, string, out string, long, bool)",
+        "line": 1726
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1786,
+      "test": false,
+      "fragment": "INSERT INTO Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.RegisterNewAccount(string, string, string, string, out string, long, bool)",
+        "line": 1726
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1821,
+      "test": false,
+      "fragment": "UPDATE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.ReescribirClave(long, string)",
+        "line": 1813
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1855,
+      "test": false,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.GetRawSubscriptionEnd(long)",
+        "line": 1847
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1878,
+      "test": false,
+      "fragment": "UPDATE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SetLauncherToken(long, string)",
+        "line": 1871
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1898,
+      "test": false,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.GetAccountIdByLauncherToken(string)",
+        "line": 1890
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1926,
+      "test": false,
+      "fragment": "UPDATE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SetGameToken(long, string)",
+        "line": 1917
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1948,
+      "test": false,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.AllAccounts()",
+        "line": 1942
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1978,
+      "test": false,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.GetAccountById(long)",
+        "line": 1969
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 2022,
+      "test": false,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.GetAccountIdByToken(string)",
+        "line": 2012
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 3089,
+      "test": false,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.AccountIdOfNickname(string)",
+        "line": 3078
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Network/WebApi.cs",
+      "line": 215,
+      "test": false,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.WebApi.AdministratorCharacters()",
+        "line": 208
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 79,
+      "test": true,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.Real_window_through_json_adapter_persists_both_services_and_replays_a_committed_restoration()",
+        "line": 40
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 216,
+      "test": true,
+      "fragment": "CREATE TABLE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.PrivateFixture()",
+        "line": 173
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 217,
+      "test": true,
+      "fragment": "INSERT INTO Accounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.PrivateFixture()",
+        "line": 173
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Network/WebApiFlowTests.cs",
+      "line": 37,
+      "test": true,
+      "fragment": "DELETE FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Network.WebApiFlowTests.Dispose()",
+        "line": 32
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Network/WebApiFlowTests.cs",
+      "line": 81,
+      "test": true,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Network.WebApiFlowTests.Signing_in_leaves_the_launcher_and_the_game_alone()",
+        "line": 73
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Network/WebApiFlowTests.cs",
+      "line": 82,
+      "test": true,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Network.WebApiFlowTests.Signing_in_leaves_the_launcher_and_the_game_alone()",
+        "line": 73
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Network/WebApiFlowTests.cs",
+      "line": 183,
+      "test": true,
+      "fragment": "DELETE FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Network.WebApiFlowTests.An_administrator_changes_an_account_for_its_owner()",
+        "line": 139
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Network/WebApiFlowTests.cs",
+      "line": 259,
+      "test": true,
+      "fragment": "UPDATE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Network.WebApiFlowTests.The_rankings_leave_the_administrators_out()",
+        "line": 236
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Network/WebApiFlowTests.cs",
+      "line": 329,
+      "test": true,
+      "fragment": "UPDATE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Network.WebApiFlowTests.What_a_character_hides_only_its_owner_and_an_administrator_see()",
+        "line": 310
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Network/WebApiFlowTests.cs",
+      "line": 397,
+      "test": true,
+      "fragment": "UPDATE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Network.WebApiFlowTests.AsAdministrator(System.Func<string, long, System.Threading.Tasks.Task>)",
+        "line": 381
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Network/WebApiFlowTests.cs",
+      "line": 403,
+      "test": true,
+      "fragment": "DELETE FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Network.WebApiFlowTests.AsAdministrator(System.Func<string, long, System.Threading.Tasks.Task>)",
+        "line": 381
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Network/WebApiFlowTests.cs",
+      "line": 494,
+      "test": true,
+      "fragment": "UPDATE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Network.WebApiFlowTests.The_role_is_asked_each_time()",
+        "line": 485
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Network/WebApiFlowTests.cs",
+      "line": 507,
+      "test": true,
+      "fragment": "UPDATE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Network.WebApiFlowTests.The_role_is_asked_each_time()",
+        "line": 485
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/ServerSettingsTests.cs",
+      "line": 96,
+      "test": true,
+      "fragment": "DELETE FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ServerSettingsTests.The_settings_say_whether_a_new_account_is_active(string, bool)",
+        "line": 73
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "DDL",
+      "path": "ModSources/Heroes.Server/Tests/HeroesAiTestWorld.cs",
+      "line": 168,
+      "test": true,
+      "fragment": "CREATE TABLE IF NOT EXISTS Accounts",
+      "method": null
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "ModSources/Heroes.Server/Tests/HeroesAiTestWorld.cs",
+      "line": 170,
+      "test": true,
+      "fragment": "INSERT INTO Accounts",
+      "method": null
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "ModSources/Heroes.Server/Tests/HeroesAiTestWorld.cs",
+      "line": 268,
+      "test": true,
+      "fragment": "DELETE FROM Accounts",
+      "method": null
+    }
+  ]
+}

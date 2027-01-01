@@ -1,5 +1,7 @@
 # JondoEmu V216 — EN
 
+[SQL / SQLite V217](../sql-v217/index-en.md) — open one card when storage is involved.
+
 Start here; select one card matching the symptom. If unclear, ask only for missing evidence.
 
 Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5 · [upstream](https://github.com/Keka-Bron/JondoEmu/tree/41ae9815d52d44d9ccd346810010acb5da96aea5) · [audit status](status.md)

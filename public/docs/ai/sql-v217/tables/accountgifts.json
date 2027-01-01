@@ -1,0 +1,334 @@
+{
+  "name": "AccountGifts",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Gid",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Quantity",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Title",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Description",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Created",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+          "line": 364,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.Gifts.EnsureTable()",
+            "line": 355
+          },
+          "test": false
+        },
+        {
+          "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+          "line": 73,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.ShopStore.EnsureSchema()",
+            "line": 45
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Gid",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Quantity",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Title",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Description",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Created",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "BindingDays",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "AccountBound",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs",
+          "line": 52,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.ShopGiftCodeStore.EnsureSchema()",
+            "line": 44
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 33,
+  "sampleReferences": [
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+      "line": 159,
+      "test": false,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Gifts.Of(long)",
+        "line": 150
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+      "line": 246,
+      "test": false,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Gifts.Claim(long, int, long)",
+        "line": 213
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+      "line": 138,
+      "test": false,
+      "fragment": "INSERT INTO AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Gifts.Insert(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long, int, int, string, string)",
+        "line": 133
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+      "line": 190,
+      "test": false,
+      "fragment": "DELETE FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Gifts.Take(long, int)",
+        "line": 178
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+      "line": 301,
+      "test": false,
+      "fragment": "DELETE FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Gifts.Claim(long, int, long)",
+        "line": 213
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+      "line": 349,
+      "test": false,
+      "fragment": "ALTER TABLE AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Gifts.EnsureBindingColumns(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 333
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+      "line": 364,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Gifts.EnsureTable()",
+        "line": 355
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs",
+      "line": 52,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopGiftCodeStore.EnsureSchema()",
+        "line": 44
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+      "line": 349,
+      "test": false,
+      "fragment": "ADD COLUMN {name} {definition}",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Gifts.EnsureBindingColumns(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 333
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/ShopGiftDeliveryTests.cs",
+      "line": 217,
+      "test": true,
+      "fragment": "UPDATE AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopGiftDeliveryTests.A_late_claim_and_its_retry_keep_the_original_orders_binding_date()",
+        "line": 206
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopHttpApiTests.cs",
+      "line": 411,
+      "test": true,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopHttpApiTests.Paid_native_retry_recovers_original_receipt_contents_after_catalogue_change_or_removal_and_expiry(bool)",
+        "line": 351
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopHttpApiTests.cs",
+      "line": 413,
+      "test": true,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopHttpApiTests.Paid_native_retry_recovers_original_receipt_contents_after_catalogue_change_or_removal_and_expiry(bool)",
+        "line": 351
+      }
+    }
+  ],
+  "fullReferences": "../references/accountgifts.json",
+  "lifecycle": []
+}

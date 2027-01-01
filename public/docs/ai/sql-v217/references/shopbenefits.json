@@ -1,0 +1,54 @@
+{
+  "table": "ShopBenefits",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "ShopBenefits",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 43,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS ShopBenefits",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ShopWallet(string, bool, bool)",
+        "line": 28
+      }
+    },
+    {
+      "name": "ShopBenefits",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 147,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO ShopBenefits",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Exchange(Jondo.Wakfu.Server.Shop.ShopRequest)",
+        "line": 86
+      }
+    },
+    {
+      "name": "ShopBenefits",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 150,
+      "test": false,
+      "fragment": "UPDATE ShopBenefits",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Exchange(Jondo.Wakfu.Server.Shop.ShopRequest)",
+        "line": 86
+      }
+    },
+    {
+      "name": "ShopBenefits",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Shop/StoneMarket.cs",
+      "line": 21,
+      "test": false,
+      "fragment": "FROM ShopBenefits",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Benefits(long)",
+        "line": 17
+      }
+    }
+  ]
+}

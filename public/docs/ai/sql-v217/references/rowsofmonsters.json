@@ -1,0 +1,90 @@
+{
+  "table": "RowsOfMonsters",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "RowsOfMonsters",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/MonsterCatalogueTests.cs",
+      "line": 18,
+      "test": true,
+      "fragment": "CREATE TABLE RowsOfMonsters",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.MonsterCatalogueTests.One_read_projects_gameplay_and_spawns_and_does_not_borrow_the_connection()",
+        "line": 9
+      }
+    },
+    {
+      "name": "RowsOfMonsters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/MonsterCatalogueTests.cs",
+      "line": 19,
+      "test": true,
+      "fragment": "INSERT INTO RowsOfMonsters",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.MonsterCatalogueTests.One_read_projects_gameplay_and_spawns_and_does_not_borrow_the_connection()",
+        "line": 9
+      }
+    },
+    {
+      "name": "RowsOfMonsters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/MonsterCatalogueTests.cs",
+      "line": 33,
+      "test": true,
+      "fragment": "FROM RowsOfMonsters",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.MonsterCatalogueTests.One_read_projects_gameplay_and_spawns_and_does_not_borrow_the_connection()",
+        "line": 9
+      }
+    },
+    {
+      "name": "RowsOfMonsters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/MonsterCatalogueTests.cs",
+      "line": 38,
+      "test": true,
+      "fragment": "UPDATE RowsOfMonsters",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.MonsterCatalogueTests.One_read_projects_gameplay_and_spawns_and_does_not_borrow_the_connection()",
+        "line": 9
+      }
+    },
+    {
+      "name": "RowsOfMonsters",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/RareMonsterTemplateTests.cs",
+      "line": 20,
+      "test": true,
+      "fragment": "CREATE TABLE RowsOfMonsters",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.RareMonsterTemplateTests.One_read_feeds_both_pools_without_sharing_placements_or_using_the_ordinary_monsters_zones()",
+        "line": 10
+      }
+    },
+    {
+      "name": "RowsOfMonsters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/RareMonsterTemplateTests.cs",
+      "line": 21,
+      "test": true,
+      "fragment": "INSERT INTO RowsOfMonsters",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.RareMonsterTemplateTests.One_read_feeds_both_pools_without_sharing_placements_or_using_the_ordinary_monsters_zones()",
+        "line": 10
+      }
+    },
+    {
+      "name": "RowsOfMonsters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/RareMonsterTemplateTests.cs",
+      "line": 28,
+      "test": true,
+      "fragment": "FROM RowsOfMonsters",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.RareMonsterTemplateTests.One_read_feeds_both_pools_without_sharing_placements_or_using_the_ordinary_monsters_zones()",
+        "line": 10
+      }
+    }
+  ]
+}

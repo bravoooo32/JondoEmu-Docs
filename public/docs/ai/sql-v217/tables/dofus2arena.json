@@ -1,0 +1,125 @@
+{
+  "name": "Dofus2Arena",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Rating",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Best",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "BestToday",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Day",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "FightsToday",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "WinsToday",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Dofus2/Dofus2Arena.cs",
+          "line": 388,
+          "method": {
+            "name": "Jondo.Unity.Server.Dofus2.Dofus2Arena.Connect()",
+            "line": 381
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "Dofus2Arena",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Arena.cs",
+      "line": 403,
+      "test": false,
+      "fragment": "FROM Dofus2Arena",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Arena.Load(Jondo.Unity.Server.Dofus2.Dofus2Player)",
+        "line": 397
+      }
+    },
+    {
+      "name": "Dofus2Arena",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Arena.cs",
+      "line": 431,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Dofus2Arena",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Arena.Save(Jondo.Unity.Server.Dofus2.Dofus2Player, Jondo.Unity.Server.Dofus2.Dofus2Arena.Rating)",
+        "line": 425
+      }
+    },
+    {
+      "name": "Dofus2Arena",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Arena.cs",
+      "line": 388,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Arena",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Arena.Connect()",
+        "line": 381
+      }
+    }
+  ],
+  "fullReferences": "../references/dofus2arena.json",
+  "lifecycle": []
+}

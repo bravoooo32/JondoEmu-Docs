@@ -1,0 +1,150 @@
+{
+  "table": "WebSessions",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "WebSessions",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/WebApiTests.cs",
+      "line": 37,
+      "test": true,
+      "fragment": "FROM WebSessions",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.WebApiTests.A_session_outlives_the_server_and_is_not_stored_readable()",
+        "line": 26
+      }
+    },
+    {
+      "name": "WebSessions",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/WebSessionStore.cs",
+      "line": 38,
+      "test": false,
+      "fragment": "DELETE FROM WebSessions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.WebSessionStore.Open(long, System.DateTimeOffset)",
+        "line": 34
+      }
+    },
+    {
+      "name": "WebSessions",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/WebSessionStore.cs",
+      "line": 40,
+      "test": false,
+      "fragment": "INSERT INTO WebSessions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.WebSessionStore.Open(long, System.DateTimeOffset)",
+        "line": 34
+      }
+    },
+    {
+      "name": "WebSessions",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/WebSessionStore.cs",
+      "line": 43,
+      "test": false,
+      "fragment": "DELETE FROM WebSessions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.WebSessionStore.Open(long, System.DateTimeOffset)",
+        "line": 34
+      }
+    },
+    {
+      "name": "WebSessions",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/WebSessionStore.cs",
+      "line": 44,
+      "test": false,
+      "fragment": "FROM WebSessions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.WebSessionStore.Open(long, System.DateTimeOffset)",
+        "line": 34
+      }
+    },
+    {
+      "name": "WebSessions",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/WebSessionStore.cs",
+      "line": 58,
+      "test": false,
+      "fragment": "FROM WebSessions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.WebSessionStore.Resolve(string?, System.DateTimeOffset)",
+        "line": 50
+      }
+    },
+    {
+      "name": "WebSessions",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/WebSessionStore.cs",
+      "line": 67,
+      "test": false,
+      "fragment": "UPDATE WebSessions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.WebSessionStore.Resolve(string?, System.DateTimeOffset)",
+        "line": 50
+      }
+    },
+    {
+      "name": "WebSessions",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/WebSessionStore.cs",
+      "line": 74,
+      "test": false,
+      "fragment": "DELETE FROM WebSessions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.WebSessionStore.Close(string)",
+        "line": 71
+      }
+    },
+    {
+      "name": "WebSessions",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/WebSessionStore.cs",
+      "line": 81,
+      "test": false,
+      "fragment": "DELETE FROM WebSessions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.WebSessionStore.CloseAll(long, string?)",
+        "line": 78
+      }
+    },
+    {
+      "name": "WebSessions",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/WebSessionStore.cs",
+      "line": 90,
+      "test": false,
+      "fragment": "FROM WebSessions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.WebSessionStore.Count(long, System.DateTimeOffset)",
+        "line": 86
+      }
+    },
+    {
+      "name": "WebSessions",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/WebSessionStore.cs",
+      "line": 107,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WebSessions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.WebSessionStore.Connect()",
+        "line": 97
+      }
+    },
+    {
+      "name": "WebSessions",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/WebSessionStore.cs",
+      "line": 113,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS WebSessionsByAccount ON WebSessions (AccountId)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.WebSessionStore.Connect()",
+        "line": 97
+      }
+    }
+  ]
+}

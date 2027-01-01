@@ -1,0 +1,201 @@
+{
+  "name": "Dofus2Signatures",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Name",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_Dofus2Signatures_1",
+            "unique": true,
+            "origin": "u",
+            "partial": false,
+            "columns": [
+              "Name"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Dofus2/Dofus2JobStore.cs",
+          "line": 28,
+          "method": null,
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Name",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_Dofus2Signatures_1",
+            "unique": true,
+            "origin": "u",
+            "partial": false,
+            "columns": [
+              "Name"
+            ]
+          }
+        ]
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+          "line": 74,
+          "method": null,
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 11,
+  "sampleReferences": [
+    {
+      "name": "Dofus2Signatures",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2JobStore.cs",
+      "line": 86,
+      "test": false,
+      "fragment": "FROM Dofus2Signatures",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2JobStore.SignatureOf(string)",
+        "line": 80
+      }
+    },
+    {
+      "name": "Dofus2Signatures",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2JobStore.cs",
+      "line": 95,
+      "test": false,
+      "fragment": "FROM Dofus2Signatures",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2JobStore.NameOf(int)",
+        "line": 90
+      }
+    },
+    {
+      "name": "Dofus2Signatures",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2WorldMove.cs",
+      "line": 380,
+      "test": false,
+      "fragment": "FROM Dofus2Signatures",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2WorldMove.Joining.SignatureOf(int)",
+        "line": 377
+      }
+    },
+    {
+      "name": "Dofus2Signatures",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2JobStore.cs",
+      "line": 85,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO Dofus2Signatures",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2JobStore.SignatureOf(string)",
+        "line": 80
+      }
+    },
+    {
+      "name": "Dofus2Signatures",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2WorldMove.cs",
+      "line": 383,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO Dofus2Signatures",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2WorldMove.Joining.SignatureOf(int)",
+        "line": 377
+      }
+    },
+    {
+      "name": "Dofus2Signatures",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2JobStore.cs",
+      "line": 28,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Signatures",
+      "method": null
+    },
+    {
+      "name": "Dofus2Signatures",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 74,
+      "test": true,
+      "fragment": "CREATE TABLE Dofus2Signatures",
+      "method": null
+    },
+    {
+      "name": "Dofus2Signatures",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 116,
+      "test": true,
+      "fragment": "INSERT INTO Dofus2Signatures",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    },
+    {
+      "name": "Dofus2Signatures",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 177,
+      "test": true,
+      "fragment": "FROM Dofus2Signatures",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.NothingHangs()",
+        "line": 148
+      }
+    }
+  ],
+  "fullReferences": "../references/dofus2signatures.json",
+  "lifecycle": []
+}

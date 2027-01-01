@@ -1,0 +1,84 @@
+{
+  "table": "ShopSeedClaims",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "ShopSeedClaims",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Shop/Ascension.cs",
+      "line": 34,
+      "test": false,
+      "fragment": "JOIN ShopSeedClaims",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ConsumeSeed(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long, long)",
+        "line": 26
+      }
+    },
+    {
+      "name": "ShopSeedClaims",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Shop/Ascension.cs",
+      "line": 64,
+      "test": false,
+      "fragment": "JOIN ShopSeedClaims",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ClaimedSeeds(Microsoft.Data.Sqlite.SqliteConnection, long)",
+        "line": 59
+      }
+    },
+    {
+      "name": "ShopSeedClaims",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Shop/Ascension.cs",
+      "line": 79,
+      "test": false,
+      "fragment": "JOIN ShopSeedClaims",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.PendingSeeds(Jondo.Wakfu.Server.WakfuConnection)",
+        "line": 71
+      }
+    },
+    {
+      "name": "ShopSeedClaims",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Shop/Ascension.cs",
+      "line": 97,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO ShopSeedClaims",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ClaimSeed(long, long)",
+        "line": 89
+      }
+    },
+    {
+      "name": "ShopSeedClaims",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 40,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS ShopSeedClaims",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ShopWallet(string, bool, bool)",
+        "line": 28
+      }
+    },
+    {
+      "name": "ShopSeedClaims",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Tests/AscensionTests.cs",
+      "line": 41,
+      "test": true,
+      "fragment": "CREATE TABLE ShopSeedClaims",
+      "method": null
+    },
+    {
+      "name": "ShopSeedClaims",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Tests/AscensionTests.cs",
+      "line": 42,
+      "test": true,
+      "fragment": "INSERT INTO ShopSeedClaims",
+      "method": null
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "table": "AccountJobs",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "AccountJobs",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 91,
+      "test": true,
+      "fragment": "CREATE TABLE AccountJobs",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_the_jobs_and_the_bank_of_an_account()",
+        "line": 85
+      }
+    },
+    {
+      "name": "AccountJobs",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 97,
+      "test": true,
+      "fragment": "INSERT INTO AccountJobs",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_the_jobs_and_the_bank_of_an_account()",
+        "line": 85
+      }
+    },
+    {
+      "name": "AccountJobs",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 104,
+      "test": true,
+      "fragment": "FROM AccountJobs",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_the_jobs_and_the_bank_of_an_account()",
+        "line": 85
+      }
+    },
+    {
+      "name": "AccountJobs",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Database/Migrations/AccountJobsPerServerMigration.cs",
+      "line": 27,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountJobs",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.AccountJobsPerServerMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection, int)",
+        "line": 17
+      }
+    },
+    {
+      "name": "AccountJobs",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Database/Migrations/AccountJobsPerServerMigration.cs",
+      "line": 48,
+      "test": false,
+      "fragment": "INSERT INTO AccountJobs",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.AccountJobsPerServerMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection, int)",
+        "line": 17
+      }
+    },
+    {
+      "name": "AccountJobs",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 377,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountJobs",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "AccountJobs",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5398,
+      "test": false,
+      "fragment": "INSERT INTO AccountJobs",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SaveJobExperience(long, int, int, long, bool)",
+        "line": 5386
+      }
+    },
+    {
+      "name": "AccountJobs",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5403,
+      "test": false,
+      "fragment": "INSERT INTO AccountJobs",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SaveJobExperience(long, int, int, long, bool)",
+        "line": 5386
+      }
+    },
+    {
+      "name": "AccountJobs",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5726,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountJobs",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureProgressionTables()",
+        "line": 5698
+      }
+    },
+    {
+      "name": "AccountJobs",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5965,
+      "test": false,
+      "fragment": "FROM AccountJobs",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.LoadJobExperience(long, int)",
+        "line": 5953
+      }
+    },
+    {
+      "name": "AccountJobs",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/AccountJobsPerServerTests.cs",
+      "line": 48,
+      "test": true,
+      "fragment": "FROM AccountJobs",
+      "method": {
+        "name": "Read(long, int, int)",
+        "line": 45
+      }
+    },
+    {
+      "name": "AccountJobs",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/AccountJobsPerServerTests.cs",
+      "line": 166,
+      "test": true,
+      "fragment": "DELETE FROM AccountJobs",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.AccountJobsPerServerTests.CleanAccountJobs(params long[])",
+        "line": 157
+      }
+    },
+    {
+      "name": "AccountJobs",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/GatheringTests.cs",
+      "line": 323,
+      "test": true,
+      "fragment": "DELETE FROM AccountJobs",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.GatheringTests.Forget(long)",
+        "line": 317
+      }
+    },
+    {
+      "name": "AccountJobs",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/MiningWorkshopFlowTests.cs",
+      "line": 143,
+      "test": true,
+      "fragment": "DELETE FROM AccountJobs",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.MiningWorkshopFlowTests.Clean(long)",
+        "line": 136
+      }
+    },
+    {
+      "name": "AccountJobs",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/AchievementStateFlowTests.cs",
+      "line": 353,
+      "test": true,
+      "fragment": "DELETE FROM AccountJobs",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.AchievementStateFlowTests.Clear()",
+        "line": 349
+      }
+    },
+    {
+      "name": "AccountJobs",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/BreedingWindowFlowTests.cs",
+      "line": 246,
+      "test": true,
+      "fragment": "DELETE FROM AccountJobs",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.BreedingWindowFlowTests.Cleanup(long)",
+        "line": 240
+      }
+    },
+    {
+      "name": "AccountJobs",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/GatheringSeenByTheMapTests.cs",
+      "line": 136,
+      "test": true,
+      "fragment": "DELETE FROM AccountJobs",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GatheringSeenByTheMapTests.Forget()",
+        "line": 130
+      }
+    },
+    {
+      "name": "AccountJobs",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/HavenBagHarvestTests.cs",
+      "line": 205,
+      "test": true,
+      "fragment": "DELETE FROM AccountJobs",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.HavenBagHarvestTests.Forget()",
+        "line": 199
+      }
+    }
+  ]
+}

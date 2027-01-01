@@ -1,0 +1,378 @@
+{
+  "table": "Servers",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Servers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 70,
+      "test": true,
+      "fragment": "FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_characters_exchange_archives_and_pending_quotes_atomically()",
+        "line": 26
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 71,
+      "test": true,
+      "fragment": "FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_characters_exchange_archives_and_pending_quotes_atomically()",
+        "line": 26
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 112,
+      "test": true,
+      "fragment": "FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_the_jobs_and_the_bank_of_an_account()",
+        "line": 85
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 119,
+      "test": true,
+      "fragment": "INSERT INTO Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Multiple_active_servers_abort_without_changes()",
+        "line": 115
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 121,
+      "test": true,
+      "fragment": "FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Multiple_active_servers_abort_without_changes()",
+        "line": 115
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 122,
+      "test": true,
+      "fragment": "FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Multiple_active_servers_abort_without_changes()",
+        "line": 115
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 137,
+      "test": true,
+      "fragment": "FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Destination_data_aborts_without_changing_the_database(string, string)",
+        "line": 125
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 138,
+      "test": true,
+      "fragment": "FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Destination_data_aborts_without_changing_the_database(string, string)",
+        "line": 125
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 157,
+      "test": true,
+      "fragment": "FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Unknown_server_scoped_data_and_corrupt_archives_abort_without_partial_migration()",
+        "line": 141
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 158,
+      "test": true,
+      "fragment": "FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Unknown_server_scoped_data_and_corrupt_archives_abort_without_partial_migration()",
+        "line": 141
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 179,
+      "test": true,
+      "fragment": "FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Corrupt_receipt_rolls_back_preceding_archive_changes()",
+        "line": 161
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 186,
+      "test": true,
+      "fragment": "DELETE FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Empty_server_table_migrates_legacy_characters_from_290()",
+        "line": 182
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 189,
+      "test": true,
+      "fragment": "FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Empty_server_table_migrates_legacy_characters_from_290()",
+        "line": 182
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 196,
+      "test": true,
+      "fragment": "UPDATE Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.No_active_server_with_other_data_requires_manual_resolution()",
+        "line": 192
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 199,
+      "test": true,
+      "fragment": "FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.No_active_server_with_other_data_requires_manual_resolution()",
+        "line": 192
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 207,
+      "test": true,
+      "fragment": "CREATE TABLE Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.CreateWorld()",
+        "line": 202
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 209,
+      "test": true,
+      "fragment": "INSERT INTO Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.CreateWorld()",
+        "line": 202
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 180,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 201,
+      "test": false,
+      "fragment": "ALTER TABLE Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 201,
+      "test": false,
+      "fragment": "ADD COLUMN {column}",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 2086,
+      "test": false,
+      "fragment": "FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SeedServers(Microsoft.Data.Sqlite.SqliteConnection, int, bool)",
+        "line": 2077
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 2110,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SeedServers(Microsoft.Data.Sqlite.SqliteConnection, int, bool)",
+        "line": 2077
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 2125,
+      "test": false,
+      "fragment": "UPDATE Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SeedServers(Microsoft.Data.Sqlite.SqliteConnection, int, bool)",
+        "line": 2077
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 2127,
+      "test": false,
+      "fragment": "UPDATE Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SeedServers(Microsoft.Data.Sqlite.SqliteConnection, int, bool)",
+        "line": 2077
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 2224,
+      "test": false,
+      "fragment": "FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.GetServers()",
+        "line": 2214
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Sessions/ServerIdMigrationTests.cs",
+      "line": 20,
+      "test": true,
+      "fragment": "CREATE TABLE Servers",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.ServerIdMigrationTests.World()",
+        "line": 14
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/ServerIdMigrationTests.cs",
+      "line": 23,
+      "test": true,
+      "fragment": "INSERT INTO Servers",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.ServerIdMigrationTests.World()",
+        "line": 14
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Sessions/ServerIdMigrationTests.cs",
+      "line": 46,
+      "test": true,
+      "fragment": "FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.ServerIdMigrationTests.The_characters_follow_the_world_and_the_open_server_is_classic()",
+        "line": 37
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Sessions/ServerIdMigrationTests.cs",
+      "line": 47,
+      "test": true,
+      "fragment": "FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.ServerIdMigrationTests.The_characters_follow_the_world_and_the_open_server_is_classic()",
+        "line": 37
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Sessions/ServerIdMigrationTests.cs",
+      "line": 49,
+      "test": true,
+      "fragment": "FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.ServerIdMigrationTests.The_characters_follow_the_world_and_the_open_server_is_classic()",
+        "line": 37
+      }
+    },
+    {
+      "name": "Servers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Sessions/ServerIdMigrationTests.cs",
+      "line": 65,
+      "test": true,
+      "fragment": "FROM Servers",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.ServerIdMigrationTests.A_destination_that_already_holds_data_stops_the_move_with_nothing_changed()",
+        "line": 52
+      }
+    }
+  ]
+}

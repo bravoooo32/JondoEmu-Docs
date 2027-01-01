@@ -1,0 +1,323 @@
+{
+  "name": "HavenBagFurniture",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "CharacterId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "ThemeId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 2,
+        "hidden": 0
+      },
+      {
+        "name": "Cell",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 3,
+        "hidden": 0
+      },
+      {
+        "name": "TypeId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Orientation",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_HavenBagFurniture_1",
+        "unique": true,
+        "origin": "pk",
+        "partial": false,
+        "columns": [
+          "CharacterId",
+          "ThemeId",
+          "Cell"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "ThemeId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Cell",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          },
+          {
+            "name": "TypeId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Orientation",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_HavenBagFurniture_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "ThemeId",
+              "Cell"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+          "line": 53,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.HavenBagStore.Initialize()",
+            "line": 40
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Data",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+          "line": 35,
+          "method": {
+            "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+            "line": 21
+          },
+          "test": true
+        },
+        {
+          "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+          "line": 202,
+          "method": {
+            "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.PrivateFixture()",
+            "line": 173
+          },
+          "test": true
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ThemeId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Cell",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "TypeId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+          "line": 430,
+          "method": {
+            "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Haven_bag_unlocks_import_existing_decorations_and_refuse_a_second_theme_purchase()",
+            "line": 424
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 13,
+  "sampleReferences": [
+    {
+      "name": "HavenBagFurniture",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+      "line": 315,
+      "test": false,
+      "fragment": "FROM HavenBagFurniture",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagStore.FurnitureOf(long, int)",
+        "line": 306
+      }
+    },
+    {
+      "name": "HavenBagFurniture",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+      "line": 352,
+      "test": false,
+      "fragment": "DELETE FROM HavenBagFurniture",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagStore.SaveFurniture(long, int, System.Collections.Generic.IEnumerable<Jondo.Unity.Server.Managers.HavenBagStore.Furniture>)",
+        "line": 343
+      }
+    },
+    {
+      "name": "HavenBagFurniture",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+      "line": 360,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO HavenBagFurniture",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagStore.SaveFurniture(long, int, System.Collections.Generic.IEnumerable<Jondo.Unity.Server.Managers.HavenBagStore.Furniture>)",
+        "line": 343
+      }
+    },
+    {
+      "name": "HavenBagFurniture",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+      "line": 53,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS HavenBagFurniture",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagStore.Initialize()",
+        "line": 40
+      }
+    },
+    {
+      "name": "HavenBagFurniture",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 35,
+      "test": true,
+      "fragment": "CREATE TABLE HavenBagFurniture",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+        "line": 21
+      }
+    },
+    {
+      "name": "HavenBagFurniture",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 98,
+      "test": true,
+      "fragment": "INSERT INTO HavenBagFurniture",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.CreateArchive(int, int)",
+        "line": 90
+      }
+    },
+    {
+      "name": "HavenBagFurniture",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 242,
+      "test": true,
+      "fragment": "FROM HavenBagFurniture",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Restore_uses_the_original_id_and_preserves_progress_inventory_effects_and_binary_values()",
+        "line": 223
+      }
+    }
+  ],
+  "fullReferences": "../references/havenbagfurniture.json",
+  "lifecycle": []
+}

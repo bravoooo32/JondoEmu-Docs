@@ -1,0 +1,150 @@
+{
+  "table": "CharacterPresets",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterPresets",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 33,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterPresets",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+        "line": 21
+      }
+    },
+    {
+      "name": "CharacterPresets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 96,
+      "test": true,
+      "fragment": "INSERT INTO CharacterPresets",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.CreateArchive(int, int)",
+        "line": 90
+      }
+    },
+    {
+      "name": "CharacterPresets",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 240,
+      "test": true,
+      "fragment": "FROM CharacterPresets",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Restore_uses_the_original_id_and_preserves_progress_inventory_effects_and_binary_values()",
+        "line": 223
+      }
+    },
+    {
+      "name": "CharacterPresets",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/CharacterPresets.cs",
+      "line": 83,
+      "test": false,
+      "fragment": "FROM CharacterPresets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterPresets.Of(long)",
+        "line": 74
+      }
+    },
+    {
+      "name": "CharacterPresets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/CharacterPresets.cs",
+      "line": 170,
+      "test": false,
+      "fragment": "DELETE FROM CharacterPresets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterPresets.Delete(long, string)",
+        "line": 162
+      }
+    },
+    {
+      "name": "CharacterPresets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/CharacterPresets.cs",
+      "line": 202,
+      "test": false,
+      "fragment": "DELETE FROM CharacterPresets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterPresets.Forget(long)",
+        "line": 193
+      }
+    },
+    {
+      "name": "CharacterPresets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/CharacterPresets.cs",
+      "line": 219,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO CharacterPresets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterPresets.Write(long, Jondo.Unity.Server.Managers.CharacterPresets.Preset)",
+        "line": 212
+      }
+    },
+    {
+      "name": "CharacterPresets",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/CharacterPresets.cs",
+      "line": 243,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterPresets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterPresets.EnsureTable()",
+        "line": 235
+      }
+    },
+    {
+      "name": "CharacterPresets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/CharacterRemodel.cs",
+      "line": 208,
+      "test": false,
+      "fragment": "UPDATE CharacterPresets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterRemodel.Apply(long, int, long, Jondo.Unity.Protocol.Game.CharacterRemodelingInformation)",
+        "line": 109
+      }
+    },
+    {
+      "name": "CharacterPresets",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 128,
+      "test": true,
+      "fragment": "FROM CharacterPresets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.Real_window_through_json_adapter_persists_both_services_and_replays_a_committed_restoration()",
+        "line": 40
+      }
+    },
+    {
+      "name": "CharacterPresets",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 200,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterPresets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.PrivateFixture()",
+        "line": 173
+      }
+    },
+    {
+      "name": "CharacterPresets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 210,
+      "test": true,
+      "fragment": "INSERT INTO CharacterPresets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.PrivateFixture()",
+        "line": 173
+      }
+    }
+  ]
+}

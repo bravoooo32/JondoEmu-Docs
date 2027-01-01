@@ -1,0 +1,316 @@
+{
+  "name": "WakfuLands",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Protector",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Kamas",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ForChallenges",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ForClimate",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ForSpecies",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Tax",
+            "type": "REAL",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Granted",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Challenges",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Monsters",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Resources",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Climate",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ClimateSince",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Nations/SqliteLands.cs",
+          "line": 79,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Nations.SqliteLands.SqliteLands(string)",
+            "line": 68
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Protector",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Kamas",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ForChallenges",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ForClimate",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ForSpecies",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Tax",
+            "type": "REAL",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Granted",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Challenges",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Monsters",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Resources",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Tests/WeatherTests.cs",
+          "line": 197,
+          "method": null,
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 8,
+  "sampleReferences": [
+    {
+      "name": "WakfuLands",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteLands.cs",
+      "line": 159,
+      "test": false,
+      "fragment": "FROM WakfuLands",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteLands.Find(int)",
+        "line": 155
+      }
+    },
+    {
+      "name": "WakfuLands",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteLands.cs",
+      "line": 187,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuLands",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteLands.Save(params System.Collections.Generic.IReadOnlyCollection<Jondo.Wakfu.Server.Nations.Land>)",
+        "line": 180
+      }
+    },
+    {
+      "name": "WakfuLands",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteLands.cs",
+      "line": 79,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuLands",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteLands.SqliteLands(string)",
+        "line": 68
+      }
+    },
+    {
+      "name": "WakfuLands",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteLands.cs",
+      "line": 86,
+      "test": false,
+      "fragment": "ALTER TABLE WakfuLands",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteLands.SqliteLands(string)",
+        "line": 68
+      }
+    },
+    {
+      "name": "WakfuLands",
+      "operation": "MIGRATION",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteLands.cs",
+      "line": 86,
+      "test": false,
+      "fragment": "ADD Climate INTEGER",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteLands.SqliteLands(string)",
+        "line": 68
+      }
+    },
+    {
+      "name": "WakfuLands",
+      "operation": "MIGRATION",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteLands.cs",
+      "line": 86,
+      "test": false,
+      "fragment": "ADD ClimateSince INTEGER",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteLands.SqliteLands(string)",
+        "line": 68
+      }
+    },
+    {
+      "name": "WakfuLands",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Tests/WeatherTests.cs",
+      "line": 197,
+      "test": true,
+      "fragment": "CREATE TABLE WakfuLands",
+      "method": null
+    },
+    {
+      "name": "WakfuLands",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Tests/WeatherTests.cs",
+      "line": 199,
+      "test": true,
+      "fragment": "INSERT INTO WakfuLands",
+      "method": null
+    }
+  ],
+  "fullReferences": "../references/wakfulands.json",
+  "lifecycle": []
+}

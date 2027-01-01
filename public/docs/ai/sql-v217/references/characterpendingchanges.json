@@ -1,0 +1,54 @@
+{
+  "table": "CharacterPendingChanges",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterPendingChanges",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/CharacterRemodel.cs",
+      "line": 76,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO CharacterPendingChanges",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterRemodel.RequestAndSpend(long, long, long, int, Jondo.Unity.Server.Managers.CharacterRemodel.Change, int)",
+        "line": 50
+      }
+    },
+    {
+      "name": "CharacterPendingChanges",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/CharacterRemodel.cs",
+      "line": 280,
+      "test": false,
+      "fragment": "DELETE FROM CharacterPendingChanges",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterRemodel.Clear(long)",
+        "line": 275
+      }
+    },
+    {
+      "name": "CharacterPendingChanges",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/CharacterRemodel.cs",
+      "line": 289,
+      "test": false,
+      "fragment": "FROM CharacterPendingChanges",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterRemodel.PendingOf(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long)",
+        "line": 285
+      }
+    },
+    {
+      "name": "CharacterPendingChanges",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/CharacterRemodel.cs",
+      "line": 317,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterPendingChanges",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterRemodel.EnsureTable(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 314
+      }
+    }
+  ]
+}

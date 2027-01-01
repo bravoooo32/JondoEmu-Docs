@@ -1,0 +1,450 @@
+{
+  "table": "Houses",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1443,
+      "test": false,
+      "fragment": "UPDATE Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.Dissolve(long)",
+        "line": 1409
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 184,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 211,
+      "test": false,
+      "fragment": "ALTER TABLE Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 211,
+      "test": false,
+      "fragment": "ADD COLUMN {column} INTEGER NOT NULL DEFAULT 0",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 229,
+      "test": false,
+      "fragment": "FROM Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 230,
+      "test": false,
+      "fragment": "DROP TABLE Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 251,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS HousesByAccount ON Houses (AccountId)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 299,
+      "test": false,
+      "fragment": "FROM Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.MoveToTheirDoors()",
+        "line": 291
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 312,
+      "test": false,
+      "fragment": "UPDATE OR IGNORE Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.MoveToTheirDoors()",
+        "line": 291
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 314,
+      "test": false,
+      "fragment": "DELETE FROM Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.MoveToTheirDoors()",
+        "line": 291
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 347,
+      "test": false,
+      "fragment": "FROM Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.OwnedCount()",
+        "line": 347
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 348,
+      "test": false,
+      "fragment": "FROM Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.ForSaleCount()",
+        "line": 348
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 388,
+      "test": false,
+      "fragment": "FROM Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.Of(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long, int, int)",
+        "line": 384
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 433,
+      "test": false,
+      "fragment": "FROM Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.OwnedOf(long, int)",
+        "line": 425
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 455,
+      "test": false,
+      "fragment": "FROM Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.AllOwned()",
+        "line": 447
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 480,
+      "test": false,
+      "fragment": "FROM Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.OwnedBy(long)",
+        "line": 471
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 559,
+      "test": false,
+      "fragment": "UPDATE Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.SetPriceAsync(long, int, int, long, long)",
+        "line": 545
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 595,
+      "test": false,
+      "fragment": "UPDATE Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.SetAccessCodeAsync(long, int, int, long, string)",
+        "line": 582
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 673,
+      "test": false,
+      "fragment": "UPDATE Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.SetGuildShareAsync(long, int, int, long, long, int)",
+        "line": 660
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 702,
+      "test": false,
+      "fragment": "UPDATE Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.StopSharing(long, long)",
+        "line": 695
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 829,
+      "test": false,
+      "fragment": "INSERT INTO Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.WriteOwner(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, int, int, long, long)",
+        "line": 824
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 850,
+      "test": false,
+      "fragment": "UPDATE Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.Restore(Jondo.Unity.Server.Managers.HouseStore.House, long, long)",
+        "line": 840
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 851,
+      "test": false,
+      "fragment": "DELETE FROM Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.Restore(Jondo.Unity.Server.Managers.HouseStore.House, long, long)",
+        "line": 840
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 888,
+      "test": false,
+      "fragment": "FROM Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.Forget(long, int)",
+        "line": 881
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 895,
+      "test": false,
+      "fragment": "DELETE FROM Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.Forget(long, int)",
+        "line": 881
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/GuildTests.cs",
+      "line": 405,
+      "test": true,
+      "fragment": "CREATE TABLE Houses",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildTests.A_dissolved_guild_takes_what_is_its_and_nothing_else()",
+        "line": 388
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/GuildTests.cs",
+      "line": 406,
+      "test": true,
+      "fragment": "INSERT INTO Houses",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildTests.A_dissolved_guild_takes_what_is_its_and_nothing_else()",
+        "line": 388
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/GuildTests.cs",
+      "line": 423,
+      "test": true,
+      "fragment": "FROM Houses",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildTests.A_dissolved_guild_takes_what_is_its_and_nothing_else()",
+        "line": 388
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/GuildTests.cs",
+      "line": 424,
+      "test": true,
+      "fragment": "FROM Houses",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildTests.A_dissolved_guild_takes_what_is_its_and_nothing_else()",
+        "line": 388
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/GuildTests.cs",
+      "line": 425,
+      "test": true,
+      "fragment": "FROM Houses",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildTests.A_dissolved_guild_takes_what_is_its_and_nothing_else()",
+        "line": 388
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/HouseListFlowTests.cs",
+      "line": 30,
+      "test": true,
+      "fragment": "FROM Houses",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.HouseListFlowTests.HouseListFlowTests()",
+        "line": 21
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/HouseListFlowTests.cs",
+      "line": 45,
+      "test": true,
+      "fragment": "INSERT INTO Houses",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.HouseListFlowTests.Dispose()",
+        "line": 37
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/HouseListFlowTests.cs",
+      "line": 50,
+      "test": true,
+      "fragment": "DELETE FROM Houses",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.HouseListFlowTests.Dispose()",
+        "line": 37
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/HouseListFlowTests.cs",
+      "line": 69,
+      "test": true,
+      "fragment": "INSERT INTO Houses",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.HouseListFlowTests.Lists_use_explicit_owner_and_detached_full_instances_with_distinct_locks_rights_and_order()",
+        "line": 59
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/HouseListFlowTests.cs",
+      "line": 393,
+      "test": true,
+      "fragment": "INSERT OR REPLACE INTO Houses",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.HouseListFlowTests.Insert(int, long, long, int, long, string)",
+        "line": 389
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/HouseListFlowTests.cs",
+      "line": 407,
+      "test": true,
+      "fragment": "DELETE FROM Houses",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.HouseListFlowTests.Clear(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 404
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/HouseStreetTests.cs",
+      "line": 235,
+      "test": true,
+      "fragment": "INSERT INTO Houses",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.HouseStreetTests.A_house_saved_under_its_second_door_moves_and_keeps_its_street()",
+        "line": 220
+      }
+    }
+  ]
+}

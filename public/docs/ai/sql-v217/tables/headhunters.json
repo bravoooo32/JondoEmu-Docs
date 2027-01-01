@@ -1,0 +1,131 @@
+{
+  "name": "HeadHunters",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Chapeuvepes",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Kills",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Survivals",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Failures",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Streak",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "LockedUntilMs",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "ModSources/Headhunters.Server/HeadHunts.cs",
+          "line": 584,
+          "method": null,
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "name": "HeadHunters",
+      "operation": "READ",
+      "path": "ModSources/Headhunters.Server/HeadHunts.cs",
+      "line": 557,
+      "test": false,
+      "fragment": "FROM HeadHunters",
+      "method": null
+    },
+    {
+      "name": "HeadHunters",
+      "operation": "WRITE",
+      "path": "ModSources/Headhunters.Server/HeadHunts.cs",
+      "line": 177,
+      "test": false,
+      "fragment": "INSERT INTO HeadHunters",
+      "method": null
+    },
+    {
+      "name": "HeadHunters",
+      "operation": "WRITE",
+      "path": "ModSources/Headhunters.Server/HeadHunts.cs",
+      "line": 299,
+      "test": false,
+      "fragment": "DELETE FROM HeadHunters",
+      "method": null
+    },
+    {
+      "name": "HeadHunters",
+      "operation": "DDL",
+      "path": "ModSources/Headhunters.Server/HeadHunts.cs",
+      "line": 584,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS HeadHunters",
+      "method": null
+    },
+    {
+      "name": "HeadHunters",
+      "operation": "WRITE",
+      "path": "ModSources/Headhunters.Server/Tests/HeadHuntTests.cs",
+      "line": 306,
+      "test": true,
+      "fragment": "UPDATE HeadHunters",
+      "method": null
+    }
+  ],
+  "fullReferences": "../references/headhunters.json",
+  "lifecycle": []
+}

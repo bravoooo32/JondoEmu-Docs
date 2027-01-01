@@ -1,0 +1,279 @@
+{
+  "table": "MonsterTemplates",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "MonsterTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+      "line": 615,
+      "test": true,
+      "fragment": "FROM MonsterTemplates",
+      "method": null
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidEnclave.cs",
+      "line": 277,
+      "test": false,
+      "fragment": "FROM MonsterTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidEnclave.ReadColoured(int)",
+        "line": 268
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidEnclave.cs",
+      "line": 278,
+      "test": false,
+      "fragment": "FROM MonsterTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidEnclave.ReadColoured(int)",
+        "line": 268
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/MonsterCatalogue.cs",
+      "line": 63,
+      "test": false,
+      "fragment": "FROM MonsterTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MonsterCatalogue.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 59
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/RareMonsterPool.cs",
+      "line": 157,
+      "test": false,
+      "fragment": "FROM MonsterTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.RareMonsterPool.ReadSpawnTemplates(Microsoft.Data.Sqlite.SqliteConnection, System.Collections.Generic.IDictionary<int, long>?)",
+        "line": 148
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/RareMonsterPool.cs",
+      "line": 185,
+      "test": false,
+      "fragment": "FROM MonsterTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.RareMonsterPool.ReadTemplates(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 181
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/MonsterCatalogue.cs",
+      "line": 96,
+      "test": false,
+      "fragment": "JOIN MonsterTemplates",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.MonsterCatalogue.All()",
+        "line": 86
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/SpellCatalogue.cs",
+      "line": 329,
+      "test": false,
+      "fragment": "FROM MonsterTemplates",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.SpellCatalogue.Of(int)",
+        "line": 323
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/MonsterDropGradeTests.cs",
+      "line": 105,
+      "test": true,
+      "fragment": "FROM MonsterTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.MonsterDropGradeTests.HasMonster(int)",
+        "line": 99
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/ArchmonsterTests.cs",
+      "line": 136,
+      "test": true,
+      "fragment": "CREATE TABLE MonsterTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ArchmonsterTests.Unload()",
+        "line": 130
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/MonsterCatalogueTests.cs",
+      "line": 78,
+      "test": true,
+      "fragment": "CREATE TABLE MonsterTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.MonsterCatalogueTests.Missing_values_do_not_shift_grade_positions_or_enable_unwritten_conditions()",
+        "line": 71
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/MonsterCatalogueTests.cs",
+      "line": 79,
+      "test": true,
+      "fragment": "INSERT INTO MonsterTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.MonsterCatalogueTests.Missing_values_do_not_shift_grade_positions_or_enable_unwritten_conditions()",
+        "line": 71
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/RareMonsterTemplateTests.cs",
+      "line": 73,
+      "test": true,
+      "fragment": "CREATE TABLE MonsterTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.RareMonsterTemplateTests.Spawn_projection_preserves_64_bit_flags_and_skips_invalid_rows_without_losing_later_ones()",
+        "line": 66
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/RareMonsterTemplateTests.cs",
+      "line": 74,
+      "test": true,
+      "fragment": "INSERT INTO MonsterTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.RareMonsterTemplateTests.Spawn_projection_preserves_64_bit_flags_and_skips_invalid_rows_without_losing_later_ones()",
+        "line": 66
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/RareMonsterTemplateTests.cs",
+      "line": 108,
+      "test": true,
+      "fragment": "CREATE TABLE MonsterTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.RareMonsterTemplateTests.A_second_read_uses_the_current_world_and_templates_do_not_borrow_the_json_document()",
+        "line": 101
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/RareMonsterTemplateTests.cs",
+      "line": 109,
+      "test": true,
+      "fragment": "INSERT INTO MonsterTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.RareMonsterTemplateTests.A_second_read_uses_the_current_world_and_templates_do_not_borrow_the_json_document()",
+        "line": 101
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/RareMonsterTemplateTests.cs",
+      "line": 114,
+      "test": true,
+      "fragment": "UPDATE MonsterTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.RareMonsterTemplateTests.A_second_read_uses_the_current_world_and_templates_do_not_borrow_the_json_document()",
+        "line": 101
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/WantedMonsterTests.cs",
+      "line": 98,
+      "test": true,
+      "fragment": "CREATE TABLE MonsterTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.WantedMonsterTests.Unload()",
+        "line": 92
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "READ",
+      "path": "ModSources/DynamicEconomy.Server/Jondo.DynamicEconomy.Server/NativeMarket.cs",
+      "line": 187,
+      "test": false,
+      "fragment": "FROM MonsterTemplates",
+      "method": {
+        "name": "Jondo.DynamicEconomy.Server.NativeMarket.LotSources()",
+        "line": 171
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "READ",
+      "path": "ModSources/DynamicEconomy.Server/Jondo.DynamicEconomy.Server/NativeMarket.cs",
+      "line": 188,
+      "test": false,
+      "fragment": "JOIN MonsterTemplates",
+      "method": {
+        "name": "Jondo.DynamicEconomy.Server.NativeMarket.LotSources()",
+        "line": 171
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "READ",
+      "path": "ModSources/DynamicEconomy.Server/Jondo.DynamicEconomy.Server/NativeMarket.cs",
+      "line": 191,
+      "test": false,
+      "fragment": "FROM MonsterTemplates",
+      "method": {
+        "name": "Jondo.DynamicEconomy.Server.NativeMarket.LotSources()",
+        "line": 171
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "READ",
+      "path": "ModSources/DynamicEconomy.Server/Jondo.DynamicEconomy.Server/NativeMarket.cs",
+      "line": 192,
+      "test": false,
+      "fragment": "FROM MonsterTemplates",
+      "method": {
+        "name": "Jondo.DynamicEconomy.Server.NativeMarket.LotSources()",
+        "line": 171
+      }
+    },
+    {
+      "name": "MonsterTemplates",
+      "operation": "READ",
+      "path": "ModSources/DynamicEconomy.Server/Jondo.DynamicEconomy.Server/NativeMarket.cs",
+      "line": 194,
+      "test": false,
+      "fragment": "FROM MonsterTemplates",
+      "method": {
+        "name": "Jondo.DynamicEconomy.Server.NativeMarket.LotSources()",
+        "line": 171
+      }
+    }
+  ]
+}

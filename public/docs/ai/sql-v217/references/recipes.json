@@ -1,0 +1,78 @@
+{
+  "table": "Recipes",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Recipes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Bots/Outfitter.cs",
+      "line": 161,
+      "test": false,
+      "fragment": "FROM Recipes",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.Outfitter.ReadCraftable()",
+        "line": 153
+      }
+    },
+    {
+      "name": "Recipes",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1064,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Recipes",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureProfessionCatalogSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1019
+      }
+    },
+    {
+      "name": "Recipes",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1086,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_Recipes_JobId ON Recipes(JobId)",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureProfessionCatalogSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1019
+      }
+    },
+    {
+      "name": "Recipes",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1087,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_Recipes_SkillId ON Recipes(SkillId)",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureProfessionCatalogSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1019
+      }
+    },
+    {
+      "name": "Recipes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/RecipeManager.cs",
+      "line": 138,
+      "test": false,
+      "fragment": "INSERT INTO Recipes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.RecipeManager.Import(System.Collections.Generic.List<Jondo.Unity.Server.Managers.RecipeDefinition>)",
+        "line": 123
+      }
+    },
+    {
+      "name": "Recipes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/RecipeManager.cs",
+      "line": 181,
+      "test": false,
+      "fragment": "FROM Recipes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.RecipeManager.LoadFromDatabase()",
+        "line": 173
+      }
+    }
+  ]
+}

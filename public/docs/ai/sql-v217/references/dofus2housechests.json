@@ -1,0 +1,144 @@
+{
+  "table": "Dofus2HouseChests",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Dofus2HouseChests",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs",
+      "line": 157,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2HouseChests",
+      "method": null
+    },
+    {
+      "name": "Dofus2HouseChests",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2HouseStore.cs",
+      "line": 98,
+      "test": false,
+      "fragment": "FROM Dofus2HouseChests",
+      "method": {
+        "name": "Read()",
+        "line": 98
+      }
+    },
+    {
+      "name": "Dofus2HouseChests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2HouseStore.cs",
+      "line": 102,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO Dofus2HouseChests",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2HouseStore.ChestOf(int, int)",
+        "line": 96
+      }
+    },
+    {
+      "name": "Dofus2HouseChests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2HouseStore.cs",
+      "line": 107,
+      "test": false,
+      "fragment": "UPDATE Dofus2HouseChests",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2HouseStore.Save(Jondo.Unity.Server.Dofus2.HouseChest)",
+        "line": 106
+      }
+    },
+    {
+      "name": "Dofus2HouseChests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2WorldMove.cs",
+      "line": 268,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2HouseChests",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2WorldMove.Joining.BringHouses()",
+        "line": 244
+      }
+    },
+    {
+      "name": "Dofus2HouseChests",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2WorldMove.cs",
+      "line": 270,
+      "test": false,
+      "fragment": "FROM Dofus2HouseChests",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2WorldMove.Joining.BringHouses()",
+        "line": 244
+      }
+    },
+    {
+      "name": "Dofus2HouseChests",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2WorldMove.cs",
+      "line": 333,
+      "test": false,
+      "fragment": "JOIN Dofus2HouseChests",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2WorldMove.Joining.HolderOf(System.Collections.Generic.Dictionary<string, object?>)",
+        "line": 325
+      }
+    },
+    {
+      "name": "Dofus2HouseChests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2EstatesFlowTests.cs",
+      "line": 121,
+      "test": true,
+      "fragment": "DELETE FROM Dofus2HouseChests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2EstatesFlowTests.A_house_is_bought_locked_shared_with_its_chests_and_sold_again()",
+        "line": 19
+      }
+    },
+    {
+      "name": "Dofus2HouseChests",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 89,
+      "test": true,
+      "fragment": "CREATE TABLE Dofus2HouseChests",
+      "method": null
+    },
+    {
+      "name": "Dofus2HouseChests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 135,
+      "test": true,
+      "fragment": "INSERT INTO Dofus2HouseChests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    },
+    {
+      "name": "Dofus2HouseChests",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 160,
+      "test": true,
+      "fragment": "FROM Dofus2HouseChests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.NothingHangs()",
+        "line": 148
+      }
+    },
+    {
+      "name": "Dofus2HouseChests",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 289,
+      "test": true,
+      "fragment": "FROM Dofus2HouseChests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.A_house_nobody_has_there_comes_with_its_chest_and_without_its_guild()",
+        "line": 280
+      }
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "name": "Accounts",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Login",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Password",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Nickname",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "GameToken",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Role",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "1",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_Accounts_1",
+            "unique": true,
+            "origin": "u",
+            "partial": false,
+            "columns": [
+              "Login"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+          "line": 807,
+          "method": {
+            "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+            "line": 793
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Login",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Password",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Nickname",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Role",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+          "line": 47,
+          "method": {
+            "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+            "line": 21
+          },
+          "test": true
+        },
+        {
+          "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+          "line": 216,
+          "method": {
+            "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.PrivateFixture()",
+            "line": 173
+          },
+          "test": true
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Login",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Password",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Nickname",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Role",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "1",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_Accounts_1",
+            "unique": true,
+            "origin": "u",
+            "partial": false,
+            "columns": [
+              "Login"
+            ]
+          }
+        ]
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "ModSources/Heroes.Server/Tests/HeroesAiTestWorld.cs",
+          "line": 168,
+          "method": null,
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 61,
+  "sampleReferences": [
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 329,
+      "test": false,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.AccountName(long)",
+        "line": 322
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 357,
+      "test": false,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.ValidateNickname(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, string, string, System.DateTimeOffset, bool)",
+        "line": 334
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1493,
+      "test": false,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.IsAccountActive(long)",
+        "line": 1485
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 876,
+      "test": false,
+      "fragment": "UPDATE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 883,
+      "test": false,
+      "fragment": "UPDATE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 978,
+      "test": false,
+      "fragment": "UPDATE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 807,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 840,
+      "test": false,
+      "fragment": "ALTER TABLE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 907,
+      "test": false,
+      "fragment": "ALTER TABLE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 840,
+      "test": false,
+      "fragment": "ADD Role INTEGER NOT NULL DEFAULT 1",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 907,
+      "test": false,
+      "fragment": "ADD GameToken TEXT",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 938,
+      "test": false,
+      "fragment": "ADD LauncherToken TEXT",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 47,
+      "test": true,
+      "fragment": "CREATE TABLE Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+        "line": 21
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 48,
+      "test": true,
+      "fragment": "INSERT INTO Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+        "line": 21
+      }
+    },
+    {
+      "name": "Accounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 135,
+      "test": true,
+      "fragment": "FROM Accounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Nickname_payment_is_atomic_and_changes_only_public_identity(string, long, long)",
+        "line": 118
+      }
+    }
+  ],
+  "fullReferences": "../references/accounts.json",
+  "lifecycle": []
+}

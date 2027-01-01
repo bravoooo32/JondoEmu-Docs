@@ -1,0 +1,42 @@
+{
+  "table": "WakfuHavenBags",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "WakfuHavenBags",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Homes/HavenBag.cs",
+      "line": 88,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuHavenBags",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Homes.SqliteHavenBags.SqliteHavenBags(string)",
+        "line": 83
+      }
+    },
+    {
+      "name": "WakfuHavenBags",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Homes/HavenBag.cs",
+      "line": 96,
+      "test": false,
+      "fragment": "FROM WakfuHavenBags",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Homes.SqliteHavenBags.Of(long)",
+        "line": 92
+      }
+    },
+    {
+      "name": "WakfuHavenBags",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Homes/HavenBag.cs",
+      "line": 105,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuHavenBags",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Homes.SqliteHavenBags.Save(Jondo.Wakfu.Server.Homes.HavenBag)",
+        "line": 101
+      }
+    }
+  ]
+}

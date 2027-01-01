@@ -1,0 +1,222 @@
+{
+  "table": "Guilds",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Guilds",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 143,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 356,
+      "test": false,
+      "fragment": "INSERT INTO Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.Create(long, string, int, int, int, int)",
+        "line": 347
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 394,
+      "test": false,
+      "fragment": "UPDATE Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.Rename(long, string)",
+        "line": 390
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 406,
+      "test": false,
+      "fragment": "UPDATE Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.SetEmblem(long, int, int, int, int)",
+        "line": 402
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 425,
+      "test": false,
+      "fragment": "JOIN Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.GuildOf(long)",
+        "line": 418
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 448,
+      "test": false,
+      "fragment": "FROM Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.ById(long)",
+        "line": 441
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 470,
+      "test": false,
+      "fragment": "FROM Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.ByName(string)",
+        "line": 463
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 953,
+      "test": false,
+      "fragment": "FROM Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.AllGuilds()",
+        "line": 946
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1112,
+      "test": false,
+      "fragment": "UPDATE Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.Contribute(long, long)",
+        "line": 1104
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1126,
+      "test": false,
+      "fragment": "UPDATE Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.SpendGuildKamas(long, long)",
+        "line": 1122
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1266,
+      "test": false,
+      "fragment": "JOIN Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.Ladder(int, System.DateTimeOffset, int)",
+        "line": 1260
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1323,
+      "test": false,
+      "fragment": "FROM Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.AddGuildExperience(long, long)",
+        "line": 1317
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1330,
+      "test": false,
+      "fragment": "UPDATE Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.AddGuildExperience(long, long)",
+        "line": 1317
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1336,
+      "test": false,
+      "fragment": "FROM Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.AddGuildExperience(long, long)",
+        "line": 1317
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1342,
+      "test": false,
+      "fragment": "UPDATE Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.AddGuildExperience(long, long)",
+        "line": 1317
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1434,
+      "test": false,
+      "fragment": "DELETE FROM Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.Dissolve(long)",
+        "line": 1409
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/GuildChestTests.cs",
+      "line": 102,
+      "test": true,
+      "fragment": "INSERT INTO Guilds",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildChestTests.MakeGuild()",
+        "line": 96
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/GuildChestTests.cs",
+      "line": 192,
+      "test": true,
+      "fragment": "UPDATE Guilds",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildChestTests.An_item_goes_to_another_tab_and_joins_its_like()",
+        "line": 183
+      }
+    }
+  ]
+}

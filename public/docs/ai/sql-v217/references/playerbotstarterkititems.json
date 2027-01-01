@@ -1,0 +1,54 @@
+{
+  "table": "PlayerbotStarterKitItems",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "PlayerbotStarterKitItems",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Bots/PlayerbotStarterKit.cs",
+      "line": 41,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS PlayerbotStarterKitItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.PlayerbotStarterKit.EnsureSchema()",
+        "line": 27
+      }
+    },
+    {
+      "name": "PlayerbotStarterKitItems",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Bots/PlayerbotStarterKit.cs",
+      "line": 45,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_PlayerbotStarterKitItems_Character ON PlayerbotStarterKitItems(CharacterId)",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.PlayerbotStarterKit.EnsureSchema()",
+        "line": 27
+      }
+    },
+    {
+      "name": "PlayerbotStarterKitItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Bots/PlayerbotStarterKit.cs",
+      "line": 63,
+      "test": false,
+      "fragment": "FROM PlayerbotStarterKitItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.PlayerbotStarterKit.Read(long)",
+        "line": 53
+      }
+    },
+    {
+      "name": "PlayerbotStarterKitItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Bots/PlayerbotStarterKit.cs",
+      "line": 77,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO PlayerbotStarterKitItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.PlayerbotStarterKit.RecordItem(long, long)",
+        "line": 71
+      }
+    }
+  ]
+}

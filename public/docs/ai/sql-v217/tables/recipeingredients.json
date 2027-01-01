@@ -1,0 +1,213 @@
+{
+  "name": "RecipeIngredients",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "ResultId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "Position",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 2,
+        "hidden": 0
+      },
+      {
+        "name": "IngredientId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Quantity",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [
+      {
+        "id": 0,
+        "seq": 0,
+        "table": "Recipes",
+        "from": "ResultId",
+        "to": "ResultId",
+        "onUpdate": "NO ACTION",
+        "onDelete": "CASCADE"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "IX_RecipeIngredients_IngredientId",
+        "unique": false,
+        "origin": "c",
+        "partial": false,
+        "columns": [
+          "IngredientId"
+        ]
+      },
+      {
+        "name": "sqlite_autoindex_RecipeIngredients_1",
+        "unique": true,
+        "origin": "pk",
+        "partial": false,
+        "columns": [
+          "ResultId",
+          "Position"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "ResultId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Position",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "IngredientId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Quantity",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [
+          {
+            "id": 0,
+            "seq": 0,
+            "table": "Recipes",
+            "from": "ResultId",
+            "to": "ResultId",
+            "onUpdate": "NO ACTION",
+            "onDelete": "CASCADE"
+          }
+        ],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_RecipeIngredients_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "ResultId",
+              "Position"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+          "line": 1075,
+          "method": {
+            "name": "Jondo.Unity.Server.DatabaseManager.EnsureProfessionCatalogSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 1019
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "name": "RecipeIngredients",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/RecipeManager.cs",
+      "line": 196,
+      "test": false,
+      "fragment": "FROM RecipeIngredients",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.RecipeManager.LoadFromDatabase()",
+        "line": 173
+      }
+    },
+    {
+      "name": "RecipeIngredients",
+      "operation": "READ",
+      "path": "ModSources/DynamicEconomy.Server/Jondo.DynamicEconomy.Server/NativeMarket.cs",
+      "line": 155,
+      "test": false,
+      "fragment": "FROM RecipeIngredients",
+      "method": {
+        "name": "Jondo.DynamicEconomy.Server.NativeMarket.Recipes()",
+        "line": 150
+      }
+    },
+    {
+      "name": "RecipeIngredients",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/RecipeManager.cs",
+      "line": 146,
+      "test": false,
+      "fragment": "INSERT INTO RecipeIngredients",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.RecipeManager.Import(System.Collections.Generic.List<Jondo.Unity.Server.Managers.RecipeDefinition>)",
+        "line": 123
+      }
+    },
+    {
+      "name": "RecipeIngredients",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1075,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS RecipeIngredients",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureProfessionCatalogSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1019
+      }
+    },
+    {
+      "name": "RecipeIngredients",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1088,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_RecipeIngredients_IngredientId ON RecipeIngredients(IngredientId)",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureProfessionCatalogSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1019
+      }
+    }
+  ],
+  "fullReferences": "../references/recipeingredients.json",
+  "lifecycle": []
+}

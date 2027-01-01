@@ -1,0 +1,242 @@
+{
+  "name": "GuildRaidScores",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "GuildId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "RaidId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 2,
+        "hidden": 0
+      },
+      {
+        "name": "Week",
+        "type": "TEXT",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 3,
+        "hidden": 0
+      },
+      {
+        "name": "Score",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Runs",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "BestUtcMs",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_GuildRaidScores_1",
+        "unique": true,
+        "origin": "pk",
+        "partial": false,
+        "columns": [
+          "GuildId",
+          "RaidId",
+          "Week"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "GuildId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "RaidId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Week",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          },
+          {
+            "name": "Score",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Runs",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "BestUtcMs",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_GuildRaidScores_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "GuildId",
+              "RaidId",
+              "Week"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+          "line": 239,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 139
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 8,
+  "sampleReferences": [
+    {
+      "name": "GuildRaidScores",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1195,
+      "test": false,
+      "fragment": "FROM GuildRaidScores",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.RecordRaidScore(long, int, long, System.DateTimeOffset, long, System.Collections.Generic.IReadOnlyList<long>)",
+        "line": 1186
+      }
+    },
+    {
+      "name": "GuildRaidScores",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1244,
+      "test": false,
+      "fragment": "FROM GuildRaidScores",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.BestRaidScore(long, int, System.DateTimeOffset)",
+        "line": 1240
+      }
+    },
+    {
+      "name": "GuildRaidScores",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1266,
+      "test": false,
+      "fragment": "FROM GuildRaidScores",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.Ladder(int, System.DateTimeOffset, int)",
+        "line": 1260
+      }
+    },
+    {
+      "name": "GuildRaidScores",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1206,
+      "test": false,
+      "fragment": "INSERT INTO GuildRaidScores",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.RecordRaidScore(long, int, long, System.DateTimeOffset, long, System.Collections.Generic.IReadOnlyList<long>)",
+        "line": 1186
+      }
+    },
+    {
+      "name": "GuildRaidScores",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 239,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildRaidScores",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    },
+    {
+      "name": "GuildRaidScores",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 298,
+      "test": false,
+      "fragment": "ALTER TABLE GuildRaidScores",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    },
+    {
+      "name": "GuildRaidScores",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 298,
+      "test": false,
+      "fragment": "ADD BestDurationMs INTEGER NOT NULL DEFAULT 0",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    }
+  ],
+  "fullReferences": "../references/guildraidscores.json",
+  "lifecycle": []
+}

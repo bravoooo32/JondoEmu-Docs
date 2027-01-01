@@ -1,0 +1,138 @@
+{
+  "name": "GuildMissionInterest",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "GuildId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Week",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Slot",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          },
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 4,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_GuildMissionInterest_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "GuildId",
+              "Week",
+              "Slot",
+              "CharacterId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+          "line": 195,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 139
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "name": "GuildMissionInterest",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildMissions.cs",
+      "line": 306,
+      "test": false,
+      "fragment": "FROM GuildMissionInterest",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildMissions.InterestOf(long, System.DateTimeOffset)",
+        "line": 300
+      }
+    },
+    {
+      "name": "GuildMissionInterest",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildMissions.cs",
+      "line": 267,
+      "test": false,
+      "fragment": "DELETE FROM GuildMissionInterest",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildMissions.Reroll(long, string, System.DateTimeOffset, System.Random, System.Func<bool>)",
+        "line": 237
+      }
+    },
+    {
+      "name": "GuildMissionInterest",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildMissions.cs",
+      "line": 290,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO GuildMissionInterest",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildMissions.SetInterest(long, int, long, bool, System.DateTimeOffset)",
+        "line": 285
+      }
+    },
+    {
+      "name": "GuildMissionInterest",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildMissions.cs",
+      "line": 291,
+      "test": false,
+      "fragment": "DELETE FROM GuildMissionInterest",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildMissions.SetInterest(long, int, long, bool, System.DateTimeOffset)",
+        "line": 285
+      }
+    },
+    {
+      "name": "GuildMissionInterest",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 195,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildMissionInterest",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    }
+  ],
+  "fullReferences": "../references/guildmissioninterest.json",
+  "lifecycle": []
+}

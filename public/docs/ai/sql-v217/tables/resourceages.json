@@ -1,0 +1,104 @@
+{
+  "name": "ResourceAges",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "MapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "ElementId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Since",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_ResourceAges_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "MapId",
+              "ElementId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/ResourceAges.cs",
+          "line": 92,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.ResourceAges.Open()",
+            "line": 87
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "ResourceAges",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ResourceAges.cs",
+      "line": 68,
+      "test": false,
+      "fragment": "FROM ResourceAges",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ResourceAges.Load()",
+        "line": 57
+      }
+    },
+    {
+      "name": "ResourceAges",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ResourceAges.cs",
+      "line": 101,
+      "test": false,
+      "fragment": "INSERT INTO ResourceAges",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ResourceAges.Write(Microsoft.Data.Sqlite.SqliteConnection, (long Map, int Element), System.DateTime)",
+        "line": 98
+      }
+    },
+    {
+      "name": "ResourceAges",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/ResourceAges.cs",
+      "line": 92,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS ResourceAges",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ResourceAges.Open()",
+        "line": 87
+      }
+    }
+  ],
+  "fullReferences": "../references/resourceages.json",
+  "lifecycle": []
+}

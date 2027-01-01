@@ -1,0 +1,198 @@
+{
+  "name": "CharacterEnergy",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "CharacterId",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "Energy",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": []
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Energy",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "UpdatedUtc",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/Energy.cs",
+          "line": 120,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.Energy.EnsureTable()",
+            "line": 110
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Energy",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Combat/DefeatTests.cs",
+          "line": 131,
+          "method": {
+            "name": "Jondo.Unity.Tests.Combat.DefeatTests.ForgetEnergy()",
+            "line": 125
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 7,
+  "sampleReferences": [
+    {
+      "name": "CharacterEnergy",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Energy.cs",
+      "line": 94,
+      "test": false,
+      "fragment": "FROM CharacterEnergy",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Energy.Read(long)",
+        "line": 86
+      }
+    },
+    {
+      "name": "CharacterEnergy",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Energy.cs",
+      "line": 70,
+      "test": false,
+      "fragment": "INSERT INTO CharacterEnergy",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Energy.Set(long, int)",
+        "line": 59
+      }
+    },
+    {
+      "name": "CharacterEnergy",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Energy.cs",
+      "line": 120,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterEnergy",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Energy.EnsureTable()",
+        "line": 110
+      }
+    },
+    {
+      "name": "CharacterEnergy",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Energy.cs",
+      "line": 139,
+      "test": false,
+      "fragment": "ALTER TABLE CharacterEnergy",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Energy.EnsureTable()",
+        "line": 110
+      }
+    },
+    {
+      "name": "CharacterEnergy",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/Energy.cs",
+      "line": 139,
+      "test": false,
+      "fragment": "ADD UpdatedUtc INTEGER",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Energy.EnsureTable()",
+        "line": 110
+      }
+    },
+    {
+      "name": "CharacterEnergy",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Combat/DefeatTests.cs",
+      "line": 131,
+      "test": true,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterEnergy",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DefeatTests.ForgetEnergy()",
+        "line": 125
+      }
+    },
+    {
+      "name": "CharacterEnergy",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Combat/DefeatTests.cs",
+      "line": 132,
+      "test": true,
+      "fragment": "DELETE FROM CharacterEnergy",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DefeatTests.ForgetEnergy()",
+        "line": 125
+      }
+    }
+  ],
+  "fullReferences": "../references/characterenergy.json",
+  "lifecycle": []
+}

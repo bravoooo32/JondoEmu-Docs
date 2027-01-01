@@ -1,0 +1,85 @@
+{
+  "name": "Dofus2Notices",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Flags",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Dofus2/Dofus2Notices.cs",
+          "line": 47,
+          "method": {
+            "name": "Jondo.Unity.Server.Dofus2.Dofus2Notices.Connect()",
+            "line": 42
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "Dofus2Notices",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Notices.cs",
+      "line": 58,
+      "test": false,
+      "fragment": "FROM Dofus2Notices",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Notices.Read(long)",
+        "line": 52
+      }
+    },
+    {
+      "name": "Dofus2Notices",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Notices.cs",
+      "line": 70,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2Notices",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Notices.Write(long, System.Collections.Generic.List<int>)",
+        "line": 64
+      }
+    },
+    {
+      "name": "Dofus2Notices",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Notices.cs",
+      "line": 47,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Notices",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Notices.Connect()",
+        "line": 42
+      }
+    }
+  ],
+  "fullReferences": "../references/dofus2notices.json",
+  "lifecycle": []
+}

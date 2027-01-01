@@ -1,0 +1,89 @@
+{
+  "name": "PlayerbotNameMigration",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "OriginalName",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "DisplayName",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "MigratedAtUtc",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Bots/PlayerbotNameMigration.cs",
+          "line": 48,
+          "method": {
+            "name": "Jondo.Unity.Server.Bots.PlayerbotNameMigration.Rename(int, long, long, string, string)",
+            "line": 38
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 2,
+  "sampleReferences": [
+    {
+      "name": "PlayerbotNameMigration",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Bots/PlayerbotNameMigration.cs",
+      "line": 57,
+      "test": false,
+      "fragment": "INSERT INTO PlayerbotNameMigration",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.PlayerbotNameMigration.Rename(int, long, long, string, string)",
+        "line": 38
+      }
+    },
+    {
+      "name": "PlayerbotNameMigration",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Bots/PlayerbotNameMigration.cs",
+      "line": 48,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS PlayerbotNameMigration",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.PlayerbotNameMigration.Rename(int, long, long, string, string)",
+        "line": 38
+      }
+    }
+  ],
+  "fullReferences": "../references/playerbotnamemigration.json",
+  "lifecycle": []
+}

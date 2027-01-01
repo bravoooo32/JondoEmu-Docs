@@ -1,0 +1,89 @@
+{
+  "name": "AllianceAvaFighters",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+          "line": 162,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.AllianceStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 99
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "AllianceAvaFighters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 802,
+      "test": false,
+      "fragment": "FROM AllianceAvaFighters",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.TakesPartInAva(long)",
+        "line": 797
+      }
+    },
+    {
+      "name": "AllianceAvaFighters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 812,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO AllianceAvaFighters",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.SetTakesPartInAva(long, bool)",
+        "line": 807
+      }
+    },
+    {
+      "name": "AllianceAvaFighters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 813,
+      "test": false,
+      "fragment": "DELETE FROM AllianceAvaFighters",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.SetTakesPartInAva(long, bool)",
+        "line": 807
+      }
+    },
+    {
+      "name": "AllianceAvaFighters",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 162,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AllianceAvaFighters",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 99
+      }
+    }
+  ],
+  "fullReferences": "../references/allianceavafighters.json",
+  "lifecycle": []
+}

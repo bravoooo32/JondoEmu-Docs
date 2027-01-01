@@ -1,0 +1,42 @@
+{
+  "table": "GuildRaidPlayerScores",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "GuildRaidPlayerScores",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidRewards.cs",
+      "line": 42,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildRaidPlayerScores",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidRewards.Open()",
+        "line": 36
+      }
+    },
+    {
+      "name": "GuildRaidPlayerScores",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidRewards.cs",
+      "line": 65,
+      "test": false,
+      "fragment": "FROM GuildRaidPlayerScores",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidRewards.BestScores(long, System.DateTimeOffset)",
+        "line": 61
+      }
+    },
+    {
+      "name": "GuildRaidPlayerScores",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidRewards.cs",
+      "line": 90,
+      "test": false,
+      "fragment": "INSERT INTO GuildRaidPlayerScores",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidRewards.RecordRun(long, int, long, System.DateTimeOffset)",
+        "line": 82
+      }
+    }
+  ]
+}

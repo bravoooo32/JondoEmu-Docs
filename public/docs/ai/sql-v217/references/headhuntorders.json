@@ -1,0 +1,60 @@
+{
+  "table": "HeadHuntOrders",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "HeadHuntOrders",
+      "operation": "WRITE",
+      "path": "ModSources/Headhunters.Server/HeadHunts.cs",
+      "line": 188,
+      "test": false,
+      "fragment": "INSERT INTO HeadHuntOrders",
+      "method": null
+    },
+    {
+      "name": "HeadHuntOrders",
+      "operation": "WRITE",
+      "path": "ModSources/Headhunters.Server/HeadHunts.cs",
+      "line": 198,
+      "test": false,
+      "fragment": "DELETE FROM HeadHuntOrders",
+      "method": null
+    },
+    {
+      "name": "HeadHuntOrders",
+      "operation": "READ",
+      "path": "ModSources/Headhunters.Server/HeadHunts.cs",
+      "line": 563,
+      "test": false,
+      "fragment": "FROM HeadHuntOrders",
+      "method": null
+    },
+    {
+      "name": "HeadHuntOrders",
+      "operation": "DDL",
+      "path": "ModSources/Headhunters.Server/HeadHunts.cs",
+      "line": 592,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS HeadHuntOrders",
+      "method": null
+    },
+    {
+      "name": "HeadHuntOrders",
+      "operation": "WRITE",
+      "path": "ModSources/Headhunters.Server/Tests/HeadHuntTests.cs",
+      "line": 307,
+      "test": true,
+      "fragment": "INSERT INTO HeadHuntOrders",
+      "method": null
+    },
+    {
+      "name": "HeadHuntOrders",
+      "operation": "READ",
+      "path": "ModSources/Headhunters.Server/Tests/HeadHuntTests.cs",
+      "line": 347,
+      "test": true,
+      "fragment": "FROM HeadHuntOrders",
+      "method": null
+    }
+  ]
+}

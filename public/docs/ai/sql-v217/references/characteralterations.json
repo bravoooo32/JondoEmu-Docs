@@ -1,0 +1,66 @@
+{
+  "table": "CharacterAlterations",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterAlterations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Alterations.cs",
+      "line": 296,
+      "test": false,
+      "fragment": "FROM CharacterAlterations",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Alterations.Read(long)",
+        "line": 287
+      }
+    },
+    {
+      "name": "CharacterAlterations",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Alterations.cs",
+      "line": 327,
+      "test": false,
+      "fragment": "INSERT INTO CharacterAlterations",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Alterations.Store(long, Jondo.Unity.Server.Managers.Alterations.Active)",
+        "line": 319
+      }
+    },
+    {
+      "name": "CharacterAlterations",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Alterations.cs",
+      "line": 353,
+      "test": false,
+      "fragment": "DELETE FROM CharacterAlterations",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Alterations.Delete(long, int)",
+        "line": 346
+      }
+    },
+    {
+      "name": "CharacterAlterations",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Alterations.cs",
+      "line": 373,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterAlterations",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Alterations.EnsureTable()",
+        "line": 364
+      }
+    },
+    {
+      "name": "CharacterAlterations",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/AlterationTests.cs",
+      "line": 390,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAlterations",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.AlterationTests.ForgetAlterations()",
+        "line": 384
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "table": "AllianceTaxCollectorSpells",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "AllianceTaxCollectorSpells",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+      "line": 90,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AllianceTaxCollectorSpells",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 58
+      }
+    }
+  ]
+}

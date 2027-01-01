@@ -1,0 +1,51 @@
+{
+  "table": "Dofus2Riders",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Dofus2Riders",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs",
+      "line": 166,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Riders",
+      "method": null
+    },
+    {
+      "name": "Dofus2Riders",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2MountStore.cs",
+      "line": 193,
+      "test": false,
+      "fragment": "FROM Dofus2Riders",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2MountStore.RiderOf(long)",
+        "line": 192
+      }
+    },
+    {
+      "name": "Dofus2Riders",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2MountStore.cs",
+      "line": 198,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2Riders",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2MountStore.Save(long, Jondo.Unity.Server.Dofus2.Dofus2Rider)",
+        "line": 196
+      }
+    },
+    {
+      "name": "Dofus2Riders",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2EstateSeat.cs",
+      "line": 146,
+      "test": true,
+      "fragment": "DELETE FROM Dofus2Riders",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.EstateSeat.Forget(long)",
+        "line": 136
+      }
+    }
+  ]
+}

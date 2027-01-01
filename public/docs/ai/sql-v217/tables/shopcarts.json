@@ -1,0 +1,227 @@
+{
+  "name": "ShopCarts",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CatalogVersion",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Lines",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CreatedUtc",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ExpiresUtc",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "OrderId",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_ShopCarts_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "Id"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+          "line": 58,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.ShopStore.EnsureSchema()",
+            "line": 45
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 10,
+  "sampleReferences": [
+    {
+      "name": "ShopCarts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 137,
+      "test": false,
+      "fragment": "FROM ShopCarts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.CreateCart(long, long, System.Collections.Generic.IEnumerable<Jondo.Unity.Server.Managers.ShopLine>, Jondo.Unity.Server.Managers.ShopCatalog?)",
+        "line": 127
+      }
+    },
+    {
+      "name": "ShopCarts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 166,
+      "test": false,
+      "fragment": "FROM ShopCarts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.ReadCart(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long, string)",
+        "line": 162
+      }
+    },
+    {
+      "name": "ShopCarts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 143,
+      "test": false,
+      "fragment": "INSERT INTO ShopCarts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.CreateCart(long, long, System.Collections.Generic.IEnumerable<Jondo.Unity.Server.Managers.ShopLine>, Jondo.Unity.Server.Managers.ShopCatalog?)",
+        "line": 127
+      }
+    },
+    {
+      "name": "ShopCarts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 189,
+      "test": false,
+      "fragment": "UPDATE ShopCarts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.UpdateCart(long, string, System.Collections.Generic.IEnumerable<Jondo.Unity.Server.Managers.ShopLine>, Jondo.Unity.Server.Managers.ShopCatalog?)",
+        "line": 177
+      }
+    },
+    {
+      "name": "ShopCarts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 358,
+      "test": false,
+      "fragment": "UPDATE ShopCarts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.Purchase(long, long, string, Jondo.Unity.Server.Managers.ShopCurrency, Jondo.Unity.Server.Managers.ShopCatalog?, Jondo.Unity.Server.Managers.ShopCart?, long?)",
+        "line": 213
+      }
+    },
+    {
+      "name": "ShopCarts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 58,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS ShopCarts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.EnsureSchema()",
+        "line": 45
+      }
+    },
+    {
+      "name": "ShopCarts",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 62,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_ShopCarts_Account ON ShopCarts(AccountId,ExpiresUtc)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.EnsureSchema()",
+        "line": 45
+      }
+    },
+    {
+      "name": "ShopCarts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/ShopHttpApiTests.cs",
+      "line": 380,
+      "test": true,
+      "fragment": "UPDATE ShopCarts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopHttpApiTests.Paid_native_retry_recovers_original_receipt_contents_after_catalogue_change_or_removal_and_expiry(bool)",
+        "line": 351
+      }
+    },
+    {
+      "name": "ShopCarts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 150,
+      "test": true,
+      "fragment": "UPDATE ShopCarts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Paid_receipt_is_recovered_before_a_stale_content_snapshot_without_another_delivery()",
+        "line": 142
+      }
+    },
+    {
+      "name": "ShopCarts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 347,
+      "test": true,
+      "fragment": "UPDATE ShopCarts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Expired_carts_and_scheduled_offers_cannot_be_charged()",
+        "line": 342
+      }
+    }
+  ],
+  "fullReferences": "../references/shopcarts.json",
+  "lifecycle": []
+}

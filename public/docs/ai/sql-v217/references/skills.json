@@ -1,0 +1,90 @@
+{
+  "table": "Skills",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Skills",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1030,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Skills",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureProfessionCatalogSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1019
+      }
+    },
+    {
+      "name": "Skills",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1084,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_Skills_ParentJobId ON Skills(ParentJobId)",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureProfessionCatalogSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1019
+      }
+    },
+    {
+      "name": "Skills",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1085,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_Skills_ElementActionId ON Skills(ElementActionId)",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureProfessionCatalogSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1019
+      }
+    },
+    {
+      "name": "Skills",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidSaltDeposits.cs",
+      "line": 84,
+      "test": false,
+      "fragment": "FROM Skills",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidSaltDeposits.SkillOf(int)",
+        "line": 77
+      }
+    },
+    {
+      "name": "Skills",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Resources.cs",
+      "line": 335,
+      "test": false,
+      "fragment": "FROM Skills",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Resources.SkillOf(int)",
+        "line": 328
+      }
+    },
+    {
+      "name": "Skills",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/SkillManager.cs",
+      "line": 128,
+      "test": false,
+      "fragment": "INSERT INTO Skills",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SkillManager.Import(System.Collections.Generic.List<Jondo.Unity.Server.Managers.SkillManager.SourceSkill>)",
+        "line": 111
+      }
+    },
+    {
+      "name": "Skills",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/SkillManager.cs",
+      "line": 202,
+      "test": false,
+      "fragment": "FROM Skills",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SkillManager.LoadFromDatabase()",
+        "line": 193
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "name": "WakfuHavenWorlds",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Guild",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Data",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Homes/HavenWorld.cs",
+          "line": 119,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Homes.SqliteHavenWorlds.SqliteHavenWorlds(string)",
+            "line": 116
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "WakfuHavenWorlds",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Homes/HavenWorld.cs",
+      "line": 126,
+      "test": false,
+      "fragment": "FROM WakfuHavenWorlds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Homes.SqliteHavenWorlds.All()",
+        "line": 122
+      }
+    },
+    {
+      "name": "WakfuHavenWorlds",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Homes/HavenWorld.cs",
+      "line": 135,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuHavenWorlds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Homes.SqliteHavenWorlds.Save(Jondo.Wakfu.Server.Homes.HavenWorld)",
+        "line": 135
+      }
+    },
+    {
+      "name": "WakfuHavenWorlds",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Homes/HavenWorld.cs",
+      "line": 137,
+      "test": false,
+      "fragment": "DELETE FROM WakfuHavenWorlds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Homes.SqliteHavenWorlds.Delete(long)",
+        "line": 137
+      }
+    },
+    {
+      "name": "WakfuHavenWorlds",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Homes/HavenWorld.cs",
+      "line": 119,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuHavenWorlds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Homes.SqliteHavenWorlds.SqliteHavenWorlds(string)",
+        "line": 116
+      }
+    }
+  ],
+  "fullReferences": "../references/wakfuhavenworlds.json",
+  "lifecycle": []
+}

@@ -1,0 +1,113 @@
+{
+  "name": "CharacterEpicDeaths",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Deaths",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "MaxLevel",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Dead",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/EpicMode.cs",
+          "line": 309,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.EpicMode.Open()",
+            "line": 302
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "CharacterEpicDeaths",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/EpicMode.cs",
+      "line": 266,
+      "test": false,
+      "fragment": "FROM CharacterEpicDeaths",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EpicMode.Of(long)",
+        "line": 259
+      }
+    },
+    {
+      "name": "CharacterEpicDeaths",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/EpicMode.cs",
+      "line": 252,
+      "test": false,
+      "fragment": "UPDATE CharacterEpicDeaths",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EpicMode.PlayedWithoutTheMode(long)",
+        "line": 244
+      }
+    },
+    {
+      "name": "CharacterEpicDeaths",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/EpicMode.cs",
+      "line": 278,
+      "test": false,
+      "fragment": "INSERT INTO CharacterEpicDeaths",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EpicMode.Write(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, Jondo.Unity.Server.Managers.EpicMode.Record)",
+        "line": 276
+      }
+    },
+    {
+      "name": "CharacterEpicDeaths",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/EpicMode.cs",
+      "line": 309,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterEpicDeaths",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EpicMode.Open()",
+        "line": 302
+      }
+    }
+  ],
+  "fullReferences": "../references/characterepicdeaths.json",
+  "lifecycle": []
+}

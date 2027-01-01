@@ -1,0 +1,118 @@
+{
+  "name": "SpellVariants",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "BreedId",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "SpellIdsJson",
+        "type": "TEXT",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": []
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "BreedId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "SpellIdsJson",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+          "line": 697,
+          "method": {
+            "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "line": 23
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "SpellVariants",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 6703,
+      "test": false,
+      "fragment": "FROM SpellVariants",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.GetBreedSpellIds(int)",
+        "line": 6695
+      }
+    },
+    {
+      "name": "SpellVariants",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/PlayerSpells.cs",
+      "line": 55,
+      "test": false,
+      "fragment": "FROM SpellVariants",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.PlayerSpells.Load()",
+        "line": 40
+      }
+    },
+    {
+      "name": "SpellVariants",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4746,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO SpellVariants",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureSpellsSeeded(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 4607
+      }
+    },
+    {
+      "name": "SpellVariants",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 697,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS SpellVariants",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    }
+  ],
+  "fullReferences": "../references/spellvariants.json",
+  "lifecycle": []
+}

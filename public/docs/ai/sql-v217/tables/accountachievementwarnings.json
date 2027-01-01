@@ -1,0 +1,53 @@
+{
+  "name": "AccountAchievementWarnings",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/ContactBook.cs",
+          "line": 243,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.ContactBook.EnsureTable()",
+            "line": 227
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 1,
+  "sampleReferences": [
+    {
+      "name": "AccountAchievementWarnings",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/ContactBook.cs",
+      "line": 243,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountAchievementWarnings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ContactBook.EnsureTable()",
+        "line": 227
+      }
+    }
+  ],
+  "fullReferences": "../references/accountachievementwarnings.json",
+  "lifecycle": []
+}

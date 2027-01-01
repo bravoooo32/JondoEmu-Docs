@@ -1,0 +1,78 @@
+{
+  "table": "Marriages",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Marriages",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Marriages.cs",
+      "line": 14,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Marriages",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Marriages.Initialize(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 10
+      }
+    },
+    {
+      "name": "Marriages",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Marriages.cs",
+      "line": 22,
+      "test": false,
+      "fragment": "DELETE FROM Marriages",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Marriages.Initialize(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 10
+      }
+    },
+    {
+      "name": "Marriages",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Marriages.cs",
+      "line": 41,
+      "test": false,
+      "fragment": "FROM Marriages",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Marriages.SpouseOf(Microsoft.Data.Sqlite.SqliteConnection, long)",
+        "line": 36
+      }
+    },
+    {
+      "name": "Marriages",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Marriages.cs",
+      "line": 54,
+      "test": false,
+      "fragment": "INSERT INTO Marriages",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Marriages.Marry(Microsoft.Data.Sqlite.SqliteConnection, long, long)",
+        "line": 47
+      }
+    },
+    {
+      "name": "Marriages",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Marriages.cs",
+      "line": 57,
+      "test": false,
+      "fragment": "FROM Marriages",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Marriages.Marry(Microsoft.Data.Sqlite.SqliteConnection, long, long)",
+        "line": 47
+      }
+    },
+    {
+      "name": "Marriages",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Marriages.cs",
+      "line": 71,
+      "test": false,
+      "fragment": "DELETE FROM Marriages",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Marriages.Divorce(Microsoft.Data.Sqlite.SqliteConnection, long, long, long)",
+        "line": 65
+      }
+    }
+  ]
+}

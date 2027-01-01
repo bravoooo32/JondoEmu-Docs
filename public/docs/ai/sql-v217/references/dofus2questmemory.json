@@ -1,0 +1,54 @@
+{
+  "table": "Dofus2QuestMemory",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Dofus2QuestMemory",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2QuestMemory.cs",
+      "line": 65,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2QuestMemory",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2QuestMemory.Forget(Jondo.Unity.Server.Dofus2.Dofus2Player, int)",
+        "line": 54
+      }
+    },
+    {
+      "name": "Dofus2QuestMemory",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2QuestMemory.cs",
+      "line": 82,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2QuestMemory",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2QuestMemory.Set(Jondo.Unity.Server.Dofus2.Dofus2Player, string, long, int)",
+        "line": 79
+      }
+    },
+    {
+      "name": "Dofus2QuestMemory",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2QuestMemory.cs",
+      "line": 93,
+      "test": false,
+      "fragment": "FROM Dofus2QuestMemory",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2QuestMemory.Load(long)",
+        "line": 88
+      }
+    },
+    {
+      "name": "Dofus2QuestMemory",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2QuestMemory.cs",
+      "line": 117,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2QuestMemory",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2QuestMemory.Connect()",
+        "line": 112
+      }
+    }
+  ]
+}

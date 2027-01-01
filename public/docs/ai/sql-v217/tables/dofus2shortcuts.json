@@ -1,0 +1,251 @@
+{
+  "name": "Dofus2Shortcuts",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Bar",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Slot",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          },
+          {
+            "name": "Kind",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Value",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Gid",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_Dofus2Shortcuts_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "Bar",
+              "Slot"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Dofus2/Dofus2ShortcutBars.cs",
+          "line": 32,
+          "method": {
+            "name": "Jondo.Unity.Server.Dofus2.Dofus2ShortcutBars.Open()",
+            "line": 31
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Bar",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Slot",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          },
+          {
+            "name": "Kind",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Value",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Gid",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_Dofus2Shortcuts_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "Bar",
+              "Slot"
+            ]
+          }
+        ]
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+          "line": 80,
+          "method": null,
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 8,
+  "sampleReferences": [
+    {
+      "name": "Dofus2Shortcuts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2ShortcutBars.cs",
+      "line": 41,
+      "test": false,
+      "fragment": "FROM Dofus2Shortcuts",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2ShortcutBars.Of(Jondo.Unity.Server.Dofus2.Dofus2Player)",
+        "line": 36
+      }
+    },
+    {
+      "name": "Dofus2Shortcuts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2ShortcutBars.cs",
+      "line": 58,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2Shortcuts",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2ShortcutBars.Put(Jondo.Unity.Server.Dofus2.Dofus2Player, int, int, Jondo.Unity.Server.Dofus2.Dofus2ShortcutBars.Entry?)",
+        "line": 51
+      }
+    },
+    {
+      "name": "Dofus2Shortcuts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2ShortcutBars.cs",
+      "line": 59,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Dofus2Shortcuts",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2ShortcutBars.Put(Jondo.Unity.Server.Dofus2.Dofus2Player, int, int, Jondo.Unity.Server.Dofus2.Dofus2ShortcutBars.Entry?)",
+        "line": 51
+      }
+    },
+    {
+      "name": "Dofus2Shortcuts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2ShortcutBars.cs",
+      "line": 32,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Shortcuts",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2ShortcutBars.Open()",
+        "line": 31
+      }
+    },
+    {
+      "name": "Dofus2Shortcuts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2EstateSeat.cs",
+      "line": 148,
+      "test": true,
+      "fragment": "DELETE FROM Dofus2Shortcuts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.EstateSeat.Forget(long)",
+        "line": 136
+      }
+    },
+    {
+      "name": "Dofus2Shortcuts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 80,
+      "test": true,
+      "fragment": "CREATE TABLE Dofus2Shortcuts",
+      "method": null
+    },
+    {
+      "name": "Dofus2Shortcuts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 128,
+      "test": true,
+      "fragment": "INSERT INTO Dofus2Shortcuts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    }
+  ],
+  "fullReferences": "../references/dofus2shortcuts.json",
+  "lifecycle": []
+}

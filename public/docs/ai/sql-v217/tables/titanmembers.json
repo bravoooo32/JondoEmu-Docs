@@ -1,0 +1,114 @@
+{
+  "name": "TitanMembers",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "World",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          },
+          {
+            "name": "Week",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Team",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 4,
+            "hidden": 0
+          },
+          {
+            "name": "Player",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_TitanMembers_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "Player",
+              "Week",
+              "World",
+              "Team"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/GargandiasWeek.cs",
+          "line": 74,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.GargandiasWeek.Record(Microsoft.Data.Sqlite.SqliteConnection, long, long[], long)",
+            "line": 68
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "TitanMembers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GargandiasWeek.cs",
+      "line": 121,
+      "test": false,
+      "fragment": "FROM TitanMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GargandiasWeek.Pending(Microsoft.Data.Sqlite.SqliteConnection, long, long)",
+        "line": 116
+      }
+    },
+    {
+      "name": "TitanMembers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GargandiasWeek.cs",
+      "line": 86,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO TitanMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GargandiasWeek.Record(Microsoft.Data.Sqlite.SqliteConnection, long, long[], long)",
+        "line": 68
+      }
+    },
+    {
+      "name": "TitanMembers",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GargandiasWeek.cs",
+      "line": 74,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS TitanMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GargandiasWeek.Record(Microsoft.Data.Sqlite.SqliteConnection, long, long[], long)",
+        "line": 68
+      }
+    }
+  ],
+  "fullReferences": "../references/titanmembers.json",
+  "lifecycle": []
+}

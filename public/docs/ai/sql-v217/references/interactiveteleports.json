@@ -1,0 +1,198 @@
+{
+  "table": "InteractiveTeleports",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "InteractiveTeleports",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Interactives.cs",
+      "line": 375,
+      "test": false,
+      "fragment": "FROM InteractiveTeleports",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Interactives.LoadWarps()",
+        "line": 330
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1110,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS InteractiveTeleports",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureInteractiveTeleportSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1106
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1127,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_InteractiveTeleports_Source ON InteractiveTeleports(SourceMapId, ElementId)",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureInteractiveTeleportSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1106
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1129,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_InteractiveTeleports_EnabledMap ON InteractiveTeleports(Enabled, SourceMapId)",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureInteractiveTeleportSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1106
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1144,
+      "test": false,
+      "fragment": "ALTER TABLE InteractiveTeleports",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureInteractiveTeleportSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1106
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1144,
+      "test": false,
+      "fragment": "ADD Criterion TEXT NOT NULL DEFAULT ''",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureInteractiveTeleportSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1106
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/TeleportManager.cs",
+      "line": 457,
+      "test": false,
+      "fragment": "DELETE FROM InteractiveTeleports",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TeleportManager.ReplaceDatabase(System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.TeleportManager.ImportRow>)",
+        "line": 449
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/TeleportManager.cs",
+      "line": 464,
+      "test": false,
+      "fragment": "INSERT INTO InteractiveTeleports",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TeleportManager.ReplaceDatabase(System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.TeleportManager.ImportRow>)",
+        "line": 449
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/TeleportManager.cs",
+      "line": 538,
+      "test": false,
+      "fragment": "FROM InteractiveTeleports",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TeleportManager.LoadFromDatabase()",
+        "line": 527
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/InteractiveCatalogue.cs",
+      "line": 142,
+      "test": false,
+      "fragment": "FROM InteractiveTeleports",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.InteractiveCatalogue.ReadExtracted()",
+        "line": 134
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Movement/TeleportCatalogueCriterionTests.cs",
+      "line": 65,
+      "test": true,
+      "fragment": "CREATE TABLE InteractiveTeleports",
+      "method": {
+        "name": "Jondo.Unity.Tests.Movement.TeleportCatalogueCriterionTests.A_table_made_before_the_criterion_gains_it_and_keeps_its_rows()",
+        "line": 56
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Movement/TeleportCatalogueCriterionTests.cs",
+      "line": 72,
+      "test": true,
+      "fragment": "INSERT INTO InteractiveTeleports",
+      "method": {
+        "name": "Jondo.Unity.Tests.Movement.TeleportCatalogueCriterionTests.A_table_made_before_the_criterion_gains_it_and_keeps_its_rows()",
+        "line": 56
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Movement/TeleportCatalogueCriterionTests.cs",
+      "line": 82,
+      "test": true,
+      "fragment": "FROM InteractiveTeleports",
+      "method": {
+        "name": "Jondo.Unity.Tests.Movement.TeleportCatalogueCriterionTests.A_table_made_before_the_criterion_gains_it_and_keeps_its_rows()",
+        "line": 56
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Movement/TeleportCatalogueCriterionTests.cs",
+      "line": 174,
+      "test": true,
+      "fragment": "FROM InteractiveTeleports",
+      "method": {
+        "name": "Jondo.Unity.Tests.Movement.TeleportCatalogueCriterionTests.Without_the_clients_own_graph_the_base_holds_only_the_older_catalogues()",
+        "line": 165
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/HouseRoomsTests.cs",
+      "line": 39,
+      "test": true,
+      "fragment": "INSERT INTO InteractiveTeleports",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.HouseRoomsTests.A_saved_generic_house_route_cannot_reenter_the_final_indexes()",
+        "line": 29
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/HouseRoomsTests.cs",
+      "line": 64,
+      "test": true,
+      "fragment": "DELETE FROM InteractiveTeleports",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.HouseRoomsTests.A_saved_generic_house_route_cannot_reenter_the_final_indexes()",
+        "line": 29
+      }
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "table": "WakfuOpinions",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "WakfuOpinions",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 111,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuOpinions",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.SqliteNations(string)",
+        "line": 100
+      }
+    },
+    {
+      "name": "WakfuOpinions",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 189,
+      "test": false,
+      "fragment": "DELETE FROM WakfuOpinions",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Govern(int, Jondo.Wakfu.Server.Nations.InOffice?)",
+        "line": 184
+      }
+    },
+    {
+      "name": "WakfuOpinions",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 229,
+      "test": false,
+      "fragment": "JOIN WakfuOpinions",
+      "method": null
+    },
+    {
+      "name": "WakfuOpinions",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 238,
+      "test": false,
+      "fragment": "FROM WakfuOpinions",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.BallotOf(int, System.DateTimeOffset, long)",
+        "line": 237
+      }
+    },
+    {
+      "name": "WakfuOpinions",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 261,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuOpinions",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Review(int, long, int, System.DateTimeOffset)",
+        "line": 250
+      }
+    },
+    {
+      "name": "WakfuOpinions",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 278,
+      "test": false,
+      "fragment": "DELETE FROM WakfuOpinions",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Review(int, long, int, System.DateTimeOffset)",
+        "line": 250
+      }
+    },
+    {
+      "name": "WakfuOpinions",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 288,
+      "test": false,
+      "fragment": "DELETE FROM WakfuOpinions",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Leave(int, long)",
+        "line": 286
+      }
+    },
+    {
+      "name": "WakfuOpinions",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 295,
+      "test": false,
+      "fragment": "DELETE FROM WakfuOpinions",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Dissolve(int)",
+        "line": 294
+      }
+    }
+  ]
+}

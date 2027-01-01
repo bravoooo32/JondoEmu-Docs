@@ -26,6 +26,8 @@ An NPC is absent, its dialogue cannot be opened, or visibility differs across ch
 ## Data and persistence
 `NpcSpawns`, `NpcTemplates`
 
+SQL V217: [NpcSpawns](../../sql-v217/tables/npcspawns.md) · [NpcTemplates](../../sql-v217/tables/npctemplates.md)
+
 
 ## Candidate tests (not executed)
 - [Jondo.Unity.Tests/Quests/BrotherhoodQuestNpcVisibilityTests.cs:19](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Quests/BrotherhoodQuestNpcVisibilityTests.cs#L19) — Feca_appears

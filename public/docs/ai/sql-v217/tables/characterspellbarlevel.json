@@ -1,0 +1,224 @@
+{
+  "name": "CharacterSpellBarLevel",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Level",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+          "line": 526,
+          "method": {
+            "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "line": 23
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Level",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server.Tests/WeaponShortcutBarTests.cs",
+          "line": 28,
+          "method": {
+            "name": "Jondo.Unity.Server.Tests.WeaponShortcutBarTests.WeaponShortcutBarTests()",
+            "line": 16
+          },
+          "test": true
+        },
+        {
+          "path": "Jondo.Unity.Tests/Social/ShopRemodelTests.cs",
+          "line": 35,
+          "method": {
+            "name": "Jondo.Unity.Tests.Social.ShopRemodelTests.Class_change_keeps_progression_scrolls_inventory_and_palettes_but_resets_class_state(int)",
+            "line": 19
+          },
+          "test": true
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Level",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterSpellBarLevel_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId"
+            ]
+          }
+        ]
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Economy/AscensionSeedTests.cs",
+          "line": 66,
+          "method": {
+            "name": "Jondo.Unity.Tests.Economy.AscensionSeedTests.Only_one_owned_seed_is_spent_and_old_gear_survives()",
+            "line": 53
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 8,
+  "sampleReferences": [
+    {
+      "name": "CharacterSpellBarLevel",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/SpellChoices.cs",
+      "line": 59,
+      "test": false,
+      "fragment": "FROM CharacterSpellBarLevel",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SpellChoices.LoadFrom(long)",
+        "line": 30
+      }
+    },
+    {
+      "name": "CharacterSpellBarLevel",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/SpellChoices.cs",
+      "line": 209,
+      "test": false,
+      "fragment": "INSERT INTO CharacterSpellBarLevel",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SpellChoices.SaveBarLevel(int)",
+        "line": 206
+      }
+    },
+    {
+      "name": "CharacterSpellBarLevel",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Mods/AscensionMod.cs",
+      "line": 154,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO CharacterSpellBarLevel",
+      "method": {
+        "name": "Jondo.Unity.Server.Mods.AscensionMod.Redeem(Microsoft.Data.Sqlite.SqliteConnection, long, long, int, int, long, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Mods.AscensionMod.Reward>, System.Collections.Generic.IReadOnlyList<(int Pair, int Spell)>)",
+        "line": 120
+      }
+    },
+    {
+      "name": "CharacterSpellBarLevel",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 526,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterSpellBarLevel",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterSpellBarLevel",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/WeaponShortcutBarTests.cs",
+      "line": 28,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterSpellBarLevel",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.WeaponShortcutBarTests.WeaponShortcutBarTests()",
+        "line": 16
+      }
+    },
+    {
+      "name": "CharacterSpellBarLevel",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Economy/AscensionSeedTests.cs",
+      "line": 66,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterSpellBarLevel",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.AscensionSeedTests.Only_one_owned_seed_is_spent_and_old_gear_survives()",
+        "line": 53
+      }
+    },
+    {
+      "name": "CharacterSpellBarLevel",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Social/ShopRemodelTests.cs",
+      "line": 35,
+      "test": true,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterSpellBarLevel",
+      "method": {
+        "name": "Jondo.Unity.Tests.Social.ShopRemodelTests.Class_change_keeps_progression_scrolls_inventory_and_palettes_but_resets_class_state(int)",
+        "line": 19
+      }
+    }
+  ],
+  "fullReferences": "../references/characterspellbarlevel.json",
+  "lifecycle": []
+}

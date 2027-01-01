@@ -1,0 +1,42 @@
+{
+  "table": "GuildRaids",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "GuildRaids",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidBoard.cs",
+      "line": 620,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildRaids",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidStore.Open()",
+        "line": 614
+      }
+    },
+    {
+      "name": "GuildRaids",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidBoard.cs",
+      "line": 662,
+      "test": false,
+      "fragment": "FROM GuildRaids",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidStore.LoadAll()",
+        "line": 655
+      }
+    },
+    {
+      "name": "GuildRaids",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidBoard.cs",
+      "line": 730,
+      "test": false,
+      "fragment": "INSERT INTO GuildRaids",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidStore.Save(Jondo.Unity.Server.Managers.GuildRaidBoard.Raid)",
+        "line": 722
+      }
+    }
+  ]
+}

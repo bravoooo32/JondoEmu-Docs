@@ -1,0 +1,153 @@
+{
+  "table": "Dofus2Merchants",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Dofus2Merchants",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs",
+      "line": 226,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Merchants",
+      "method": null
+    },
+    {
+      "name": "Dofus2Merchants",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Merchants.cs",
+      "line": 63,
+      "test": false,
+      "fragment": "FROM Dofus2Merchants",
+      "method": null
+    },
+    {
+      "name": "Dofus2Merchants",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Merchants.cs",
+      "line": 172,
+      "test": false,
+      "fragment": "FROM Dofus2Merchants",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Merchants.ComeBackAsync(Jondo.Unity.Server.Dofus2.Dofus2Player)",
+        "line": 164
+      }
+    },
+    {
+      "name": "Dofus2Merchants",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Merchants.cs",
+      "line": 173,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2Merchants",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Merchants.ComeBackAsync(Jondo.Unity.Server.Dofus2.Dofus2Player)",
+        "line": 164
+      }
+    },
+    {
+      "name": "Dofus2Merchants",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Merchants.cs",
+      "line": 191,
+      "test": false,
+      "fragment": "UPDATE Dofus2Merchants",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Merchants.SendAwayAsync(long, int)",
+        "line": 184
+      }
+    },
+    {
+      "name": "Dofus2Merchants",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Merchants.cs",
+      "line": 343,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Dofus2Merchants",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Merchants.StartAsync(Jondo.Unity.Server.Dofus2.Dofus2Player)",
+        "line": 314
+      }
+    },
+    {
+      "name": "Dofus2Merchants",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Merchants.cs",
+      "line": 419,
+      "test": false,
+      "fragment": "UPDATE Dofus2Merchants",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Merchants.BuyAsync(Jondo.Unity.Server.Dofus2.Dofus2Player, Jondo.Unity.Server.Dofus2.Dofus2Commerce.Window, long, long)",
+        "line": 395
+      }
+    },
+    {
+      "name": "Dofus2Merchants",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Merchants.cs",
+      "line": 424,
+      "test": false,
+      "fragment": "UPDATE Dofus2Merchants",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Merchants.BuyAsync(Jondo.Unity.Server.Dofus2.Dofus2Player, Jondo.Unity.Server.Dofus2.Dofus2Commerce.Window, long, long)",
+        "line": 395
+      }
+    },
+    {
+      "name": "Dofus2Merchants",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2CommerceTests.cs",
+      "line": 169,
+      "test": true,
+      "fragment": "DELETE FROM Dofus2Merchants",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2CommerceTests.Dispose()",
+        "line": 154
+      }
+    },
+    {
+      "name": "Dofus2Merchants",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 85,
+      "test": true,
+      "fragment": "CREATE TABLE Dofus2Merchants",
+      "method": null
+    },
+    {
+      "name": "Dofus2Merchants",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 132,
+      "test": true,
+      "fragment": "INSERT INTO Dofus2Merchants",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    },
+    {
+      "name": "Dofus2Merchants",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 196,
+      "test": true,
+      "fragment": "FROM Dofus2Merchants",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_first_world_comes_as_it_is_and_only_once()",
+        "line": 180
+      }
+    },
+    {
+      "name": "Dofus2Merchants",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 251,
+      "test": true,
+      "fragment": "FROM Dofus2Merchants",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_players_of_a_second_world_join_those_of_the_first()",
+        "line": 217
+      }
+    }
+  ]
+}

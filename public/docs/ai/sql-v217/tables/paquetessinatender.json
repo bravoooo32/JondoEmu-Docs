@@ -1,0 +1,209 @@
+{
+  "name": "PaquetesSinAtender",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Opcode",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "RootField",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Kind",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Signature",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Occurrences",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "FirstSeen",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "LastSeen",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "MapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "PayloadBytes",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "SampleHex",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Status",
+            "type": "TEXT",
+            "notNull": true,
+            "default": "'nuevo'",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Notes",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Network/UnknownPackets.cs",
+          "line": 268,
+          "method": {
+            "name": "Jondo.Unity.Server.Network.UnknownPackets.PrepararBase(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 262
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 6,
+  "sampleReferences": [
+    {
+      "name": "PaquetesSinAtender",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Network/UnknownPackets.cs",
+      "line": 352,
+      "test": false,
+      "fragment": "FROM PaquetesSinAtender",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.UnknownPackets.Initialize()",
+        "line": 329
+      }
+    },
+    {
+      "name": "PaquetesSinAtender",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/PacketObservations.cs",
+      "line": 111,
+      "test": false,
+      "fragment": "FROM PaquetesSinAtender",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.PacketObservations.LoadServerTable(string)",
+        "line": 100
+      }
+    },
+    {
+      "name": "PaquetesSinAtender",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Network/UnknownPackets.cs",
+      "line": 235,
+      "test": false,
+      "fragment": "INSERT INTO PaquetesSinAtender",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.UnknownPackets.Guardar(Jondo.Unity.Server.Network.UnknownPackets.Row)",
+        "line": 223
+      }
+    },
+    {
+      "name": "PaquetesSinAtender",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Network/UnknownPackets.cs",
+      "line": 343,
+      "test": false,
+      "fragment": "DELETE FROM PaquetesSinAtender",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.UnknownPackets.Initialize()",
+        "line": 329
+      }
+    },
+    {
+      "name": "PaquetesSinAtender",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Network/UnknownPackets.cs",
+      "line": 268,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS PaquetesSinAtender",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.UnknownPackets.PrepararBase(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 262
+      }
+    },
+    {
+      "name": "PaquetesSinAtender",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Network/UnknownPackets.cs",
+      "line": 283,
+      "test": false,
+      "fragment": "CREATE UNIQUE INDEX IF NOT EXISTS idx_paquetes_forma ON PaquetesSinAtender (Opcode, RootField, Kind, Signature)",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.UnknownPackets.PrepararBase(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 262
+      }
+    }
+  ],
+  "fullReferences": "../references/paquetessinatender.json",
+  "lifecycle": []
+}

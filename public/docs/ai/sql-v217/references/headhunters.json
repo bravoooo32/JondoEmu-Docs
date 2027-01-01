@@ -1,0 +1,51 @@
+{
+  "table": "HeadHunters",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "HeadHunters",
+      "operation": "WRITE",
+      "path": "ModSources/Headhunters.Server/HeadHunts.cs",
+      "line": 177,
+      "test": false,
+      "fragment": "INSERT INTO HeadHunters",
+      "method": null
+    },
+    {
+      "name": "HeadHunters",
+      "operation": "WRITE",
+      "path": "ModSources/Headhunters.Server/HeadHunts.cs",
+      "line": 299,
+      "test": false,
+      "fragment": "DELETE FROM HeadHunters",
+      "method": null
+    },
+    {
+      "name": "HeadHunters",
+      "operation": "READ",
+      "path": "ModSources/Headhunters.Server/HeadHunts.cs",
+      "line": 557,
+      "test": false,
+      "fragment": "FROM HeadHunters",
+      "method": null
+    },
+    {
+      "name": "HeadHunters",
+      "operation": "DDL",
+      "path": "ModSources/Headhunters.Server/HeadHunts.cs",
+      "line": 584,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS HeadHunters",
+      "method": null
+    },
+    {
+      "name": "HeadHunters",
+      "operation": "WRITE",
+      "path": "ModSources/Headhunters.Server/Tests/HeadHuntTests.cs",
+      "line": 306,
+      "test": true,
+      "fragment": "UPDATE HeadHunters",
+      "method": null
+    }
+  ]
+}

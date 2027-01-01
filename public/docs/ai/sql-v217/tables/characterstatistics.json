@@ -1,0 +1,161 @@
+{
+  "name": "CharacterStatistics",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Kind",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Key",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          },
+          {
+            "name": "Value",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterStatistics_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "Kind",
+              "Key"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/CharacterStatistics.cs",
+          "line": 176,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.CharacterStatistics.EnsureTable()",
+            "line": 167
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 7,
+  "sampleReferences": [
+    {
+      "name": "CharacterStatistics",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/CharacterStatistics.cs",
+      "line": 89,
+      "test": false,
+      "fragment": "FROM CharacterStatistics",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterStatistics.Of(long)",
+        "line": 81
+      }
+    },
+    {
+      "name": "CharacterStatistics",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/CharacterStatistics.cs",
+      "line": 159,
+      "test": false,
+      "fragment": "FROM CharacterStatistics",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterStatistics.RunOfWins(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, bool)",
+        "line": 152
+      }
+    },
+    {
+      "name": "CharacterStatistics",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/CharacterStatistics.cs",
+      "line": 142,
+      "test": false,
+      "fragment": "INSERT INTO CharacterStatistics",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterStatistics.Upsert(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, Jondo.Unity.Server.Managers.CharacterStatistics.Change)",
+        "line": 137
+      }
+    },
+    {
+      "name": "CharacterStatistics",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/CharacterStatistics.cs",
+      "line": 158,
+      "test": false,
+      "fragment": "INSERT INTO CharacterStatistics",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterStatistics.RunOfWins(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, bool)",
+        "line": 152
+      }
+    },
+    {
+      "name": "CharacterStatistics",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/CharacterStatistics.cs",
+      "line": 162,
+      "test": false,
+      "fragment": "DELETE FROM CharacterStatistics",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterStatistics.RunOfWins(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, bool)",
+        "line": 152
+      }
+    },
+    {
+      "name": "CharacterStatistics",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/CharacterStatistics.cs",
+      "line": 176,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterStatistics",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterStatistics.EnsureTable()",
+        "line": 167
+      }
+    },
+    {
+      "name": "CharacterStatistics",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Combat/CharacterStatisticsTests.cs",
+      "line": 35,
+      "test": true,
+      "fragment": "DELETE FROM CharacterStatistics",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.CharacterStatisticsTests.Clean()",
+        "line": 32
+      }
+    }
+  ],
+  "fullReferences": "../references/characterstatistics.json",
+  "lifecycle": []
+}

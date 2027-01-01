@@ -1,0 +1,152 @@
+{
+  "name": "AllianceNotices",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AllianceId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Kind",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Text",
+            "type": "TEXT",
+            "notNull": true,
+            "default": "''",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "WhenS",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "AuthorName",
+            "type": "TEXT",
+            "notNull": true,
+            "default": "''",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "AuthorId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_AllianceNotices_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "AllianceId",
+              "Kind"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+          "line": 143,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.AllianceStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 99
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "name": "AllianceNotices",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 684,
+      "test": false,
+      "fragment": "FROM AllianceNotices",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.NoticeOf(Jondo.Unity.Server.Managers.AllianceStore.Alliance, int)",
+        "line": 680
+      }
+    },
+    {
+      "name": "AllianceNotices",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 427,
+      "test": false,
+      "fragment": "DELETE FROM AllianceNotices",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.Dissolve(Microsoft.Data.Sqlite.SqliteConnection, long)",
+        "line": 421
+      }
+    },
+    {
+      "name": "AllianceNotices",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 698,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO AllianceNotices",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.SetNotice(long, int, Jondo.Unity.Server.Managers.AllianceStore.Notice)",
+        "line": 693
+      }
+    },
+    {
+      "name": "AllianceNotices",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 143,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AllianceNotices",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 99
+      }
+    },
+    {
+      "name": "AllianceNotices",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/AllianceNoticeFlowTests.cs",
+      "line": 64,
+      "test": true,
+      "fragment": "FROM AllianceNotices",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.AllianceNoticeFlowTests.Entry_and_join_send_current_notices_in_order_through_the_explicit_owner(bool)",
+        "line": 38
+      }
+    }
+  ],
+  "fullReferences": "../references/alliancenotices.json",
+  "lifecycle": []
+}

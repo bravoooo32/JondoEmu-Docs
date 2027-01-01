@@ -1,0 +1,85 @@
+{
+  "name": "WakfuRanches",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Account",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Data",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Homes/Ranch.cs",
+          "line": 102,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Homes.SqliteRanches.SqliteRanches(string)",
+            "line": 97
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "WakfuRanches",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Homes/Ranch.cs",
+      "line": 110,
+      "test": false,
+      "fragment": "FROM WakfuRanches",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Homes.SqliteRanches.Of(long)",
+        "line": 106
+      }
+    },
+    {
+      "name": "WakfuRanches",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Homes/Ranch.cs",
+      "line": 119,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuRanches",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Homes.SqliteRanches.Save(Jondo.Wakfu.Server.Homes.RanchBook)",
+        "line": 115
+      }
+    },
+    {
+      "name": "WakfuRanches",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Homes/Ranch.cs",
+      "line": 102,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuRanches",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Homes.SqliteRanches.SqliteRanches(string)",
+        "line": 97
+      }
+    }
+  ],
+  "fullReferences": "../references/wakfuranches.json",
+  "lifecycle": []
+}

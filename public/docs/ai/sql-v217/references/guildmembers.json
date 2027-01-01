@@ -1,0 +1,234 @@
+{
+  "table": "GuildMembers",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "GuildMembers",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 38,
+      "test": true,
+      "fragment": "CREATE TABLE GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+        "line": 21
+      }
+    },
+    {
+      "name": "GuildMembers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 244,
+      "test": true,
+      "fragment": "FROM GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Restore_uses_the_original_id_and_preserves_progress_inventory_effects_and_binary_values()",
+        "line": 223
+      }
+    },
+    {
+      "name": "GuildMembers",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 155,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    },
+    {
+      "name": "GuildMembers",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 162,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IdxGuildMembersGuild ON GuildMembers (GuildId)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    },
+    {
+      "name": "GuildMembers",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 285,
+      "test": false,
+      "fragment": "ALTER TABLE GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    },
+    {
+      "name": "GuildMembers",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 285,
+      "test": false,
+      "fragment": "ADD COLUMN {column}",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    },
+    {
+      "name": "GuildMembers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 369,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.Create(long, string, int, int, int, int)",
+        "line": 347
+      }
+    },
+    {
+      "name": "GuildMembers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 425,
+      "test": false,
+      "fragment": "FROM GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.GuildOf(long)",
+        "line": 418
+      }
+    },
+    {
+      "name": "GuildMembers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 489,
+      "test": false,
+      "fragment": "FROM GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.RankOf(long)",
+        "line": 485
+      }
+    },
+    {
+      "name": "GuildMembers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 535,
+      "test": false,
+      "fragment": "FROM GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.Members(long)",
+        "line": 529
+      }
+    },
+    {
+      "name": "GuildMembers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 579,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.Join(long, long, int)",
+        "line": 573
+      }
+    },
+    {
+      "name": "GuildMembers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 602,
+      "test": false,
+      "fragment": "FROM GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.MemberOf(long)",
+        "line": 596
+      }
+    },
+    {
+      "name": "GuildMembers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 621,
+      "test": false,
+      "fragment": "UPDATE GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.SetNote(long, string, long)",
+        "line": 617
+      }
+    },
+    {
+      "name": "GuildMembers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 634,
+      "test": false,
+      "fragment": "UPDATE GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.SetRank(long, int)",
+        "line": 630
+      }
+    },
+    {
+      "name": "GuildMembers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 772,
+      "test": false,
+      "fragment": "FROM GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.DeleteRank(long, int, int)",
+        "line": 760
+      }
+    },
+    {
+      "name": "GuildMembers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 780,
+      "test": false,
+      "fragment": "UPDATE GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.DeleteRank(long, int, int)",
+        "line": 760
+      }
+    },
+    {
+      "name": "GuildMembers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1470,
+      "test": false,
+      "fragment": "DELETE FROM GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.LeaveOnly(long, Jondo.Unity.Server.Managers.GuildStore.Guild, string?, long)",
+        "line": 1466
+      }
+    },
+    {
+      "name": "GuildMembers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/GuildRankTests.cs",
+      "line": 47,
+      "test": true,
+      "fragment": "UPDATE GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildRankTests.JoinedLongAgo()",
+        "line": 42
+      }
+    },
+    {
+      "name": "GuildMembers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/GuildTests.cs",
+      "line": 429,
+      "test": true,
+      "fragment": "DELETE FROM GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildTests.A_dissolved_guild_takes_what_is_its_and_nothing_else()",
+        "line": 388
+      }
+    }
+  ]
+}

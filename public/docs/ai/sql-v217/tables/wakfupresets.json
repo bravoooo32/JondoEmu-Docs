@@ -1,0 +1,116 @@
+{
+  "name": "WakfuPresets",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Account",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Preset",
+            "type": "BLOB",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_WakfuPresets_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "Account",
+              "Id"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Looks/SqliteLooks.cs",
+          "line": 54,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Looks.SqliteLooks.SqliteLooks(string)",
+            "line": 48
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "WakfuPresets",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Looks/SqliteLooks.cs",
+      "line": 73,
+      "test": false,
+      "fragment": "FROM WakfuPresets",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Looks.SqliteLooks.Presets(long)",
+        "line": 72
+      }
+    },
+    {
+      "name": "WakfuPresets",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Looks/SqliteLooks.cs",
+      "line": 76,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuPresets",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Looks.SqliteLooks.Save(long, Jondo.Wakfu.Protocol.Messages.CosmeticPreset)",
+        "line": 75
+      }
+    },
+    {
+      "name": "WakfuPresets",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Looks/SqliteLooks.cs",
+      "line": 79,
+      "test": false,
+      "fragment": "DELETE FROM WakfuPresets",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Looks.SqliteLooks.Drop(long, int)",
+        "line": 78
+      }
+    },
+    {
+      "name": "WakfuPresets",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Looks/SqliteLooks.cs",
+      "line": 54,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuPresets",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Looks.SqliteLooks.SqliteLooks(string)",
+        "line": 48
+      }
+    }
+  ],
+  "fullReferences": "../references/wakfupresets.json",
+  "lifecycle": []
+}

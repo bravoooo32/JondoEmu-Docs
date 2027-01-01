@@ -1,0 +1,75 @@
+{
+  "table": "Dofus2BidPrices",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Dofus2BidPrices",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2BidHouses.cs",
+      "line": 316,
+      "test": false,
+      "fragment": "FROM Dofus2BidPrices",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2BidHouses.AveragePrice(int)",
+        "line": 315
+      }
+    },
+    {
+      "name": "Dofus2BidPrices",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2BidHouses.cs",
+      "line": 366,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2BidPrices",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2BidHouses.BuyAsync(Jondo.Unity.Server.Dofus2.Dofus2Player, Jondo.Unity.Server.Dofus2.Dofus2BidHouses.House, long, int, long)",
+        "line": 338
+      }
+    },
+    {
+      "name": "Dofus2BidPrices",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs",
+      "line": 224,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2BidPrices",
+      "method": null
+    },
+    {
+      "name": "Dofus2BidPrices",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2CommerceTests.cs",
+      "line": 380,
+      "test": true,
+      "fragment": "DELETE FROM Dofus2BidPrices",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2CommerceTests.A_lot_goes_on_sale_is_found_and_bought_and_its_kamas_go_to_the_bank()",
+        "line": 325
+      }
+    },
+    {
+      "name": "Dofus2BidPrices",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2CommerceTests.cs",
+      "line": 466,
+      "test": true,
+      "fragment": "DELETE FROM Dofus2BidPrices",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2CommerceTests.A_seller_who_is_away_hears_of_the_sale_when_it_comes_back()",
+        "line": 443
+      }
+    },
+    {
+      "name": "Dofus2BidPrices",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2CommerceTests.cs",
+      "line": 676,
+      "test": true,
+      "fragment": "DELETE FROM Dofus2BidPrices",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2CommerceTests.A_purchase_that_cannot_be_written_leaves_the_lot_on_sale_and_the_kamas_where_they_were()",
+        "line": 640
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "table": "CharacterCrafterSettings",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterCrafterSettings",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 391,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterCrafterSettings",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterCrafterSettings",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5488,
+      "test": false,
+      "fragment": "INSERT INTO CharacterCrafterSettings",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SaveCrafterSetting(long, int, Jondo.Unity.Server.Handlers.ArtisanHandler.Setting)",
+        "line": 5480
+      }
+    },
+    {
+      "name": "CharacterCrafterSettings",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5513,
+      "test": false,
+      "fragment": "FROM CharacterCrafterSettings",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.LoadCrafterSettings(long)",
+        "line": 5505
+      }
+    },
+    {
+      "name": "CharacterCrafterSettings",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/ProfessionStationFlowTests.cs",
+      "line": 63,
+      "test": true,
+      "fragment": "DELETE FROM CharacterCrafterSettings",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ProfessionStationFlowTests.Directory_toggle_and_settings_update_the_reader_and_persist_the_artisans_preferences()",
+        "line": 30
+      }
+    }
+  ]
+}

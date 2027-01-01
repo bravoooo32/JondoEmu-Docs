@@ -1,0 +1,54 @@
+{
+  "table": "AnkamaFriendInvites",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "AnkamaFriendInvites",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AnkamaFriends.cs",
+      "line": 56,
+      "test": false,
+      "fragment": "FROM AnkamaFriendInvites",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AnkamaFriends.InvitesOf(long)",
+        "line": 47
+      }
+    },
+    {
+      "name": "AnkamaFriendInvites",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AnkamaFriends.cs",
+      "line": 76,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO AnkamaFriendInvites",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AnkamaFriends.Invite(long, long)",
+        "line": 73
+      }
+    },
+    {
+      "name": "AnkamaFriendInvites",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AnkamaFriends.cs",
+      "line": 81,
+      "test": false,
+      "fragment": "DELETE FROM AnkamaFriendInvites",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AnkamaFriends.Withdraw(long, long)",
+        "line": 80
+      }
+    },
+    {
+      "name": "AnkamaFriendInvites",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/AnkamaFriends.cs",
+      "line": 136,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AnkamaFriendInvites",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AnkamaFriends.EnsureTables()",
+        "line": 123
+      }
+    }
+  ]
+}

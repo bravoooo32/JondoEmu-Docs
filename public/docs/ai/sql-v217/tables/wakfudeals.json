@@ -1,0 +1,117 @@
+{
+  "name": "WakfuDeals",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Uid",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Kind",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Data",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Trade/Deals.cs",
+          "line": 59,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Trade.SqliteDeals.SqliteDeals(string)",
+            "line": 54
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "name": "WakfuDeals",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Trade/Deals.cs",
+      "line": 67,
+      "test": false,
+      "fragment": "FROM WakfuDeals",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Trade.SqliteDeals.All()",
+        "line": 63
+      }
+    },
+    {
+      "name": "WakfuDeals",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Trade/Deals.cs",
+      "line": 97,
+      "test": false,
+      "fragment": "FROM WakfuDeals",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Trade.SqliteDeals.Settle(long, long, System.Collections.Generic.IReadOnlyList<Jondo.Wakfu.Server.Items.OwnedItem>, System.Collections.Generic.IReadOnlyList<Jondo.Wakfu.Server.Items.OwnedItem>, System.Collections.Generic.IReadOnlyList<Jondo.Wakfu.Server.Trade.Deal>, System.Collections.Generic.IReadOnlyList<Jondo.Wakfu.Server.Trade.Deal>)",
+        "line": 84
+      }
+    },
+    {
+      "name": "WakfuDeals",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Trade/Deals.cs",
+      "line": 112,
+      "test": false,
+      "fragment": "FROM WakfuDeals",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Trade.SqliteDeals.Settle(long, long, System.Collections.Generic.IReadOnlyList<Jondo.Wakfu.Server.Items.OwnedItem>, System.Collections.Generic.IReadOnlyList<Jondo.Wakfu.Server.Items.OwnedItem>, System.Collections.Generic.IReadOnlyList<Jondo.Wakfu.Server.Trade.Deal>, System.Collections.Generic.IReadOnlyList<Jondo.Wakfu.Server.Trade.Deal>)",
+        "line": 84
+      }
+    },
+    {
+      "name": "WakfuDeals",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Trade/Deals.cs",
+      "line": 128,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuDeals",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Trade.SqliteDeals.Write(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, System.Collections.Generic.IReadOnlyList<Jondo.Wakfu.Server.Trade.Deal>)",
+        "line": 122
+      }
+    },
+    {
+      "name": "WakfuDeals",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Trade/Deals.cs",
+      "line": 59,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuDeals",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Trade.SqliteDeals.SqliteDeals(string)",
+        "line": 54
+      }
+    }
+  ],
+  "fullReferences": "../references/wakfudeals.json",
+  "lifecycle": []
+}

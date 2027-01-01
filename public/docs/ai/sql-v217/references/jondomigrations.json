@@ -1,0 +1,432 @@
+{
+  "table": "JondoMigrations",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "JondoMigrations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/CharacterColorsMigrationTests.cs",
+      "line": 46,
+      "test": true,
+      "fragment": "FROM JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.CharacterColorsMigrationTests.Migration_preserves_palettes_removes_the_blob_and_records_one_completion()",
+        "line": 11
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/CharacterColorsMigrationTests.cs",
+      "line": 47,
+      "test": true,
+      "fragment": "FROM JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.CharacterColorsMigrationTests.Migration_preserves_palettes_removes_the_blob_and_records_one_completion()",
+        "line": 11
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/CharacterColorsMigrationTests.cs",
+      "line": 65,
+      "test": true,
+      "fragment": "FROM JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.CharacterColorsMigrationTests.Historical_seed_palettes_survive_migration_and_restart(string)",
+        "line": 50
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/CharacterColorsMigrationTests.cs",
+      "line": 172,
+      "test": true,
+      "fragment": "FROM JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.CharacterColorsMigrationTests.Restart_keeps_new_RGB_choices_after_the_single_upgrade()",
+        "line": 161
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/CharacterColorsMigrationTests.cs",
+      "line": 188,
+      "test": true,
+      "fragment": "FROM JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.CharacterColorsMigrationTests.Fresh_schema_records_the_same_single_migration_without_modifying_colours()",
+        "line": 175
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/CharacterColorsMigrationTests.cs",
+      "line": 206,
+      "test": true,
+      "fragment": "FROM JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.CharacterColorsMigrationTests.Drop_failure_rolls_back_the_columns_backfill_and_completion_together()",
+        "line": 192
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/CharacterColorsMigrationTests.cs",
+      "line": 226,
+      "test": true,
+      "fragment": "CREATE TABLE JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.CharacterColorsMigrationTests.Completion_marker_failure_restores_the_original_schema_and_data()",
+        "line": 219
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/CharacterColorsMigrationTests.cs",
+      "line": 231,
+      "test": true,
+      "fragment": "FROM JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.CharacterColorsMigrationTests.Completion_marker_failure_restores_the_original_schema_and_data()",
+        "line": 219
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ColorPaletteMigrationTests.cs",
+      "line": 19,
+      "test": true,
+      "fragment": "CREATE TABLE JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ColorPaletteMigrationTests.Migration_creates_both_palette_tables_and_records_completion_marker()",
+        "line": 10
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ColorPaletteMigrationTests.cs",
+      "line": 30,
+      "test": true,
+      "fragment": "FROM JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ColorPaletteMigrationTests.Migration_creates_both_palette_tables_and_records_completion_marker()",
+        "line": 10
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ColorPaletteMigrationTests.cs",
+      "line": 45,
+      "test": true,
+      "fragment": "CREATE TABLE JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ColorPaletteMigrationTests.Migration_failure_rolls_back_and_does_not_record_completion()",
+        "line": 36
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ColorPaletteMigrationTests.cs",
+      "line": 53,
+      "test": true,
+      "fragment": "FROM JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ColorPaletteMigrationTests.Migration_failure_rolls_back_and_does_not_record_completion()",
+        "line": 36
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ShortcutRowsMigrationTests.cs",
+      "line": 49,
+      "test": true,
+      "fragment": "CREATE TABLE JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShortcutRowsMigrationTests.Bad_second_slot_preserves_original_bytes_and_ledger_for_retry(string)",
+        "line": 40
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShortcutRowsMigrationTests.cs",
+      "line": 50,
+      "test": true,
+      "fragment": "INSERT INTO JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShortcutRowsMigrationTests.Bad_second_slot_preserves_original_bytes_and_ledger_for_retry(string)",
+        "line": 40
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShortcutRowsMigrationTests.cs",
+      "line": 56,
+      "test": true,
+      "fragment": "FROM JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShortcutRowsMigrationTests.Bad_second_slot_preserves_original_bytes_and_ledger_for_retry(string)",
+        "line": 40
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Database/Migrations/20261112-character-colors.sql",
+      "line": 53,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS JondoMigrations",
+      "method": null
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Database/Migrations/20261112-character-colors.sql",
+      "line": 58,
+      "test": false,
+      "fragment": "INSERT INTO JondoMigrations",
+      "method": null
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Database/Migrations/AccountJobsPerServerMigration.cs",
+      "line": 26,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.AccountJobsPerServerMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection, int)",
+        "line": 17
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Database/Migrations/AccountJobsPerServerMigration.cs",
+      "line": 34,
+      "test": false,
+      "fragment": "FROM JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.AccountJobsPerServerMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection, int)",
+        "line": 17
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Database/Migrations/AccountJobsPerServerMigration.cs",
+      "line": 60,
+      "test": false,
+      "fragment": "INSERT INTO JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.AccountJobsPerServerMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection, int)",
+        "line": 17
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Database/Migrations/CharacterColorsMigration.cs",
+      "line": 34,
+      "test": false,
+      "fragment": "FROM JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.CharacterColorsMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 23
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Database/Migrations/ColorPalettePalettesMigration.cs",
+      "line": 26,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.ColorPalettePalettesMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 17
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Database/Migrations/ColorPalettePalettesMigration.cs",
+      "line": 27,
+      "test": false,
+      "fragment": "FROM JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.ColorPalettePalettesMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 17
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Database/Migrations/ColorPalettePalettesMigration.cs",
+      "line": 46,
+      "test": false,
+      "fragment": "INSERT INTO JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.ColorPalettePalettesMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 17
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Database/Migrations/InventoryBoxesMigration.cs",
+      "line": 23,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.InventoryBoxesMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 16
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Database/Migrations/InventoryBoxesMigration.cs",
+      "line": 24,
+      "test": false,
+      "fragment": "FROM JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.InventoryBoxesMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 16
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Database/Migrations/InventoryBoxesMigration.cs",
+      "line": 50,
+      "test": false,
+      "fragment": "INSERT INTO JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.InventoryBoxesMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 16
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Database/Migrations/ShortcutRowsMigration.cs",
+      "line": 15,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.ShortcutRowsMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 10
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Database/Migrations/ShortcutRowsMigration.cs",
+      "line": 17,
+      "test": false,
+      "fragment": "FROM JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.ShortcutRowsMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 10
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Database/Migrations/ShortcutRowsMigration.cs",
+      "line": 51,
+      "test": false,
+      "fragment": "INSERT INTO JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.ShortcutRowsMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 10
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Database/Migrations/WeaponOnSpellBarMigration.cs",
+      "line": 28,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.WeaponOnSpellBarMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 19
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Database/Migrations/WeaponOnSpellBarMigration.cs",
+      "line": 29,
+      "test": false,
+      "fragment": "FROM JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.WeaponOnSpellBarMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 19
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Database/Migrations/WeaponOnSpellBarMigration.cs",
+      "line": 65,
+      "test": false,
+      "fragment": "INSERT INTO JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.WeaponOnSpellBarMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 19
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 858,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 867,
+      "test": false,
+      "fragment": "FROM JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    },
+    {
+      "name": "JondoMigrations",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 890,
+      "test": false,
+      "fragment": "INSERT INTO JondoMigrations",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureAuthDatabase()",
+        "line": 793
+      }
+    }
+  ]
+}

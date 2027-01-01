@@ -1,0 +1,222 @@
+{
+  "table": "Effects",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Effects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Bots/Outfitter.cs",
+      "line": 116,
+      "test": false,
+      "fragment": "FROM Effects",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.Outfitter.ReadEffects()",
+        "line": 108
+      }
+    },
+    {
+      "name": "Effects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 3733,
+      "test": false,
+      "fragment": "JOIN Effects",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EffectsOfTemplate(Microsoft.Data.Sqlite.SqliteConnection, int)",
+        "line": 3708
+      }
+    },
+    {
+      "name": "Effects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4979,
+      "test": false,
+      "fragment": "FROM Effects",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EffectFamily(int)",
+        "line": 4969
+      }
+    },
+    {
+      "name": "Effects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5012,
+      "test": false,
+      "fragment": "FROM Effects",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EffectElement(int)",
+        "line": 5002
+      }
+    },
+    {
+      "name": "Effects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5053,
+      "test": false,
+      "fragment": "FROM Effects",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EsMultiplicador(int)",
+        "line": 5043
+      }
+    },
+    {
+      "name": "Effects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5075,
+      "test": false,
+      "fragment": "FROM Effects",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.LoadEffectCatalogue()",
+        "line": 5066
+      }
+    },
+    {
+      "name": "Effects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5116,
+      "test": false,
+      "fragment": "FROM Effects",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.GetEffectCharacteristic(int)",
+        "line": 5102
+      }
+    },
+    {
+      "name": "Effects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5264,
+      "test": false,
+      "fragment": "FROM Effects",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.WeaponFromTemplate(int, string?)",
+        "line": 5162
+      }
+    },
+    {
+      "name": "Effects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 6210,
+      "test": false,
+      "fragment": "FROM Effects",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.RepairWeaponDamageRanges(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 6203
+      }
+    },
+    {
+      "name": "Effects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/EffectFields.cs",
+      "line": 102,
+      "test": false,
+      "fragment": "FROM Effects",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectFields.Initialize()",
+        "line": 66
+      }
+    },
+    {
+      "name": "Effects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/EffectTable.cs",
+      "line": 77,
+      "test": false,
+      "fragment": "FROM Effects",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectTable.Load()",
+        "line": 69
+      }
+    },
+    {
+      "name": "Effects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/NpcShops.cs",
+      "line": 223,
+      "test": false,
+      "fragment": "JOIN Effects",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.NpcShops.LoadEffects(System.Collections.Generic.HashSet<int>)",
+        "line": 211
+      }
+    },
+    {
+      "name": "Effects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Steals.cs",
+      "line": 67,
+      "test": false,
+      "fragment": "FROM Effects",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Steals.Load()",
+        "line": 53
+      }
+    },
+    {
+      "name": "Effects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/ClientEffectCatalogue.cs",
+      "line": 16,
+      "test": false,
+      "fragment": "FROM Effects",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.ClientEffectCatalogue.Read(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.World.Client.ClientText?)",
+        "line": 13
+      }
+    },
+    {
+      "name": "Effects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Combat/WeaponCatalogueTests.cs",
+      "line": 41,
+      "test": true,
+      "fragment": "FROM Effects",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.WeaponCatalogueTests.Catalogue()",
+        "line": 32
+      }
+    },
+    {
+      "name": "Effects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Items/ItemStatEffectTests.cs",
+      "line": 28,
+      "test": true,
+      "fragment": "FROM Effects",
+      "method": {
+        "name": "Jondo.Unity.Tests.Items.ItemStatEffectTests.Every_effect_moves_its_characteristic_the_way_its_text_reads()",
+        "line": 22
+      }
+    },
+    {
+      "name": "Effects",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Studio/DialogueTreeTests.cs",
+      "line": 227,
+      "test": true,
+      "fragment": "CREATE TABLE Effects",
+      "method": {
+        "name": "Jondo.Unity.Tests.Studio.DialogueTreeTests.Shared_client_effect_catalogue_preserves_missing_descriptions_and_spell_metadata()",
+        "line": 220
+      }
+    },
+    {
+      "name": "Effects",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Studio/DialogueTreeTests.cs",
+      "line": 228,
+      "test": true,
+      "fragment": "INSERT INTO Effects",
+      "method": {
+        "name": "Jondo.Unity.Tests.Studio.DialogueTreeTests.Shared_client_effect_catalogue_preserves_missing_descriptions_and_spell_metadata()",
+        "line": 220
+      }
+    }
+  ]
+}

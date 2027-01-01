@@ -1,0 +1,173 @@
+{
+  "name": "Dofus2MerchantStock",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Uid",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Price",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs",
+          "line": 225,
+          "method": null,
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Uid",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Price",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+          "line": 84,
+          "method": null,
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 9,
+  "sampleReferences": [
+    {
+      "name": "Dofus2MerchantStock",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Merchants.cs",
+      "line": 55,
+      "test": false,
+      "fragment": "FROM Dofus2MerchantStock",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Merchants.ShopOf(long)",
+        "line": 51
+      }
+    },
+    {
+      "name": "Dofus2MerchantStock",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Merchants.cs",
+      "line": 106,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Dofus2MerchantStock",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Merchants.WritePrice(Jondo.Unity.Server.Dofus2.Dofus2Merchants.Shop, Jondo.Unity.Server.Dofus2.Dofus2Merchants.Ware)",
+        "line": 105
+      }
+    },
+    {
+      "name": "Dofus2MerchantStock",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Merchants.cs",
+      "line": 115,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2MerchantStock",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Merchants.Take(Jondo.Unity.Server.Dofus2.Dofus2Merchants.Shop, Jondo.Unity.Server.Dofus2.Dofus2Merchants.Ware, int)",
+        "line": 109
+      }
+    },
+    {
+      "name": "Dofus2MerchantStock",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs",
+      "line": 225,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2MerchantStock",
+      "method": null
+    },
+    {
+      "name": "Dofus2MerchantStock",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2CommerceTests.cs",
+      "line": 168,
+      "test": true,
+      "fragment": "DELETE FROM Dofus2MerchantStock",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2CommerceTests.Dispose()",
+        "line": 154
+      }
+    },
+    {
+      "name": "Dofus2MerchantStock",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 84,
+      "test": true,
+      "fragment": "CREATE TABLE Dofus2MerchantStock",
+      "method": null
+    },
+    {
+      "name": "Dofus2MerchantStock",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 131,
+      "test": true,
+      "fragment": "INSERT INTO Dofus2MerchantStock",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    }
+  ],
+  "fullReferences": "../references/dofus2merchantstock.json",
+  "lifecycle": []
+}

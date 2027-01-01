@@ -1,0 +1,156 @@
+{
+  "table": "CharacterItemShortcuts",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterItemShortcuts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ShortcutRowsMigrationTests.cs",
+      "line": 13,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterItemShortcuts",
+      "method": null
+    },
+    {
+      "name": "CharacterItemShortcuts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShortcutRowsMigrationTests.cs",
+      "line": 24,
+      "test": true,
+      "fragment": "INSERT INTO CharacterItemShortcuts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShortcutRowsMigrationTests.Both_profiles_upgrade_the_same_historical_bytes_to_the_same_ordered_bars()",
+        "line": 17
+      }
+    },
+    {
+      "name": "CharacterItemShortcuts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShortcutRowsMigrationTests.cs",
+      "line": 51,
+      "test": true,
+      "fragment": "INSERT INTO CharacterItemShortcuts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShortcutRowsMigrationTests.Bad_second_slot_preserves_original_bytes_and_ledger_for_retry(string)",
+        "line": 40
+      }
+    },
+    {
+      "name": "CharacterItemShortcuts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShortcutRowsMigrationTests.cs",
+      "line": 54,
+      "test": true,
+      "fragment": "FROM CharacterItemShortcuts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShortcutRowsMigrationTests.Bad_second_slot_preserves_original_bytes_and_ledger_for_retry(string)",
+        "line": 40
+      }
+    },
+    {
+      "name": "CharacterItemShortcuts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShortcutRowsMigrationTests.cs",
+      "line": 55,
+      "test": true,
+      "fragment": "FROM CharacterItemShortcuts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShortcutRowsMigrationTests.Bad_second_slot_preserves_original_bytes_and_ledger_for_retry(string)",
+        "line": 40
+      }
+    },
+    {
+      "name": "CharacterItemShortcuts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShortcutRowsMigrationTests.cs",
+      "line": 57,
+      "test": true,
+      "fragment": "UPDATE CharacterItemShortcuts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShortcutRowsMigrationTests.Bad_second_slot_preserves_original_bytes_and_ledger_for_retry(string)",
+        "line": 40
+      }
+    },
+    {
+      "name": "CharacterItemShortcuts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShortcutRowsMigrationTests.cs",
+      "line": 73,
+      "test": true,
+      "fragment": "INSERT INTO CharacterItemShortcuts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShortcutRowsMigrationTests.Fresh_world_accepts_new_writes_and_rejects_ambiguous_rows()",
+        "line": 61
+      }
+    },
+    {
+      "name": "CharacterItemShortcuts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Database/Migrations/ShortcutRowsMigration.cs",
+      "line": 26,
+      "test": false,
+      "fragment": "ALTER TABLE CharacterItemShortcuts",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.ShortcutRowsMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 10
+      }
+    },
+    {
+      "name": "CharacterItemShortcuts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Database/Migrations/ShortcutRowsMigration.cs",
+      "line": 47,
+      "test": false,
+      "fragment": "FROM CharacterItemShortcuts",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.ShortcutRowsMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 10
+      }
+    },
+    {
+      "name": "CharacterItemShortcuts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Database/ShortcutRows.cs",
+      "line": 10,
+      "test": false,
+      "fragment": "CREATE TABLE CharacterItemShortcuts",
+      "method": null
+    },
+    {
+      "name": "CharacterItemShortcuts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Database/ShortcutRows.cs",
+      "line": 42,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO CharacterItemShortcuts",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.ShortcutRows.Put(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long, Jondo.Unity.Protocol.Game.Shortcut)",
+        "line": 26
+      }
+    },
+    {
+      "name": "CharacterItemShortcuts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Database/ShortcutRows.cs",
+      "line": 58,
+      "test": false,
+      "fragment": "FROM CharacterItemShortcuts",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.ShortcutRows.Read(Microsoft.Data.Sqlite.SqliteConnection, long, Microsoft.Data.Sqlite.SqliteTransaction?)",
+        "line": 52
+      }
+    },
+    {
+      "name": "CharacterItemShortcuts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ItemShortcuts.cs",
+      "line": 75,
+      "test": false,
+      "fragment": "DELETE FROM CharacterItemShortcuts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ItemShortcuts.Delete(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long, int?)",
+        "line": 71
+      }
+    }
+  ]
+}

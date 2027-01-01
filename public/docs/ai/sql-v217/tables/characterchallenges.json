@@ -1,0 +1,128 @@
+{
+  "name": "CharacterChallenges",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "CharacterId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "ChallengeId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 2,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_CharacterChallenges_1",
+        "unique": true,
+        "origin": "pk",
+        "partial": false,
+        "columns": [
+          "CharacterId",
+          "ChallengeId"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "ChallengeId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterChallenges_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "ChallengeId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+          "line": 421,
+          "method": {
+            "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "line": 23
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "CharacterChallenges",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5994,
+      "test": false,
+      "fragment": "FROM CharacterChallenges",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.LoadChallengesDone(long)",
+        "line": 5985
+      }
+    },
+    {
+      "name": "CharacterChallenges",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 6015,
+      "test": false,
+      "fragment": "INSERT INTO CharacterChallenges",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.MarkChallengeDone(long, int)",
+        "line": 6007
+      }
+    },
+    {
+      "name": "CharacterChallenges",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 421,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterChallenges",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    }
+  ],
+  "fullReferences": "../references/characterchallenges.json",
+  "lifecycle": []
+}

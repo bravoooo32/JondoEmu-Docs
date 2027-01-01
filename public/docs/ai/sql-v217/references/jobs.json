@@ -1,0 +1,42 @@
+{
+  "table": "Jobs",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Jobs",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1023,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Jobs",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureProfessionCatalogSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1019
+      }
+    },
+    {
+      "name": "Jobs",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/JobManager.cs",
+      "line": 65,
+      "test": false,
+      "fragment": "INSERT INTO Jobs",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.JobManager.ImportIfAvailable()",
+        "line": 35
+      }
+    },
+    {
+      "name": "Jobs",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/JobManager.cs",
+      "line": 97,
+      "test": false,
+      "fragment": "FROM Jobs",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.JobManager.LoadFromDatabase()",
+        "line": 91
+      }
+    }
+  ]
+}

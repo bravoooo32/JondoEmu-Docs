@@ -1,0 +1,54 @@
+{
+  "table": "Jail",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Jail",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Jail.cs",
+      "line": 81,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Jail",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Jail.Initialize()",
+        "line": 73
+      }
+    },
+    {
+      "name": "Jail",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Jail.cs",
+      "line": 93,
+      "test": false,
+      "fragment": "FROM Jail",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Jail.Initialize()",
+        "line": 73
+      }
+    },
+    {
+      "name": "Jail",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Jail.cs",
+      "line": 393,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Jail",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Jail.Save(Jondo.Unity.Server.Managers.Jail.Prisoner)",
+        "line": 385
+      }
+    },
+    {
+      "name": "Jail",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Jail.cs",
+      "line": 417,
+      "test": false,
+      "fragment": "DELETE FROM Jail",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Jail.Forget(long)",
+        "line": 409
+      }
+    }
+  ]
+}

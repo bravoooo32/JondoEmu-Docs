@@ -1,0 +1,423 @@
+{
+  "name": "CharacterAchievementCounters",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "CharacterId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "Kind",
+        "type": "TEXT",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 2,
+        "hidden": 0
+      },
+      {
+        "name": "Key",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 3,
+        "hidden": 0
+      },
+      {
+        "name": "Count",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_CharacterAchievementCounters_1",
+        "unique": true,
+        "origin": "pk",
+        "partial": false,
+        "columns": [
+          "CharacterId",
+          "Kind",
+          "Key"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Kind",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Key",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          },
+          {
+            "name": "Count",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterAchievementCounters_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "Kind",
+              "Key"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+          "line": 5714,
+          "method": {
+            "name": "Jondo.Unity.Server.DatabaseManager.EnsureProgressionTables()",
+            "line": 5698
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Kind",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Key",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          },
+          {
+            "name": "Count",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterAchievementCounters_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "Kind",
+              "Key"
+            ]
+          }
+        ]
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+          "line": 15,
+          "method": {
+            "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.LeagueNeedsTheFirstQuestAndFiveWinsAndPaysBothRewardsOnce()",
+            "line": 9
+          },
+          "test": true
+        },
+        {
+          "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+          "line": 45,
+          "method": {
+            "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.MiaouNeedsAllOtherDistinctSpeciesOnTheCarriageMapAndCannotBeFarmed()",
+            "line": 39
+          },
+          "test": true
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Kind",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Key",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          },
+          {
+            "name": "Count",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterAchievementCounters_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "Kind",
+              "Key"
+            ]
+          }
+        ]
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+          "line": 76,
+          "method": {
+            "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.ProofFirstStillNeedsTheTrackAndEachClaimPaysOnlyOnce(int, int, int, int)",
+            "line": 64
+          },
+          "test": true
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Kind",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Key",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Count",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/World/IvoryExchangeTests.cs",
+          "line": 32,
+          "method": {
+            "name": "Jondo.Unity.Tests.World.IvoryExchangeTests.World()",
+            "line": 27
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 74,
+  "sampleReferences": [
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5767,
+      "test": false,
+      "fragment": "FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.LoadAchievementCounters(long)",
+        "line": 5757
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/OsatopiaTrack.cs",
+      "line": 65,
+      "test": false,
+      "fragment": "FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.OsatopiaTrack.Pay(Microsoft.Data.Sqlite.SqliteConnection, long, Jondo.Unity.Server.Managers.OsatopiaTrack.Step, bool, long, string)",
+        "line": 51
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5789,
+      "test": false,
+      "fragment": "INSERT INTO CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SaveAchievementCounter(long, string, long, long)",
+        "line": 5780
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/IvoryExchange.cs",
+      "line": 44,
+      "test": false,
+      "fragment": "UPDATE CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.IvoryExchange.Pay(Microsoft.Data.Sqlite.SqliteConnection, long, long[], long, int, string)",
+        "line": 35
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/OsatopiaTrack.cs",
+      "line": 62,
+      "test": false,
+      "fragment": "INSERT INTO CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.OsatopiaTrack.Pay(Microsoft.Data.Sqlite.SqliteConnection, long, Jondo.Unity.Server.Managers.OsatopiaTrack.Step, bool, long, string)",
+        "line": 51
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5714,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureProgressionTables()",
+        "line": 5698
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/MiningWorkshopFlowTests.cs",
+      "line": 144,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.MiningWorkshopFlowTests.Clean(long)",
+        "line": 136
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/AlmanaxActivityVisibilityTests.cs",
+      "line": 164,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.AlmanaxActivityVisibilityTests.Clean()",
+        "line": 159
+      }
+    },
+    {
+      "name": "CharacterAchievementCounters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/AlmanaxAuxiliaryFlowTests.cs",
+      "line": 43,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievementCounters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.AlmanaxAuxiliaryFlowTests.Clean()",
+        "line": 36
+      }
+    }
+  ],
+  "fullReferences": "../references/characterachievementcounters.json",
+  "lifecycle": []
+}

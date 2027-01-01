@@ -1,0 +1,66 @@
+{
+  "table": "WakfuPresetsInUse",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "WakfuPresetsInUse",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Looks/SqliteLooks.cs",
+      "line": 55,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuPresetsInUse",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Looks.SqliteLooks.SqliteLooks(string)",
+        "line": 48
+      }
+    },
+    {
+      "name": "WakfuPresetsInUse",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Looks/SqliteLooks.cs",
+      "line": 79,
+      "test": false,
+      "fragment": "DELETE FROM WakfuPresetsInUse",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Looks.SqliteLooks.Drop(long, int)",
+        "line": 78
+      }
+    },
+    {
+      "name": "WakfuPresetsInUse",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Looks/SqliteLooks.cs",
+      "line": 82,
+      "test": false,
+      "fragment": "FROM WakfuPresetsInUse",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Looks.SqliteLooks.InUse(long)",
+        "line": 81
+      }
+    },
+    {
+      "name": "WakfuPresetsInUse",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Looks/SqliteLooks.cs",
+      "line": 88,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuPresetsInUse",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Looks.SqliteLooks.Use(long, long, int?)",
+        "line": 85
+      }
+    },
+    {
+      "name": "WakfuPresetsInUse",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Looks/SqliteLooks.cs",
+      "line": 90,
+      "test": false,
+      "fragment": "DELETE FROM WakfuPresetsInUse",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Looks.SqliteLooks.Use(long, long, int?)",
+        "line": 85
+      }
+    }
+  ]
+}

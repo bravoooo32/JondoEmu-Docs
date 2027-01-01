@@ -1,0 +1,162 @@
+{
+  "table": "MapSubareas",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "MapSubareas",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 663,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS MapSubareas",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "MapSubareas",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 669,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_MapSubareas_SubAreaId ON MapSubareas(SubAreaId)",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "MapSubareas",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1268,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO MapSubareas",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 1163
+      }
+    },
+    {
+      "name": "MapSubareas",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1302,
+      "test": false,
+      "fragment": "JOIN MapSubareas",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SubareasWithoutGroups(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1297
+      }
+    },
+    {
+      "name": "MapSubareas",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1305,
+      "test": false,
+      "fragment": "FROM MapSubareas",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SubareasWithoutGroups(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1297
+      }
+    },
+    {
+      "name": "MapSubareas",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1382,
+      "test": false,
+      "fragment": "FROM MapSubareas",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.PopulateMapMobs(Microsoft.Data.Sqlite.SqliteConnection, System.Collections.Generic.IReadOnlySet<int>?)",
+        "line": 1314
+      }
+    },
+    {
+      "name": "MapSubareas",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4581,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO MapSubareas",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.PopulateMonstersFromJSON(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 4454
+      }
+    },
+    {
+      "name": "MapSubareas",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 6796,
+      "test": false,
+      "fragment": "FROM MapSubareas",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SubAreaOfMap(long)",
+        "line": 6789
+      }
+    },
+    {
+      "name": "MapSubareas",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 6817,
+      "test": false,
+      "fragment": "FROM MapSubareas",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.MapsOfSubArea(int)",
+        "line": 6809
+      }
+    },
+    {
+      "name": "MapSubareas",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Dreams.cs",
+      "line": 2026,
+      "test": false,
+      "fragment": "FROM MapSubareas",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Dreams.MapasDeLaSubarea()",
+        "line": 2013
+      }
+    },
+    {
+      "name": "MapSubareas",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DungeonManager.cs",
+      "line": 376,
+      "test": false,
+      "fragment": "FROM MapSubareas",
+      "method": {
+        "name": "RosterOf(long)",
+        "line": 373
+      }
+    },
+    {
+      "name": "MapSubareas",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/SubareaGroupSeedTests.cs",
+      "line": 19,
+      "test": true,
+      "fragment": "CREATE TABLE MapSubareas",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.SubareaGroupSeedTests.Only_a_subarea_without_a_single_group_is_given_some()",
+        "line": 11
+      }
+    },
+    {
+      "name": "MapSubareas",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/SubareaGroupSeedTests.cs",
+      "line": 23,
+      "test": true,
+      "fragment": "INSERT INTO MapSubareas",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.SubareaGroupSeedTests.Only_a_subarea_without_a_single_group_is_given_some()",
+        "line": 11
+      }
+    }
+  ]
+}

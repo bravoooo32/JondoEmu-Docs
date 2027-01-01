@@ -1,0 +1,18 @@
+{
+  "table": "AccountPermanentDeathWarnings",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "AccountPermanentDeathWarnings",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/ContactBook.cs",
+      "line": 245,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountPermanentDeathWarnings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ContactBook.EnsureTable()",
+        "line": 227
+      }
+    }
+  ]
+}

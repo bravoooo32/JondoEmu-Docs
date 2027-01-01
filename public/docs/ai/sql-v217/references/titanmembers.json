@@ -1,0 +1,42 @@
+{
+  "table": "TitanMembers",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "TitanMembers",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GargandiasWeek.cs",
+      "line": 74,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS TitanMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GargandiasWeek.Record(Microsoft.Data.Sqlite.SqliteConnection, long, long[], long)",
+        "line": 68
+      }
+    },
+    {
+      "name": "TitanMembers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GargandiasWeek.cs",
+      "line": 86,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO TitanMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GargandiasWeek.Record(Microsoft.Data.Sqlite.SqliteConnection, long, long[], long)",
+        "line": 68
+      }
+    },
+    {
+      "name": "TitanMembers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GargandiasWeek.cs",
+      "line": 121,
+      "test": false,
+      "fragment": "FROM TitanMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GargandiasWeek.Pending(Microsoft.Data.Sqlite.SqliteConnection, long, long)",
+        "line": 116
+      }
+    }
+  ]
+}

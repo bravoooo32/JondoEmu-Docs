@@ -1,0 +1,214 @@
+{
+  "name": "KoliseoSeasons",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "Id",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "StartedAt",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": []
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "StartedAt",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/KoliseoLadder.cs",
+          "line": 274,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.KoliseoLadder.Open()",
+            "line": 267
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "StartedAt",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Combat/KoliseoPeersTests.cs",
+          "line": 24,
+          "method": {
+            "name": "Jondo.Unity.Tests.Combat.KoliseoPeersTests.Remote_ids_are_scoped_and_expired_or_unplaced_rows_stay_out()",
+            "line": 12
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 10,
+  "sampleReferences": [
+    {
+      "name": "KoliseoSeasons",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/KoliseoLadder.cs",
+      "line": 354,
+      "test": false,
+      "fragment": "FROM KoliseoSeasons",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.KoliseoLadder.CurrentSeason(Microsoft.Data.Sqlite.SqliteConnection, System.DateTime)",
+        "line": 347
+      }
+    },
+    {
+      "name": "KoliseoSeasons",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/KoliseoLadder.cs",
+      "line": 467,
+      "test": false,
+      "fragment": "FROM KoliseoSeasons",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.KoliseoLadder.LastSeasonNumber()",
+        "line": 461
+      }
+    },
+    {
+      "name": "KoliseoSeasons",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/KoliseoPeers.cs",
+      "line": 33,
+      "test": false,
+      "fragment": "JOIN KoliseoSeasons",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.KoliseoPeers.Merge(System.Collections.Generic.List<Jondo.Unity.Server.Managers.Ladders.KoliseoLine>, System.Collections.Generic.IEnumerable<int>, System.Collections.Generic.IReadOnlyDictionary<int, string>, int, int, int, System.DateTimeOffset)",
+        "line": 13
+      }
+    },
+    {
+      "name": "KoliseoSeasons",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/KoliseoLadder.cs",
+      "line": 370,
+      "test": false,
+      "fragment": "INSERT INTO KoliseoSeasons",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.KoliseoLadder.CurrentSeason(Microsoft.Data.Sqlite.SqliteConnection, System.DateTime)",
+        "line": 347
+      }
+    },
+    {
+      "name": "KoliseoSeasons",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/KoliseoLadder.cs",
+      "line": 479,
+      "test": false,
+      "fragment": "DELETE FROM KoliseoSeasons",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.KoliseoLadder.EraseSeasonsAfter(int)",
+        "line": 473
+      }
+    },
+    {
+      "name": "KoliseoSeasons",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/KoliseoLadder.cs",
+      "line": 492,
+      "test": false,
+      "fragment": "INSERT INTO KoliseoSeasons",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.KoliseoLadder.StartSeason(System.DateTime)",
+        "line": 486
+      }
+    },
+    {
+      "name": "KoliseoSeasons",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/KoliseoLadder.cs",
+      "line": 274,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS KoliseoSeasons",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.KoliseoLadder.Open()",
+        "line": 267
+      }
+    },
+    {
+      "name": "KoliseoSeasons",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Combat/KoliseoPeersTests.cs",
+      "line": 24,
+      "test": true,
+      "fragment": "CREATE TABLE KoliseoSeasons",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.KoliseoPeersTests.Remote_ids_are_scoped_and_expired_or_unplaced_rows_stay_out()",
+        "line": 12
+      }
+    },
+    {
+      "name": "KoliseoSeasons",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Combat/KoliseoPeersTests.cs",
+      "line": 27,
+      "test": true,
+      "fragment": "INSERT INTO KoliseoSeasons",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.KoliseoPeersTests.Remote_ids_are_scoped_and_expired_or_unplaced_rows_stay_out()",
+        "line": 12
+      }
+    }
+  ],
+  "fullReferences": "../references/koliseoseasons.json",
+  "lifecycle": []
+}

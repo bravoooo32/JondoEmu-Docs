@@ -1,0 +1,124 @@
+{
+  "name": "WakfuContacts",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Account",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Contact",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Name",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Ignored",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_WakfuContacts_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "Account",
+              "Contact"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Social/SqliteContacts.cs",
+          "line": 31,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Social.SqliteContacts.SqliteContacts(string)",
+            "line": 28
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "WakfuContacts",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Social/SqliteContacts.cs",
+      "line": 39,
+      "test": false,
+      "fragment": "FROM WakfuContacts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Social.SqliteContacts.Of(long)",
+        "line": 35
+      }
+    },
+    {
+      "name": "WakfuContacts",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Social/SqliteContacts.cs",
+      "line": 49,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuContacts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Social.SqliteContacts.Keep(long, Jondo.Wakfu.Server.Social.KeptContact)",
+        "line": 48
+      }
+    },
+    {
+      "name": "WakfuContacts",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Social/SqliteContacts.cs",
+      "line": 56,
+      "test": false,
+      "fragment": "DELETE FROM WakfuContacts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Social.SqliteContacts.Drop(long, long)",
+        "line": 55
+      }
+    },
+    {
+      "name": "WakfuContacts",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Social/SqliteContacts.cs",
+      "line": 31,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuContacts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Social.SqliteContacts.SqliteContacts(string)",
+        "line": 28
+      }
+    }
+  ],
+  "fullReferences": "../references/wakfucontacts.json",
+  "lifecycle": []
+}

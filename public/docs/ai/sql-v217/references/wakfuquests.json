@@ -1,0 +1,54 @@
+{
+  "table": "WakfuQuests",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "WakfuQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Quests/Neutrality.cs",
+      "line": 43,
+      "test": false,
+      "fragment": "UPDATE WakfuQuests",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Quests.SqliteQuests.Renounce(Jondo.Wakfu.Server.Characters.WakfuCharacter, long, long)",
+        "line": 19
+      }
+    },
+    {
+      "name": "WakfuQuests",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Quests/QuestLog.cs",
+      "line": 90,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuQuests",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Quests.SqliteQuests.SqliteQuests(string)",
+        "line": 84
+      }
+    },
+    {
+      "name": "WakfuQuests",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Quests/QuestLog.cs",
+      "line": 100,
+      "test": false,
+      "fragment": "FROM WakfuQuests",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Quests.SqliteQuests.Of(long)",
+        "line": 96
+      }
+    },
+    {
+      "name": "WakfuQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Quests/QuestLog.cs",
+      "line": 109,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuQuests",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Quests.SqliteQuests.Save(long, Jondo.Wakfu.Server.Quests.QuestLog)",
+        "line": 105
+      }
+    }
+  ]
+}

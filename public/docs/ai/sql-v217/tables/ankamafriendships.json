@@ -1,0 +1,108 @@
+{
+  "name": "AnkamaFriendships",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "FriendId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_AnkamaFriendships_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "AccountId",
+              "FriendId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/AnkamaFriends.cs",
+          "line": 132,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.AnkamaFriends.EnsureTables()",
+            "line": 123
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "AnkamaFriendships",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AnkamaFriends.cs",
+      "line": 30,
+      "test": false,
+      "fragment": "FROM AnkamaFriendships",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AnkamaFriends.FriendsOf(long)",
+        "line": 29
+      }
+    },
+    {
+      "name": "AnkamaFriendships",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AnkamaFriends.cs",
+      "line": 38,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO AnkamaFriendships",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AnkamaFriends.Befriend(long, long)",
+        "line": 35
+      }
+    },
+    {
+      "name": "AnkamaFriendships",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AnkamaFriends.cs",
+      "line": 44,
+      "test": false,
+      "fragment": "DELETE FROM AnkamaFriendships",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AnkamaFriends.Unfriend(long, long)",
+        "line": 43
+      }
+    },
+    {
+      "name": "AnkamaFriendships",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/AnkamaFriends.cs",
+      "line": 132,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AnkamaFriendships",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AnkamaFriends.EnsureTables()",
+        "line": 123
+      }
+    }
+  ],
+  "fullReferences": "../references/ankamafriendships.json",
+  "lifecycle": []
+}

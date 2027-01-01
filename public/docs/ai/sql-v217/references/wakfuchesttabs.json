@@ -1,0 +1,42 @@
+{
+  "table": "WakfuChestTabs",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "WakfuChestTabs",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Items/AccountChest.cs",
+      "line": 32,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuChestTabs",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Items.SqliteChests.SqliteChests(string)",
+        "line": 27
+      }
+    },
+    {
+      "name": "WakfuChestTabs",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Items/AccountChest.cs",
+      "line": 40,
+      "test": false,
+      "fragment": "FROM WakfuChestTabs",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Items.SqliteChests.Of(long)",
+        "line": 36
+      }
+    },
+    {
+      "name": "WakfuChestTabs",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Items/AccountChest.cs",
+      "line": 58,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuChestTabs",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Items.SqliteChests.Save(long, params System.Collections.Generic.IReadOnlyList<Jondo.Wakfu.Server.Items.ChestTab>)",
+        "line": 52
+      }
+    }
+  ]
+}

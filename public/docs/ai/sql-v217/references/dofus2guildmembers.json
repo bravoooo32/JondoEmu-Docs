@@ -1,0 +1,120 @@
+{
+  "table": "Dofus2GuildMembers",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Dofus2GuildMembers",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 132,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2GuildMembers",
+      "method": null
+    },
+    {
+      "name": "Dofus2GuildMembers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 170,
+      "test": false,
+      "fragment": "FROM Dofus2GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2GuildStore.Load()",
+        "line": 155
+      }
+    },
+    {
+      "name": "Dofus2GuildMembers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 263,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2GuildStore.Dissolve(long)",
+        "line": 260
+      }
+    },
+    {
+      "name": "Dofus2GuildMembers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 281,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2GuildStore.Join(long, long, int, uint, int)",
+        "line": 276
+      }
+    },
+    {
+      "name": "Dofus2GuildMembers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 287,
+      "test": false,
+      "fragment": "UPDATE Dofus2GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2GuildStore.Save(Jondo.Unity.Server.Dofus2.Dofus2GuildMember)",
+        "line": 287
+      }
+    },
+    {
+      "name": "Dofus2GuildMembers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 298,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2GuildStore.Leave(long)",
+        "line": 295
+      }
+    },
+    {
+      "name": "Dofus2GuildMembers",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 95,
+      "test": true,
+      "fragment": "CREATE TABLE Dofus2GuildMembers",
+      "method": null
+    },
+    {
+      "name": "Dofus2GuildMembers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 140,
+      "test": true,
+      "fragment": "INSERT INTO Dofus2GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    },
+    {
+      "name": "Dofus2GuildMembers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 197,
+      "test": true,
+      "fragment": "FROM Dofus2GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_first_world_comes_as_it_is_and_only_once()",
+        "line": 180
+      }
+    },
+    {
+      "name": "Dofus2GuildMembers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 276,
+      "test": true,
+      "fragment": "FROM Dofus2GuildMembers",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_players_of_a_second_world_join_those_of_the_first()",
+        "line": 217
+      }
+    }
+  ]
+}

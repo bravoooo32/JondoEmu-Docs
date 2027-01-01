@@ -1,0 +1,201 @@
+{
+  "name": "TaxCollectors",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Uuid",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "AllianceId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "OwnerId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "OwnerName",
+            "type": "TEXT",
+            "notNull": true,
+            "default": "''",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "MapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "SubAreaId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CellId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Direction",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "1",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "FirstNameId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "LastNameId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "PlacedUtcS",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+          "line": 62,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 58
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 6,
+  "sampleReferences": [
+    {
+      "name": "TaxCollectors",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+      "line": 146,
+      "test": false,
+      "fragment": "FROM TaxCollectors",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.ByMap.get",
+        "line": 136
+      }
+    },
+    {
+      "name": "TaxCollectors",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+      "line": 189,
+      "test": false,
+      "fragment": "INSERT INTO TaxCollectors",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.Place(long, long, string, long, int, int, int, int, int)",
+        "line": 179
+      }
+    },
+    {
+      "name": "TaxCollectors",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+      "line": 287,
+      "test": false,
+      "fragment": "DELETE FROM TaxCollectors",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.Delete(Jondo.Unity.Server.Managers.TaxCollectorStore.TaxCollector)",
+        "line": 283
+      }
+    },
+    {
+      "name": "TaxCollectors",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+      "line": 62,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS TaxCollectors",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 58
+      }
+    },
+    {
+      "name": "TaxCollectors",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+      "line": 76,
+      "test": false,
+      "fragment": "CREATE UNIQUE INDEX IF NOT EXISTS IdxTaxCollectorsMap ON TaxCollectors (MapId)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 58
+      }
+    },
+    {
+      "name": "TaxCollectors",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+      "line": 77,
+      "test": false,
+      "fragment": "CREATE UNIQUE INDEX IF NOT EXISTS IdxTaxCollectorsUuid ON TaxCollectors (Uuid)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 58
+      }
+    }
+  ],
+  "fullReferences": "../references/taxcollectors.json",
+  "lifecycle": []
+}

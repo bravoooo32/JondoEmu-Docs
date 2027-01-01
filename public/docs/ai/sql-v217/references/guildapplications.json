@@ -1,0 +1,78 @@
+{
+  "table": "GuildApplications",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "GuildApplications",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 163,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildApplications",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    },
+    {
+      "name": "GuildApplications",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 581,
+      "test": false,
+      "fragment": "DELETE FROM GuildApplications",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.Join(long, long, int)",
+        "line": 573
+      }
+    },
+    {
+      "name": "GuildApplications",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 999,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO GuildApplications",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.Apply(long, long, string)",
+        "line": 993
+      }
+    },
+    {
+      "name": "GuildApplications",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1014,
+      "test": false,
+      "fragment": "FROM GuildApplications",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.Applications(long)",
+        "line": 1009
+      }
+    },
+    {
+      "name": "GuildApplications",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1043,
+      "test": false,
+      "fragment": "DELETE FROM GuildApplications",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.DropApplication(long, long)",
+        "line": 1039
+      }
+    },
+    {
+      "name": "GuildApplications",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1055,
+      "test": false,
+      "fragment": "FROM GuildApplications",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.ApplicationsBy(long)",
+        "line": 1050
+      }
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "table": "ShopSeeds",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "ShopSeeds",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Shop/Ascension.cs",
+      "line": 33,
+      "test": false,
+      "fragment": "UPDATE ShopSeeds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ConsumeSeed(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long, long)",
+        "line": 26
+      }
+    },
+    {
+      "name": "ShopSeeds",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Shop/Ascension.cs",
+      "line": 34,
+      "test": false,
+      "fragment": "FROM ShopSeeds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ConsumeSeed(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long, long)",
+        "line": 26
+      }
+    },
+    {
+      "name": "ShopSeeds",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Shop/Ascension.cs",
+      "line": 64,
+      "test": false,
+      "fragment": "FROM ShopSeeds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ClaimedSeeds(Microsoft.Data.Sqlite.SqliteConnection, long)",
+        "line": 59
+      }
+    },
+    {
+      "name": "ShopSeeds",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Shop/Ascension.cs",
+      "line": 79,
+      "test": false,
+      "fragment": "FROM ShopSeeds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.PendingSeeds(Jondo.Wakfu.Server.WakfuConnection)",
+        "line": 71
+      }
+    },
+    {
+      "name": "ShopSeeds",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Shop/Ascension.cs",
+      "line": 98,
+      "test": false,
+      "fragment": "FROM ShopSeeds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ClaimSeed(long, long)",
+        "line": 89
+      }
+    },
+    {
+      "name": "ShopSeeds",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Shop/Ascension.cs",
+      "line": 109,
+      "test": false,
+      "fragment": "FROM ShopSeeds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Stock(long)",
+        "line": 103
+      }
+    },
+    {
+      "name": "ShopSeeds",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 39,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS ShopSeeds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ShopWallet(string, bool, bool)",
+        "line": 28
+      }
+    },
+    {
+      "name": "ShopSeeds",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 160,
+      "test": false,
+      "fragment": "INSERT INTO ShopSeeds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Exchange(Jondo.Wakfu.Server.Shop.ShopRequest)",
+        "line": 86
+      }
+    },
+    {
+      "name": "ShopSeeds",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Tests/AscensionTests.cs",
+      "line": 39,
+      "test": true,
+      "fragment": "CREATE TABLE ShopSeeds",
+      "method": null
+    },
+    {
+      "name": "ShopSeeds",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Tests/AscensionTests.cs",
+      "line": 40,
+      "test": true,
+      "fragment": "INSERT INTO ShopSeeds",
+      "method": null
+    },
+    {
+      "name": "ShopSeeds",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Tests/AscensionTests.cs",
+      "line": 42,
+      "test": true,
+      "fragment": "FROM ShopSeeds",
+      "method": null
+    },
+    {
+      "name": "ShopSeeds",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Tests/AscensionTests.cs",
+      "line": 68,
+      "test": true,
+      "fragment": "FROM ShopSeeds",
+      "method": null
+    }
+  ]
+}

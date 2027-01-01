@@ -1,0 +1,42 @@
+{
+  "table": "WakfuSecured",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "WakfuSecured",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Pacts/PactStore.cs",
+      "line": 54,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuSecured",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Pacts.SqlitePacts.SqlitePacts(string)",
+        "line": 49
+      }
+    },
+    {
+      "name": "WakfuSecured",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Pacts/PactStore.cs",
+      "line": 62,
+      "test": false,
+      "fragment": "JOIN WakfuSecured",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Pacts.SqlitePacts.Of(long)",
+        "line": 59
+      }
+    },
+    {
+      "name": "WakfuSecured",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Pacts/PactStore.cs",
+      "line": 78,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuSecured",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Pacts.SqlitePacts.Save(Jondo.Wakfu.Server.Pacts.PactLedger)",
+        "line": 72
+      }
+    }
+  ]
+}

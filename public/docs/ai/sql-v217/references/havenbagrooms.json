@@ -1,0 +1,114 @@
+{
+  "table": "HavenBagRooms",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "HavenBagRooms",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HavenBagAccess.cs",
+      "line": 60,
+      "test": false,
+      "fragment": "FROM HavenBagRooms",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagAccess.EnsureAccount(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long)",
+        "line": 50
+      }
+    },
+    {
+      "name": "HavenBagRooms",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+      "line": 68,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS HavenBagRooms",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagStore.Initialize()",
+        "line": 40
+      }
+    },
+    {
+      "name": "HavenBagRooms",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+      "line": 116,
+      "test": false,
+      "fragment": "FROM HavenBagRooms",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagStore.RoomsOf(long)",
+        "line": 106
+      }
+    },
+    {
+      "name": "HavenBagRooms",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+      "line": 128,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO HavenBagRooms",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagStore.RoomsOf(long)",
+        "line": 106
+      }
+    },
+    {
+      "name": "HavenBagRooms",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+      "line": 157,
+      "test": false,
+      "fragment": "UPDATE HavenBagRooms",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagStore.SetRoomTheme(long, int, int)",
+        "line": 154
+      }
+    },
+    {
+      "name": "HavenBagRooms",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 429,
+      "test": true,
+      "fragment": "CREATE TABLE HavenBagRooms",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Haven_bag_unlocks_import_existing_decorations_and_refuse_a_second_theme_purchase()",
+        "line": 424
+      }
+    },
+    {
+      "name": "HavenBagRooms",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 432,
+      "test": true,
+      "fragment": "INSERT INTO HavenBagRooms",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Haven_bag_unlocks_import_existing_decorations_and_refuse_a_second_theme_purchase()",
+        "line": 424
+      }
+    },
+    {
+      "name": "HavenBagRooms",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 445,
+      "test": true,
+      "fragment": "FROM HavenBagRooms",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Haven_bag_unlocks_import_existing_decorations_and_refuse_a_second_theme_purchase()",
+        "line": 424
+      }
+    },
+    {
+      "name": "HavenBagRooms",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/HavenBagHarvestTests.cs",
+      "line": 206,
+      "test": true,
+      "fragment": "DELETE FROM HavenBagRooms",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.HavenBagHarvestTests.Forget()",
+        "line": 199
+      }
+    }
+  ]
+}

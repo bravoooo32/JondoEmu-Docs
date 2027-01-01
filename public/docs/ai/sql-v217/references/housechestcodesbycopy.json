@@ -1,0 +1,42 @@
+{
+  "table": "HouseChestCodesByCopy",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "HouseChestCodesByCopy",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 236,
+      "test": false,
+      "fragment": "CREATE TABLE HouseChestCodesByCopy",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    },
+    {
+      "name": "HouseChestCodesByCopy",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 243,
+      "test": false,
+      "fragment": "INSERT INTO HouseChestCodesByCopy",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    },
+    {
+      "name": "HouseChestCodesByCopy",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 246,
+      "test": false,
+      "fragment": "ALTER TABLE HouseChestCodesByCopy",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "table": "Dofus2Items",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Dofus2Items",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Items.cs",
+      "line": 185,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Items",
+      "method": null
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Items.cs",
+      "line": 188,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS Dofus2ItemsByCharacter ON Dofus2Items (CharacterId)",
+      "method": null
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Items.cs",
+      "line": 198,
+      "test": false,
+      "fragment": "FROM Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Items.Load(long)",
+        "line": 192
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Items.cs",
+      "line": 228,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Items.Insert(long, int, int, int, System.Collections.Generic.List<(int, int)>)",
+        "line": 222
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Items.cs",
+      "line": 273,
+      "test": false,
+      "fragment": "UPDATE Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Items.Update(Jondo.Unity.Server.Dofus2.Dofus2Item)",
+        "line": 266
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Items.cs",
+      "line": 274,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Items.Update(Jondo.Unity.Server.Dofus2.Dofus2Item)",
+        "line": 266
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2WorldMove.cs",
+      "line": 125,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2WorldMove.Sweep(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 120
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2WorldMove.cs",
+      "line": 127,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2WorldMove.Sweep(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 120
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2WorldMove.cs",
+      "line": 142,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2WorldMove.Sweep(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 120
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2WorldMove.cs",
+      "line": 145,
+      "test": false,
+      "fragment": "FROM Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2WorldMove.Sweep(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 120
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2WorldMove.cs",
+      "line": 148,
+      "test": false,
+      "fragment": "FROM Dofus2Items",
+      "method": {
+        "name": "Holder(int, long)",
+        "line": 148
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2CommerceTests.cs",
+      "line": 164,
+      "test": true,
+      "fragment": "DELETE FROM Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2CommerceTests.Dispose()",
+        "line": 154
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 70,
+      "test": true,
+      "fragment": "CREATE TABLE Dofus2Items",
+      "method": null
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 118,
+      "test": true,
+      "fragment": "INSERT INTO Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 157,
+      "test": true,
+      "fragment": "FROM Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.NothingHangs()",
+        "line": 148
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 158,
+      "test": true,
+      "fragment": "FROM Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.NothingHangs()",
+        "line": 148
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 162,
+      "test": true,
+      "fragment": "FROM Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.NothingHangs()",
+        "line": 148
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 173,
+      "test": true,
+      "fragment": "FROM Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.NothingHangs()",
+        "line": 148
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 194,
+      "test": true,
+      "fragment": "FROM Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_first_world_comes_as_it_is_and_only_once()",
+        "line": 180
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 195,
+      "test": true,
+      "fragment": "FROM Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_first_world_comes_as_it_is_and_only_once()",
+        "line": 180
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 204,
+      "test": true,
+      "fragment": "FROM Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_first_world_comes_as_it_is_and_only_once()",
+        "line": 180
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 245,
+      "test": true,
+      "fragment": "FROM Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_players_of_a_second_world_join_those_of_the_first()",
+        "line": 217
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 248,
+      "test": true,
+      "fragment": "JOIN Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_players_of_a_second_world_join_those_of_the_first()",
+        "line": 217
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 263,
+      "test": true,
+      "fragment": "FROM Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_players_of_a_second_world_join_those_of_the_first()",
+        "line": 217
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 264,
+      "test": true,
+      "fragment": "FROM Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_players_of_a_second_world_join_those_of_the_first()",
+        "line": 217
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 269,
+      "test": true,
+      "fragment": "FROM Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_players_of_a_second_world_join_those_of_the_first()",
+        "line": 217
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 274,
+      "test": true,
+      "fragment": "FROM Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_players_of_a_second_world_join_those_of_the_first()",
+        "line": 217
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 277,
+      "test": true,
+      "fragment": "FROM Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_players_of_a_second_world_join_those_of_the_first()",
+        "line": 217
+      }
+    },
+    {
+      "name": "Dofus2Items",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 291,
+      "test": true,
+      "fragment": "FROM Dofus2Items",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.A_house_nobody_has_there_comes_with_its_chest_and_without_its_guild()",
+        "line": 280
+      }
+    }
+  ]
+}

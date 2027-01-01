@@ -1,0 +1,96 @@
+{
+  "table": "RetiredCharacterIds",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "RetiredCharacterIds",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 36,
+      "test": true,
+      "fragment": "CREATE TABLE RetiredCharacterIds",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+        "line": 21
+      }
+    },
+    {
+      "name": "RetiredCharacterIds",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 112,
+      "test": true,
+      "fragment": "INSERT OR IGNORE INTO RetiredCharacterIds",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ArchiveExisting()",
+        "line": 102
+      }
+    },
+    {
+      "name": "RetiredCharacterIds",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 243,
+      "test": true,
+      "fragment": "FROM RetiredCharacterIds",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Restore_uses_the_original_id_and_preserves_progress_inventory_effects_and_binary_values()",
+        "line": 223
+      }
+    },
+    {
+      "name": "RetiredCharacterIds",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 132,
+      "test": true,
+      "fragment": "FROM RetiredCharacterIds",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.Real_window_through_json_adapter_persists_both_services_and_replays_a_committed_restoration()",
+        "line": 40
+      }
+    },
+    {
+      "name": "RetiredCharacterIds",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 203,
+      "test": true,
+      "fragment": "CREATE TABLE RetiredCharacterIds",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.PrivateFixture()",
+        "line": 173
+      }
+    },
+    {
+      "name": "RetiredCharacterIds",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 233,
+      "test": true,
+      "fragment": "INSERT INTO RetiredCharacterIds",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.PrivateFixture()",
+        "line": 173
+      }
+    },
+    {
+      "name": "RetiredCharacterIds",
+      "operation": "DDL",
+      "path": "ModSources/Heroes.Server/Tests/HeroesAiTestWorld.cs",
+      "line": 118,
+      "test": true,
+      "fragment": "CREATE TABLE IF NOT EXISTS RetiredCharacterIds",
+      "method": null
+    },
+    {
+      "name": "RetiredCharacterIds",
+      "operation": "WRITE",
+      "path": "ModSources/Heroes.Server/Tests/HeroesAiTestWorld.cs",
+      "line": 119,
+      "test": true,
+      "fragment": "INSERT OR IGNORE INTO RetiredCharacterIds",
+      "method": null
+    }
+  ]
+}

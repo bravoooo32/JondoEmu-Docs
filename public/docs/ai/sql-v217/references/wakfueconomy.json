@@ -1,0 +1,42 @@
+{
+  "table": "WakfuEconomy",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "WakfuEconomy",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 112,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuEconomy",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.SqliteNations(string)",
+        "line": 100
+      }
+    },
+    {
+      "name": "WakfuEconomy",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 214,
+      "test": false,
+      "fragment": "INSERT INTO WakfuEconomy",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Book(int, System.DateTimeOffset, Jondo.Wakfu.Protocol.Messages.NationAccount, long)",
+        "line": 213
+      }
+    },
+    {
+      "name": "WakfuEconomy",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 218,
+      "test": false,
+      "fragment": "FROM WakfuEconomy",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Accounts(int, System.DateTimeOffset)",
+        "line": 217
+      }
+    }
+  ]
+}

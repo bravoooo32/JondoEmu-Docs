@@ -1,0 +1,262 @@
+{
+  "name": "Effects",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "Id",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "Characteristic",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "ElementId",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Category",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "BonusType",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Boost",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Active",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "UseDice",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "UseInFight",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "IsInPercent",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "ForceMinMax",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "EffectPriority",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "DescriptionId",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Description",
+        "type": "TEXT",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": []
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "DescriptionId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Description",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Characteristic",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Category",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Studio/DialogueTreeTests.cs",
+          "line": 227,
+          "method": {
+            "name": "Jondo.Unity.Tests.Studio.DialogueTreeTests.Shared_client_effect_catalogue_preserves_missing_descriptions_and_spell_metadata()",
+            "line": 220
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 18,
+  "sampleReferences": [
+    {
+      "name": "Effects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Bots/Outfitter.cs",
+      "line": 116,
+      "test": false,
+      "fragment": "FROM Effects",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.Outfitter.ReadEffects()",
+        "line": 108
+      }
+    },
+    {
+      "name": "Effects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 3733,
+      "test": false,
+      "fragment": "JOIN Effects",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EffectsOfTemplate(Microsoft.Data.Sqlite.SqliteConnection, int)",
+        "line": 3708
+      }
+    },
+    {
+      "name": "Effects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4979,
+      "test": false,
+      "fragment": "FROM Effects",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EffectFamily(int)",
+        "line": 4969
+      }
+    },
+    {
+      "name": "Effects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Combat/WeaponCatalogueTests.cs",
+      "line": 41,
+      "test": true,
+      "fragment": "FROM Effects",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.WeaponCatalogueTests.Catalogue()",
+        "line": 32
+      }
+    },
+    {
+      "name": "Effects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Items/ItemStatEffectTests.cs",
+      "line": 28,
+      "test": true,
+      "fragment": "FROM Effects",
+      "method": {
+        "name": "Jondo.Unity.Tests.Items.ItemStatEffectTests.Every_effect_moves_its_characteristic_the_way_its_text_reads()",
+        "line": 22
+      }
+    },
+    {
+      "name": "Effects",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Studio/DialogueTreeTests.cs",
+      "line": 227,
+      "test": true,
+      "fragment": "CREATE TABLE Effects",
+      "method": {
+        "name": "Jondo.Unity.Tests.Studio.DialogueTreeTests.Shared_client_effect_catalogue_preserves_missing_descriptions_and_spell_metadata()",
+        "line": 220
+      }
+    }
+  ],
+  "fullReferences": "../references/effects.json",
+  "lifecycle": []
+}

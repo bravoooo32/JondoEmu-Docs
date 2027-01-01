@@ -1,0 +1,128 @@
+{
+  "name": "GuildNotices",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "GuildId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Kind",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Text",
+            "type": "TEXT",
+            "notNull": true,
+            "default": "''",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "WhenMs",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "AuthorId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "AuthorName",
+            "type": "TEXT",
+            "notNull": true,
+            "default": "''",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_GuildNotices_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "GuildId",
+              "Kind"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+          "line": 309,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 139
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "GuildNotices",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 803,
+      "test": false,
+      "fragment": "FROM GuildNotices",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.NoticeOf(long, Jondo.Unity.Server.Managers.GuildStore.NoticeKind)",
+        "line": 799
+      }
+    },
+    {
+      "name": "GuildNotices",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 817,
+      "test": false,
+      "fragment": "INSERT INTO GuildNotices",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.SetNotice(long, Jondo.Unity.Server.Managers.GuildStore.NoticeKind, string, long, string)",
+        "line": 811
+      }
+    },
+    {
+      "name": "GuildNotices",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 309,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildNotices",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    }
+  ],
+  "fullReferences": "../references/guildnotices.json",
+  "lifecycle": []
+}

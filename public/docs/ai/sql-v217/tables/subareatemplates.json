@@ -1,0 +1,138 @@
+{
+  "name": "SubAreaTemplates",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "Id",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "AreaId",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Data",
+        "type": "TEXT",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": []
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Data",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/World/DungeonCompositionTests.cs",
+          "line": 79,
+          "method": {
+            "name": "Jondo.Unity.Tests.World.DungeonCompositionTests.Evolutive_subareas_come_from_the_client_data_and_a_3_6_world_has_none()",
+            "line": 72
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 8,
+  "sampleReferences": [
+    {
+      "name": "SubAreaTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AdventureMode.cs",
+      "line": 63,
+      "test": false,
+      "fragment": "FROM SubAreaTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AdventureMode.ReadEvolutive(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 57
+      }
+    },
+    {
+      "name": "SubAreaTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 6852,
+      "test": false,
+      "fragment": "FROM SubAreaTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.GetSubAreaName(int)",
+        "line": 6844
+      }
+    },
+    {
+      "name": "SubAreaTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Interactives.cs",
+      "line": 322,
+      "test": false,
+      "fragment": "FROM SubAreaTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Interactives.LoadSubAreaLevels()",
+        "line": 313
+      }
+    },
+    {
+      "name": "SubAreaTemplates",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/DungeonCompositionTests.cs",
+      "line": 79,
+      "test": true,
+      "fragment": "CREATE TABLE SubAreaTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.DungeonCompositionTests.Evolutive_subareas_come_from_the_client_data_and_a_3_6_world_has_none()",
+        "line": 72
+      }
+    },
+    {
+      "name": "SubAreaTemplates",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/DungeonCompositionTests.cs",
+      "line": 80,
+      "test": true,
+      "fragment": "INSERT INTO SubAreaTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.DungeonCompositionTests.Evolutive_subareas_come_from_the_client_data_and_a_3_6_world_has_none()",
+        "line": 72
+      }
+    }
+  ],
+  "fullReferences": "../references/subareatemplates.json",
+  "lifecycle": []
+}

@@ -1,0 +1,113 @@
+{
+  "name": "Bans",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Name",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "UntilMs",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "BannedBy",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/Sanctions.cs",
+          "line": 56,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.Sanctions.Initialize()",
+            "line": 48
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "Bans",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Sanctions.cs",
+      "line": 66,
+      "test": false,
+      "fragment": "FROM Bans",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Sanctions.Initialize()",
+        "line": 48
+      }
+    },
+    {
+      "name": "Bans",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Sanctions.cs",
+      "line": 105,
+      "test": false,
+      "fragment": "INSERT INTO Bans",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Sanctions.Add(long, string, System.TimeSpan?, long)",
+        "line": 96
+      }
+    },
+    {
+      "name": "Bans",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Sanctions.cs",
+      "line": 139,
+      "test": false,
+      "fragment": "DELETE FROM Bans",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Sanctions.Lift(long)",
+        "line": 130
+      }
+    },
+    {
+      "name": "Bans",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Sanctions.cs",
+      "line": 56,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Bans",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Sanctions.Initialize()",
+        "line": 48
+      }
+    }
+  ],
+  "fullReferences": "../references/bans.json",
+  "lifecycle": []
+}

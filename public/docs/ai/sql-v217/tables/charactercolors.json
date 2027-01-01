@@ -1,0 +1,94 @@
+{
+  "name": "CharacterColors",
+  "status": "test-only",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Payload",
+            "type": "BLOB",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+          "line": 34,
+          "method": {
+            "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+            "line": 21
+          },
+          "test": true
+        },
+        {
+          "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+          "line": 201,
+          "method": {
+            "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.PrivateFixture()",
+            "line": 173
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 6,
+  "sampleReferences": [
+    {
+      "name": "CharacterColors",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 34,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterColors",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+        "line": 21
+      }
+    },
+    {
+      "name": "CharacterColors",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 97,
+      "test": true,
+      "fragment": "INSERT INTO CharacterColors",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.CreateArchive(int, int)",
+        "line": 90
+      }
+    },
+    {
+      "name": "CharacterColors",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 241,
+      "test": true,
+      "fragment": "FROM CharacterColors",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Restore_uses_the_original_id_and_preserves_progress_inventory_effects_and_binary_values()",
+        "line": 223
+      }
+    }
+  ],
+  "fullReferences": "../references/charactercolors.json",
+  "lifecycle": []
+}

@@ -1,0 +1,97 @@
+{
+  "name": "CharacterSavedPositions",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "MapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/SavedPositions.cs",
+          "line": 100,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.SavedPositions.EnsureTable()",
+            "line": 92
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "CharacterSavedPositions",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/SavedPositions.cs",
+      "line": 40,
+      "test": false,
+      "fragment": "FROM CharacterSavedPositions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SavedPositions.Of(long)",
+        "line": 30
+      }
+    },
+    {
+      "name": "CharacterSavedPositions",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/SavedPositions.cs",
+      "line": 61,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO CharacterSavedPositions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SavedPositions.Save(long, long)",
+        "line": 53
+      }
+    },
+    {
+      "name": "CharacterSavedPositions",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/SavedPositions.cs",
+      "line": 81,
+      "test": false,
+      "fragment": "DELETE FROM CharacterSavedPositions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SavedPositions.Forget(long)",
+        "line": 74
+      }
+    },
+    {
+      "name": "CharacterSavedPositions",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/SavedPositions.cs",
+      "line": 100,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterSavedPositions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SavedPositions.EnsureTable()",
+        "line": 92
+      }
+    }
+  ],
+  "fullReferences": "../references/charactersavedpositions.json",
+  "lifecycle": []
+}

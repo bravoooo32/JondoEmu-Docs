@@ -1,0 +1,320 @@
+{
+  "name": "Monsters",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "Id",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "NameId",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Look",
+        "type": "TEXT",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Grades",
+        "type": "TEXT",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Spells",
+        "type": "TEXT",
+        "notNull": false,
+        "default": "'[]'",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": []
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "NameId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Look",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Grades",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Spells",
+            "type": "TEXT",
+            "notNull": false,
+            "default": "'[]'",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+          "line": 652,
+          "method": {
+            "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "line": 23
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "NameId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Look",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Grades",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/World/SubareaGroupSeedTests.cs",
+          "line": 17,
+          "method": {
+            "name": "Jondo.Unity.Tests.World.SubareaGroupSeedTests.Only_a_subarea_without_a_single_group_is_given_some()",
+            "line": 11
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 19,
+  "sampleReferences": [
+    {
+      "name": "Monsters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Monsters.cs",
+      "line": 126,
+      "test": false,
+      "fragment": "FROM Monsters",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Monsters.ReadAgilities()",
+        "line": 118
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1198,
+      "test": false,
+      "fragment": "FROM Monsters",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 1163
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1321,
+      "test": false,
+      "fragment": "FROM Monsters",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.PopulateMapMobs(Microsoft.Data.Sqlite.SqliteConnection, System.Collections.Generic.IReadOnlySet<int>?)",
+        "line": 1314
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 778,
+      "test": false,
+      "fragment": "DELETE FROM Monsters",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1213,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Monsters",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 1163
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4475,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Monsters",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.PopulateMonstersFromJSON(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 4454
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 652,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Monsters",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 772,
+      "test": false,
+      "fragment": "ALTER TABLE Monsters",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 772,
+      "test": false,
+      "fragment": "ADD Spells TEXT DEFAULT '[]'",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Combat/SourceScriptedFightsTests.cs",
+      "line": 283,
+      "test": true,
+      "fragment": "FROM Monsters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SourceScriptedFightsTests.GradesOf(int)",
+        "line": 278
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/SubareaGroupSeedTests.cs",
+      "line": 17,
+      "test": true,
+      "fragment": "CREATE TABLE Monsters",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.SubareaGroupSeedTests.Only_a_subarea_without_a_single_group_is_given_some()",
+        "line": 11
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/SubareaGroupSeedTests.cs",
+      "line": 21,
+      "test": true,
+      "fragment": "INSERT INTO Monsters",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.SubareaGroupSeedTests.Only_a_subarea_without_a_single_group_is_given_some()",
+        "line": 11
+      }
+    }
+  ],
+  "fullReferences": "../references/monsters.json",
+  "lifecycle": [
+    {
+      "text": "PopulateMapMobs reads Id, NameId, Look and Grades to build the monster data dictionary. A template alone does not make it eligible: the subarea roster and roaming/boss filters still apply.",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1314
+    }
+  ]
+}

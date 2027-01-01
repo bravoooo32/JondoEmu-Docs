@@ -1,0 +1,467 @@
+{
+  "name": "SpellLevels",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "Id",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "SpellId",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Grade",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "MinPlayerLevel",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "APCost",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "MinRange",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "MaxRange",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "CastInLine",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "MaxCastPerTurn",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "MaxCastPerTarget",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "EffectsJson",
+        "type": "TEXT",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Flags",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "CastInDiagonal",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "CastTestLos",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": "1",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "NeedFreeCell",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "NeedTakenCell",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "HideEffects",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "CriticalHitProbability",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "InitialCooldown",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "GlobalCooldown",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "MinCastInterval",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "MaxStack",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "SpellBreed",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "StatesCriterion",
+        "type": "TEXT",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "CriticalEffectsJson",
+        "type": "TEXT",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": [
+      {
+        "name": "idx_spelllevels_nivel",
+        "unique": false,
+        "origin": "c",
+        "partial": false,
+        "columns": [
+          "SpellId",
+          "MinPlayerLevel"
+        ]
+      },
+      {
+        "name": "idx_spelllevels_hechizo",
+        "unique": false,
+        "origin": "c",
+        "partial": false,
+        "columns": [
+          "SpellId",
+          "Grade"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "SpellId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Grade",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "MinPlayerLevel",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "APCost",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "MinRange",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "MaxRange",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CastInLine",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "MaxCastPerTurn",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "MaxCastPerTarget",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "EffectsJson",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+          "line": 684,
+          "method": {
+            "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "line": 23
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 33,
+  "sampleReferences": [
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 11456,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.SeVaAlCruzarlo(Jondo.Unity.World.Fights.Buff)",
+        "line": 11445
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 11471,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.SeVaAlCruzarlo(Jondo.Unity.World.Fights.Buff)",
+        "line": 11445
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 15441,
+      "test": false,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.LimitesDe(int, int)",
+        "line": 15423
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4675,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureSpellsSeeded(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 4607
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 684,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 637,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS idx_spelllevels_hechizo ON SpellLevels(SpellId, Grade)",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 638,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS idx_spelllevels_nivel ON SpellLevels(SpellId, MinPlayerLevel)",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Combat/ChallengeInvalidationTests.cs",
+      "line": 202,
+      "test": true,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ChallengeInvalidationTests.Every_2877_row_of_the_data_fails_the_challenge_it_names()",
+        "line": 191
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Combat/DreamSpellTests.cs",
+      "line": 87,
+      "test": true,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DreamSpellTests.GradeOneOf(int)",
+        "line": 82
+      }
+    },
+    {
+      "name": "SpellLevels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Combat/ShieldTests.cs",
+      "line": 72,
+      "test": true,
+      "fragment": "FROM SpellLevels",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ShieldTests.Every_catalogue_shield_row_works_at_every_spell_grade()",
+        "line": 64
+      }
+    }
+  ],
+  "fullReferences": "../references/spelllevels.json",
+  "lifecycle": []
+}

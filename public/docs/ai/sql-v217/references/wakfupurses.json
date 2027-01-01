@@ -1,0 +1,102 @@
+{
+  "table": "WakfuPurses",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "WakfuPurses",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Items/SqliteItems.cs",
+      "line": 35,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuPurses",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Items.SqliteItems.SqliteItems(string)",
+        "line": 16
+      }
+    },
+    {
+      "name": "WakfuPurses",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Items/SqliteItems.cs",
+      "line": 119,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO WakfuPurses",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Items.SqliteItems.Move(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long, long)",
+        "line": 113
+      }
+    },
+    {
+      "name": "WakfuPurses",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Items/SqliteItems.cs",
+      "line": 121,
+      "test": false,
+      "fragment": "UPDATE WakfuPurses",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Items.SqliteItems.Move(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long, long)",
+        "line": 113
+      }
+    },
+    {
+      "name": "WakfuPurses",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Items/SqliteItems.cs",
+      "line": 171,
+      "test": false,
+      "fragment": "FROM WakfuPurses",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Items.SqliteItems.Kamas(long)",
+        "line": 167
+      }
+    },
+    {
+      "name": "WakfuPurses",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Quests/Neutrality.cs",
+      "line": 50,
+      "test": false,
+      "fragment": "UPDATE WakfuPurses",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Quests.SqliteQuests.Renounce(Jondo.Wakfu.Server.Characters.WakfuCharacter, long, long)",
+        "line": 19
+      }
+    },
+    {
+      "name": "WakfuPurses",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Shop/StoneMarket.cs",
+      "line": 110,
+      "test": false,
+      "fragment": "UPDATE WakfuPurses",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Purchase(long, long, long)",
+        "line": 86
+      }
+    },
+    {
+      "name": "WakfuPurses",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Shop/StoneMarket.cs",
+      "line": 113,
+      "test": false,
+      "fragment": "INSERT INTO WakfuPurses",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Purchase(long, long, long)",
+        "line": 86
+      }
+    },
+    {
+      "name": "WakfuPurses",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/WakfuMove.cs",
+      "line": 117,
+      "test": false,
+      "fragment": "INSERT INTO WakfuPurses",
+      "method": {
+        "name": "Jondo.Wakfu.Server.WakfuMove.Joining.Run()",
+        "line": 87
+      }
+    }
+  ]
+}

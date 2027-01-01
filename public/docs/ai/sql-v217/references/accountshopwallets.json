@@ -1,0 +1,378 @@
+{
+  "table": "AccountShopWallets",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "AccountShopWallets",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 37,
+      "test": true,
+      "fragment": "CREATE TABLE AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+        "line": 21
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 44,
+      "test": true,
+      "fragment": "INSERT INTO AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+        "line": 21
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 214,
+      "test": true,
+      "fragment": "UPDATE AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Insufficient_funds_preserve_everything(string, string)",
+        "line": 209
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 66,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.Open()",
+        "line": 55
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/BakOgrineLedger.cs",
+      "line": 20,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakOgrineLedger.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 16
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/BakOgrineLedger.cs",
+      "line": 44,
+      "test": false,
+      "fragment": "FROM AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakOgrineLedger.Total(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long)",
+        "line": 43
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/BakOgrineLedger.cs",
+      "line": 74,
+      "test": false,
+      "fragment": "UPDATE AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakOgrineLedger.Expire(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long)",
+        "line": 63
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/BakOgrineLedger.cs",
+      "line": 114,
+      "test": false,
+      "fragment": "UPDATE AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakOgrineLedger.Debit(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long)",
+        "line": 109
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/BakOgrineLedger.cs",
+      "line": 172,
+      "test": false,
+      "fragment": "INSERT INTO AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakOgrineLedger.Credit(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long, long, bool)",
+        "line": 163
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 53,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.EnsureSchema()",
+        "line": 45
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 306,
+      "test": false,
+      "fragment": "INSERT INTO AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.Purchase(long, long, string, Jondo.Unity.Server.Managers.ShopCurrency, Jondo.Unity.Server.Managers.ShopCatalog?, Jondo.Unity.Server.Managers.ShopCart?, long?)",
+        "line": 213
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Economy/BakExchangeTests.cs",
+      "line": 30,
+      "test": true,
+      "fragment": "CREATE TABLE AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakExchangeTests.BakExchangeTests()",
+        "line": 20
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/BakExchangeTests.cs",
+      "line": 33,
+      "test": true,
+      "fragment": "INSERT INTO AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakExchangeTests.BakExchangeTests()",
+        "line": 20
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/BakExchangeTests.cs",
+      "line": 67,
+      "test": true,
+      "fragment": "FROM AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakExchangeTests.Player_funded_bid_matching_deducts_escrow_exactly_once_and_credits_linked_ogrines()",
+        "line": 59
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/BakExchangeTests.cs",
+      "line": 80,
+      "test": true,
+      "fragment": "FROM AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakExchangeTests.Player_funded_bid_matching_deducts_escrow_exactly_once_and_credits_linked_ogrines()",
+        "line": 59
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/BakExchangeTests.cs",
+      "line": 89,
+      "test": true,
+      "fragment": "FROM AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakExchangeTests.Player_funded_bid_matching_deducts_escrow_exactly_once_and_credits_linked_ogrines()",
+        "line": 59
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/BakExchangeTests.cs",
+      "line": 107,
+      "test": true,
+      "fragment": "FROM AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakExchangeTests.Linked_ogrines_can_be_spent_in_shop_but_never_resold_and_expire_after_90_days()",
+        "line": 93
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/BakExchangeTests.cs",
+      "line": 117,
+      "test": true,
+      "fragment": "FROM AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakExchangeTests.Linked_ogrines_can_be_spent_in_shop_but_never_resold_and_expire_after_90_days()",
+        "line": 93
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/BakExchangeTests.cs",
+      "line": 129,
+      "test": true,
+      "fragment": "FROM AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakExchangeTests.Partial_fill_and_cancel_refund_only_unfilled_escrow()",
+        "line": 121
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/BakExchangeTests.cs",
+      "line": 132,
+      "test": true,
+      "fragment": "FROM AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakExchangeTests.Partial_fill_and_cancel_refund_only_unfilled_escrow()",
+        "line": 121
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/BakExchangeTests.cs",
+      "line": 135,
+      "test": true,
+      "fragment": "FROM AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakExchangeTests.Partial_fill_and_cancel_refund_only_unfilled_escrow()",
+        "line": 121
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/BakExchangeTests.cs",
+      "line": 165,
+      "test": true,
+      "fragment": "FROM AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakExchangeTests.Invalid_market_orders_and_wallet_shortages_do_not_mutate_balances()",
+        "line": 151
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/BakExchangeTests.cs",
+      "line": 288,
+      "test": true,
+      "fragment": "FROM AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakExchangeTests.Native_instant_buy_ogrines_uses_actual_character_price_not_rate_cap_and_replays_once()",
+        "line": 284
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/BakExchangeTests.cs",
+      "line": 299,
+      "test": true,
+      "fragment": "FROM AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakExchangeTests.Native_instant_buy_ogrines_uses_actual_character_price_not_rate_cap_and_replays_once()",
+        "line": 284
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/BakNativeInGameEconomyTests.cs",
+      "line": 48,
+      "test": true,
+      "fragment": "DELETE FROM AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakNativeInGameEconomyTests.Dispose()",
+        "line": 30
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 97,
+      "test": true,
+      "fragment": "INSERT INTO AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Cart_changed_after_http_quote_validation_cannot_change_charge_or_contents(bool, int)",
+        "line": 84
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 474,
+      "test": true,
+      "fragment": "INSERT INTO AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Native_shop_spends_linked_ogrines_first_without_leaving_retradeable_balance()",
+        "line": 468
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 494,
+      "test": true,
+      "fragment": "INSERT INTO AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Native_shop_rejects_expired_linked_ogrines_even_if_the_stored_balance_is_nonzero()",
+        "line": 488
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 204,
+      "test": true,
+      "fragment": "CREATE TABLE AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.PrivateFixture()",
+        "line": 173
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 213,
+      "test": true,
+      "fragment": "INSERT INTO AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.PrivateFixture()",
+        "line": 173
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 265,
+      "test": true,
+      "fragment": "FROM AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.Balance(long)",
+        "line": 265
+      }
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "name": "StorageItems",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "Uid",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "Storage",
+        "type": "TEXT",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Gid",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Quantity",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "1",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Effects",
+        "type": "TEXT",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": [
+      {
+        "name": "StorageItemsByStorage",
+        "unique": false,
+        "origin": "c",
+        "partial": false,
+        "columns": [
+          "Storage"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Uid",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Storage",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Gid",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Quantity",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "1",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Effects",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/StorageStacks.cs",
+          "line": 167,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.StorageStacks.EnsureTables()",
+            "line": 155
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 7,
+  "sampleReferences": [
+    {
+      "name": "StorageItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 317,
+      "test": false,
+      "fragment": "UPDATE StorageItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.MoveToTheirDoors()",
+        "line": 291
+      }
+    },
+    {
+      "name": "StorageItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 319,
+      "test": false,
+      "fragment": "UPDATE StorageItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.MoveToTheirDoors()",
+        "line": 291
+      }
+    },
+    {
+      "name": "StorageItems",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/StorageStacks.cs",
+      "line": 167,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS StorageItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.StorageStacks.EnsureTables()",
+        "line": 155
+      }
+    },
+    {
+      "name": "StorageItems",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/StorageStacks.cs",
+      "line": 174,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS StorageItemsByStorage ON StorageItems (Storage)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.StorageStacks.EnsureTables()",
+        "line": 155
+      }
+    },
+    {
+      "name": "StorageItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/MarketplaceStorageTests.cs",
+      "line": 109,
+      "test": true,
+      "fragment": "DELETE FROM StorageItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.MarketplaceStorageTests.Seller.Clean()",
+        "line": 104
+      }
+    },
+    {
+      "name": "StorageItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/WorkshopStorageTests.cs",
+      "line": 79,
+      "test": true,
+      "fragment": "DELETE FROM StorageItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.WorkshopStorageTests.Crafter.Clean()",
+        "line": 75
+      }
+    },
+    {
+      "name": "StorageItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/HouseTests.cs",
+      "line": 343,
+      "test": true,
+      "fragment": "INSERT INTO StorageItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.HouseTests.Selling_hands_the_money_and_the_chests_to_the_seller_s_bank()",
+        "line": 312
+      }
+    }
+  ],
+  "fullReferences": "../references/storageitems.json",
+  "lifecycle": []
+}

@@ -1,0 +1,90 @@
+{
+  "table": "Words",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Words",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/NpcReplyTextTests.cs",
+      "line": 18,
+      "test": true,
+      "fragment": "CREATE TABLE Words",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.NpcReplyTextTests.One_scan_preserves_sqlite_like_and_returns_every_matching_key()",
+        "line": 9
+      }
+    },
+    {
+      "name": "Words",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/NpcReplyTextTests.cs",
+      "line": 19,
+      "test": true,
+      "fragment": "INSERT INTO Words",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.NpcReplyTextTests.One_scan_preserves_sqlite_like_and_returns_every_matching_key()",
+        "line": 9
+      }
+    },
+    {
+      "name": "Words",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/NpcReplyTextTests.cs",
+      "line": 26,
+      "test": true,
+      "fragment": "FROM Words",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.NpcReplyTextTests.One_scan_preserves_sqlite_like_and_returns_every_matching_key()",
+        "line": 9
+      }
+    },
+    {
+      "name": "Words",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/NpcReplyTextTests.cs",
+      "line": 36,
+      "test": true,
+      "fragment": "FROM Words",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.NpcReplyTextTests.One_scan_preserves_sqlite_like_and_returns_every_matching_key()",
+        "line": 9
+      }
+    },
+    {
+      "name": "Words",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/SpellPairLoadingTests.cs",
+      "line": 21,
+      "test": true,
+      "fragment": "CREATE TABLE Words",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.SpellPairLoadingTests.Only_referenced_names_are_read_including_unreleased_variants()",
+        "line": 10
+      }
+    },
+    {
+      "name": "Words",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/SpellPairLoadingTests.cs",
+      "line": 22,
+      "test": true,
+      "fragment": "INSERT INTO Words",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.SpellPairLoadingTests.Only_referenced_names_are_read_including_unreleased_variants()",
+        "line": 10
+      }
+    },
+    {
+      "name": "Words",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/SpellPairLoadingTests.cs",
+      "line": 23,
+      "test": true,
+      "fragment": "FROM Words",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.SpellPairLoadingTests.Only_referenced_names_are_read_including_unreleased_variants()",
+        "line": 10
+      }
+    }
+  ]
+}

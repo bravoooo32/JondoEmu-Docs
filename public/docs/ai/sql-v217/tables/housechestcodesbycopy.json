@@ -1,0 +1,122 @@
+{
+  "name": "HouseChestCodesByCopy",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "MapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "ElementId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Instance",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "1",
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          },
+          {
+            "name": "ChestElementId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 4,
+            "hidden": 0
+          },
+          {
+            "name": "Code",
+            "type": "TEXT",
+            "notNull": true,
+            "default": "''",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_HouseChestCodesByCopy_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "MapId",
+              "ElementId",
+              "Instance",
+              "ChestElementId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+          "line": 236,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+            "line": 173
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "HouseChestCodesByCopy",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 243,
+      "test": false,
+      "fragment": "INSERT INTO HouseChestCodesByCopy",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    },
+    {
+      "name": "HouseChestCodesByCopy",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 236,
+      "test": false,
+      "fragment": "CREATE TABLE HouseChestCodesByCopy",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    },
+    {
+      "name": "HouseChestCodesByCopy",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 246,
+      "test": false,
+      "fragment": "ALTER TABLE HouseChestCodesByCopy",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    }
+  ],
+  "fullReferences": "../references/housechestcodesbycopy.json",
+  "lifecycle": []
+}

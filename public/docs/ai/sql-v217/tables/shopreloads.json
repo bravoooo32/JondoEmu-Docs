@@ -1,0 +1,128 @@
+{
+  "name": "ShopReloads",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Account",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Ticket",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Offer",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Character",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Credit",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Created",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": "unixepoch()",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_ShopReloads_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "Account",
+              "Ticket"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+          "line": 48,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ShopWallet(string, bool, bool)",
+            "line": 28
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "ShopReloads",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 118,
+      "test": false,
+      "fragment": "FROM ShopReloads",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Exchange(Jondo.Wakfu.Server.Shop.ShopRequest)",
+        "line": 86
+      }
+    },
+    {
+      "name": "ShopReloads",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 122,
+      "test": false,
+      "fragment": "INSERT INTO ShopReloads",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Exchange(Jondo.Wakfu.Server.Shop.ShopRequest)",
+        "line": 86
+      }
+    },
+    {
+      "name": "ShopReloads",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 48,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS ShopReloads",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ShopWallet(string, bool, bool)",
+        "line": 28
+      }
+    }
+  ],
+  "fullReferences": "../references/shopreloads.json",
+  "lifecycle": []
+}

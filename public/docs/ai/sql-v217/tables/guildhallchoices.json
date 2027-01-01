@@ -1,0 +1,101 @@
+{
+  "name": "GuildHallChoices",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "GuildId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "HallId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Theme",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ChangedMs",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+          "line": 227,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 139
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "GuildHallChoices",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildHalls.cs",
+      "line": 89,
+      "test": false,
+      "fragment": "FROM GuildHallChoices",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildHalls.ChoiceOf(long)",
+        "line": 85
+      }
+    },
+    {
+      "name": "GuildHallChoices",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildHalls.cs",
+      "line": 119,
+      "test": false,
+      "fragment": "INSERT INTO GuildHallChoices",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildHalls.Save(Jondo.Unity.Server.Managers.GuildHalls.Choice)",
+        "line": 114
+      }
+    },
+    {
+      "name": "GuildHallChoices",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 227,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildHallChoices",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    }
+  ],
+  "fullReferences": "../references/guildhallchoices.json",
+  "lifecycle": []
+}

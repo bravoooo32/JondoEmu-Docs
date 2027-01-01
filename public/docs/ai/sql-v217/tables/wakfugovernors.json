@@ -1,0 +1,154 @@
+{
+  "name": "WakfuGovernors",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Nation",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Character",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Since",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Speech",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Title",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+          "line": 107,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Nations.SqliteNations.SqliteNations(string)",
+            "line": 100
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 13,
+  "sampleReferences": [
+    {
+      "name": "WakfuGovernors",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 181,
+      "test": false,
+      "fragment": "FROM WakfuGovernors",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Governor(int)",
+        "line": 181
+      }
+    },
+    {
+      "name": "WakfuGovernors",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 189,
+      "test": false,
+      "fragment": "FROM WakfuGovernors",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Govern(int, Jondo.Wakfu.Server.Nations.InOffice?)",
+        "line": 184
+      }
+    },
+    {
+      "name": "WakfuGovernors",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 227,
+      "test": false,
+      "fragment": "FROM WakfuGovernors",
+      "method": null
+    },
+    {
+      "name": "WakfuGovernors",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 187,
+      "test": false,
+      "fragment": "DELETE FROM WakfuGovernors",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Govern(int, Jondo.Wakfu.Server.Nations.InOffice?)",
+        "line": 184
+      }
+    },
+    {
+      "name": "WakfuGovernors",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 189,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuGovernors",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Govern(int, Jondo.Wakfu.Server.Nations.InOffice?)",
+        "line": 184
+      }
+    },
+    {
+      "name": "WakfuGovernors",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 276,
+      "test": false,
+      "fragment": "DELETE FROM WakfuGovernors",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Review(int, long, int, System.DateTimeOffset)",
+        "line": 250
+      }
+    },
+    {
+      "name": "WakfuGovernors",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 107,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuGovernors",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.SqliteNations(string)",
+        "line": 100
+      }
+    }
+  ],
+  "fullReferences": "../references/wakfugovernors.json",
+  "lifecycle": []
+}

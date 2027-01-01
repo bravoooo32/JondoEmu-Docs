@@ -1,0 +1,90 @@
+{
+  "table": "StorageItems",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "StorageItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 317,
+      "test": false,
+      "fragment": "UPDATE StorageItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.MoveToTheirDoors()",
+        "line": 291
+      }
+    },
+    {
+      "name": "StorageItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 319,
+      "test": false,
+      "fragment": "UPDATE StorageItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.MoveToTheirDoors()",
+        "line": 291
+      }
+    },
+    {
+      "name": "StorageItems",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/StorageStacks.cs",
+      "line": 167,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS StorageItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.StorageStacks.EnsureTables()",
+        "line": 155
+      }
+    },
+    {
+      "name": "StorageItems",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/StorageStacks.cs",
+      "line": 174,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS StorageItemsByStorage ON StorageItems (Storage)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.StorageStacks.EnsureTables()",
+        "line": 155
+      }
+    },
+    {
+      "name": "StorageItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/MarketplaceStorageTests.cs",
+      "line": 109,
+      "test": true,
+      "fragment": "DELETE FROM StorageItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.MarketplaceStorageTests.Seller.Clean()",
+        "line": 104
+      }
+    },
+    {
+      "name": "StorageItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/WorkshopStorageTests.cs",
+      "line": 79,
+      "test": true,
+      "fragment": "DELETE FROM StorageItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.WorkshopStorageTests.Crafter.Clean()",
+        "line": 75
+      }
+    },
+    {
+      "name": "StorageItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/HouseTests.cs",
+      "line": 343,
+      "test": true,
+      "fragment": "INSERT INTO StorageItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.HouseTests.Selling_hands_the_money_and_the_chests_to_the_seller_s_bank()",
+        "line": 312
+      }
+    }
+  ]
+}

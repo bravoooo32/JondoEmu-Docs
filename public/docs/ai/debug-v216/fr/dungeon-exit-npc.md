@@ -16,6 +16,10 @@ Tests candidats non exécutés:
 
 Données: content/world/dungeon_exits.json; content/npcs/spawns.json; content/npcs/dialogues.json; world.db: NpcTemplates, NpcSpawns.
 
+SQL V217: [NpcTemplates](../../sql-v217/tables/npctemplates.md) · [NpcSpawns](../../sql-v217/tables/npcspawns.md)
+
+
+
 Guide détaillé V212: [V212](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/topics/fr/diag-npc-visibility.md).
 
 [Impact V214 (optionnel)](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/impact/topics/dungeon-exit-npc.json).

@@ -1,0 +1,54 @@
+{
+  "table": "AccountGiftClaims",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "AccountGiftClaims",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+      "line": 234,
+      "test": false,
+      "fragment": "FROM AccountGiftClaims",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Gifts.Claim(long, int, long)",
+        "line": 213
+      }
+    },
+    {
+      "name": "AccountGiftClaims",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+      "line": 288,
+      "test": false,
+      "fragment": "INSERT INTO AccountGiftClaims",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Gifts.Claim(long, int, long)",
+        "line": 213
+      }
+    },
+    {
+      "name": "AccountGiftClaims",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+      "line": 375,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountGiftClaims",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Gifts.EnsureTable()",
+        "line": 355
+      }
+    },
+    {
+      "name": "AccountGiftClaims",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/ShopGiftDeliveryTests.cs",
+      "line": 39,
+      "test": true,
+      "fragment": "DELETE FROM AccountGiftClaims",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopGiftDeliveryTests.Cleanup(long, params long[])",
+        "line": 34
+      }
+    }
+  ]
+}

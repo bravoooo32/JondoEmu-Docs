@@ -1,0 +1,277 @@
+{
+  "name": "DeletedCharacterArchives",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ServerId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Generation",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Name",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Level",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Breed",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Sex",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "DeletedUtc",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Hash",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Payload",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "MaximumItemUid",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "RestoredUtc",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "RestorationReceiptId",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/CharacterArchives.cs",
+          "line": 30,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.CharacterArchives.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?)",
+            "line": 24
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 19,
+  "sampleReferences": [
+    {
+      "name": "DeletedCharacterArchives",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/CharacterArchives.cs",
+      "line": 94,
+      "test": false,
+      "fragment": "FROM DeletedCharacterArchives",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterArchives.ListMetadata(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long)",
+        "line": 89
+      }
+    },
+    {
+      "name": "DeletedCharacterArchives",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/CharacterArchives.cs",
+      "line": 111,
+      "test": false,
+      "fragment": "FROM DeletedCharacterArchives",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterArchives.Read(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long, long)",
+        "line": 106
+      }
+    },
+    {
+      "name": "DeletedCharacterArchives",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/CharacterArchives.cs",
+      "line": 200,
+      "test": false,
+      "fragment": "FROM DeletedCharacterArchives",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterArchives.MaximumReservedUid(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?)",
+        "line": 195
+      }
+    },
+    {
+      "name": "DeletedCharacterArchives",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/CharacterArchives.cs",
+      "line": 66,
+      "test": false,
+      "fragment": "INSERT INTO DeletedCharacterArchives",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterArchives.Capture(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long, System.Collections.Generic.IEnumerable<string>, System.DateTimeOffset)",
+        "line": 40
+      }
+    },
+    {
+      "name": "DeletedCharacterArchives",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/CharacterArchives.cs",
+      "line": 185,
+      "test": false,
+      "fragment": "UPDATE DeletedCharacterArchives",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterArchives.Restore(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, Jondo.Unity.Server.Managers.CharacterArchives.Archive, Jondo.Unity.Server.Managers.CharacterArchives.Snapshot, string, string, System.DateTimeOffset)",
+        "line": 162
+      }
+    },
+    {
+      "name": "DeletedCharacterArchives",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/CharacterArchives.cs",
+      "line": 242,
+      "test": false,
+      "fragment": "UPDATE DeletedCharacterArchives",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterArchives.MigrateServer(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, int, int)",
+        "line": 204
+      }
+    },
+    {
+      "name": "DeletedCharacterArchives",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/CharacterArchives.cs",
+      "line": 30,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS DeletedCharacterArchives",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterArchives.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?)",
+        "line": 24
+      }
+    },
+    {
+      "name": "DeletedCharacterArchives",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/CharacterArchives.cs",
+      "line": 35,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_DeletedCharacterArchives_Account ON DeletedCharacterArchives(AccountId,RestoredUtc)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterArchives.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?)",
+        "line": 24
+      }
+    },
+    {
+      "name": "DeletedCharacterArchives",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 154,
+      "test": true,
+      "fragment": "UPDATE DeletedCharacterArchives",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Unknown_server_scoped_data_and_corrupt_archives_abort_without_partial_migration()",
+        "line": 141
+      }
+    },
+    {
+      "name": "DeletedCharacterArchives",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 156,
+      "test": true,
+      "fragment": "FROM DeletedCharacterArchives",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Unknown_server_scoped_data_and_corrupt_archives_abort_without_partial_migration()",
+        "line": 141
+      }
+    },
+    {
+      "name": "DeletedCharacterArchives",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 299,
+      "test": true,
+      "fragment": "UPDATE DeletedCharacterArchives",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Corrupt_archive_and_insert_failure_roll_back_without_charging()",
+        "line": 295
+      }
+    }
+  ],
+  "fullReferences": "../references/deletedcharacterarchives.json",
+  "lifecycle": []
+}

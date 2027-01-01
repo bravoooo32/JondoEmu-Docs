@@ -1,0 +1,18 @@
+{
+  "table": "SkillModifiableItemTypes",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "SkillModifiableItemTypes",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1056,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS SkillModifiableItemTypes",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureProfessionCatalogSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1019
+      }
+    }
+  ]
+}

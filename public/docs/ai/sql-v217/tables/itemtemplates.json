@@ -1,0 +1,127 @@
+{
+  "name": "ItemTemplates",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "Id",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "NameId",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Type",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Data",
+        "type": "TEXT",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": []
+  },
+  "codeVariants": [],
+  "referenceCount": 51,
+  "sampleReferences": [
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Bots/Outfitter.cs",
+      "line": 161,
+      "test": false,
+      "fragment": "JOIN ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.Outfitter.ReadCraftable()",
+        "line": 153
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Bots/Outfitter.cs",
+      "line": 189,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.Outfitter.ReadPrice(int)",
+        "line": 182
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Bots/Outfitter.cs",
+      "line": 214,
+      "test": false,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.Outfitter.ReadPiece(int)",
+        "line": 207
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Mods/AscensionMod.cs",
+      "line": 32,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Mods.AscensionMod.Install(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 27
+      }
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+      "line": 2159,
+      "test": true,
+      "fragment": "FROM ItemTemplates",
+      "method": null
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+      "line": 2631,
+      "test": true,
+      "fragment": "FROM ItemTemplates",
+      "method": null
+    },
+    {
+      "name": "ItemTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Combat/WeaponCatalogueTests.cs",
+      "line": 53,
+      "test": true,
+      "fragment": "FROM ItemTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.WeaponCatalogueTests.Catalogue()",
+        "line": 32
+      }
+    }
+  ],
+  "fullReferences": "../references/itemtemplates.json",
+  "lifecycle": []
+}

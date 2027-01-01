@@ -1,5 +1,7 @@
 # JondoEmu V216 — FR
 
+[SQL / SQLite V217](../sql-v217/index-fr.md) — ouvre une seule fiche si les données sont concernées.
+
 Commence ici; choisis une seule fiche proche du symptôme. Si le besoin est ambigu, demande uniquement les informations manquantes.
 
 Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5 · [upstream](https://github.com/Keka-Bron/JondoEmu/tree/41ae9815d52d44d9ccd346810010acb5da96aea5) · [audit status](status.md)

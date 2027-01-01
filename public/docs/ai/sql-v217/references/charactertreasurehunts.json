@@ -1,0 +1,78 @@
+{
+  "table": "CharacterTreasureHunts",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterTreasureHunts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/TreasureHunts.cs",
+      "line": 498,
+      "test": false,
+      "fragment": "FROM CharacterTreasureHunts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TreasureHunts.Read(long)",
+        "line": 489
+      }
+    },
+    {
+      "name": "CharacterTreasureHunts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/TreasureHunts.cs",
+      "line": 537,
+      "test": false,
+      "fragment": "INSERT INTO CharacterTreasureHunts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TreasureHunts.Store(Jondo.Unity.Server.Managers.TreasureHunts.Hunt)",
+        "line": 529
+      }
+    },
+    {
+      "name": "CharacterTreasureHunts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/TreasureHunts.cs",
+      "line": 572,
+      "test": false,
+      "fragment": "DELETE FROM CharacterTreasureHunts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TreasureHunts.Delete(long, int)",
+        "line": 565
+      }
+    },
+    {
+      "name": "CharacterTreasureHunts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/TreasureHunts.cs",
+      "line": 592,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterTreasureHunts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TreasureHunts.EnsureTable()",
+        "line": 583
+      }
+    },
+    {
+      "name": "CharacterTreasureHunts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/TreasureHunts.cs",
+      "line": 618,
+      "test": false,
+      "fragment": "ALTER TABLE CharacterTreasureHunts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TreasureHunts.EnsureTable()",
+        "line": 583
+      }
+    },
+    {
+      "name": "CharacterTreasureHunts",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/TreasureHunts.cs",
+      "line": 618,
+      "test": false,
+      "fragment": "ADD COLUMN {column} INTEGER NOT NULL DEFAULT {fallback}",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TreasureHunts.EnsureTable()",
+        "line": 583
+      }
+    }
+  ]
+}

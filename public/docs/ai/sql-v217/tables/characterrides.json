@@ -1,0 +1,169 @@
+{
+  "name": "CharacterRides",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Uid",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Place",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Gid",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Effects",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/Stable.cs",
+          "line": 336,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.Stable.Open()",
+            "line": 324
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 8,
+  "sampleReferences": [
+    {
+      "name": "CharacterRides",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Stable.cs",
+      "line": 83,
+      "test": false,
+      "fragment": "FROM CharacterRides",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Stable.Of(long)",
+        "line": 76
+      }
+    },
+    {
+      "name": "CharacterRides",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Stable.cs",
+      "line": 165,
+      "test": false,
+      "fragment": "FROM CharacterRides",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Stable.SetRideGauges(long, int, int)",
+        "line": 154
+      }
+    },
+    {
+      "name": "CharacterRides",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Stable.cs",
+      "line": 117,
+      "test": false,
+      "fragment": "INSERT INTO CharacterRides",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Stable.Save(Jondo.Unity.Server.Managers.Stable.StoredRide)",
+        "line": 111
+      }
+    },
+    {
+      "name": "CharacterRides",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Stable.cs",
+      "line": 141,
+      "test": false,
+      "fragment": "DELETE FROM CharacterRides",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Stable.Remove(long, long)",
+        "line": 135
+      }
+    },
+    {
+      "name": "CharacterRides",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Stable.cs",
+      "line": 178,
+      "test": false,
+      "fragment": "UPDATE CharacterRides",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Stable.SetRideGauges(long, int, int)",
+        "line": 154
+      }
+    },
+    {
+      "name": "CharacterRides",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Stable.cs",
+      "line": 336,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterRides",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Stable.Open()",
+        "line": 324
+      }
+    },
+    {
+      "name": "CharacterRides",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/Stable.cs",
+      "line": 342,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS CharacterRidesByCharacter ON CharacterRides (CharacterId)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Stable.Open()",
+        "line": 324
+      }
+    },
+    {
+      "name": "CharacterRides",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/BreedingWindowFlowTests.cs",
+      "line": 245,
+      "test": true,
+      "fragment": "DELETE FROM CharacterRides",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.BreedingWindowFlowTests.Cleanup(long)",
+        "line": 240
+      }
+    }
+  ],
+  "fullReferences": "../references/characterrides.json",
+  "lifecycle": []
+}

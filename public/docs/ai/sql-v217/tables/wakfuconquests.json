@@ -1,0 +1,85 @@
+{
+  "name": "WakfuConquests",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Protector",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Nation",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+          "line": 113,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Nations.SqliteNations.SqliteNations(string)",
+            "line": 100
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "WakfuConquests",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 221,
+      "test": false,
+      "fragment": "FROM WakfuConquests",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Conquests()",
+        "line": 221
+      }
+    },
+    {
+      "name": "WakfuConquests",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 223,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuConquests",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Conquer(int, int)",
+        "line": 223
+      }
+    },
+    {
+      "name": "WakfuConquests",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 113,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuConquests",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.SqliteNations(string)",
+        "line": 100
+      }
+    }
+  ],
+  "fullReferences": "../references/wakfuconquests.json",
+  "lifecycle": []
+}

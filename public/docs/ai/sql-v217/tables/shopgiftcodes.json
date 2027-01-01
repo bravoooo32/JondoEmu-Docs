@@ -1,0 +1,191 @@
+{
+  "name": "ShopGiftCodes",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Digest",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Gid",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Quantity",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Title",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ExpiresUtc",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "MaxRedemptions",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "RedeemedCount",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CreatedUtc",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_ShopGiftCodes_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "Digest"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs",
+          "line": 57,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.ShopGiftCodeStore.EnsureSchema()",
+            "line": 44
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 7,
+  "sampleReferences": [
+    {
+      "name": "ShopGiftCodes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs",
+      "line": 153,
+      "test": false,
+      "fragment": "JOIN ShopGiftCodes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopGiftCodeStore.Redeem(long, string?)",
+        "line": 139
+      }
+    },
+    {
+      "name": "ShopGiftCodes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs",
+      "line": 162,
+      "test": false,
+      "fragment": "FROM ShopGiftCodes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopGiftCodeStore.Redeem(long, string?)",
+        "line": 139
+      }
+    },
+    {
+      "name": "ShopGiftCodes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs",
+      "line": 121,
+      "test": false,
+      "fragment": "INSERT INTO ShopGiftCodes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopGiftCodeStore.Issue(int, int, int, string?, System.DateTimeOffset)",
+        "line": 103
+      }
+    },
+    {
+      "name": "ShopGiftCodes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs",
+      "line": 174,
+      "test": false,
+      "fragment": "UPDATE ShopGiftCodes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopGiftCodeStore.Redeem(long, string?)",
+        "line": 139
+      }
+    },
+    {
+      "name": "ShopGiftCodes",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs",
+      "line": 57,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS ShopGiftCodes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopGiftCodeStore.EnsureSchema()",
+        "line": 44
+      }
+    },
+    {
+      "name": "ShopGiftCodes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopGiftCodeTests.cs",
+      "line": 45,
+      "test": true,
+      "fragment": "FROM ShopGiftCodes",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopGiftCodeTests.Redeemed()",
+        "line": 41
+      }
+    },
+    {
+      "name": "ShopGiftCodes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopGiftCodeTests.cs",
+      "line": 58,
+      "test": true,
+      "fragment": "FROM ShopGiftCodes",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopGiftCodeTests.Only_one_gift_per_account_and_expired_receipts_still_replay()",
+        "line": 49
+      }
+    }
+  ],
+  "fullReferences": "../references/shopgiftcodes.json",
+  "lifecycle": []
+}

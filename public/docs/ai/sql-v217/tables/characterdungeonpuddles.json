@@ -1,0 +1,125 @@
+{
+  "name": "CharacterDungeonPuddles",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "DungeonId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "RoomMapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          },
+          {
+            "name": "Colour",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterDungeonPuddles_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "DungeonId",
+              "RoomMapId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/DungeonPuddles.cs",
+          "line": 29,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.DungeonPuddles.EnsureTable(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 25
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "CharacterDungeonPuddles",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DungeonPuddles.cs",
+      "line": 115,
+      "test": false,
+      "fragment": "FROM CharacterDungeonPuddles",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DungeonPuddles.Of(long, Jondo.Unity.Server.Managers.DungeonManager.Dungeon)",
+        "line": 106
+      }
+    },
+    {
+      "name": "CharacterDungeonPuddles",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DungeonPuddles.cs",
+      "line": 131,
+      "test": false,
+      "fragment": "INSERT INTO CharacterDungeonPuddles",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DungeonPuddles.Record(long, Jondo.Unity.Server.Managers.DungeonManager.Dungeon, long, int)",
+        "line": 129
+      }
+    },
+    {
+      "name": "CharacterDungeonPuddles",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DungeonPuddles.cs",
+      "line": 139,
+      "test": false,
+      "fragment": "DELETE FROM CharacterDungeonPuddles",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DungeonPuddles.Forget(long, Jondo.Unity.Server.Managers.DungeonManager.Dungeon)",
+        "line": 137
+      }
+    },
+    {
+      "name": "CharacterDungeonPuddles",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DungeonPuddles.cs",
+      "line": 29,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterDungeonPuddles",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DungeonPuddles.EnsureTable(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 25
+      }
+    }
+  ],
+  "fullReferences": "../references/characterdungeonpuddles.json",
+  "lifecycle": []
+}

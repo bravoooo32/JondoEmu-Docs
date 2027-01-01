@@ -1,0 +1,54 @@
+{
+  "table": "AccountShopSubscriptions",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "AccountShopSubscriptions",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 56,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountShopSubscriptions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.EnsureSchema()",
+        "line": 45
+      }
+    },
+    {
+      "name": "AccountShopSubscriptions",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 427,
+      "test": false,
+      "fragment": "FROM AccountShopSubscriptions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.ExtendSubscription(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, int, System.DateTimeOffset, System.DateTimeOffset?)",
+        "line": 423
+      }
+    },
+    {
+      "name": "AccountShopSubscriptions",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 433,
+      "test": false,
+      "fragment": "INSERT INTO AccountShopSubscriptions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.ExtendSubscription(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, int, System.DateTimeOffset, System.DateTimeOffset?)",
+        "line": 423
+      }
+    },
+    {
+      "name": "AccountShopSubscriptions",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 450,
+      "test": false,
+      "fragment": "FROM AccountShopSubscriptions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.SubscriptionEnd(long, string)",
+        "line": 440
+      }
+    }
+  ]
+}

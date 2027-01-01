@@ -1,0 +1,196 @@
+{
+  "name": "GuildApplications",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "GuildId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "CharacterId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 2,
+        "hidden": 0
+      },
+      {
+        "name": "Message",
+        "type": "TEXT",
+        "notNull": true,
+        "default": "''",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "WhenMs",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_GuildApplications_1",
+        "unique": true,
+        "origin": "pk",
+        "partial": false,
+        "columns": [
+          "GuildId",
+          "CharacterId"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "GuildId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Message",
+            "type": "TEXT",
+            "notNull": true,
+            "default": "''",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "WhenMs",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_GuildApplications_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "GuildId",
+              "CharacterId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+          "line": 163,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 139
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 6,
+  "sampleReferences": [
+    {
+      "name": "GuildApplications",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1014,
+      "test": false,
+      "fragment": "FROM GuildApplications",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.Applications(long)",
+        "line": 1009
+      }
+    },
+    {
+      "name": "GuildApplications",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1055,
+      "test": false,
+      "fragment": "FROM GuildApplications",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.ApplicationsBy(long)",
+        "line": 1050
+      }
+    },
+    {
+      "name": "GuildApplications",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 581,
+      "test": false,
+      "fragment": "DELETE FROM GuildApplications",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.Join(long, long, int)",
+        "line": 573
+      }
+    },
+    {
+      "name": "GuildApplications",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 999,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO GuildApplications",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.Apply(long, long, string)",
+        "line": 993
+      }
+    },
+    {
+      "name": "GuildApplications",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1043,
+      "test": false,
+      "fragment": "DELETE FROM GuildApplications",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.DropApplication(long, long)",
+        "line": 1039
+      }
+    },
+    {
+      "name": "GuildApplications",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 163,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildApplications",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    }
+  ],
+  "fullReferences": "../references/guildapplications.json",
+  "lifecycle": []
+}

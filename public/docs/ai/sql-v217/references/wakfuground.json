@@ -1,0 +1,54 @@
+{
+  "table": "WakfuGround",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "WakfuGround",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Crafts/SqliteGround.cs",
+      "line": 31,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuGround",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Crafts.SqliteGround.SqliteGround(string)",
+        "line": 25
+      }
+    },
+    {
+      "name": "WakfuGround",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Crafts/SqliteGround.cs",
+      "line": 41,
+      "test": false,
+      "fragment": "FROM WakfuGround",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Crafts.SqliteGround.Of(long)",
+        "line": 37
+      }
+    },
+    {
+      "name": "WakfuGround",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Crafts/SqliteGround.cs",
+      "line": 57,
+      "test": false,
+      "fragment": "DELETE FROM WakfuGround",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Crafts.SqliteGround.Save(System.Collections.Generic.IReadOnlyCollection<Jondo.Wakfu.Server.Crafts.KeptGrowth>, System.Collections.Generic.IReadOnlyCollection<Jondo.Wakfu.Server.Crafts.KeptGrowth>)",
+        "line": 50
+      }
+    },
+    {
+      "name": "WakfuGround",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Crafts/SqliteGround.cs",
+      "line": 59,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuGround",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Crafts.SqliteGround.Save(System.Collections.Generic.IReadOnlyCollection<Jondo.Wakfu.Server.Crafts.KeptGrowth>, System.Collections.Generic.IReadOnlyCollection<Jondo.Wakfu.Server.Crafts.KeptGrowth>)",
+        "line": 50
+      }
+    }
+  ]
+}

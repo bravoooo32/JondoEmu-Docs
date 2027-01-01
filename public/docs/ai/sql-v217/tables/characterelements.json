@@ -1,0 +1,236 @@
+{
+  "name": "CharacterElements",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "CharacterId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "ElementId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 2,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_CharacterElements_1",
+        "unique": true,
+        "origin": "pk",
+        "partial": false,
+        "columns": [
+          "CharacterId",
+          "ElementId"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "ElementId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterElements_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "ElementId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+          "line": 491,
+          "method": {
+            "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "line": 23
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ElementId",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+          "line": 17,
+          "method": {
+            "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.LeagueNeedsTheFirstQuestAndFiveWinsAndPaysBothRewardsOnce()",
+            "line": 9
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 69,
+  "sampleReferences": [
+    {
+      "name": "CharacterElements",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 2650,
+      "test": false,
+      "fragment": "FROM CharacterElements",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.LoadElementsUsed(long)",
+        "line": 2641
+      }
+    },
+    {
+      "name": "CharacterElements",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/OsatopiaTrack.cs",
+      "line": 89,
+      "test": false,
+      "fragment": "FROM CharacterElements",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.OsatopiaTrack.PayLeague(Microsoft.Data.Sqlite.SqliteConnection, long, long, long, string, string)",
+        "line": 79
+      }
+    },
+    {
+      "name": "CharacterElements",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 2606,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO CharacterElements",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.RememberElement(long, int)",
+        "line": 2597
+      }
+    },
+    {
+      "name": "CharacterElements",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 2628,
+      "test": false,
+      "fragment": "DELETE FROM CharacterElements",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.ForgetElements(long, int, int)",
+        "line": 2619
+      }
+    },
+    {
+      "name": "CharacterElements",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4070,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO CharacterElements",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SpendItemAndRememberUse(long, int, int, int, System.Collections.Generic.IReadOnlyList<(long Uid, int Quantity)>)",
+        "line": 4051
+      }
+    },
+    {
+      "name": "CharacterElements",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 491,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterElements",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterElements",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Content/DialoguePayoutPersistenceTests.cs",
+      "line": 127,
+      "test": true,
+      "fragment": "FROM CharacterElements",
+      "method": {
+        "name": "Jondo.Unity.Tests.Content.DialoguePayoutPersistenceTests.PersistedMarkCount(long, int)",
+        "line": 122
+      }
+    },
+    {
+      "name": "CharacterElements",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Content/DialoguePayoutPersistenceTests.cs",
+      "line": 153,
+      "test": true,
+      "fragment": "DELETE FROM CharacterElements",
+      "method": {
+        "name": "Jondo.Unity.Tests.Content.DialoguePayoutPersistenceTests.Clean(long)",
+        "line": 147
+      }
+    },
+    {
+      "name": "CharacterElements",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/GatheringTests.cs",
+      "line": 325,
+      "test": true,
+      "fragment": "DELETE FROM CharacterElements",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.GatheringTests.Forget(long)",
+        "line": 317
+      }
+    }
+  ],
+  "fullReferences": "../references/characterelements.json",
+  "lifecycle": []
+}

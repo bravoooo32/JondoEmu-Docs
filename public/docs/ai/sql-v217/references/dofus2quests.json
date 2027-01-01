@@ -1,0 +1,99 @@
+{
+  "table": "Dofus2Quests",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Dofus2Quests",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Quests.cs",
+      "line": 329,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Quests",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Quests.Connect()",
+        "line": 328
+      }
+    },
+    {
+      "name": "Dofus2Quests",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Quests.cs",
+      "line": 340,
+      "test": false,
+      "fragment": "FROM Dofus2Quests",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Quests.Load()",
+        "line": 333
+      }
+    },
+    {
+      "name": "Dofus2Quests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Quests.cs",
+      "line": 369,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2Quests",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Quests.Undo(long, int)",
+        "line": 364
+      }
+    },
+    {
+      "name": "Dofus2Quests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Quests.cs",
+      "line": 379,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2Quests",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Quests.Store(long, int, Jondo.Unity.Server.Dofus2.Dofus2Quests.Progress)",
+        "line": 375
+      }
+    },
+    {
+      "name": "Dofus2Quests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2EstateSeat.cs",
+      "line": 147,
+      "test": true,
+      "fragment": "DELETE FROM Dofus2Quests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.EstateSeat.Forget(long)",
+        "line": 136
+      }
+    },
+    {
+      "name": "Dofus2Quests",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 76,
+      "test": true,
+      "fragment": "CREATE TABLE Dofus2Quests",
+      "method": null
+    },
+    {
+      "name": "Dofus2Quests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 125,
+      "test": true,
+      "fragment": "INSERT INTO Dofus2Quests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    },
+    {
+      "name": "Dofus2Quests",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 239,
+      "test": true,
+      "fragment": "FROM Dofus2Quests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_players_of_a_second_world_join_those_of_the_first()",
+        "line": 217
+      }
+    }
+  ]
+}

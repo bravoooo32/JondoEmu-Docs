@@ -1,0 +1,108 @@
+{
+  "name": "CharacterLearnedSpells",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "SpellId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterLearnedSpells_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "SpellId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/LearnedSpells.cs",
+          "line": 217,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.LearnedSpells.EnsureTable()",
+            "line": 208
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "CharacterLearnedSpells",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/LearnedSpells.cs",
+      "line": 196,
+      "test": false,
+      "fragment": "FROM CharacterLearnedSpells",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.LearnedSpells.Read(long)",
+        "line": 188
+      }
+    },
+    {
+      "name": "CharacterLearnedSpells",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/LearnedSpells.cs",
+      "line": 157,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO CharacterLearnedSpells",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.LearnedSpells.Learn(long, int)",
+        "line": 144
+      }
+    },
+    {
+      "name": "CharacterLearnedSpells",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/LearnedSpells.cs",
+      "line": 217,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterLearnedSpells",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.LearnedSpells.EnsureTable()",
+        "line": 208
+      }
+    },
+    {
+      "name": "CharacterLearnedSpells",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/SpellScrollTests.cs",
+      "line": 113,
+      "test": true,
+      "fragment": "DELETE FROM CharacterLearnedSpells",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.SpellScrollTests.ForgetSpells()",
+        "line": 107
+      }
+    }
+  ],
+  "fullReferences": "../references/characterlearnedspells.json",
+  "lifecycle": []
+}

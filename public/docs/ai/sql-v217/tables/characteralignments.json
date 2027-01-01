@@ -1,0 +1,263 @@
+{
+  "name": "CharacterAlignments",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Side",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Grade",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ChangedMs",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Pvp",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/AlignmentBook.cs",
+          "line": 93,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.AlignmentBook.EnsureTable(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 86
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Side",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Grade",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ChangedMs",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Pvp",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Honour",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Dishonour",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+          "line": 65,
+          "method": null,
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 14,
+  "sampleReferences": [
+    {
+      "name": "CharacterAlignments",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AlignmentBook.cs",
+      "line": 30,
+      "test": false,
+      "fragment": "FROM CharacterAlignments",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AlignmentBook.Minority()",
+        "line": 22
+      }
+    },
+    {
+      "name": "CharacterAlignments",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AlignmentBook.cs",
+      "line": 121,
+      "test": false,
+      "fragment": "FROM CharacterAlignments",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AlignmentBook.Read(long)",
+        "line": 113
+      }
+    },
+    {
+      "name": "CharacterAlignments",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Mods/AlignmentWorld.cs",
+      "line": 28,
+      "test": false,
+      "fragment": "FROM CharacterAlignments",
+      "method": {
+        "name": "Jondo.Unity.Server.Mods.AlignmentWorld.FindPvpCharacters(int, int)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterAlignments",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AlignmentBook.cs",
+      "line": 144,
+      "test": false,
+      "fragment": "INSERT INTO CharacterAlignments",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AlignmentBook.Store(long, Jondo.Unity.Server.Managers.Alignments.Alignment)",
+        "line": 136
+      }
+    },
+    {
+      "name": "CharacterAlignments",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/AlignmentBook.cs",
+      "line": 93,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterAlignments",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AlignmentBook.EnsureTable(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 86
+      }
+    },
+    {
+      "name": "CharacterAlignments",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/AlignmentBook.cs",
+      "line": 106,
+      "test": false,
+      "fragment": "ALTER TABLE CharacterAlignments",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AlignmentBook.EnsureTable(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 86
+      }
+    },
+    {
+      "name": "CharacterAlignments",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/AlignmentBook.cs",
+      "line": 106,
+      "test": false,
+      "fragment": "ADD COLUMN {column} INTEGER NOT NULL DEFAULT 0",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AlignmentBook.EnsureTable(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 86
+      }
+    },
+    {
+      "name": "CharacterAlignments",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2EstateSeat.cs",
+      "line": 150,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAlignments",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.EstateSeat.Forget(long)",
+        "line": 136
+      }
+    },
+    {
+      "name": "CharacterAlignments",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 65,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterAlignments",
+      "method": null
+    },
+    {
+      "name": "CharacterAlignments",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 112,
+      "test": true,
+      "fragment": "INSERT INTO CharacterAlignments",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    }
+  ],
+  "fullReferences": "../references/characteralignments.json",
+  "lifecycle": []
+}

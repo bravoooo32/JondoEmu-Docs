@@ -1,0 +1,34 @@
+# SQL tables starting with A
+
+- [AccountAchievementWarnings](../tables/accountachievementwarnings.md) — code-ddl, 1 cols, 1 static refs
+- [AccountAppearanceUnlocks](../tables/accountappearanceunlocks.md) — code-ddl, 3 cols, 4 static refs
+- [AccountCharacterSlots](../tables/accountcharacterslots.md) — code-ddl, 2 cols, 3 static refs
+- [AccountConnectionWarnings](../tables/accountconnectionwarnings.md) — code-ddl, 1 cols, 1 static refs
+- [AccountContacts](../tables/accountcontacts.md) — code-ddl, 3 cols, 8 static refs
+- [AccountCosmetics](../tables/accountcosmetics.md) — code-ddl, 5 cols, 7 static refs
+- [AccountGiftClaims](../tables/accountgiftclaims.md) — code-ddl, 5 cols, 4 static refs
+- [AccountGifts](../tables/accountgifts.md) — code-ddl, 7 cols, 33 static refs
+- [AccountHavenBagAccess](../tables/accounthavenbagaccess.md) — code-ddl, 2 cols, 8 static refs
+- [AccountHavenBagLottery](../tables/accounthavenbaglottery.md) — code-ddl, 2 cols, 6 static refs
+- [AccountHavenBagThemes](../tables/accounthavenbagthemes.md) — code-ddl, 2 cols, 9 static refs
+- [AccountJobs](../tables/accountjobs.md) — code-ddl, 4 cols, 18 static refs
+- [AccountPermanentDeathWarnings](../tables/accountpermanentdeathwarnings.md) — code-ddl, 1 cols, 1 static refs
+- [AccountPublicIdentities](../tables/accountpublicidentities.md) — code-ddl, 5 cols, 11 static refs
+- [Accounts](../tables/accounts.md) — code-ddl, 6 cols, 61 static refs
+- [AccountServiceQuotes](../tables/accountservicequotes.md) — code-ddl, 13 cols, 14 static refs
+- [AccountServiceReceipts](../tables/accountservicereceipts.md) — code-ddl, 5 cols, 12 static refs
+- [AccountShopSubscriptions](../tables/accountshopsubscriptions.md) — code-ddl, 2 cols, 4 static refs
+- [AccountShopWallets](../tables/accountshopwallets.md) — code-ddl, 2 cols, 31 static refs
+- [AccountVeteranRewards](../tables/accountveteranrewards.md) — code-ddl, 2 cols, 3 static refs
+- [AllianceApplications](../tables/allianceapplications.md) — code-ddl, 4 cols, 7 static refs
+- [AllianceAvaFighters](../tables/allianceavafighters.md) — code-ddl, 1 cols, 4 static refs
+- [AllianceConnectionWarnings](../tables/allianceconnectionwarnings.md) — code-ddl, 1 cols, 4 static refs
+- [AllianceMembers](../tables/alliancemembers.md) — code-ddl, 4 cols, 9 static refs
+- [AllianceNotices](../tables/alliancenotices.md) — code-ddl, 6 cols, 5 static refs
+- [AllianceNuggetPots](../tables/alliancenuggetpots.md) — code-ddl, 2 cols, 5 static refs
+- [AllianceProfiles](../tables/allianceprofiles.md) — code-ddl, 8 cols, 4 static refs
+- [AllianceRanks](../tables/allianceranks.md) — code-ddl, 7 cols, 8 static refs
+- [Alliances](../tables/alliances.md) — code-ddl, 10 cols, 8 static refs
+- [AllianceTaxCollectorSpells](../tables/alliancetaxcollectorspells.md) — code-ddl, 3 cols, 1 static refs
+- [AnkamaFriendInvites](../tables/ankamafriendinvites.md) — code-ddl, 2 cols, 4 static refs
+- [AnkamaFriendships](../tables/ankamafriendships.md) — code-ddl, 2 cols, 4 static refs

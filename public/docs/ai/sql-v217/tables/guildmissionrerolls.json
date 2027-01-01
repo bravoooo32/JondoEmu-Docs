@@ -1,0 +1,105 @@
+{
+  "name": "GuildMissionRerolls",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "GuildId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Week",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "MissionId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_GuildMissionRerolls_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "GuildId",
+              "Week",
+              "MissionId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+          "line": 202,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 139
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "GuildMissionRerolls",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildMissions.cs",
+      "line": 325,
+      "test": false,
+      "fragment": "FROM GuildMissionRerolls",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildMissions.RerolledAway(long, string)",
+        "line": 320
+      }
+    },
+    {
+      "name": "GuildMissionRerolls",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildMissions.cs",
+      "line": 265,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO GuildMissionRerolls",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildMissions.Reroll(long, string, System.DateTimeOffset, System.Random, System.Func<bool>)",
+        "line": 237
+      }
+    },
+    {
+      "name": "GuildMissionRerolls",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 202,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildMissionRerolls",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    }
+  ],
+  "fullReferences": "../references/guildmissionrerolls.json",
+  "lifecycle": []
+}

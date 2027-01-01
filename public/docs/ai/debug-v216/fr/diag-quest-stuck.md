@@ -26,6 +26,8 @@ Un objectif reste actif après une action, un combat ou un dialogue ; un journal
 ## Données et stockage
 —
 
+SQL V217: [CharacterQuests](../../sql-v217/tables/characterquests.md)
+
 
 ## Tests candidats (non exécutés)
 - [Jondo.Unity.Tests/Quests/QuestStateFlowTests.cs:181](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Quests/QuestStateFlowTests.cs#L181) — Woodcutter_victory

@@ -1,0 +1,317 @@
+{
+  "name": "Prisms",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "AllianceId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "SubAreaId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "MapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CellId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Direction",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "1",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "PlacedUtcMs",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "State",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "NextChangeUtcMs",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CrystalsUsed",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CrystalGid",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/PrismStore.cs",
+          "line": 72,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.PrismStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 68
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "AllianceId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "SubAreaId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "MapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CellId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Direction",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "1",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "PlacedUtcMs",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/World/ConquestTests.cs",
+          "line": 550,
+          "method": {
+            "name": "Jondo.Unity.Tests.World.ConquestTests.The_state_is_kept_and_an_old_table_gets_it()",
+            "line": 542
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 11,
+  "sampleReferences": [
+    {
+      "name": "Prisms",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/PrismStore.cs",
+      "line": 175,
+      "test": false,
+      "fragment": "FROM Prisms",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.PrismStore.BySubArea.get",
+        "line": 165
+      }
+    },
+    {
+      "name": "Prisms",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/PrismStore.cs",
+      "line": 210,
+      "test": false,
+      "fragment": "INSERT INTO Prisms",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.PrismStore.Place(long, int, long, int, int, int, long)",
+        "line": 202
+      }
+    },
+    {
+      "name": "Prisms",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/PrismStore.cs",
+      "line": 253,
+      "test": false,
+      "fragment": "UPDATE Prisms",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.PrismStore.SetState(Jondo.Unity.Server.Managers.PrismStore.Prism, int, long)",
+        "line": 248
+      }
+    },
+    {
+      "name": "Prisms",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/PrismStore.cs",
+      "line": 268,
+      "test": false,
+      "fragment": "UPDATE Prisms",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.PrismStore.SetCrystal(Jondo.Unity.Server.Managers.PrismStore.Prism, int, int)",
+        "line": 263
+      }
+    },
+    {
+      "name": "Prisms",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/PrismStore.cs",
+      "line": 72,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Prisms",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.PrismStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 68
+      }
+    },
+    {
+      "name": "Prisms",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/PrismStore.cs",
+      "line": 98,
+      "test": false,
+      "fragment": "ALTER TABLE Prisms",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.PrismStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 68
+      }
+    },
+    {
+      "name": "Prisms",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/PrismStore.cs",
+      "line": 98,
+      "test": false,
+      "fragment": "ADD COLUMN {column} INTEGER NOT NULL DEFAULT 0",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.PrismStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 68
+      }
+    },
+    {
+      "name": "Prisms",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/PrismStore.cs",
+      "line": 85,
+      "test": false,
+      "fragment": "CREATE UNIQUE INDEX IF NOT EXISTS IdxPrismsSubArea ON Prisms (SubAreaId)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.PrismStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 68
+      }
+    },
+    {
+      "name": "Prisms",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/ConquestTests.cs",
+      "line": 550,
+      "test": true,
+      "fragment": "CREATE TABLE Prisms",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ConquestTests.The_state_is_kept_and_an_old_table_gets_it()",
+        "line": 542
+      }
+    },
+    {
+      "name": "Prisms",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/ConquestTests.cs",
+      "line": 553,
+      "test": true,
+      "fragment": "INSERT INTO Prisms",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ConquestTests.The_state_is_kept_and_an_old_table_gets_it()",
+        "line": 542
+      }
+    }
+  ],
+  "fullReferences": "../references/prisms.json",
+  "lifecycle": []
+}

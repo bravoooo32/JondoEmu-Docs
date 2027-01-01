@@ -1,0 +1,78 @@
+{
+  "table": "WakfuCompanions",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "WakfuCompanions",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Companions/SqliteCompanions.cs",
+      "line": 27,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuCompanions",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Companions.SqliteCompanions.SqliteCompanions(string)",
+        "line": 22
+      }
+    },
+    {
+      "name": "WakfuCompanions",
+      "operation": "INDEX",
+      "path": "Jondo.Wakfu.Server/Companions/SqliteCompanions.cs",
+      "line": 28,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS WakfuCompanionsByAccount ON WakfuCompanions (Account)",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Companions.SqliteCompanions.SqliteCompanions(string)",
+        "line": 22
+      }
+    },
+    {
+      "name": "WakfuCompanions",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Companions/SqliteCompanions.cs",
+      "line": 37,
+      "test": false,
+      "fragment": "FROM WakfuCompanions",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Companions.SqliteCompanions.Of(long)",
+        "line": 33
+      }
+    },
+    {
+      "name": "WakfuCompanions",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Companions/SqliteCompanions.cs",
+      "line": 50,
+      "test": false,
+      "fragment": "INSERT INTO WakfuCompanions",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Companions.SqliteCompanions.Add(long, int, long, string)",
+        "line": 46
+      }
+    },
+    {
+      "name": "WakfuCompanions",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Companions/SqliteCompanions.cs",
+      "line": 58,
+      "test": false,
+      "fragment": "UPDATE WakfuCompanions",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Companions.SqliteCompanions.Save(Jondo.Wakfu.Server.Companions.Companion)",
+        "line": 55
+      }
+    },
+    {
+      "name": "WakfuCompanions",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Companions/SqliteCompanions.cs",
+      "line": 64,
+      "test": false,
+      "fragment": "DELETE FROM WakfuCompanions",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Companions.SqliteCompanions.Drop(long)",
+        "line": 61
+      }
+    }
+  ]
+}

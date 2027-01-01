@@ -18,6 +18,9 @@ De la demande ou de l’événement serveur à l’étape persistée et au journ
 ## Données et stockage
 `CharacterQuests`, `QuestBook`, `QuestBindings`, `QuestLog`, `content/quests/`, `QuestObjectiveValidationRequest`, `QuestObjectiveValidatedEvent`, `QuestStepValidatedEvent`, `QuestValidatedEvent`, `QuestsEvent`, `NpcsMapQuestStatusUpdateEvent`
 
+SQL V217: [CharacterQuests](../../sql-v217/tables/characterquests.md)
+
+
 ## Tests candidats (non exécutés)
 - [Jondo.Unity.Tests/Quests/QuestClaimsTests.cs:33](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Quests/QuestClaimsTests.cs#L33) — An_objective_the_server_works_out_is_not_taken_on_the_clients_word
 - [Jondo.Unity.Tests/Quests/QuestClaimsTests.cs:69](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Quests/QuestClaimsTests.cs#L69) — An_objective_the_catalogue_does_not_know_is_not_claimed

@@ -1,0 +1,165 @@
+{
+  "name": "TaxCollectorAbsences",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "OwnerId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Kind",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "FirstNameId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "LastNameId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "MapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "SubAreaId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "WhoId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "WhoName",
+            "type": "TEXT",
+            "notNull": true,
+            "default": "''",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+          "line": 96,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 58
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "name": "TaxCollectorAbsences",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+      "line": 433,
+      "test": false,
+      "fragment": "FROM TaxCollectorAbsences",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.TakeAbsences(long)",
+        "line": 427
+      }
+    },
+    {
+      "name": "TaxCollectorAbsences",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+      "line": 413,
+      "test": false,
+      "fragment": "INSERT INTO TaxCollectorAbsences",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.RecordAbsence(long, Jondo.Unity.Server.Managers.TaxCollectorStore.Absence)",
+        "line": 408
+      }
+    },
+    {
+      "name": "TaxCollectorAbsences",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+      "line": 446,
+      "test": false,
+      "fragment": "DELETE FROM TaxCollectorAbsences",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.TakeAbsences(long)",
+        "line": 427
+      }
+    },
+    {
+      "name": "TaxCollectorAbsences",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+      "line": 96,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS TaxCollectorAbsences",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 58
+      }
+    },
+    {
+      "name": "TaxCollectorAbsences",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+      "line": 107,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IdxTaxCollectorAbsencesOwner ON TaxCollectorAbsences (OwnerId)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 58
+      }
+    }
+  ],
+  "fullReferences": "../references/taxcollectorabsences.json",
+  "lifecycle": []
+}

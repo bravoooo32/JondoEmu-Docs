@@ -1,0 +1,93 @@
+{
+  "name": "BreakingCoefficients",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Template",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Coefficient",
+            "type": "REAL",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "UpdatedAt",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/Breaking.cs",
+          "line": 208,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.Breaking.Open()",
+            "line": 202
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "BreakingCoefficients",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Breaking.cs",
+      "line": 166,
+      "test": false,
+      "fragment": "FROM BreakingCoefficients",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Breaking.Read(int)",
+        "line": 160
+      }
+    },
+    {
+      "name": "BreakingCoefficients",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Breaking.cs",
+      "line": 226,
+      "test": false,
+      "fragment": "DELETE FROM BreakingCoefficients",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Breaking.Erase(int)",
+        "line": 219
+      }
+    },
+    {
+      "name": "BreakingCoefficients",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Breaking.cs",
+      "line": 208,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS BreakingCoefficients",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Breaking.Open()",
+        "line": 202
+      }
+    }
+  ],
+  "fullReferences": "../references/breakingcoefficients.json",
+  "lifecycle": []
+}

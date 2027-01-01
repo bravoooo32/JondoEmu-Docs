@@ -1,0 +1,384 @@
+{
+  "name": "CharacterQuests",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "CharacterId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "QuestId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 2,
+        "hidden": 0
+      },
+      {
+        "name": "StepId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Objectives",
+        "type": "TEXT",
+        "notNull": true,
+        "default": "''",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Completed",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_CharacterQuests_1",
+        "unique": true,
+        "origin": "pk",
+        "partial": false,
+        "columns": [
+          "CharacterId",
+          "QuestId"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "QuestId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "StepId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Objectives",
+            "type": "TEXT",
+            "notNull": true,
+            "default": "''",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Completed",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CompletedAt",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterQuests_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "QuestId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+          "line": 435,
+          "method": {
+            "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "line": 23
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "QuestId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Data",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterQuests_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "QuestId"
+            ]
+          }
+        ]
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+          "line": 32,
+          "method": {
+            "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+            "line": 21
+          },
+          "test": true
+        },
+        {
+          "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+          "line": 199,
+          "method": {
+            "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.PrivateFixture()",
+            "line": 173
+          },
+          "test": true
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "QuestId",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Completed",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+          "line": 18,
+          "method": {
+            "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.LeagueNeedsTheFirstQuestAndFiveWinsAndPaysBothRewardsOnce()",
+            "line": 9
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 127,
+  "sampleReferences": [
+    {
+      "name": "CharacterQuests",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5659,
+      "test": false,
+      "fragment": "FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.LoadQuestProgress(long)",
+        "line": 5649
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/OsatopiaTrack.cs",
+      "line": 87,
+      "test": false,
+      "fragment": "FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.OsatopiaTrack.PayLeague(Microsoft.Data.Sqlite.SqliteConnection, long, long, long, string, string)",
+        "line": 79
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5569,
+      "test": false,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.DeleteQuestProgress(long, int)",
+        "line": 5562
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5589,
+      "test": false,
+      "fragment": "INSERT INTO CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SaveQuestProgress(long, Jondo.Unity.Server.DatabaseManager.QuestRow)",
+        "line": 5580
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 435,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5637,
+      "test": false,
+      "fragment": "ALTER TABLE CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureQuestCompletedAtColumn()",
+        "line": 5613
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5637,
+      "test": false,
+      "fragment": "ADD CompletedAt INTEGER NOT NULL DEFAULT 0",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureQuestCompletedAtColumn()",
+        "line": 5613
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+      "line": 310,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": null
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 32,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+        "line": 21
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 95,
+      "test": true,
+      "fragment": "INSERT INTO CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.CreateArchive(int, int)",
+        "line": 90
+      }
+    }
+  ],
+  "fullReferences": "../references/characterquests.json",
+  "lifecycle": [
+    {
+      "text": "SaveQuestProgress calls EnsureQuestCompletedAtColumn before persisting progress. The migration checks PRAGMA table_info and adds CompletedAt when absent. A bundled/CREATE schema is not necessarily the effective schema.",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5581
+    },
+    {
+      "text": "Deleting progress is scoped to CharacterId and QuestId. Do not force quest objectives in SQL without checking the server quest conditions and UI state.",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5562
+    }
+  ]
+}

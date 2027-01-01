@@ -26,6 +26,8 @@ Un objetivo sigue activo tras una acción, combate o diálogo; el diario no se a
 ## Datos y persistencia
 —
 
+SQL V217: [CharacterQuests](../../sql-v217/tables/characterquests.md)
+
 
 ## Pruebas candidatas (no ejecutadas)
 - [Jondo.Unity.Tests/Quests/QuestStateFlowTests.cs:181](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Quests/QuestStateFlowTests.cs#L181) — Woodcutter_victory

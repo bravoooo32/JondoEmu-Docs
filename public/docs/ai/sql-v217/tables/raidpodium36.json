@@ -1,0 +1,221 @@
+{
+  "name": "RaidPodium36",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Player",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Week",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "RaidId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          },
+          {
+            "name": "Title",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Ornament",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_RaidPodium36_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "Player",
+              "Week",
+              "RaidId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/GuildRaidLadder.cs",
+          "line": 69,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.GuildRaidLadder.Open()",
+            "line": 63
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Player",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Week",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Title",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Ornament",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/World/EarnedWardrobeTests.cs",
+          "line": 20,
+          "method": {
+            "name": "Jondo.Unity.Tests.World.EarnedWardrobeTests.Podium_ornaments_expire_without_losing_permanent_awards()",
+            "line": 11
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 7,
+  "sampleReferences": [
+    {
+      "name": "RaidPodium36",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/EarnedWardrobe.cs",
+      "line": 105,
+      "test": false,
+      "fragment": "FROM RaidPodium36",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EarnedWardrobe.Read(Microsoft.Data.Sqlite.SqliteConnection, long, System.DateTimeOffset)",
+        "line": 72
+      }
+    },
+    {
+      "name": "RaidPodium36",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/EarnedWardrobe.cs",
+      "line": 106,
+      "test": false,
+      "fragment": "FROM RaidPodium36",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EarnedWardrobe.Read(Microsoft.Data.Sqlite.SqliteConnection, long, System.DateTimeOffset)",
+        "line": 72
+      }
+    },
+    {
+      "name": "RaidPodium36",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidLadder.cs",
+      "line": 98,
+      "test": false,
+      "fragment": "INSERT INTO RaidPodium36",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidLadder.MarkPaid(long, bool, string, int, Jondo.Unity.Server.Managers.GuildRaidCatalogue.LadderReward)",
+        "line": 83
+      }
+    },
+    {
+      "name": "RaidPodium36",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidLadder.cs",
+      "line": 69,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS RaidPodium36",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidLadder.Open()",
+        "line": 63
+      }
+    },
+    {
+      "name": "RaidPodium36",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/EarnedWardrobeTests.cs",
+      "line": 20,
+      "test": true,
+      "fragment": "CREATE TABLE RaidPodium36",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.EarnedWardrobeTests.Podium_ornaments_expire_without_losing_permanent_awards()",
+        "line": 11
+      }
+    },
+    {
+      "name": "RaidPodium36",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/EarnedWardrobeTests.cs",
+      "line": 21,
+      "test": true,
+      "fragment": "INSERT INTO RaidPodium36",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.EarnedWardrobeTests.Podium_ornaments_expire_without_losing_permanent_awards()",
+        "line": 11
+      }
+    },
+    {
+      "name": "RaidPodium36",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/GuildRaidLadderTests.cs",
+      "line": 129,
+      "test": true,
+      "fragment": "FROM RaidPodium36",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildRaidLadderTests.Only_the_best_run_participants_receive_the_podium()",
+        "line": 112
+      }
+    }
+  ],
+  "fullReferences": "../references/raidpodium36.json",
+  "lifecycle": []
+}

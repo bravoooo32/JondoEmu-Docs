@@ -1,0 +1,42 @@
+{
+  "table": "CharacterCardSettings",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterCardSettings",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/PlayerCardPrivacy.cs",
+      "line": 15,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterCardSettings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.PlayerCardPrivacy.Initialize(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 11
+      }
+    },
+    {
+      "name": "CharacterCardSettings",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/PlayerCardPrivacy.cs",
+      "line": 55,
+      "test": false,
+      "fragment": "FROM CharacterCardSettings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.PlayerCardPrivacy.Read(Microsoft.Data.Sqlite.SqliteConnection, long)",
+        "line": 52
+      }
+    },
+    {
+      "name": "CharacterCardSettings",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/PlayerCardPrivacy.cs",
+      "line": 64,
+      "test": false,
+      "fragment": "INSERT INTO CharacterCardSettings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.PlayerCardPrivacy.Save(Microsoft.Data.Sqlite.SqliteConnection, long, int)",
+        "line": 60
+      }
+    }
+  ]
+}

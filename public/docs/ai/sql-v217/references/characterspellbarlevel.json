@@ -1,0 +1,102 @@
+{
+  "table": "CharacterSpellBarLevel",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterSpellBarLevel",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/WeaponShortcutBarTests.cs",
+      "line": 28,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterSpellBarLevel",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.WeaponShortcutBarTests.WeaponShortcutBarTests()",
+        "line": 16
+      }
+    },
+    {
+      "name": "CharacterSpellBarLevel",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 526,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterSpellBarLevel",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterSpellBarLevel",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/SpellChoices.cs",
+      "line": 59,
+      "test": false,
+      "fragment": "FROM CharacterSpellBarLevel",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SpellChoices.LoadFrom(long)",
+        "line": 30
+      }
+    },
+    {
+      "name": "CharacterSpellBarLevel",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/SpellChoices.cs",
+      "line": 209,
+      "test": false,
+      "fragment": "INSERT INTO CharacterSpellBarLevel",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SpellChoices.SaveBarLevel(int)",
+        "line": 206
+      }
+    },
+    {
+      "name": "CharacterSpellBarLevel",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Mods/AscensionMod.cs",
+      "line": 154,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO CharacterSpellBarLevel",
+      "method": {
+        "name": "Jondo.Unity.Server.Mods.AscensionMod.Redeem(Microsoft.Data.Sqlite.SqliteConnection, long, long, int, int, long, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Mods.AscensionMod.Reward>, System.Collections.Generic.IReadOnlyList<(int Pair, int Spell)>)",
+        "line": 120
+      }
+    },
+    {
+      "name": "CharacterSpellBarLevel",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Economy/AscensionSeedTests.cs",
+      "line": 66,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterSpellBarLevel",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.AscensionSeedTests.Only_one_owned_seed_is_spent_and_old_gear_survives()",
+        "line": 53
+      }
+    },
+    {
+      "name": "CharacterSpellBarLevel",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Social/ShopRemodelTests.cs",
+      "line": 35,
+      "test": true,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterSpellBarLevel",
+      "method": {
+        "name": "Jondo.Unity.Tests.Social.ShopRemodelTests.Class_change_keeps_progression_scrolls_inventory_and_palettes_but_resets_class_state(int)",
+        "line": 19
+      }
+    },
+    {
+      "name": "CharacterSpellBarLevel",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Social/ShopRemodelTests.cs",
+      "line": 39,
+      "test": true,
+      "fragment": "INSERT INTO CharacterSpellBarLevel",
+      "method": {
+        "name": "Jondo.Unity.Tests.Social.ShopRemodelTests.Class_change_keeps_progression_scrolls_inventory_and_palettes_but_resets_class_state(int)",
+        "line": 19
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "table": "CharacterColorPalettes",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterColorPalettes",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Database/Migrations/ColorPalettePalettesMigration.cs",
+      "line": 40,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterColorPalettes",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.ColorPalettePalettesMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 17
+      }
+    },
+    {
+      "name": "CharacterColorPalettes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ColorPaletteManager.cs",
+      "line": 45,
+      "test": false,
+      "fragment": "INSERT INTO CharacterColorPalettes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ColorPaletteManager.SavePaletteDirect(Microsoft.Data.Sqlite.SqliteConnection, long, int, int[])",
+        "line": 34
+      }
+    },
+    {
+      "name": "CharacterColorPalettes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ColorPaletteManager.cs",
+      "line": 59,
+      "test": false,
+      "fragment": "FROM CharacterColorPalettes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ColorPaletteManager.GetPalettesDirect(Microsoft.Data.Sqlite.SqliteConnection, long)",
+        "line": 55
+      }
+    },
+    {
+      "name": "CharacterColorPalettes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Social/ShopRemodelTests.cs",
+      "line": 87,
+      "test": true,
+      "fragment": "FROM CharacterColorPalettes",
+      "method": {
+        "name": "Jondo.Unity.Tests.Social.ShopRemodelTests.Class_change_keeps_progression_scrolls_inventory_and_palettes_but_resets_class_state(int)",
+        "line": 19
+      }
+    }
+  ]
+}

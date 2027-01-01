@@ -1,0 +1,171 @@
+{
+  "table": "CharacterAlignments",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterAlignments",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AlignmentBook.cs",
+      "line": 30,
+      "test": false,
+      "fragment": "FROM CharacterAlignments",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AlignmentBook.Minority()",
+        "line": 22
+      }
+    },
+    {
+      "name": "CharacterAlignments",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/AlignmentBook.cs",
+      "line": 93,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterAlignments",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AlignmentBook.EnsureTable(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 86
+      }
+    },
+    {
+      "name": "CharacterAlignments",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/AlignmentBook.cs",
+      "line": 106,
+      "test": false,
+      "fragment": "ALTER TABLE CharacterAlignments",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AlignmentBook.EnsureTable(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 86
+      }
+    },
+    {
+      "name": "CharacterAlignments",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/AlignmentBook.cs",
+      "line": 106,
+      "test": false,
+      "fragment": "ADD COLUMN {column} INTEGER NOT NULL DEFAULT 0",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AlignmentBook.EnsureTable(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 86
+      }
+    },
+    {
+      "name": "CharacterAlignments",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AlignmentBook.cs",
+      "line": 121,
+      "test": false,
+      "fragment": "FROM CharacterAlignments",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AlignmentBook.Read(long)",
+        "line": 113
+      }
+    },
+    {
+      "name": "CharacterAlignments",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AlignmentBook.cs",
+      "line": 144,
+      "test": false,
+      "fragment": "INSERT INTO CharacterAlignments",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AlignmentBook.Store(long, Jondo.Unity.Server.Managers.Alignments.Alignment)",
+        "line": 136
+      }
+    },
+    {
+      "name": "CharacterAlignments",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Mods/AlignmentWorld.cs",
+      "line": 28,
+      "test": false,
+      "fragment": "FROM CharacterAlignments",
+      "method": {
+        "name": "Jondo.Unity.Server.Mods.AlignmentWorld.FindPvpCharacters(int, int)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterAlignments",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2EstateSeat.cs",
+      "line": 150,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAlignments",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.EstateSeat.Forget(long)",
+        "line": 136
+      }
+    },
+    {
+      "name": "CharacterAlignments",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 65,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterAlignments",
+      "method": null
+    },
+    {
+      "name": "CharacterAlignments",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 112,
+      "test": true,
+      "fragment": "INSERT INTO CharacterAlignments",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    },
+    {
+      "name": "CharacterAlignments",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 191,
+      "test": true,
+      "fragment": "FROM CharacterAlignments",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_first_world_comes_as_it_is_and_only_once()",
+        "line": 180
+      }
+    },
+    {
+      "name": "CharacterAlignments",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 241,
+      "test": true,
+      "fragment": "FROM CharacterAlignments",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_players_of_a_second_world_join_those_of_the_first()",
+        "line": 217
+      }
+    },
+    {
+      "name": "CharacterAlignments",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/AlmanaxActivityVisibilityTests.cs",
+      "line": 164,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAlignments",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.AlmanaxActivityVisibilityTests.Clean()",
+        "line": 159
+      }
+    },
+    {
+      "name": "CharacterAlignments",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/CharacterIdReuseTests.cs",
+      "line": 102,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAlignments",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.CharacterIdReuseTests.An_id_whose_rows_an_older_deletion_left_is_not_handed_out()",
+        "line": 76
+      }
+    }
+  ]
+}

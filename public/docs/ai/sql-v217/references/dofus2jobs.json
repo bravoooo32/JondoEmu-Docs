@@ -1,0 +1,84 @@
+{
+  "table": "Dofus2Jobs",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Dofus2Jobs",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2JobStore.cs",
+      "line": 25,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Jobs",
+      "method": null
+    },
+    {
+      "name": "Dofus2Jobs",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2JobStore.cs",
+      "line": 46,
+      "test": false,
+      "fragment": "FROM Dofus2Jobs",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2JobStore.Load(long)",
+        "line": 40
+      }
+    },
+    {
+      "name": "Dofus2Jobs",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2JobStore.cs",
+      "line": 64,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2Jobs",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2JobStore.Save(long, Jondo.Unity.Server.Dofus2.Dofus2KnownJob)",
+        "line": 59
+      }
+    },
+    {
+      "name": "Dofus2Jobs",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2JobStore.cs",
+      "line": 75,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2Jobs",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2JobStore.Delete(long, int)",
+        "line": 70
+      }
+    },
+    {
+      "name": "Dofus2Jobs",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 73,
+      "test": true,
+      "fragment": "CREATE TABLE Dofus2Jobs",
+      "method": null
+    },
+    {
+      "name": "Dofus2Jobs",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 124,
+      "test": true,
+      "fragment": "INSERT INTO Dofus2Jobs",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    },
+    {
+      "name": "Dofus2Jobs",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 238,
+      "test": true,
+      "fragment": "FROM Dofus2Jobs",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_players_of_a_second_world_join_those_of_the_first()",
+        "line": 217
+      }
+    }
+  ]
+}

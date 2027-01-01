@@ -26,6 +26,8 @@ El PNJ no aparece, no se abre su diálogo o la visibilidad difiere entre persona
 ## Datos y persistencia
 `NpcSpawns`, `NpcTemplates`
 
+SQL V217: [NpcSpawns](../../sql-v217/tables/npcspawns.md) · [NpcTemplates](../../sql-v217/tables/npctemplates.md)
+
 
 ## Pruebas candidatas (no ejecutadas)
 - [Jondo.Unity.Tests/Quests/BrotherhoodQuestNpcVisibilityTests.cs:19](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Quests/BrotherhoodQuestNpcVisibilityTests.cs#L19) — Feca_appears

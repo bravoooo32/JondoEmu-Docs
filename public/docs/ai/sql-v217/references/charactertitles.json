@@ -1,0 +1,162 @@
+{
+  "table": "CharacterTitles",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterTitles",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/EarnedWardrobe.cs",
+      "line": 89,
+      "test": false,
+      "fragment": "FROM CharacterTitles",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EarnedWardrobe.Read(Microsoft.Data.Sqlite.SqliteConnection, long, System.DateTimeOffset)",
+        "line": 72
+      }
+    },
+    {
+      "name": "CharacterTitles",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GargandiasWeek.cs",
+      "line": 162,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO CharacterTitles",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GargandiasWeek.Pay(Microsoft.Data.Sqlite.SqliteConnection, long, long, long, long, long)",
+        "line": 136
+      }
+    },
+    {
+      "name": "CharacterTitles",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/OsatopiaDeck.cs",
+      "line": 243,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO CharacterTitles",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.OsatopiaDeck.UseDiploma(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item)",
+        "line": 233
+      }
+    },
+    {
+      "name": "CharacterTitles",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Titles.cs",
+      "line": 62,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterTitles",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Titles.InitializeOwnership()",
+        "line": 54
+      }
+    },
+    {
+      "name": "CharacterTitles",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Titles.cs",
+      "line": 67,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO CharacterTitles",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Titles.InitializeOwnership()",
+        "line": 54
+      }
+    },
+    {
+      "name": "CharacterTitles",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Titles.cs",
+      "line": 88,
+      "test": false,
+      "fragment": "FROM CharacterTitles",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Titles.Knows(long, int)",
+        "line": 80
+      }
+    },
+    {
+      "name": "CharacterTitles",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Titles.cs",
+      "line": 114,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO CharacterTitles",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Titles.Grant(long, System.Collections.Generic.IEnumerable<int>)",
+        "line": 101
+      }
+    },
+    {
+      "name": "CharacterTitles",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Titles.cs",
+      "line": 137,
+      "test": false,
+      "fragment": "FROM CharacterTitles",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Titles.OwnedBy(long)",
+        "line": 128
+      }
+    },
+    {
+      "name": "CharacterTitles",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/QuestTitleRewardTests.cs",
+      "line": 105,
+      "test": true,
+      "fragment": "DELETE FROM CharacterTitles",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.QuestTitleRewardTests.Clean()",
+        "line": 96
+      }
+    },
+    {
+      "name": "CharacterTitles",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TheEndOrTheBeginningTests.cs",
+      "line": 183,
+      "test": true,
+      "fragment": "DELETE FROM CharacterTitles",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TheEndOrTheBeginningTests.Clean()",
+        "line": 178
+      }
+    },
+    {
+      "name": "CharacterTitles",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/ProgressionFlowTests.cs",
+      "line": 299,
+      "test": true,
+      "fragment": "DELETE FROM CharacterTitles",
+      "method": {
+        "name": "Clean()",
+        "line": 292
+      }
+    },
+    {
+      "name": "CharacterTitles",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/EarnedWardrobeTests.cs",
+      "line": 18,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterTitles",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.EarnedWardrobeTests.Podium_ornaments_expire_without_losing_permanent_awards()",
+        "line": 11
+      }
+    },
+    {
+      "name": "CharacterTitles",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/EarnedWardrobeTests.cs",
+      "line": 19,
+      "test": true,
+      "fragment": "INSERT INTO CharacterTitles",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.EarnedWardrobeTests.Podium_ornaments_expire_without_losing_permanent_awards()",
+        "line": 11
+      }
+    }
+  ]
+}

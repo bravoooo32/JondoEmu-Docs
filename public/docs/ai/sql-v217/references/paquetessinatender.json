@@ -1,0 +1,78 @@
+{
+  "table": "PaquetesSinAtender",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "PaquetesSinAtender",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Network/UnknownPackets.cs",
+      "line": 235,
+      "test": false,
+      "fragment": "INSERT INTO PaquetesSinAtender",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.UnknownPackets.Guardar(Jondo.Unity.Server.Network.UnknownPackets.Row)",
+        "line": 223
+      }
+    },
+    {
+      "name": "PaquetesSinAtender",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Network/UnknownPackets.cs",
+      "line": 268,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS PaquetesSinAtender",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.UnknownPackets.PrepararBase(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 262
+      }
+    },
+    {
+      "name": "PaquetesSinAtender",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Network/UnknownPackets.cs",
+      "line": 283,
+      "test": false,
+      "fragment": "CREATE UNIQUE INDEX IF NOT EXISTS idx_paquetes_forma ON PaquetesSinAtender (Opcode, RootField, Kind, Signature)",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.UnknownPackets.PrepararBase(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 262
+      }
+    },
+    {
+      "name": "PaquetesSinAtender",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Network/UnknownPackets.cs",
+      "line": 343,
+      "test": false,
+      "fragment": "DELETE FROM PaquetesSinAtender",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.UnknownPackets.Initialize()",
+        "line": 329
+      }
+    },
+    {
+      "name": "PaquetesSinAtender",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Network/UnknownPackets.cs",
+      "line": 352,
+      "test": false,
+      "fragment": "FROM PaquetesSinAtender",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.UnknownPackets.Initialize()",
+        "line": 329
+      }
+    },
+    {
+      "name": "PaquetesSinAtender",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/PacketObservations.cs",
+      "line": 111,
+      "test": false,
+      "fragment": "FROM PaquetesSinAtender",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.PacketObservations.LoadServerTable(string)",
+        "line": 100
+      }
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "name": "HavenBag",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "CharacterId",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "ThemeId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "1",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": []
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "ThemeId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "1",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+          "line": 49,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.HavenBagStore.Initialize()",
+            "line": 40
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "ThemeId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+          "line": 428,
+          "method": {
+            "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Haven_bag_unlocks_import_existing_decorations_and_refuse_a_second_theme_purchase()",
+            "line": 424
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 14,
+  "sampleReferences": [
+    {
+      "name": "HavenBag",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+      "line": 170,
+      "test": false,
+      "fragment": "FROM HavenBag",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagStore.CurrentRoom(long)",
+        "line": 162
+      }
+    },
+    {
+      "name": "HavenBag",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+      "line": 189,
+      "test": false,
+      "fragment": "FROM HavenBag",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagStore.EntryOf(long)",
+        "line": 182
+      }
+    },
+    {
+      "name": "HavenBag",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+      "line": 225,
+      "test": false,
+      "fragment": "FROM HavenBag",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagStore.SharedOf(long)",
+        "line": 218
+      }
+    },
+    {
+      "name": "HavenBag",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+      "line": 202,
+      "test": false,
+      "fragment": "INSERT INTO HavenBag",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagStore.SetEntry(long, long, int)",
+        "line": 201
+      }
+    },
+    {
+      "name": "HavenBag",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+      "line": 237,
+      "test": false,
+      "fragment": "INSERT INTO HavenBag",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagStore.SetShared(long, int)",
+        "line": 236
+      }
+    },
+    {
+      "name": "HavenBag",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+      "line": 242,
+      "test": false,
+      "fragment": "INSERT INTO HavenBag",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagStore.SetCurrentRoom(long, int)",
+        "line": 241
+      }
+    },
+    {
+      "name": "HavenBag",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+      "line": 49,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS HavenBag",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagStore.Initialize()",
+        "line": 40
+      }
+    },
+    {
+      "name": "HavenBag",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+      "line": 86,
+      "test": false,
+      "fragment": "ALTER TABLE HavenBag",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagStore.Initialize()",
+        "line": 40
+      }
+    },
+    {
+      "name": "HavenBag",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+      "line": 86,
+      "test": false,
+      "fragment": "ADD COLUMN {column} {type}",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagStore.Initialize()",
+        "line": 40
+      }
+    },
+    {
+      "name": "HavenBag",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 428,
+      "test": true,
+      "fragment": "CREATE TABLE HavenBag",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Haven_bag_unlocks_import_existing_decorations_and_refuse_a_second_theme_purchase()",
+        "line": 424
+      }
+    },
+    {
+      "name": "HavenBag",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 431,
+      "test": true,
+      "fragment": "INSERT INTO HavenBag",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Haven_bag_unlocks_import_existing_decorations_and_refuse_a_second_theme_purchase()",
+        "line": 424
+      }
+    },
+    {
+      "name": "HavenBag",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/HavenBagHarvestTests.cs",
+      "line": 207,
+      "test": true,
+      "fragment": "DELETE FROM HavenBag",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.HavenBagHarvestTests.Forget()",
+        "line": 199
+      }
+    }
+  ],
+  "fullReferences": "../references/havenbag.json",
+  "lifecycle": []
+}

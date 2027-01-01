@@ -1,0 +1,331 @@
+{
+  "name": "AccountServiceQuotes",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Kind",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ArticleId",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Currency",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Amount",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CreatedUtc",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ExpiresUtc",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "PayerCharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Parameters",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Fingerprint",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ReservedName",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ReceiptId",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_AccountServiceQuotes_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "Id"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+          "line": 69,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.AccountServicesStore.Open()",
+            "line": 55
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Kind",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ReceiptId",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Parameters",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+          "line": 216,
+          "method": {
+            "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.CreateWorld()",
+            "line": 202
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 14,
+  "sampleReferences": [
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AccountPublicIdentity.cs",
+      "line": 113,
+      "test": false,
+      "fragment": "FROM AccountServiceQuotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountPublicIdentity.ProtectedNickname(string)",
+        "line": 96
+      }
+    },
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 369,
+      "test": false,
+      "fragment": "FROM AccountServiceQuotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.ValidateNickname(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, string, string, System.DateTimeOffset, bool)",
+        "line": 334
+      }
+    },
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 471,
+      "test": false,
+      "fragment": "FROM AccountServiceQuotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.ReadQuote(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long, string)",
+        "line": 467
+      }
+    },
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 169,
+      "test": false,
+      "fragment": "UPDATE AccountServiceQuotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.Quote(long, string, string, string?, long, string?, long)",
+        "line": 138
+      }
+    },
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 188,
+      "test": false,
+      "fragment": "INSERT INTO AccountServiceQuotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.Quote(long, string, string, string?, long, string?, long)",
+        "line": 138
+      }
+    },
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 276,
+      "test": false,
+      "fragment": "UPDATE AccountServiceQuotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.Purchase(long, string, string, long, long)",
+        "line": 224
+      }
+    },
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 69,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountServiceQuotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.Open()",
+        "line": 55
+      }
+    },
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 74,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_AccountServiceQuotes_Reservation ON AccountServiceQuotes(ReservedName,ExpiresUtc)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.Open()",
+        "line": 55
+      }
+    },
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 50,
+      "test": true,
+      "fragment": "INSERT INTO AccountServiceQuotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_characters_exchange_archives_and_pending_quotes_atomically()",
+        "line": 26
+      }
+    },
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 77,
+      "test": true,
+      "fragment": "FROM AccountServiceQuotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_characters_exchange_archives_and_pending_quotes_atomically()",
+        "line": 26
+      }
+    },
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 216,
+      "test": true,
+      "fragment": "CREATE TABLE AccountServiceQuotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.CreateWorld()",
+        "line": 202
+      }
+    }
+  ],
+  "fullReferences": "../references/accountservicequotes.json",
+  "lifecycle": []
+}

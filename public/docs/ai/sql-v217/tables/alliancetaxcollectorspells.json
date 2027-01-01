@@ -1,0 +1,80 @@
+{
+  "name": "AllianceTaxCollectorSpells",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AllianceId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Slot",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "SpellLevelId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_AllianceTaxCollectorSpells_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "AllianceId",
+              "Slot"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+          "line": 90,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 58
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 1,
+  "sampleReferences": [
+    {
+      "name": "AllianceTaxCollectorSpells",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+      "line": 90,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AllianceTaxCollectorSpells",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 58
+      }
+    }
+  ],
+  "fullReferences": "../references/alliancetaxcollectorspells.json",
+  "lifecycle": []
+}

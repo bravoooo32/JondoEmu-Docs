@@ -1,0 +1,78 @@
+{
+  "table": "MapTemplates",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "MapTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/MapManager.cs",
+      "line": 249,
+      "test": false,
+      "fragment": "JOIN MapTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.MapManager.Load(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 232
+      }
+    },
+    {
+      "name": "MapTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+      "line": 43,
+      "test": false,
+      "fragment": "FROM MapTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MobSpawnManager.LoadIncarnam(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 37
+      }
+    },
+    {
+      "name": "MapTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+      "line": 114,
+      "test": false,
+      "fragment": "FROM MapTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MobSpawnManager.MapasSinMonstruos(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 74
+      }
+    },
+    {
+      "name": "MapTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+      "line": 163,
+      "test": false,
+      "fragment": "FROM MapTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MobSpawnManager.MapasSinMonstruos(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 74
+      }
+    },
+    {
+      "name": "MapTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+      "line": 183,
+      "test": false,
+      "fragment": "JOIN MapTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MobSpawnManager.MapasSinMonstruos(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 74
+      }
+    },
+    {
+      "name": "MapTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/MonsterAggression.cs",
+      "line": 112,
+      "test": false,
+      "fragment": "FROM MapTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MonsterAggression.ReadMap(long)",
+        "line": 105
+      }
+    }
+  ]
+}

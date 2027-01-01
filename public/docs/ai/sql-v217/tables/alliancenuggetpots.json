@@ -1,0 +1,109 @@
+{
+  "name": "AllianceNuggetPots",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AllianceId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Pot",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/AllianceNuggets.cs",
+          "line": 218,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.AllianceNuggets.EnsureTables()",
+            "line": 209
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "name": "AllianceNuggetPots",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AllianceNuggets.cs",
+      "line": 100,
+      "test": false,
+      "fragment": "FROM AllianceNuggetPots",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceNuggets.TryTake(long, long)",
+        "line": 85
+      }
+    },
+    {
+      "name": "AllianceNuggetPots",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AllianceNuggets.cs",
+      "line": 172,
+      "test": false,
+      "fragment": "FROM AllianceNuggetPots",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceNuggets.LooseOf(long)",
+        "line": 171
+      }
+    },
+    {
+      "name": "AllianceNuggetPots",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AllianceNuggets.cs",
+      "line": 48,
+      "test": false,
+      "fragment": "INSERT INTO AllianceNuggetPots",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceNuggets.Add(long, long)",
+        "line": 43
+      }
+    },
+    {
+      "name": "AllianceNuggetPots",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AllianceNuggets.cs",
+      "line": 126,
+      "test": false,
+      "fragment": "UPDATE AllianceNuggetPots",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceNuggets.TryTake(long, long)",
+        "line": 85
+      }
+    },
+    {
+      "name": "AllianceNuggetPots",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/AllianceNuggets.cs",
+      "line": 218,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AllianceNuggetPots",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceNuggets.EnsureTables()",
+        "line": 209
+      }
+    }
+  ],
+  "fullReferences": "../references/alliancenuggetpots.json",
+  "lifecycle": []
+}

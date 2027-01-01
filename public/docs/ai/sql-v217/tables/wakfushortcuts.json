@@ -1,0 +1,140 @@
+{
+  "name": "WakfuShortcuts",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Character",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Place",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Kind",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Uid",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Picture",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_WakfuShortcuts_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "Character",
+              "Place"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Builds/ShortcutHandler.cs",
+          "line": 23,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Builds.SqliteShortcuts.SqliteShortcuts(string)",
+            "line": 19
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "WakfuShortcuts",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Builds/ShortcutHandler.cs",
+      "line": 30,
+      "test": false,
+      "fragment": "FROM WakfuShortcuts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Builds.SqliteShortcuts.Of(long)",
+        "line": 26
+      }
+    },
+    {
+      "name": "WakfuShortcuts",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Builds/ShortcutHandler.cs",
+      "line": 44,
+      "test": false,
+      "fragment": "DELETE FROM WakfuShortcuts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Builds.SqliteShortcuts.Change(long, System.Collections.Generic.IEnumerable<int>, System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<int, Jondo.Wakfu.Protocol.Messages.Shortcut>>)",
+        "line": 39
+      }
+    },
+    {
+      "name": "WakfuShortcuts",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Builds/ShortcutHandler.cs",
+      "line": 46,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuShortcuts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Builds.SqliteShortcuts.Change(long, System.Collections.Generic.IEnumerable<int>, System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<int, Jondo.Wakfu.Protocol.Messages.Shortcut>>)",
+        "line": 39
+      }
+    },
+    {
+      "name": "WakfuShortcuts",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Builds/ShortcutHandler.cs",
+      "line": 23,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuShortcuts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Builds.SqliteShortcuts.SqliteShortcuts(string)",
+        "line": 19
+      }
+    }
+  ],
+  "fullReferences": "../references/wakfushortcuts.json",
+  "lifecycle": []
+}

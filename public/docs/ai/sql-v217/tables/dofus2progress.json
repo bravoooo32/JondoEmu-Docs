@@ -1,0 +1,248 @@
+{
+  "name": "Dofus2Progress",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Experience",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Kamas",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "StatsPoints",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "SpellsPoints",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Vitality",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Wisdom",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Strength",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Intelligence",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Chance",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Agility",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Spells",
+            "type": "TEXT",
+            "notNull": true,
+            "default": "''",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Dofus2/Dofus2Progress.cs",
+          "line": 42,
+          "method": null,
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Kamas",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Spells",
+            "type": "TEXT",
+            "notNull": true,
+            "default": "''",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+          "line": 72,
+          "method": null,
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 10,
+  "sampleReferences": [
+    {
+      "name": "Dofus2Progress",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Progress.cs",
+      "line": 64,
+      "test": false,
+      "fragment": "FROM Dofus2Progress",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Progress.Of(Jondo.Unity.Server.DbCharacter)",
+        "line": 56
+      }
+    },
+    {
+      "name": "Dofus2Progress",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Progress.cs",
+      "line": 108,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2Progress",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Progress.Save()",
+        "line": 101
+      }
+    },
+    {
+      "name": "Dofus2Progress",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Progress.cs",
+      "line": 137,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2Progress",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Progress.Delete(long)",
+        "line": 130
+      }
+    },
+    {
+      "name": "Dofus2Progress",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Progress.cs",
+      "line": 42,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Progress",
+      "method": null
+    },
+    {
+      "name": "Dofus2Progress",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2CommerceTests.cs",
+      "line": 170,
+      "test": true,
+      "fragment": "DELETE FROM Dofus2Progress",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2CommerceTests.Dispose()",
+        "line": 154
+      }
+    },
+    {
+      "name": "Dofus2Progress",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2CommerceTests.cs",
+      "line": 603,
+      "test": true,
+      "fragment": "FROM Dofus2Progress",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2CommerceTests.Goods(Jondo.Unity.Tests.Dofus2.Dofus2CommerceTests.Client)",
+        "line": 595
+      }
+    },
+    {
+      "name": "Dofus2Progress",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2EstateSeat.cs",
+      "line": 160,
+      "test": true,
+      "fragment": "DELETE FROM Dofus2Progress",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.EstateSeat.Dispose()",
+        "line": 155
+      }
+    }
+  ],
+  "fullReferences": "../references/dofus2progress.json",
+  "lifecycle": []
+}

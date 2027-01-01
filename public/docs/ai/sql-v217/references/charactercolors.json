@@ -1,0 +1,78 @@
+{
+  "table": "CharacterColors",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterColors",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 34,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterColors",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+        "line": 21
+      }
+    },
+    {
+      "name": "CharacterColors",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 97,
+      "test": true,
+      "fragment": "INSERT INTO CharacterColors",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.CreateArchive(int, int)",
+        "line": 90
+      }
+    },
+    {
+      "name": "CharacterColors",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 241,
+      "test": true,
+      "fragment": "FROM CharacterColors",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Restore_uses_the_original_id_and_preserves_progress_inventory_effects_and_binary_values()",
+        "line": 223
+      }
+    },
+    {
+      "name": "CharacterColors",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 129,
+      "test": true,
+      "fragment": "FROM CharacterColors",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.Real_window_through_json_adapter_persists_both_services_and_replays_a_committed_restoration()",
+        "line": 40
+      }
+    },
+    {
+      "name": "CharacterColors",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 201,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterColors",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.PrivateFixture()",
+        "line": 173
+      }
+    },
+    {
+      "name": "CharacterColors",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 211,
+      "test": true,
+      "fragment": "INSERT INTO CharacterColors",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.PrivateFixture()",
+        "line": 173
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "table": "TaxCollectorItems",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "TaxCollectorItems",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+      "line": 78,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS TaxCollectorItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 58
+      }
+    },
+    {
+      "name": "TaxCollectorItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+      "line": 288,
+      "test": false,
+      "fragment": "DELETE FROM TaxCollectorItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.Delete(Jondo.Unity.Server.Managers.TaxCollectorStore.TaxCollector)",
+        "line": 283
+      }
+    },
+    {
+      "name": "TaxCollectorItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+      "line": 302,
+      "test": false,
+      "fragment": "INSERT INTO TaxCollectorItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.AddItem(Jondo.Unity.Server.Managers.TaxCollectorStore.TaxCollector, int, int)",
+        "line": 296
+      }
+    },
+    {
+      "name": "TaxCollectorItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+      "line": 317,
+      "test": false,
+      "fragment": "FROM TaxCollectorItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.Items(Jondo.Unity.Server.Managers.TaxCollectorStore.TaxCollector)",
+        "line": 311
+      }
+    }
+  ]
+}

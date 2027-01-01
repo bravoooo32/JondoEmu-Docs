@@ -1,0 +1,216 @@
+{
+  "table": "CharacterEmotes",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterEmotes",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Roster.cs",
+      "line": 29,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterEmotes",
+      "method": null
+    },
+    {
+      "name": "CharacterEmotes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Roster.cs",
+      "line": 143,
+      "test": false,
+      "fragment": "FROM CharacterEmotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Roster.EmotesOf(long)",
+        "line": 143
+      }
+    },
+    {
+      "name": "CharacterEmotes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Roster.cs",
+      "line": 152,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO CharacterEmotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Roster.Learn(long, int)",
+        "line": 151
+      }
+    },
+    {
+      "name": "CharacterEmotes",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5721,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterEmotes",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureProgressionTables()",
+        "line": 5698
+      }
+    },
+    {
+      "name": "CharacterEmotes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5814,
+      "test": false,
+      "fragment": "FROM CharacterEmotes",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.LoadEmotes(long)",
+        "line": 5805
+      }
+    },
+    {
+      "name": "CharacterEmotes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5836,
+      "test": false,
+      "fragment": "INSERT INTO CharacterEmotes",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SaveEmote(long, int)",
+        "line": 5827
+      }
+    },
+    {
+      "name": "CharacterEmotes",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 67,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterEmotes",
+      "method": null
+    },
+    {
+      "name": "CharacterEmotes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 113,
+      "test": true,
+      "fragment": "INSERT INTO CharacterEmotes",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    },
+    {
+      "name": "CharacterEmotes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 192,
+      "test": true,
+      "fragment": "FROM CharacterEmotes",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_first_world_comes_as_it_is_and_only_once()",
+        "line": 180
+      }
+    },
+    {
+      "name": "CharacterEmotes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 242,
+      "test": true,
+      "fragment": "FROM CharacterEmotes",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_players_of_a_second_world_join_those_of_the_first()",
+        "line": 217
+      }
+    },
+    {
+      "name": "CharacterEmotes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TheEndOrTheBeginningTests.cs",
+      "line": 183,
+      "test": true,
+      "fragment": "DELETE FROM CharacterEmotes",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TheEndOrTheBeginningTests.Clean()",
+        "line": 178
+      }
+    },
+    {
+      "name": "CharacterEmotes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/VulkaniaBloodTests.cs",
+      "line": 118,
+      "test": true,
+      "fragment": "DELETE FROM CharacterEmotes",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.VulkaniaBloodTests.Clean(long)",
+        "line": 112
+      }
+    },
+    {
+      "name": "CharacterEmotes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/VulkaniaHeroTests.cs",
+      "line": 276,
+      "test": true,
+      "fragment": "DELETE FROM CharacterEmotes",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.VulkaniaHeroTests.Clean(long)",
+        "line": 270
+      }
+    },
+    {
+      "name": "CharacterEmotes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/VulkaniaSafariTests.cs",
+      "line": 183,
+      "test": true,
+      "fragment": "DELETE FROM CharacterEmotes",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.VulkaniaSafariTests.Clean(long)",
+        "line": 177
+      }
+    },
+    {
+      "name": "CharacterEmotes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/EmoteLearningFlowTests.cs",
+      "line": 130,
+      "test": true,
+      "fragment": "DELETE FROM CharacterEmotes",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.EmoteLearningFlowTests.Clean(long)",
+        "line": 123
+      }
+    },
+    {
+      "name": "CharacterEmotes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/EmotePedestalTests.cs",
+      "line": 62,
+      "test": true,
+      "fragment": "DELETE FROM CharacterEmotes",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.EmotePedestalTests.Clean()",
+        "line": 56
+      }
+    },
+    {
+      "name": "CharacterEmotes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/ProgressionFlowTests.cs",
+      "line": 50,
+      "test": true,
+      "fragment": "DELETE FROM CharacterEmotes",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.ProgressionFlowTests.Forget()",
+        "line": 41
+      }
+    },
+    {
+      "name": "CharacterEmotes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/ProgressionPersistenceTests.cs",
+      "line": 34,
+      "test": true,
+      "fragment": "DELETE FROM CharacterEmotes",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.ProgressionPersistenceTests.Forget()",
+        "line": 25
+      }
+    }
+  ]
+}

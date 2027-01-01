@@ -1,0 +1,91 @@
+{
+  "name": "Dofus2HouseVisits",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "HouseId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs",
+          "line": 159,
+          "method": null,
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "Dofus2HouseVisits",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2HouseStore.cs",
+      "line": 111,
+      "test": false,
+      "fragment": "FROM Dofus2HouseVisits",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2HouseStore.VisitOf(long)",
+        "line": 110
+      }
+    },
+    {
+      "name": "Dofus2HouseVisits",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2HouseStore.cs",
+      "line": 114,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Dofus2HouseVisits",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2HouseStore.SaveVisit(long, int)",
+        "line": 113
+      }
+    },
+    {
+      "name": "Dofus2HouseVisits",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs",
+      "line": 159,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2HouseVisits",
+      "method": null
+    },
+    {
+      "name": "Dofus2HouseVisits",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2EstateSeat.cs",
+      "line": 145,
+      "test": true,
+      "fragment": "DELETE FROM Dofus2HouseVisits",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.EstateSeat.Forget(long)",
+        "line": 136
+      }
+    }
+  ],
+  "fullReferences": "../references/dofus2housevisits.json",
+  "lifecycle": []
+}

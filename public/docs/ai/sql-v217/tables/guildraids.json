@@ -1,0 +1,175 @@
+{
+  "name": "GuildRaids",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Uuid",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "GuildId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "RaidId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "BuyerId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "BoughtUtcMs",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "State",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "NoteText",
+            "type": "TEXT",
+            "notNull": true,
+            "default": "''",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "NoteAuthorId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "NoteAuthorName",
+            "type": "TEXT",
+            "notNull": true,
+            "default": "''",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "NoteUtcMs",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Score",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "FinishedUtcMs",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_GuildRaids_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "Uuid"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/GuildRaidBoard.cs",
+          "line": 620,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.GuildRaidStore.Open()",
+            "line": 614
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "GuildRaids",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidBoard.cs",
+      "line": 662,
+      "test": false,
+      "fragment": "FROM GuildRaids",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidStore.LoadAll()",
+        "line": 655
+      }
+    },
+    {
+      "name": "GuildRaids",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidBoard.cs",
+      "line": 730,
+      "test": false,
+      "fragment": "INSERT INTO GuildRaids",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidStore.Save(Jondo.Unity.Server.Managers.GuildRaidBoard.Raid)",
+        "line": 722
+      }
+    },
+    {
+      "name": "GuildRaids",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidBoard.cs",
+      "line": 620,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildRaids",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidStore.Open()",
+        "line": 614
+      }
+    }
+  ],
+  "fullReferences": "../references/guildraids.json",
+  "lifecycle": []
+}

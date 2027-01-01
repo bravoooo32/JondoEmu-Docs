@@ -1,0 +1,191 @@
+{
+  "name": "Dofus2GuildCollectors",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "GuildId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "MapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CellId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "SubArea",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "FirstName",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "LastName",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "HiredBy",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "HirerName",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "HiredAt",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "SafeUntil",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Kamas",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Experience",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+          "line": 135,
+          "method": null,
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "name": "Dofus2GuildCollectors",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 177,
+      "test": false,
+      "fragment": "FROM Dofus2GuildCollectors",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2GuildStore.Load()",
+        "line": 155
+      }
+    },
+    {
+      "name": "Dofus2GuildCollectors",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 323,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2GuildCollectors",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2GuildStore.Hire(long, long, int, int, int, int, long, string, System.DateTime)",
+        "line": 321
+      }
+    },
+    {
+      "name": "Dofus2GuildCollectors",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 335,
+      "test": false,
+      "fragment": "UPDATE Dofus2GuildCollectors",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2GuildStore.Save(Jondo.Unity.Server.Dofus2.Dofus2Collector)",
+        "line": 335
+      }
+    },
+    {
+      "name": "Dofus2GuildCollectors",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 342,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2GuildCollectors",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2GuildStore.Remove(Jondo.Unity.Server.Dofus2.Dofus2Collector)",
+        "line": 339
+      }
+    },
+    {
+      "name": "Dofus2GuildCollectors",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 135,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2GuildCollectors",
+      "method": null
+    }
+  ],
+  "fullReferences": "../references/dofus2guildcollectors.json",
+  "lifecycle": []
+}

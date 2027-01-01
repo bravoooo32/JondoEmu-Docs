@@ -1,0 +1,54 @@
+{
+  "table": "GuildMissionProgress",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "GuildMissionProgress",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildMissions.cs",
+      "line": 266,
+      "test": false,
+      "fragment": "DELETE FROM GuildMissionProgress",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildMissions.Reroll(long, string, System.DateTimeOffset, System.Random, System.Func<bool>)",
+        "line": 237
+      }
+    },
+    {
+      "name": "GuildMissionProgress",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildMissions.cs",
+      "line": 347,
+      "test": false,
+      "fragment": "FROM GuildMissionProgress",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildMissions.StandingsOf(long, long, System.DateTimeOffset)",
+        "line": 340
+      }
+    },
+    {
+      "name": "GuildMissionProgress",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildMissions.cs",
+      "line": 377,
+      "test": false,
+      "fragment": "INSERT INTO GuildMissionProgress",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildMissions.Advance(long, long, Jondo.Unity.Server.Managers.GuildMissions.Drawn, int, System.DateTimeOffset)",
+        "line": 363
+      }
+    },
+    {
+      "name": "GuildMissionProgress",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 208,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildMissionProgress",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    }
+  ]
+}

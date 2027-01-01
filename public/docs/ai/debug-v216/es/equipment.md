@@ -15,6 +15,10 @@ Pruebas candidatas no ejecutadas:
 
 Datos: world.db: CharacterItems.
 
+SQL V217: [CharacterItems](../../sql-v217/tables/characteritems.md)
+
+
+
 Guía detallada V212: [V212](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/topics/es/flow-equipment.md).
 
 [Impacto V214 (opcional)](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/impact/topics/equipment.json).

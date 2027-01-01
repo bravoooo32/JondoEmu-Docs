@@ -1,0 +1,104 @@
+{
+  "name": "GuildTokenWeeks",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Week",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Tokens",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_GuildTokenWeeks_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "Week"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+          "line": 217,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 139
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "GuildTokenWeeks",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildActivity.cs",
+      "line": 221,
+      "test": false,
+      "fragment": "FROM GuildTokenWeeks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildActivity.TokensOf(long, System.DateTimeOffset)",
+        "line": 217
+      }
+    },
+    {
+      "name": "GuildTokenWeeks",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildActivity.cs",
+      "line": 257,
+      "test": false,
+      "fragment": "INSERT INTO GuildTokenWeeks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildActivity.CreditMember(Jondo.Unity.Server.Managers.GuildStore.Guild, long, int, long, System.DateTimeOffset)",
+        "line": 246
+      }
+    },
+    {
+      "name": "GuildTokenWeeks",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 217,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildTokenWeeks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    }
+  ],
+  "fullReferences": "../references/guildtokenweeks.json",
+  "lifecycle": []
+}

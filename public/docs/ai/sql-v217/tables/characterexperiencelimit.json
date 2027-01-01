@@ -1,0 +1,85 @@
+{
+  "name": "CharacterExperienceLimit",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Percent",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/ExperienceLimit.cs",
+          "line": 108,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.ExperienceLimit.EnsureTable()",
+            "line": 99
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "CharacterExperienceLimit",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ExperienceLimit.cs",
+      "line": 89,
+      "test": false,
+      "fragment": "FROM CharacterExperienceLimit",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ExperienceLimit.Read(long)",
+        "line": 82
+      }
+    },
+    {
+      "name": "CharacterExperienceLimit",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ExperienceLimit.cs",
+      "line": 56,
+      "test": false,
+      "fragment": "INSERT INTO CharacterExperienceLimit",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ExperienceLimit.Set(long, int)",
+        "line": 46
+      }
+    },
+    {
+      "name": "CharacterExperienceLimit",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/ExperienceLimit.cs",
+      "line": 108,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterExperienceLimit",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ExperienceLimit.EnsureTable()",
+        "line": 99
+      }
+    }
+  ],
+  "fullReferences": "../references/characterexperiencelimit.json",
+  "lifecycle": []
+}

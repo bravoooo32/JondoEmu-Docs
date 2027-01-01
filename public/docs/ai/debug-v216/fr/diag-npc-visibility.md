@@ -26,6 +26,8 @@ Un PNJ n’apparaît pas, le dialogue est inaccessible ou sa visibilité diffèr
 ## Données et stockage
 `NpcSpawns`, `NpcTemplates`
 
+SQL V217: [NpcSpawns](../../sql-v217/tables/npcspawns.md) · [NpcTemplates](../../sql-v217/tables/npctemplates.md)
+
 
 ## Tests candidats (non exécutés)
 - [Jondo.Unity.Tests/Quests/BrotherhoodQuestNpcVisibilityTests.cs:19](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Quests/BrotherhoodQuestNpcVisibilityTests.cs#L19) — Feca_appears

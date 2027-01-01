@@ -1,0 +1,181 @@
+{
+  "name": "ShopStones",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Owner",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Created",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": "unixepoch()",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Price",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Listed",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Buyer",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Sold",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Quantity",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+          "line": 36,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ShopWallet(string, bool, bool)",
+            "line": 28
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 8,
+  "sampleReferences": [
+    {
+      "name": "ShopStones",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Shop/StoneMarket.cs",
+      "line": 48,
+      "test": false,
+      "fragment": "FROM ShopStones",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Stones(Jondo.Wakfu.Server.Shop.ShopWallet.Session, Jondo.Wakfu.Server.Shop.StoneQuery)",
+        "line": 27
+      }
+    },
+    {
+      "name": "ShopStones",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Shop/StoneMarket.cs",
+      "line": 67,
+      "test": false,
+      "fragment": "FROM ShopStones",
+      "method": {
+        "name": "Average(int)",
+        "line": 65
+      }
+    },
+    {
+      "name": "ShopStones",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 156,
+      "test": false,
+      "fragment": "INSERT INTO ShopStones",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Exchange(Jondo.Wakfu.Server.Shop.ShopRequest)",
+        "line": 86
+      }
+    },
+    {
+      "name": "ShopStones",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Shop/StoneMarket.cs",
+      "line": 40,
+      "test": false,
+      "fragment": "UPDATE ShopStones",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Stones(Jondo.Wakfu.Server.Shop.ShopWallet.Session, Jondo.Wakfu.Server.Shop.StoneQuery)",
+        "line": 27
+      }
+    },
+    {
+      "name": "ShopStones",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Shop/StoneMarket.cs",
+      "line": 41,
+      "test": false,
+      "fragment": "UPDATE ShopStones",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Stones(Jondo.Wakfu.Server.Shop.ShopWallet.Session, Jondo.Wakfu.Server.Shop.StoneQuery)",
+        "line": 27
+      }
+    },
+    {
+      "name": "ShopStones",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 36,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS ShopStones",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ShopWallet(string, bool, bool)",
+        "line": 28
+      }
+    },
+    {
+      "name": "ShopStones",
+      "operation": "INDEX",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 38,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS ShopStonesPrice ON ShopStones(Price,Id)",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ShopWallet(string, bool, bool)",
+        "line": 28
+      }
+    }
+  ],
+  "fullReferences": "../references/shopstones.json",
+  "lifecycle": []
+}

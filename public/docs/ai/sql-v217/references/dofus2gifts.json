@@ -1,0 +1,51 @@
+{
+  "table": "Dofus2Gifts",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Dofus2Gifts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Gifts.cs",
+      "line": 19,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Gifts",
+      "method": null
+    },
+    {
+      "name": "Dofus2Gifts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Gifts.cs",
+      "line": 31,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2Gifts",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Gifts.Offer(long, string, string, params (int Gid, int Quantity)[])",
+        "line": 25
+      }
+    },
+    {
+      "name": "Dofus2Gifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Gifts.cs",
+      "line": 47,
+      "test": false,
+      "fragment": "FROM Dofus2Gifts",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Gifts.Of(long)",
+        "line": 40
+      }
+    },
+    {
+      "name": "Dofus2Gifts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Gifts.cs",
+      "line": 68,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2Gifts",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Gifts.Take(long, int)",
+        "line": 62
+      }
+    }
+  ]
+}

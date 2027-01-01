@@ -1,0 +1,104 @@
+{
+  "name": "WakfuFurniture",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "World",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Copy",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Data",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_WakfuFurniture_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "World",
+              "Copy"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Homes/Furniture.cs",
+          "line": 46,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Homes.SqliteFurniture.SqliteFurniture(string)",
+            "line": 41
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "WakfuFurniture",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Homes/Furniture.cs",
+      "line": 54,
+      "test": false,
+      "fragment": "FROM WakfuFurniture",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Homes.SqliteFurniture.Of(long, long)",
+        "line": 50
+      }
+    },
+    {
+      "name": "WakfuFurniture",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Homes/Furniture.cs",
+      "line": 64,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuFurniture",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Homes.SqliteFurniture.Save(long, long, System.Collections.Generic.IReadOnlyList<Jondo.Wakfu.Server.Homes.PlacedFurniture>)",
+        "line": 60
+      }
+    },
+    {
+      "name": "WakfuFurniture",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Homes/Furniture.cs",
+      "line": 46,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuFurniture",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Homes.SqliteFurniture.SqliteFurniture(string)",
+        "line": 41
+      }
+    }
+  ],
+  "fullReferences": "../references/wakfufurniture.json",
+  "lifecycle": []
+}

@@ -1,0 +1,42 @@
+{
+  "table": "Dofus2ChatChannels",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Dofus2ChatChannels",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2ChatChannels.cs",
+      "line": 46,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2ChatChannels",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2ChatChannels.Connect()",
+        "line": 41
+      }
+    },
+    {
+      "name": "Dofus2ChatChannels",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2ChatChannels.cs",
+      "line": 57,
+      "test": false,
+      "fragment": "FROM Dofus2ChatChannels",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2ChatChannels.Read(long)",
+        "line": 51
+      }
+    },
+    {
+      "name": "Dofus2ChatChannels",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2ChatChannels.cs",
+      "line": 67,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Dofus2ChatChannels",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2ChatChannels.Write(long, System.Collections.Generic.HashSet<uint>)",
+        "line": 63
+      }
+    }
+  ]
+}

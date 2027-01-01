@@ -1,0 +1,108 @@
+{
+  "table": "Dofus2BidLots",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Dofus2BidLots",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2BidHouses.cs",
+      "line": 89,
+      "test": false,
+      "fragment": "FROM Dofus2BidLots",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2BidHouses.Lots.get",
+        "line": 85
+      }
+    },
+    {
+      "name": "Dofus2BidLots",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2BidHouses.cs",
+      "line": 105,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Dofus2BidLots",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2BidHouses.Write(Jondo.Unity.Server.Dofus2.Dofus2BidHouses.Lot)",
+        "line": 104
+      }
+    },
+    {
+      "name": "Dofus2BidLots",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2BidHouses.cs",
+      "line": 113,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2BidLots",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2BidHouses.Remove(Jondo.Unity.Server.Dofus2.Dofus2BidHouses.Lot)",
+        "line": 109
+      }
+    },
+    {
+      "name": "Dofus2BidLots",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs",
+      "line": 222,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2BidLots",
+      "method": null
+    },
+    {
+      "name": "Dofus2BidLots",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2CommerceTests.cs",
+      "line": 164,
+      "test": true,
+      "fragment": "FROM Dofus2BidLots",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2CommerceTests.Dispose()",
+        "line": 154
+      }
+    },
+    {
+      "name": "Dofus2BidLots",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2CommerceTests.cs",
+      "line": 165,
+      "test": true,
+      "fragment": "DELETE FROM Dofus2BidLots",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2CommerceTests.Dispose()",
+        "line": 154
+      }
+    },
+    {
+      "name": "Dofus2BidLots",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 83,
+      "test": true,
+      "fragment": "CREATE TABLE Dofus2BidLots",
+      "method": null
+    },
+    {
+      "name": "Dofus2BidLots",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 130,
+      "test": true,
+      "fragment": "INSERT INTO Dofus2BidLots",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    },
+    {
+      "name": "Dofus2BidLots",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 158,
+      "test": true,
+      "fragment": "FROM Dofus2BidLots",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.NothingHangs()",
+        "line": 148
+      }
+    }
+  ]
+}

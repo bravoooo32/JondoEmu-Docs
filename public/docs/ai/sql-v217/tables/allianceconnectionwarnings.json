@@ -1,0 +1,89 @@
+{
+  "name": "AllianceConnectionWarnings",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+          "line": 159,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.AllianceStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 99
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "AllianceConnectionWarnings",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 777,
+      "test": false,
+      "fragment": "FROM AllianceConnectionWarnings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.WarnsOnConnection(long)",
+        "line": 773
+      }
+    },
+    {
+      "name": "AllianceConnectionWarnings",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 787,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO AllianceConnectionWarnings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.SetWarnsOnConnection(long, bool)",
+        "line": 782
+      }
+    },
+    {
+      "name": "AllianceConnectionWarnings",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 788,
+      "test": false,
+      "fragment": "DELETE FROM AllianceConnectionWarnings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.SetWarnsOnConnection(long, bool)",
+        "line": 782
+      }
+    },
+    {
+      "name": "AllianceConnectionWarnings",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 159,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AllianceConnectionWarnings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 99
+      }
+    }
+  ],
+  "fullReferences": "../references/allianceconnectionwarnings.json",
+  "lifecycle": []
+}

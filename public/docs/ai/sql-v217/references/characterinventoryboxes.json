@@ -1,0 +1,114 @@
+{
+  "table": "CharacterInventoryBoxes",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterInventoryBoxes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/InventoryBoxesMigrationTests.cs",
+      "line": 15,
+      "test": true,
+      "fragment": "INSERT INTO CharacterInventoryBoxes",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.InventoryBoxesMigrationTests.It_is_applied_once_and_keeps_what_was_saved_since()",
+        "line": 10
+      }
+    },
+    {
+      "name": "CharacterInventoryBoxes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/InventoryBoxesMigrationTests.cs",
+      "line": 17,
+      "test": true,
+      "fragment": "FROM CharacterInventoryBoxes",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.InventoryBoxesMigrationTests.It_is_applied_once_and_keeps_what_was_saved_since()",
+        "line": 10
+      }
+    },
+    {
+      "name": "CharacterInventoryBoxes",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Database/Migrations/InventoryBoxesMigration.cs",
+      "line": 32,
+      "test": false,
+      "fragment": "CREATE TABLE CharacterInventoryBoxes",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.InventoryBoxesMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 16
+      }
+    },
+    {
+      "name": "CharacterInventoryBoxes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/InventoryBoxes.cs",
+      "line": 29,
+      "test": false,
+      "fragment": "FROM CharacterInventoryBoxes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.InventoryBoxes.Of(long)",
+        "line": 21
+      }
+    },
+    {
+      "name": "CharacterInventoryBoxes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/InventoryBoxes.cs",
+      "line": 56,
+      "test": false,
+      "fragment": "INSERT INTO CharacterInventoryBoxes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.InventoryBoxes.Create(long, string, int)",
+        "line": 49
+      }
+    },
+    {
+      "name": "CharacterInventoryBoxes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/InventoryBoxes.cs",
+      "line": 57,
+      "test": false,
+      "fragment": "FROM CharacterInventoryBoxes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.InventoryBoxes.Create(long, string, int)",
+        "line": 49
+      }
+    },
+    {
+      "name": "CharacterInventoryBoxes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/InventoryBoxes.cs",
+      "line": 71,
+      "test": false,
+      "fragment": "UPDATE CharacterInventoryBoxes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.InventoryBoxes.Update(long, string, string, int)",
+        "line": 66
+      }
+    },
+    {
+      "name": "CharacterInventoryBoxes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/InventoryBoxes.cs",
+      "line": 86,
+      "test": false,
+      "fragment": "DELETE FROM CharacterInventoryBoxes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.InventoryBoxes.Delete(long, string)",
+        "line": 79
+      }
+    },
+    {
+      "name": "CharacterInventoryBoxes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/InventoryBoxes.cs",
+      "line": 106,
+      "test": false,
+      "fragment": "FROM CharacterInventoryBoxes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.InventoryBoxes.Move(long, System.Collections.Generic.IEnumerable<(int Item, string Box)>, string)",
+        "line": 100
+      }
+    }
+  ]
+}

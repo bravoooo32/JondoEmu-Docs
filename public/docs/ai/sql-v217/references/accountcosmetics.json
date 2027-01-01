@@ -1,0 +1,90 @@
+{
+  "table": "AccountCosmetics",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "AccountCosmetics",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/CosmeticCollection.cs",
+      "line": 55,
+      "test": false,
+      "fragment": "FROM AccountCosmetics",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CosmeticCollection.Of(long)",
+        "line": 46
+      }
+    },
+    {
+      "name": "AccountCosmetics",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/CosmeticCollection.cs",
+      "line": 85,
+      "test": false,
+      "fragment": "INSERT INTO AccountCosmetics",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CosmeticCollection.Add(long, int, string)",
+        "line": 76
+      }
+    },
+    {
+      "name": "AccountCosmetics",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/CosmeticCollection.cs",
+      "line": 111,
+      "test": false,
+      "fragment": "DELETE FROM AccountCosmetics",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CosmeticCollection.Take(long, int)",
+        "line": 102
+      }
+    },
+    {
+      "name": "AccountCosmetics",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/CosmeticCollection.cs",
+      "line": 131,
+      "test": false,
+      "fragment": "DELETE FROM AccountCosmetics",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CosmeticCollection.Forget(long)",
+        "line": 124
+      }
+    },
+    {
+      "name": "AccountCosmetics",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/CosmeticCollection.cs",
+      "line": 149,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountCosmetics",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CosmeticCollection.EnsureTable()",
+        "line": 141
+      }
+    },
+    {
+      "name": "AccountCosmetics",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/CosmeticCollection.cs",
+      "line": 152,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_AccountCosmetics_Account ON AccountCosmetics (AccountId)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CosmeticCollection.EnsureTable()",
+        "line": 141
+      }
+    },
+    {
+      "name": "AccountCosmetics",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/CosmeticCollection.cs",
+      "line": 155,
+      "test": false,
+      "fragment": "FROM AccountCosmetics",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CosmeticCollection.EnsureTable()",
+        "line": 141
+      }
+    }
+  ]
+}

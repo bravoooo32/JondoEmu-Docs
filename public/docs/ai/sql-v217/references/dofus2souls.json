@@ -1,0 +1,87 @@
+{
+  "table": "Dofus2Souls",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Dofus2Souls",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Souls.cs",
+      "line": 147,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Souls",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Souls.Connect()",
+        "line": 141
+      }
+    },
+    {
+      "name": "Dofus2Souls",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Souls.cs",
+      "line": 161,
+      "test": false,
+      "fragment": "FROM Dofus2Souls",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Souls.Read(long)",
+        "line": 153
+      }
+    },
+    {
+      "name": "Dofus2Souls",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Souls.cs",
+      "line": 183,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Dofus2Souls",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Souls.Store(long, Jondo.Unity.Server.Dofus2.Dofus2Souls.Soul)",
+        "line": 175
+      }
+    },
+    {
+      "name": "Dofus2Souls",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2EstateSeat.cs",
+      "line": 159,
+      "test": true,
+      "fragment": "DELETE FROM Dofus2Souls",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.EstateSeat.Dispose()",
+        "line": 155
+      }
+    },
+    {
+      "name": "Dofus2Souls",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 78,
+      "test": true,
+      "fragment": "CREATE TABLE Dofus2Souls",
+      "method": null
+    },
+    {
+      "name": "Dofus2Souls",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 126,
+      "test": true,
+      "fragment": "INSERT INTO Dofus2Souls",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    },
+    {
+      "name": "Dofus2Souls",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 240,
+      "test": true,
+      "fragment": "FROM Dofus2Souls",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_players_of_a_second_world_join_those_of_the_first()",
+        "line": 217
+      }
+    }
+  ]
+}

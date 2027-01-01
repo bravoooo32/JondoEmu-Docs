@@ -1,0 +1,141 @@
+{
+  "name": "DreamRecords",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Dreamer",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Intensity",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Waves",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Turn",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "DoneMs",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/Ladders.cs",
+          "line": 236,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.Ladders.Open()",
+            "line": 229
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "name": "DreamRecords",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Ladders.cs",
+      "line": 208,
+      "test": false,
+      "fragment": "FROM DreamRecords",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Ladders.AllDreamRecords()",
+        "line": 201
+      }
+    },
+    {
+      "name": "DreamRecords",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Ladders.cs",
+      "line": 219,
+      "test": false,
+      "fragment": "FROM DreamRecords",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Ladders.ReadDream(Microsoft.Data.Sqlite.SqliteConnection, long)",
+        "line": 215
+      }
+    },
+    {
+      "name": "DreamRecords",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Ladders.cs",
+      "line": 163,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO DreamRecords",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Ladders.RecordDream(System.Collections.Generic.IEnumerable<Jondo.Unity.Server.Managers.Ladders.DreamRecord>)",
+        "line": 151
+      }
+    },
+    {
+      "name": "DreamRecords",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Ladders.cs",
+      "line": 195,
+      "test": false,
+      "fragment": "DELETE FROM DreamRecords",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Ladders.EraseDream(long)",
+        "line": 189
+      }
+    },
+    {
+      "name": "DreamRecords",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Ladders.cs",
+      "line": 236,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS DreamRecords",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Ladders.Open()",
+        "line": 229
+      }
+    }
+  ],
+  "fullReferences": "../references/dreamrecords.json",
+  "lifecycle": []
+}

@@ -1,0 +1,34 @@
+# WakfuArtisans — SQL / SQLite
+
+Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5. Evidence: **code-ddl**. [JSON](./wakfuartisans.json) | [all static SQL references](../references/wakfuartisans.json).
+
+## Static CREATE TABLE variants
+Each literal was parsed by SQLite in isolation. These are declarations, not executed server migrations. Test-only definitions are not production proof.
+
+### Non-test source
+- CREATE — [Jondo.Wakfu.Server/Crafts/SqliteCrafts.cs:35](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Wakfu.Server/Crafts/SqliteCrafts.cs#L35) — `Jondo.Wakfu.Server.Crafts.SqliteCrafts.SqliteCrafts(string)`
+
+| Column | Type | NOT NULL flag | PK position | Default |
+|---|---|---|---|---|
+| Account | INTEGER | yes | 1 | — |
+| Craft | INTEGER | yes | 2 | — |
+| Works | INTEGER | yes | — | — |
+| FromLevel | INTEGER | yes | — | — |
+
+Foreign keys: none in this schema
+
+Indexes: sqlite_autoindex_WakfuArtisans_1 (Account, Craft) UNIQUE
+
+## Static SQL read/write/migration candidates (3)
+- READ — [Jondo.Wakfu.Server/Crafts/SqliteCrafts.cs:71](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Wakfu.Server/Crafts/SqliteCrafts.cs#L71) — `Jondo.Wakfu.Server.Crafts.SqliteCrafts.RulesOf(long)` — `FROM WakfuArtisans`
+- WRITE — [Jondo.Wakfu.Server/Crafts/SqliteCrafts.cs:84](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Wakfu.Server/Crafts/SqliteCrafts.cs#L84) — `Jondo.Wakfu.Server.Crafts.SqliteCrafts.SetRule(long, int, Jondo.Wakfu.Protocol.Messages.ArtisanRule)` — `INSERT OR REPLACE INTO WakfuArtisans`
+- DDL — [Jondo.Wakfu.Server/Crafts/SqliteCrafts.cs:35](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Wakfu.Server/Crafts/SqliteCrafts.cs#L35) — `Jondo.Wakfu.Server.Crafts.SqliteCrafts.SqliteCrafts(string)` — `CREATE TABLE IF NOT EXISTS WakfuArtisans`
+
+Only a bounded sample. A source location is not proof of execution or database ownership. Tests listed are candidates, not run.
+
+## Read-only diagnosis
+```sql
+PRAGMA table_info("WakfuArtisans");
+SELECT COUNT(*) FROM "WakfuArtisans";
+```
+Compare schema to the actual running-version database; do not infer the effective schema from a CREATE IF NOT EXISTS declaration. Back up before any write, inspect migrations and content loaders, and never write without verifying IDs, constraints, and the intended data source.

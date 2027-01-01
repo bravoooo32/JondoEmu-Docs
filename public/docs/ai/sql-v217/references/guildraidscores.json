@@ -1,0 +1,102 @@
+{
+  "table": "GuildRaidScores",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "GuildRaidScores",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 239,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildRaidScores",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    },
+    {
+      "name": "GuildRaidScores",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 298,
+      "test": false,
+      "fragment": "ALTER TABLE GuildRaidScores",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    },
+    {
+      "name": "GuildRaidScores",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 298,
+      "test": false,
+      "fragment": "ADD BestDurationMs INTEGER NOT NULL DEFAULT 0",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    },
+    {
+      "name": "GuildRaidScores",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1195,
+      "test": false,
+      "fragment": "FROM GuildRaidScores",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.RecordRaidScore(long, int, long, System.DateTimeOffset, long, System.Collections.Generic.IReadOnlyList<long>)",
+        "line": 1186
+      }
+    },
+    {
+      "name": "GuildRaidScores",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1206,
+      "test": false,
+      "fragment": "INSERT INTO GuildRaidScores",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.RecordRaidScore(long, int, long, System.DateTimeOffset, long, System.Collections.Generic.IReadOnlyList<long>)",
+        "line": 1186
+      }
+    },
+    {
+      "name": "GuildRaidScores",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1244,
+      "test": false,
+      "fragment": "FROM GuildRaidScores",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.BestRaidScore(long, int, System.DateTimeOffset)",
+        "line": 1240
+      }
+    },
+    {
+      "name": "GuildRaidScores",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1266,
+      "test": false,
+      "fragment": "FROM GuildRaidScores",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.Ladder(int, System.DateTimeOffset, int)",
+        "line": 1260
+      }
+    },
+    {
+      "name": "GuildRaidScores",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1307,
+      "test": false,
+      "fragment": "FROM GuildRaidScores",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.LadderCount(int, System.DateTimeOffset)",
+        "line": 1303
+      }
+    }
+  ]
+}

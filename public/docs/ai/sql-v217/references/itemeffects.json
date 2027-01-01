@@ -1,0 +1,102 @@
+{
+  "table": "ItemEffects",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "ItemEffects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 3732,
+      "test": false,
+      "fragment": "FROM ItemEffects",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EffectsOfTemplate(Microsoft.Data.Sqlite.SqliteConnection, int)",
+        "line": 3708
+      }
+    },
+    {
+      "name": "ItemEffects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4412,
+      "test": false,
+      "fragment": "FROM ItemEffects",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.GetItemEffectsData(System.Collections.Generic.List<long>)",
+        "line": 4400
+      }
+    },
+    {
+      "name": "ItemEffects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/NpcShops.cs",
+      "line": 222,
+      "test": false,
+      "fragment": "FROM ItemEffects",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.NpcShops.LoadEffects(System.Collections.Generic.HashSet<int>)",
+        "line": 211
+      }
+    },
+    {
+      "name": "ItemEffects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/RaidTreasures.cs",
+      "line": 103,
+      "test": false,
+      "fragment": "FROM ItemEffects",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.RaidTreasures.Read()",
+        "line": 93
+      }
+    },
+    {
+      "name": "ItemEffects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ResourceProtectors.cs",
+      "line": 134,
+      "test": false,
+      "fragment": "FROM ItemEffects",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ResourceProtectors.Load()",
+        "line": 105
+      }
+    },
+    {
+      "name": "ItemEffects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Combat/WeaponCatalogueTests.cs",
+      "line": 48,
+      "test": true,
+      "fragment": "FROM ItemEffects",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.WeaponCatalogueTests.Catalogue()",
+        "line": 32
+      }
+    },
+    {
+      "name": "ItemEffects",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/CollectorPrismPresenceTests.cs",
+      "line": 330,
+      "test": true,
+      "fragment": "JOIN ItemEffects",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.CollectorPrismPresenceTests.PlacementTemplate(bool, int)",
+        "line": 322
+      }
+    },
+    {
+      "name": "ItemEffects",
+      "operation": "READ",
+      "path": "ModSources/DynamicEconomy.Server/Jondo.DynamicEconomy.Server/NativeMarket.cs",
+      "line": 136,
+      "test": false,
+      "fragment": "JOIN ItemEffects",
+      "method": {
+        "name": "Jondo.DynamicEconomy.Server.NativeMarket.ResourceTemplates()",
+        "line": 130
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "table": "AccountAppearanceUnlocks",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "AccountAppearanceUnlocks",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AppearanceUnlocks.cs",
+      "line": 55,
+      "test": false,
+      "fragment": "FROM AccountAppearanceUnlocks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AppearanceUnlocks.All(long, Jondo.Unity.Server.Managers.AppearanceUnlocks.Kind)",
+        "line": 46
+      }
+    },
+    {
+      "name": "AccountAppearanceUnlocks",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AppearanceUnlocks.cs",
+      "line": 79,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO AccountAppearanceUnlocks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AppearanceUnlocks.Add(long, Jondo.Unity.Server.Managers.AppearanceUnlocks.Kind, System.Collections.Generic.IEnumerable<int>)",
+        "line": 69
+      }
+    },
+    {
+      "name": "AccountAppearanceUnlocks",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AppearanceUnlocks.cs",
+      "line": 101,
+      "test": false,
+      "fragment": "DELETE FROM AccountAppearanceUnlocks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AppearanceUnlocks.Forget(long)",
+        "line": 94
+      }
+    },
+    {
+      "name": "AccountAppearanceUnlocks",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/AppearanceUnlocks.cs",
+      "line": 119,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountAppearanceUnlocks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AppearanceUnlocks.EnsureTable()",
+        "line": 111
+      }
+    }
+  ]
+}

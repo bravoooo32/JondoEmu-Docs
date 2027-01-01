@@ -1,0 +1,362 @@
+{
+  "name": "WakfuBuilds",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Owner",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Build",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Name",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Level",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Icon",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Worn",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Active",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Passive",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Mechanic",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Points",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "InUse",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_WakfuBuilds_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "Owner",
+              "Build"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Builds/SqliteBuilds.cs",
+          "line": 16,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Builds.SqliteBuilds.SqliteBuilds(string)",
+            "line": 11
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Owner",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Build",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Name",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Level",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Icon",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Worn",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Active",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Passive",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Mechanic",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Points",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "InUse",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_WakfuBuilds_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "Owner",
+              "Build"
+            ]
+          }
+        ]
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Tests/LevelBuildTests.cs",
+          "line": 377,
+          "method": null,
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 11,
+  "sampleReferences": [
+    {
+      "name": "WakfuBuilds",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Builds/SqliteBuilds.cs",
+      "line": 49,
+      "test": false,
+      "fragment": "FROM WakfuBuilds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Builds.SqliteBuilds.Of(long)",
+        "line": 45
+      }
+    },
+    {
+      "name": "WakfuBuilds",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Builds/SqliteBuilds.cs",
+      "line": 98,
+      "test": false,
+      "fragment": "FROM WakfuBuilds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Builds.SqliteBuilds.Before(long)",
+        "line": 94
+      }
+    },
+    {
+      "name": "WakfuBuilds",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Builds/SqliteBuilds.cs",
+      "line": 78,
+      "test": false,
+      "fragment": "INSERT INTO WakfuBuilds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Builds.SqliteBuilds.Save(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long, Jondo.Wakfu.Server.Builds.Build)",
+        "line": 76
+      }
+    },
+    {
+      "name": "WakfuBuilds",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Builds/SqliteBuilds.cs",
+      "line": 89,
+      "test": false,
+      "fragment": "DELETE FROM WakfuBuilds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Builds.SqliteBuilds.Delete(long, int)",
+        "line": 88
+      }
+    },
+    {
+      "name": "WakfuBuilds",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Builds/SqliteBuilds.cs",
+      "line": 92,
+      "test": false,
+      "fragment": "UPDATE WakfuBuilds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Builds.SqliteBuilds.Use(long, int)",
+        "line": 91
+      }
+    },
+    {
+      "name": "WakfuBuilds",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Builds/SqliteBuilds.cs",
+      "line": 16,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuBuilds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Builds.SqliteBuilds.SqliteBuilds(string)",
+        "line": 11
+      }
+    },
+    {
+      "name": "WakfuBuilds",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Builds/SqliteBuilds.cs",
+      "line": 33,
+      "test": false,
+      "fragment": "ALTER TABLE WakfuBuilds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Builds.SqliteBuilds.SqliteBuilds(string)",
+        "line": 11
+      }
+    },
+    {
+      "name": "WakfuBuilds",
+      "operation": "MIGRATION",
+      "path": "Jondo.Wakfu.Server/Builds/SqliteBuilds.cs",
+      "line": 33,
+      "test": false,
+      "fragment": "ADD COLUMN {later} INTEGER NOT NULL DEFAULT 0",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Builds.SqliteBuilds.SqliteBuilds(string)",
+        "line": 11
+      }
+    },
+    {
+      "name": "WakfuBuilds",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Tests/LevelBuildTests.cs",
+      "line": 377,
+      "test": true,
+      "fragment": "CREATE TABLE WakfuBuilds",
+      "method": null
+    },
+    {
+      "name": "WakfuBuilds",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Tests/LevelBuildTests.cs",
+      "line": 379,
+      "test": true,
+      "fragment": "INSERT INTO WakfuBuilds",
+      "method": null
+    }
+  ],
+  "fullReferences": "../references/wakfubuilds.json",
+  "lifecycle": []
+}

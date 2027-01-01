@@ -1,0 +1,207 @@
+{
+  "table": "CharacterAchievements",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterAchievements",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+      "line": 312,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievements",
+      "method": null
+    },
+    {
+      "name": "CharacterAchievements",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 453,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterAchievements",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterAchievements",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5707,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterAchievements",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureProgressionTables()",
+        "line": 5698
+      }
+    },
+    {
+      "name": "CharacterAchievements",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5740,
+      "test": false,
+      "fragment": "ALTER TABLE CharacterAchievements",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureProgressionTables()",
+        "line": 5698
+      }
+    },
+    {
+      "name": "CharacterAchievements",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5740,
+      "test": false,
+      "fragment": "ADD Level INTEGER NOT NULL DEFAULT 0",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureProgressionTables()",
+        "line": 5698
+      }
+    },
+    {
+      "name": "CharacterAchievements",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5862,
+      "test": false,
+      "fragment": "INSERT INTO CharacterAchievements",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SaveAchievement(long, int, bool, int)",
+        "line": 5853
+      }
+    },
+    {
+      "name": "CharacterAchievements",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5889,
+      "test": false,
+      "fragment": "FROM CharacterAchievements",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.LoadAchievements(long)",
+        "line": 5879
+      }
+    },
+    {
+      "name": "CharacterAchievements",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5917,
+      "test": false,
+      "fragment": "FROM CharacterAchievements",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.LoadAccountAchievements(long)",
+        "line": 5906
+      }
+    },
+    {
+      "name": "CharacterAchievements",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5941,
+      "test": false,
+      "fragment": "FROM CharacterAchievements",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.LoadAllAchievements()",
+        "line": 5932
+      }
+    },
+    {
+      "name": "CharacterAchievements",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/EarnedWardrobe.cs",
+      "line": 94,
+      "test": false,
+      "fragment": "FROM CharacterAchievements",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EarnedWardrobe.Read(Microsoft.Data.Sqlite.SqliteConnection, long, System.DateTimeOffset)",
+        "line": 72
+      }
+    },
+    {
+      "name": "CharacterAchievements",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TutorialLeaveTests.cs",
+      "line": 38,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievements",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TutorialLeaveTests.Clean()",
+        "line": 31
+      }
+    },
+    {
+      "name": "CharacterAchievements",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Sessions/AchievementStateFlowTests.cs",
+      "line": 342,
+      "test": true,
+      "fragment": "FROM CharacterAchievements",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.AchievementStateFlowTests.Stored(int)",
+        "line": 338
+      }
+    },
+    {
+      "name": "CharacterAchievements",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/AchievementStateFlowTests.cs",
+      "line": 353,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievements",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.AchievementStateFlowTests.Clear()",
+        "line": 349
+      }
+    },
+    {
+      "name": "CharacterAchievements",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/CompanionAchievementsTests.cs",
+      "line": 31,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievements",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.CompanionAchievementsTests.Forget()",
+        "line": 24
+      }
+    },
+    {
+      "name": "CharacterAchievements",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/EmoteLearningFlowTests.cs",
+      "line": 132,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievements",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.EmoteLearningFlowTests.Clean(long)",
+        "line": 123
+      }
+    },
+    {
+      "name": "CharacterAchievements",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/ProgressionFlowTests.cs",
+      "line": 48,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievements",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.ProgressionFlowTests.Forget()",
+        "line": 41
+      }
+    },
+    {
+      "name": "CharacterAchievements",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/ProgressionPersistenceTests.cs",
+      "line": 32,
+      "test": true,
+      "fragment": "DELETE FROM CharacterAchievements",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.ProgressionPersistenceTests.Forget()",
+        "line": 25
+      }
+    }
+  ]
+}

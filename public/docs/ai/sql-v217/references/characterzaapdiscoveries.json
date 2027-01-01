@@ -1,0 +1,99 @@
+{
+  "table": "CharacterZaapDiscoveries",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterZaapDiscoveries",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/ZaapDiscoveries.cs",
+      "line": 15,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterZaapDiscoveries",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ZaapDiscoveries.EnsureTable(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 11
+      }
+    },
+    {
+      "name": "CharacterZaapDiscoveries",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ZaapDiscoveries.cs",
+      "line": 47,
+      "test": false,
+      "fragment": "FROM CharacterZaapDiscoveries",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ZaapDiscoveries.Read(long)",
+        "line": 37
+      }
+    },
+    {
+      "name": "CharacterZaapDiscoveries",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ZaapDiscoveries.cs",
+      "line": 71,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO CharacterZaapDiscoveries",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ZaapDiscoveries.Discover(long, long)",
+        "line": 60
+      }
+    },
+    {
+      "name": "CharacterZaapDiscoveries",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Combat/EpicModeTests.cs",
+      "line": 348,
+      "test": true,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterZaapDiscoveries",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EpicModeTests.ZaapDiscoveries(long, long)",
+        "line": 347
+      }
+    },
+    {
+      "name": "CharacterZaapDiscoveries",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Combat/EpicModeTests.cs",
+      "line": 349,
+      "test": true,
+      "fragment": "INSERT INTO CharacterZaapDiscoveries",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EpicModeTests.ZaapDiscoveries(long, long)",
+        "line": 347
+      }
+    },
+    {
+      "name": "CharacterZaapDiscoveries",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Movement/ZaapDiscoveryTests.cs",
+      "line": 93,
+      "test": true,
+      "fragment": "DELETE FROM CharacterZaapDiscoveries",
+      "method": {
+        "name": "Jondo.Unity.Tests.Movement.ZaapDiscoveryTests.Ordinary_zaap_discovery_is_character_owned_and_controls_travel()",
+        "line": 17
+      }
+    },
+    {
+      "name": "CharacterZaapDiscoveries",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Movement/ZaapFareTests.cs",
+      "line": 150,
+      "test": true,
+      "fragment": "DELETE FROM CharacterZaapDiscoveries",
+      "method": {
+        "name": "Jondo.Unity.Tests.Movement.ZaapFareTests.WithKnownZaapsAsync(System.Func<long[], Jondo.Unity.Server.Network.GameEntryService, Jondo.Unity.Tests.Economy.ClientPipe, System.Threading.Tasks.Task>)",
+        "line": 122
+      }
+    },
+    {
+      "name": "CharacterZaapDiscoveries",
+      "operation": "WRITE",
+      "path": "ModSources/Heroes.Server/Tests/HeroZaapDiscoveryTests.cs",
+      "line": 62,
+      "test": true,
+      "fragment": "DELETE FROM CharacterZaapDiscoveries",
+      "method": null
+    }
+  ]
+}

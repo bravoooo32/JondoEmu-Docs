@@ -1,0 +1,65 @@
+{
+  "name": "WakfuCopiedBuilds",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Owner",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Builds/SqliteBuilds.cs",
+          "line": 29,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Builds.SqliteBuilds.SqliteBuilds(string)",
+            "line": 11
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 2,
+  "sampleReferences": [
+    {
+      "name": "WakfuCopiedBuilds",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Builds/SqliteBuilds.cs",
+      "line": 106,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO WakfuCopiedBuilds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Builds.SqliteBuilds.MarkCopied(long)",
+        "line": 106
+      }
+    },
+    {
+      "name": "WakfuCopiedBuilds",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Builds/SqliteBuilds.cs",
+      "line": 29,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuCopiedBuilds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Builds.SqliteBuilds.SqliteBuilds(string)",
+        "line": 11
+      }
+    }
+  ],
+  "fullReferences": "../references/wakfucopiedbuilds.json",
+  "lifecycle": []
+}

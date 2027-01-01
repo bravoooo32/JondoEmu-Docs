@@ -1,0 +1,28 @@
+# SQL tables starting with G
+
+- [GroupsById](../tables/groupsbyid.md) — test-only, 5 cols, 3 static refs
+- [GuildAcknowledgments](../tables/guildacknowledgments.md) — code-ddl, 2 cols, 4 static refs
+- [GuildActivityWeeks](../tables/guildactivityweeks.md) — code-ddl, 7 cols, 3 static refs
+- [GuildApplications](../tables/guildapplications.md) — bundled-world, 4 cols, 6 static refs
+- [GuildContributions](../tables/guildcontributions.md) — bundled-world, 3 cols, 5 static refs
+- [GuildHallChoices](../tables/guildhallchoices.md) — code-ddl, 4 cols, 3 static refs
+- [GuildLog](../tables/guildlog.md) — bundled-world, 6 cols, 6 static refs
+- [GuildMembers](../tables/guildmembers.md) — bundled-world, 7 cols, 19 static refs
+- [GuildMissionDraws](../tables/guildmissiondraws.md) — code-ddl, 6 cols, 5 static refs
+- [GuildMissionInterest](../tables/guildmissioninterest.md) — code-ddl, 4 cols, 5 static refs
+- [GuildMissionProgress](../tables/guildmissionprogress.md) — code-ddl, 6 cols, 4 static refs
+- [GuildMissionRerolls](../tables/guildmissionrerolls.md) — code-ddl, 3 cols, 3 static refs
+- [GuildNotices](../tables/guildnotices.md) — code-ddl, 6 cols, 3 static refs
+- [GuildOracles](../tables/guildoracles.md) — bundled-world, 3 cols, 3 static refs
+- [GuildOwnedRaids](../tables/guildownedraids.md) — bundled-world, 3 cols, 0 static refs
+- [GuildProfiles](../tables/guildprofiles.md) — bundled-world, 9 cols, 3 static refs
+- [GuildRaidBlocked](../tables/guildraidblocked.md) — code-ddl, 2 cols, 4 static refs
+- [GuildRaidClaims](../tables/guildraidclaims.md) — code-ddl, 4 cols, 3 static refs
+- [GuildRaidLadderPaid](../tables/guildraidladderpaid.md) — code-ddl, 4 cols, 2 static refs
+- [GuildRaidParticipants](../tables/guildraidparticipants.md) — code-ddl, 5 cols, 4 static refs
+- [GuildRaidPlayerScores](../tables/guildraidplayerscores.md) — code-ddl, 4 cols, 3 static refs
+- [GuildRaids](../tables/guildraids.md) — code-ddl, 12 cols, 3 static refs
+- [GuildRaidScores](../tables/guildraidscores.md) — bundled-world, 6 cols, 8 static refs
+- [GuildRanks](../tables/guildranks.md) — bundled-world, 7 cols, 6 static refs
+- [Guilds](../tables/guilds.md) — bundled-world, 10 cols, 18 static refs
+- [GuildTokenWeeks](../tables/guildtokenweeks.md) — code-ddl, 3 cols, 3 static refs

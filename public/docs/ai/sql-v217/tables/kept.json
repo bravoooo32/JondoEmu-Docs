@@ -1,0 +1,53 @@
+{
+  "name": "Kept",
+  "status": "test-only",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Quests/TemporisHostTests.cs",
+          "line": 81,
+          "method": {
+            "name": "Jondo.Unity.Tests.Quests.TemporisHostTests.A_new_edition_starts_with_empty_databases_of_its_own_and_keeps_the_ones_it_has()",
+            "line": 68
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 1,
+  "sampleReferences": [
+    {
+      "name": "Kept",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Quests/TemporisHostTests.cs",
+      "line": 81,
+      "test": true,
+      "fragment": "CREATE TABLE Kept",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TemporisHostTests.A_new_edition_starts_with_empty_databases_of_its_own_and_keeps_the_ones_it_has()",
+        "line": 68
+      }
+    }
+  ],
+  "fullReferences": "../references/kept.json",
+  "lifecycle": []
+}

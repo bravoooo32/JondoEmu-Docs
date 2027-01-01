@@ -1,0 +1,54 @@
+{
+  "table": "GuildRaidBlocked",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "GuildRaidBlocked",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidBoard.cs",
+      "line": 642,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildRaidBlocked",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidStore.Open()",
+        "line": 614
+      }
+    },
+    {
+      "name": "GuildRaidBlocked",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidBoard.cs",
+      "line": 710,
+      "test": false,
+      "fragment": "FROM GuildRaidBlocked",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidStore.LoadAll()",
+        "line": 655
+      }
+    },
+    {
+      "name": "GuildRaidBlocked",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidBoard.cs",
+      "line": 752,
+      "test": false,
+      "fragment": "DELETE FROM GuildRaidBlocked",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidStore.Save(Jondo.Unity.Server.Managers.GuildRaidBoard.Raid)",
+        "line": 722
+      }
+    },
+    {
+      "name": "GuildRaidBlocked",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidBoard.cs",
+      "line": 773,
+      "test": false,
+      "fragment": "INSERT INTO GuildRaidBlocked",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidStore.Save(Jondo.Unity.Server.Managers.GuildRaidBoard.Raid)",
+        "line": 722
+      }
+    }
+  ]
+}

@@ -25,6 +25,8 @@ Otro jugador no ve al personaje, lo ve en el mapa antiguo o se mezclan instancia
 ## Datos y persistencia
 —
 
+SQL V217: [Characters](../../sql-v217/tables/characters.md)
+
 
 ## Pruebas candidatas (no ejecutadas)
 - [Jondo.Unity.Server.Tests/MapPresenceServiceTests.cs:14](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server.Tests/MapPresenceServiceTests.cs#L14) — Travel_notifies

@@ -1,0 +1,161 @@
+{
+  "name": "AllianceMembers",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "AllianceId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Rank",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "4",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "JoinedUtcMs",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+          "line": 116,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.AllianceStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 99
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 9,
+  "sampleReferences": [
+    {
+      "name": "AllianceMembers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 255,
+      "test": false,
+      "fragment": "JOIN AllianceMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.AllianceOf(long)",
+        "line": 254
+      }
+    },
+    {
+      "name": "AllianceMembers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 285,
+      "test": false,
+      "fragment": "FROM AllianceMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.Members(long)",
+        "line": 280
+      }
+    },
+    {
+      "name": "AllianceMembers",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 305,
+      "test": false,
+      "fragment": "FROM AllianceMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.MemberOf(long)",
+        "line": 301
+      }
+    },
+    {
+      "name": "AllianceMembers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 352,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO AllianceMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.AddMember(Microsoft.Data.Sqlite.SqliteConnection, long, long, int, long)",
+        "line": 348
+      }
+    },
+    {
+      "name": "AllianceMembers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 365,
+      "test": false,
+      "fragment": "UPDATE AllianceMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.SetRank(long, int)",
+        "line": 361
+      }
+    },
+    {
+      "name": "AllianceMembers",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 387,
+      "test": false,
+      "fragment": "DELETE FROM AllianceMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.Leave(long)",
+        "line": 379
+      }
+    },
+    {
+      "name": "AllianceMembers",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 116,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AllianceMembers",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 99
+      }
+    },
+    {
+      "name": "AllianceMembers",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 122,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IdxAllianceMembersAlliance ON AllianceMembers (AllianceId)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 99
+      }
+    }
+  ],
+  "fullReferences": "../references/alliancemembers.json",
+  "lifecycle": []
+}

@@ -1,0 +1,78 @@
+{
+  "table": "AccountHavenBagLottery",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "AccountHavenBagLottery",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+      "line": 86,
+      "test": false,
+      "fragment": "DELETE FROM AccountHavenBagLottery",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Gifts.ReleaseHavenBagLottery(long, System.DateOnly)",
+        "line": 80
+      }
+    },
+    {
+      "name": "AccountHavenBagLottery",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+      "line": 102,
+      "test": false,
+      "fragment": "INSERT INTO AccountHavenBagLottery",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Gifts.Reserve(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long, System.DateOnly)",
+        "line": 97
+      }
+    },
+    {
+      "name": "AccountHavenBagLottery",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+      "line": 372,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountHavenBagLottery",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Gifts.EnsureTable()",
+        "line": 355
+      }
+    },
+    {
+      "name": "AccountHavenBagLottery",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/DailyLotteryTests.cs",
+      "line": 46,
+      "test": true,
+      "fragment": "UPDATE AccountHavenBagLottery",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.DailyLotteryTests.Two_characters_clicking_at_once_and_again_after_logging_in_get_one_prize()",
+        "line": 21
+      }
+    },
+    {
+      "name": "AccountHavenBagLottery",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/DailyLotteryTests.cs",
+      "line": 95,
+      "test": true,
+      "fragment": "DELETE FROM AccountHavenBagLottery",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.DailyLotteryTests.Clean()",
+        "line": 92
+      }
+    },
+    {
+      "name": "AccountHavenBagLottery",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/GiftTests.cs",
+      "line": 48,
+      "test": true,
+      "fragment": "DELETE FROM AccountHavenBagLottery",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.GiftTests.The_haven_bag_lottery_grants_one_gift_per_account_and_day()",
+        "line": 24
+      }
+    }
+  ]
+}

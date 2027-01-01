@@ -1,0 +1,89 @@
+{
+  "name": "Dofus2LevelWarnings",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Dofus2/Dofus2SocialFriends.cs",
+          "line": 156,
+          "method": {
+            "name": "Jondo.Unity.Server.Dofus2.Dofus2Social.OpenWarnings()",
+            "line": 150
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "Dofus2LevelWarnings",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2SocialFriends.cs",
+      "line": 143,
+      "test": false,
+      "fragment": "FROM Dofus2LevelWarnings",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Social.WarnsOnLevelGain(long)",
+        "line": 139
+      }
+    },
+    {
+      "name": "Dofus2LevelWarnings",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2SocialFriends.cs",
+      "line": 131,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO Dofus2LevelWarnings",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Social.WarnOnLevelGainAsync(Jondo.Unity.Server.Dofus2.Dofus2Player, bool)",
+        "line": 126
+      }
+    },
+    {
+      "name": "Dofus2LevelWarnings",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2SocialFriends.cs",
+      "line": 132,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2LevelWarnings",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Social.WarnOnLevelGainAsync(Jondo.Unity.Server.Dofus2.Dofus2Player, bool)",
+        "line": 126
+      }
+    },
+    {
+      "name": "Dofus2LevelWarnings",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2SocialFriends.cs",
+      "line": 156,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2LevelWarnings",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Social.OpenWarnings()",
+        "line": 150
+      }
+    }
+  ],
+  "fullReferences": "../references/dofus2levelwarnings.json",
+  "lifecycle": []
+}

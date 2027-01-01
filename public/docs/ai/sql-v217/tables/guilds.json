@@ -1,0 +1,306 @@
+{
+  "name": "Guilds",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "Id",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "Name",
+        "type": "TEXT",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Level",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "1",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Experience",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "EmblemSymbol",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "EmblemSymbolColor",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "EmblemBackground",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "EmblemSymbolRgb",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "FoundedUtc",
+        "type": "TEXT",
+        "notNull": true,
+        "default": "''",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "GuildKamas",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": []
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Name",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Level",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "1",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Experience",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "EmblemSymbol",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "EmblemSymbolColor",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "EmblemBackground",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "EmblemSymbolRgb",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "FoundedUtc",
+            "type": "TEXT",
+            "notNull": true,
+            "default": "''",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "GuildKamas",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+          "line": 143,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 139
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 18,
+  "sampleReferences": [
+    {
+      "name": "Guilds",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 425,
+      "test": false,
+      "fragment": "JOIN Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.GuildOf(long)",
+        "line": 418
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 448,
+      "test": false,
+      "fragment": "FROM Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.ById(long)",
+        "line": 441
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 470,
+      "test": false,
+      "fragment": "FROM Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.ByName(string)",
+        "line": 463
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 356,
+      "test": false,
+      "fragment": "INSERT INTO Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.Create(long, string, int, int, int, int)",
+        "line": 347
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 394,
+      "test": false,
+      "fragment": "UPDATE Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.Rename(long, string)",
+        "line": 390
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 406,
+      "test": false,
+      "fragment": "UPDATE Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.SetEmblem(long, int, int, int, int)",
+        "line": 402
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 143,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/GuildChestTests.cs",
+      "line": 102,
+      "test": true,
+      "fragment": "INSERT INTO Guilds",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildChestTests.MakeGuild()",
+        "line": 96
+      }
+    },
+    {
+      "name": "Guilds",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/GuildChestTests.cs",
+      "line": 192,
+      "test": true,
+      "fragment": "UPDATE Guilds",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildChestTests.An_item_goes_to_another_tab_and_joins_its_like()",
+        "line": 183
+      }
+    }
+  ],
+  "fullReferences": "../references/guilds.json",
+  "lifecycle": []
+}

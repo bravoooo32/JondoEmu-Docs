@@ -1,0 +1,183 @@
+{
+  "name": "Dofus2Souls",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Energy",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "State",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "LeftAt",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Dofus2/Dofus2Souls.cs",
+          "line": 147,
+          "method": {
+            "name": "Jondo.Unity.Server.Dofus2.Dofus2Souls.Connect()",
+            "line": 141
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Energy",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "State",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "LeftAt",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+          "line": 78,
+          "method": null,
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 7,
+  "sampleReferences": [
+    {
+      "name": "Dofus2Souls",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Souls.cs",
+      "line": 161,
+      "test": false,
+      "fragment": "FROM Dofus2Souls",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Souls.Read(long)",
+        "line": 153
+      }
+    },
+    {
+      "name": "Dofus2Souls",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Souls.cs",
+      "line": 183,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Dofus2Souls",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Souls.Store(long, Jondo.Unity.Server.Dofus2.Dofus2Souls.Soul)",
+        "line": 175
+      }
+    },
+    {
+      "name": "Dofus2Souls",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Souls.cs",
+      "line": 147,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Souls",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Souls.Connect()",
+        "line": 141
+      }
+    },
+    {
+      "name": "Dofus2Souls",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2EstateSeat.cs",
+      "line": 159,
+      "test": true,
+      "fragment": "DELETE FROM Dofus2Souls",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.EstateSeat.Dispose()",
+        "line": 155
+      }
+    },
+    {
+      "name": "Dofus2Souls",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 78,
+      "test": true,
+      "fragment": "CREATE TABLE Dofus2Souls",
+      "method": null
+    },
+    {
+      "name": "Dofus2Souls",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 126,
+      "test": true,
+      "fragment": "INSERT INTO Dofus2Souls",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    }
+  ],
+  "fullReferences": "../references/dofus2souls.json",
+  "lifecycle": []
+}

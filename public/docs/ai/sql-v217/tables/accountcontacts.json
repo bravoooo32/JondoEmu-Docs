@@ -1,0 +1,215 @@
+{
+  "name": "AccountContacts",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "OtherId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Kind",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_AccountContacts_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "AccountId",
+              "OtherId",
+              "Kind"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/ContactBook.cs",
+          "line": 236,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.ContactBook.EnsureTable()",
+            "line": 227
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "OtherId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Kind",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_AccountContacts_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "AccountId",
+              "OtherId",
+              "Kind"
+            ]
+          }
+        ]
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+          "line": 68,
+          "method": null,
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 8,
+  "sampleReferences": [
+    {
+      "name": "AccountContacts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ContactBook.cs",
+      "line": 38,
+      "test": false,
+      "fragment": "FROM AccountContacts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ContactBook.ListedBy(long)",
+        "line": 29
+      }
+    },
+    {
+      "name": "AccountContacts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ContactBook.cs",
+      "line": 214,
+      "test": false,
+      "fragment": "FROM AccountContacts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ContactBook.Read(long, int)",
+        "line": 205
+      }
+    },
+    {
+      "name": "AccountContacts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ContactBook.cs",
+      "line": 77,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO AccountContacts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ContactBook.Add(long, long, int)",
+        "line": 69
+      }
+    },
+    {
+      "name": "AccountContacts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ContactBook.cs",
+      "line": 99,
+      "test": false,
+      "fragment": "DELETE FROM AccountContacts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ContactBook.Remove(long, long, int)",
+        "line": 91
+      }
+    },
+    {
+      "name": "AccountContacts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/ContactBook.cs",
+      "line": 236,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountContacts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ContactBook.EnsureTable()",
+        "line": 227
+      }
+    },
+    {
+      "name": "AccountContacts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 68,
+      "test": true,
+      "fragment": "CREATE TABLE AccountContacts",
+      "method": null
+    },
+    {
+      "name": "AccountContacts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 114,
+      "test": true,
+      "fragment": "INSERT INTO AccountContacts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    },
+    {
+      "name": "AccountContacts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 193,
+      "test": true,
+      "fragment": "FROM AccountContacts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_first_world_comes_as_it_is_and_only_once()",
+        "line": 180
+      }
+    }
+  ],
+  "fullReferences": "../references/accountcontacts.json",
+  "lifecycle": []
+}

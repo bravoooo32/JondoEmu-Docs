@@ -1,0 +1,78 @@
+{
+  "table": "GuildLog",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "GuildLog",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 258,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildLog",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    },
+    {
+      "name": "GuildLog",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 325,
+      "test": false,
+      "fragment": "ALTER TABLE GuildLog",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    },
+    {
+      "name": "GuildLog",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 325,
+      "test": false,
+      "fragment": "ADD COLUMN {column}",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    },
+    {
+      "name": "GuildLog",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 835,
+      "test": false,
+      "fragment": "INSERT INTO GuildLog",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.WriteLog(Microsoft.Data.Sqlite.SqliteConnection, long, long, int, byte[], long, string)",
+        "line": 831
+      }
+    },
+    {
+      "name": "GuildLog",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 870,
+      "test": false,
+      "fragment": "FROM GuildLog",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.LogOf(long)",
+        "line": 866
+      }
+    },
+    {
+      "name": "GuildLog",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/GuildWindowTests.cs",
+      "line": 195,
+      "test": true,
+      "fragment": "INSERT INTO GuildLog",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildWindowTests.The_store_keeps_the_guild_s_doings()",
+        "line": 175
+      }
+    }
+  ]
+}

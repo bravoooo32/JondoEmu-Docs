@@ -1,0 +1,30 @@
+{
+  "table": "TaxCollectorSpells",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "TaxCollectorSpells",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+      "line": 84,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS TaxCollectorSpells",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 58
+      }
+    },
+    {
+      "name": "TaxCollectorSpells",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+      "line": 289,
+      "test": false,
+      "fragment": "DELETE FROM TaxCollectorSpells",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.Delete(Jondo.Unity.Server.Managers.TaxCollectorStore.TaxCollector)",
+        "line": 283
+      }
+    }
+  ]
+}

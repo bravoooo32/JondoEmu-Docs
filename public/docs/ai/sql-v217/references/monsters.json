@@ -1,0 +1,231 @@
+{
+  "table": "Monsters",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Monsters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Monsters.cs",
+      "line": 126,
+      "test": false,
+      "fragment": "FROM Monsters",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Monsters.ReadAgilities()",
+        "line": 118
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 652,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Monsters",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 772,
+      "test": false,
+      "fragment": "ALTER TABLE Monsters",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 772,
+      "test": false,
+      "fragment": "ADD Spells TEXT DEFAULT '[]'",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 778,
+      "test": false,
+      "fragment": "DELETE FROM Monsters",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1198,
+      "test": false,
+      "fragment": "FROM Monsters",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 1163
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1213,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Monsters",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 1163
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1321,
+      "test": false,
+      "fragment": "FROM Monsters",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.PopulateMapMobs(Microsoft.Data.Sqlite.SqliteConnection, System.Collections.Generic.IReadOnlySet<int>?)",
+        "line": 1314
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4457,
+      "test": false,
+      "fragment": "FROM Monsters",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.PopulateMonstersFromJSON(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 4454
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4475,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Monsters",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.PopulateMonstersFromJSON(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 4454
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4819,
+      "test": false,
+      "fragment": "FROM Monsters",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.GetMonsterGradeStats(int, int)",
+        "line": 4813
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DungeonManager.cs",
+      "line": 342,
+      "test": false,
+      "fragment": "FROM Monsters",
+      "method": null
+    },
+    {
+      "name": "Monsters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+      "line": 379,
+      "test": false,
+      "fragment": "FROM Monsters",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MobSpawnManager.LoadMonsterData(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 375
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/NpcFights.cs",
+      "line": 475,
+      "test": false,
+      "fragment": "FROM Monsters",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.NpcFights.WorldIds.Read()",
+        "line": 465
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/MonsterCatalogue.cs",
+      "line": 94,
+      "test": false,
+      "fragment": "FROM Monsters",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.MonsterCatalogue.All()",
+        "line": 86
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Combat/SourceScriptedFightsTests.cs",
+      "line": 283,
+      "test": true,
+      "fragment": "FROM Monsters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SourceScriptedFightsTests.GradesOf(int)",
+        "line": 278
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/SubareaGroupSeedTests.cs",
+      "line": 17,
+      "test": true,
+      "fragment": "CREATE TABLE Monsters",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.SubareaGroupSeedTests.Only_a_subarea_without_a_single_group_is_given_some()",
+        "line": 11
+      }
+    },
+    {
+      "name": "Monsters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/SubareaGroupSeedTests.cs",
+      "line": 21,
+      "test": true,
+      "fragment": "INSERT INTO Monsters",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.SubareaGroupSeedTests.Only_a_subarea_without_a_single_group_is_given_some()",
+        "line": 11
+      }
+    },
+    {
+      "name": "monsters",
+      "operation": "READ",
+      "path": "ModSources/DynamicEconomy.Server/Jondo.DynamicEconomy.Server/NativeMarket.cs",
+      "line": 195,
+      "test": false,
+      "fragment": "JOIN monsters",
+      "method": {
+        "name": "Jondo.DynamicEconomy.Server.NativeMarket.LotSources()",
+        "line": 171
+      }
+    }
+  ]
+}

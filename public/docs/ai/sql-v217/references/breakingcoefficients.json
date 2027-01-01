@@ -1,0 +1,42 @@
+{
+  "table": "BreakingCoefficients",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "BreakingCoefficients",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Breaking.cs",
+      "line": 166,
+      "test": false,
+      "fragment": "FROM BreakingCoefficients",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Breaking.Read(int)",
+        "line": 160
+      }
+    },
+    {
+      "name": "BreakingCoefficients",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Breaking.cs",
+      "line": 208,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS BreakingCoefficients",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Breaking.Open()",
+        "line": 202
+      }
+    },
+    {
+      "name": "BreakingCoefficients",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Breaking.cs",
+      "line": 226,
+      "test": false,
+      "fragment": "DELETE FROM BreakingCoefficients",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Breaking.Erase(int)",
+        "line": 219
+      }
+    }
+  ]
+}

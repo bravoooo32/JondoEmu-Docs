@@ -1,0 +1,85 @@
+{
+  "name": "AccountCharacterSlots",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "ExtraSlots",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/CharacterSlotEntitlements.cs",
+          "line": 26,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.CharacterSlotEntitlements.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 22
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "AccountCharacterSlots",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/CharacterSlotEntitlements.cs",
+      "line": 39,
+      "test": false,
+      "fragment": "FROM AccountCharacterSlots",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterSlotEntitlements.LimitFor(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long, int)",
+        "line": 34
+      }
+    },
+    {
+      "name": "AccountCharacterSlots",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/CharacterSlotEntitlements.cs",
+      "line": 64,
+      "test": false,
+      "fragment": "INSERT INTO AccountCharacterSlots",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterSlotEntitlements.Grant(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, int, int)",
+        "line": 50
+      }
+    },
+    {
+      "name": "AccountCharacterSlots",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/CharacterSlotEntitlements.cs",
+      "line": 26,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountCharacterSlots",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterSlotEntitlements.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 22
+      }
+    }
+  ],
+  "fullReferences": "../references/accountcharacterslots.json",
+  "lifecycle": []
+}

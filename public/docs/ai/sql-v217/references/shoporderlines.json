@@ -1,0 +1,78 @@
+{
+  "table": "ShopOrderLines",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "ShopOrderLines",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 68,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS ShopOrderLines",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.EnsureSchema()",
+        "line": 45
+      }
+    },
+    {
+      "name": "ShopOrderLines",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 72,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_ShopOrderLines_Article ON ShopOrderLines(ArticleId,AccountId)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.EnsureSchema()",
+        "line": 45
+      }
+    },
+    {
+      "name": "ShopOrderLines",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 351,
+      "test": false,
+      "fragment": "INSERT INTO ShopOrderLines",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.Purchase(long, long, string, Jondo.Unity.Server.Managers.ShopCurrency, Jondo.Unity.Server.Managers.ShopCatalog?, Jondo.Unity.Server.Managers.ShopCart?, long?)",
+        "line": 213
+      }
+    },
+    {
+      "name": "ShopOrderLines",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 378,
+      "test": false,
+      "fragment": "FROM ShopOrderLines",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.CheckAvailability(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, Jondo.Unity.Server.Managers.ShopArticle, int)",
+        "line": 372
+      }
+    },
+    {
+      "name": "ShopOrderLines",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 386,
+      "test": false,
+      "fragment": "FROM ShopOrderLines",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.CheckAvailability(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, Jondo.Unity.Server.Managers.ShopArticle, int)",
+        "line": 372
+      }
+    },
+    {
+      "name": "ShopOrderLines",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 303,
+      "test": true,
+      "fragment": "FROM ShopOrderLines",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Delivery_failure_rolls_back_debit_order_and_gift_then_allows_a_safe_retry()",
+        "line": 289
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "name": "CharacterLineageExperience",
+  "status": "test-only",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "LineageId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Experience",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server.Tests/LineageStorageMigrationTests.cs",
+          "line": 22,
+          "method": {
+            "name": "Jondo.Unity.Server.Tests.LineageStorageMigrationTests.Legacy_selection_and_each_lineages_experience_survive_the_upstream_schema(bool)",
+            "line": 9
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "CharacterLineageExperience",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Lineages.cs",
+      "line": 262,
+      "test": false,
+      "fragment": "FROM CharacterLineageExperience",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Lineages.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 234
+      }
+    },
+    {
+      "name": "CharacterLineageExperience",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/LineageStorageMigrationTests.cs",
+      "line": 22,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterLineageExperience",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.LineageStorageMigrationTests.Legacy_selection_and_each_lineages_experience_survive_the_upstream_schema(bool)",
+        "line": 9
+      }
+    },
+    {
+      "name": "CharacterLineageExperience",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/LineageStorageMigrationTests.cs",
+      "line": 23,
+      "test": true,
+      "fragment": "INSERT INTO CharacterLineageExperience",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.LineageStorageMigrationTests.Legacy_selection_and_each_lineages_experience_survive_the_upstream_schema(bool)",
+        "line": 9
+      }
+    }
+  ],
+  "fullReferences": "../references/characterlineageexperience.json",
+  "lifecycle": []
+}

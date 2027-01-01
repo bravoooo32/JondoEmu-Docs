@@ -1,0 +1,569 @@
+{
+  "name": "InteractiveTeleports",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "SourceMapId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "ElementId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 2,
+        "hidden": 0
+      },
+      {
+        "name": "SourceCellId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "GfxId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "InteractiveType",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "SkillId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "DestinationMapId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 3,
+        "hidden": 0
+      },
+      {
+        "name": "DestinationCellId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 4,
+        "hidden": 0
+      },
+      {
+        "name": "SourceVersion",
+        "type": "TEXT",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Confidence",
+        "type": "TEXT",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "ValidationStatus",
+        "type": "TEXT",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Enabled",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": [
+      {
+        "name": "IX_InteractiveTeleports_EnabledMap",
+        "unique": false,
+        "origin": "c",
+        "partial": false,
+        "columns": [
+          "Enabled",
+          "SourceMapId"
+        ]
+      },
+      {
+        "name": "IX_InteractiveTeleports_Source",
+        "unique": false,
+        "origin": "c",
+        "partial": false,
+        "columns": [
+          "SourceMapId",
+          "ElementId"
+        ]
+      },
+      {
+        "name": "sqlite_autoindex_InteractiveTeleports_1",
+        "unique": true,
+        "origin": "pk",
+        "partial": false,
+        "columns": [
+          "SourceMapId",
+          "ElementId",
+          "DestinationMapId",
+          "DestinationCellId"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "SourceMapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "ElementId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "SourceCellId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "GfxId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "InteractiveType",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "SkillId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "DestinationMapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          },
+          {
+            "name": "DestinationCellId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 4,
+            "hidden": 0
+          },
+          {
+            "name": "SourceVersion",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Confidence",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ValidationStatus",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Enabled",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Criterion",
+            "type": "TEXT",
+            "notNull": true,
+            "default": "''",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_InteractiveTeleports_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "SourceMapId",
+              "ElementId",
+              "DestinationMapId",
+              "DestinationCellId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+          "line": 1110,
+          "method": {
+            "name": "Jondo.Unity.Server.DatabaseManager.EnsureInteractiveTeleportSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 1106
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "SourceMapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "ElementId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "SourceCellId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "GfxId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "InteractiveType",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "SkillId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "DestinationMapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          },
+          {
+            "name": "DestinationCellId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 4,
+            "hidden": 0
+          },
+          {
+            "name": "SourceVersion",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Confidence",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ValidationStatus",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Enabled",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_InteractiveTeleports_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "SourceMapId",
+              "ElementId",
+              "DestinationMapId",
+              "DestinationCellId"
+            ]
+          }
+        ]
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Movement/TeleportCatalogueCriterionTests.cs",
+          "line": 65,
+          "method": {
+            "name": "Jondo.Unity.Tests.Movement.TeleportCatalogueCriterionTests.A_table_made_before_the_criterion_gains_it_and_keeps_its_rows()",
+            "line": 56
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 16,
+  "sampleReferences": [
+    {
+      "name": "InteractiveTeleports",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Interactives.cs",
+      "line": 375,
+      "test": false,
+      "fragment": "FROM InteractiveTeleports",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Interactives.LoadWarps()",
+        "line": 330
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/TeleportManager.cs",
+      "line": 538,
+      "test": false,
+      "fragment": "FROM InteractiveTeleports",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TeleportManager.LoadFromDatabase()",
+        "line": 527
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/InteractiveCatalogue.cs",
+      "line": 142,
+      "test": false,
+      "fragment": "FROM InteractiveTeleports",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.InteractiveCatalogue.ReadExtracted()",
+        "line": 134
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/TeleportManager.cs",
+      "line": 457,
+      "test": false,
+      "fragment": "DELETE FROM InteractiveTeleports",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TeleportManager.ReplaceDatabase(System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.TeleportManager.ImportRow>)",
+        "line": 449
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/TeleportManager.cs",
+      "line": 464,
+      "test": false,
+      "fragment": "INSERT INTO InteractiveTeleports",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TeleportManager.ReplaceDatabase(System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.TeleportManager.ImportRow>)",
+        "line": 449
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1110,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS InteractiveTeleports",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureInteractiveTeleportSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1106
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1144,
+      "test": false,
+      "fragment": "ALTER TABLE InteractiveTeleports",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureInteractiveTeleportSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1106
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1144,
+      "test": false,
+      "fragment": "ADD Criterion TEXT NOT NULL DEFAULT ''",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureInteractiveTeleportSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1106
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1127,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_InteractiveTeleports_Source ON InteractiveTeleports(SourceMapId, ElementId)",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureInteractiveTeleportSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1106
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1129,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_InteractiveTeleports_EnabledMap ON InteractiveTeleports(Enabled, SourceMapId)",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureInteractiveTeleportSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1106
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Movement/TeleportCatalogueCriterionTests.cs",
+      "line": 65,
+      "test": true,
+      "fragment": "CREATE TABLE InteractiveTeleports",
+      "method": {
+        "name": "Jondo.Unity.Tests.Movement.TeleportCatalogueCriterionTests.A_table_made_before_the_criterion_gains_it_and_keeps_its_rows()",
+        "line": 56
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Movement/TeleportCatalogueCriterionTests.cs",
+      "line": 72,
+      "test": true,
+      "fragment": "INSERT INTO InteractiveTeleports",
+      "method": {
+        "name": "Jondo.Unity.Tests.Movement.TeleportCatalogueCriterionTests.A_table_made_before_the_criterion_gains_it_and_keeps_its_rows()",
+        "line": 56
+      }
+    },
+    {
+      "name": "InteractiveTeleports",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Movement/TeleportCatalogueCriterionTests.cs",
+      "line": 82,
+      "test": true,
+      "fragment": "FROM InteractiveTeleports",
+      "method": {
+        "name": "Jondo.Unity.Tests.Movement.TeleportCatalogueCriterionTests.A_table_made_before_the_criterion_gains_it_and_keeps_its_rows()",
+        "line": 56
+      }
+    }
+  ],
+  "fullReferences": "../references/interactiveteleports.json",
+  "lifecycle": []
+}

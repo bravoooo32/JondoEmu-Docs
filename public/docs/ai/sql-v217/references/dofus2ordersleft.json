@@ -1,0 +1,42 @@
+{
+  "table": "Dofus2OrdersLeft",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Dofus2OrdersLeft",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2AlignOrders.cs",
+      "line": 28,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Dofus2OrdersLeft",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2AlignOrders.LeaveAsync(Jondo.Unity.Server.Dofus2.Dofus2Player)",
+        "line": 21
+      }
+    },
+    {
+      "name": "Dofus2OrdersLeft",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2AlignOrders.cs",
+      "line": 42,
+      "test": false,
+      "fragment": "FROM Dofus2OrdersLeft",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2AlignOrders.LeftAt(long)",
+        "line": 38
+      }
+    },
+    {
+      "name": "Dofus2OrdersLeft",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2AlignOrders.cs",
+      "line": 48,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2OrdersLeft",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2AlignOrders.Connect()",
+        "line": 47
+      }
+    }
+  ]
+}

@@ -15,6 +15,10 @@ Candidate tests not run:
 
 Data: world.db: MonsterTemplates, CharacterItems.
 
+SQL V217: [MonsterTemplates](../../sql-v217/tables/monstertemplates.md) · [CharacterItems](../../sql-v217/tables/characteritems.md)
+
+
+
 V212 detailed guide: [V212](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/topics/en/diag-loot.md).
 
 [V214 impact (optional)](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/impact/topics/loot.json).

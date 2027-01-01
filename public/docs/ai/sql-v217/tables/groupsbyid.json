@@ -1,0 +1,109 @@
+{
+  "name": "GroupsById",
+  "status": "test-only",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "MapId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "MobId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CellId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Members",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/World/MapMobTests.cs",
+          "line": 19,
+          "method": {
+            "name": "Jondo.Unity.Tests.World.MapMobTests.One_read_feeds_spawn_order_and_seeded_room_order_without_sharing_mutable_ids()",
+            "line": 10
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "GroupsById",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/MapMobTests.cs",
+      "line": 19,
+      "test": true,
+      "fragment": "CREATE TABLE GroupsById",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.MapMobTests.One_read_feeds_spawn_order_and_seeded_room_order_without_sharing_mutable_ids()",
+        "line": 10
+      }
+    },
+    {
+      "name": "GroupsById",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/MapMobTests.cs",
+      "line": 20,
+      "test": true,
+      "fragment": "INSERT INTO GroupsById",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.MapMobTests.One_read_feeds_spawn_order_and_seeded_room_order_without_sharing_mutable_ids()",
+        "line": 10
+      }
+    },
+    {
+      "name": "GroupsById",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/MapMobTests.cs",
+      "line": 26,
+      "test": true,
+      "fragment": "FROM GroupsById",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.MapMobTests.One_read_feeds_spawn_order_and_seeded_room_order_without_sharing_mutable_ids()",
+        "line": 10
+      }
+    }
+  ],
+  "fullReferences": "../references/groupsbyid.json",
+  "lifecycle": []
+}

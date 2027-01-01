@@ -1,0 +1,42 @@
+{
+  "table": "GuildOracles",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "GuildOracles",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 170,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildOracles",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    },
+    {
+      "name": "GuildOracles",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1138,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO GuildOracles",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.BuyOracle(long, int, System.DateTimeOffset)",
+        "line": 1133
+      }
+    },
+    {
+      "name": "GuildOracles",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1151,
+      "test": false,
+      "fragment": "FROM GuildOracles",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.OracleDeadline(long, int)",
+        "line": 1147
+      }
+    }
+  ]
+}

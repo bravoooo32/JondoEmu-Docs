@@ -1,0 +1,101 @@
+{
+  "name": "CharacterExpeditionLoot",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "DungeonId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "MapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          },
+          {
+            "name": "Week",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterExpeditionLoot_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "DungeonId",
+              "MapId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/Expeditions.cs",
+          "line": 340,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.Expeditions.EnsureTable(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 336
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 2,
+  "sampleReferences": [
+    {
+      "name": "CharacterExpeditionLoot",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Expeditions.cs",
+      "line": 325,
+      "test": false,
+      "fragment": "INSERT INTO CharacterExpeditionLoot",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Expeditions.ClaimRoom(Microsoft.Data.Sqlite.SqliteConnection, long, int, long, System.DateTimeOffset)",
+        "line": 320
+      }
+    },
+    {
+      "name": "CharacterExpeditionLoot",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Expeditions.cs",
+      "line": 340,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterExpeditionLoot",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Expeditions.EnsureTable(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 336
+      }
+    }
+  ],
+  "fullReferences": "../references/characterexpeditionloot.json",
+  "lifecycle": []
+}

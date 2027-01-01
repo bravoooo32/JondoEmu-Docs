@@ -1,0 +1,288 @@
+{
+  "name": "BankAccounts",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "AccountId",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "Kamas",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": []
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "ServerId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Kamas",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_BankAccounts_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "AccountId",
+              "ServerId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/Bank.cs",
+          "line": 137,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.Bank.EnsureTables()",
+            "line": 125
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "ServerId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Kamas",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_BankAccounts_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "AccountId",
+              "ServerId"
+            ]
+          }
+        ]
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+          "line": 93,
+          "method": {
+            "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_the_jobs_and_the_bank_of_an_account()",
+            "line": 85
+          },
+          "test": true
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Kamas",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Economy/BankTests.cs",
+          "line": 367,
+          "method": {
+            "name": "Jondo.Unity.Tests.Economy.BankTests.The_bank_of_before_goes_to_the_server_with_the_most_characters()",
+            "line": 352
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 21,
+  "sampleReferences": [
+    {
+      "name": "BankAccounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Bank.cs",
+      "line": 209,
+      "test": false,
+      "fragment": "FROM BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Bank.SplitByServer(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 179
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Bank.cs",
+      "line": 232,
+      "test": false,
+      "fragment": "FROM BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Bank.Accounts()",
+        "line": 225
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Bank.cs",
+      "line": 263,
+      "test": false,
+      "fragment": "FROM BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Bank.KamasOf(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, Jondo.Unity.Server.Managers.AccountOnServer)",
+        "line": 259
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Bank.cs",
+      "line": 384,
+      "test": false,
+      "fragment": "INSERT INTO BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Bank.WriteKamas(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, Jondo.Unity.Server.Managers.AccountOnServer, long)",
+        "line": 379
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Bank.cs",
+      "line": 137,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Bank.EnsureTables()",
+        "line": 125
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Bank.cs",
+      "line": 210,
+      "test": false,
+      "fragment": "DROP TABLE BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Bank.SplitByServer(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 179
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 93,
+      "test": true,
+      "fragment": "CREATE TABLE BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_the_jobs_and_the_bank_of_an_account()",
+        "line": 85
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 98,
+      "test": true,
+      "fragment": "INSERT INTO BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_the_jobs_and_the_bank_of_an_account()",
+        "line": 85
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 105,
+      "test": true,
+      "fragment": "FROM BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_the_jobs_and_the_bank_of_an_account()",
+        "line": 85
+      }
+    }
+  ],
+  "fullReferences": "../references/bankaccounts.json",
+  "lifecycle": []
+}

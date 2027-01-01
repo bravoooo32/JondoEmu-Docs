@@ -1,0 +1,197 @@
+{
+  "name": "Alliances",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Uuid",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Name",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Tag",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "EmblemSymbol",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "EmblemSymbolColor",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "EmblemBackground",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "EmblemBackgroundShape",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "EmblemSymbolRgb",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CreatedUtcS",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+          "line": 103,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.AllianceStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 99
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 8,
+  "sampleReferences": [
+    {
+      "name": "Alliances",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 247,
+      "test": false,
+      "fragment": "FROM Alliances",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.One(string, string, object)",
+        "line": 243
+      }
+    },
+    {
+      "name": "Alliances",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 272,
+      "test": false,
+      "fragment": "FROM Alliances",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.All()",
+        "line": 268
+      }
+    },
+    {
+      "name": "Alliances",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 198,
+      "test": false,
+      "fragment": "INSERT INTO Alliances",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.Create(long, string, string, int, int, int, int, int)",
+        "line": 183
+      }
+    },
+    {
+      "name": "Alliances",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 429,
+      "test": false,
+      "fragment": "DELETE FROM Alliances",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.Dissolve(Microsoft.Data.Sqlite.SqliteConnection, long)",
+        "line": 421
+      }
+    },
+    {
+      "name": "Alliances",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 563,
+      "test": false,
+      "fragment": "UPDATE Alliances",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.Rename(long, string, string)",
+        "line": 558
+      }
+    },
+    {
+      "name": "Alliances",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 103,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Alliances",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 99
+      }
+    },
+    {
+      "name": "Alliances",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 115,
+      "test": false,
+      "fragment": "CREATE UNIQUE INDEX IF NOT EXISTS IdxAlliancesUuid ON Alliances (Uuid)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 99
+      }
+    }
+  ],
+  "fullReferences": "../references/alliances.json",
+  "lifecycle": []
+}

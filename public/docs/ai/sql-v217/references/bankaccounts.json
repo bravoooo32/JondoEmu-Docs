@@ -1,0 +1,258 @@
+{
+  "table": "BankAccounts",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "BankAccounts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 93,
+      "test": true,
+      "fragment": "CREATE TABLE BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_the_jobs_and_the_bank_of_an_account()",
+        "line": 85
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 98,
+      "test": true,
+      "fragment": "INSERT INTO BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_the_jobs_and_the_bank_of_an_account()",
+        "line": 85
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 105,
+      "test": true,
+      "fragment": "FROM BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_the_jobs_and_the_bank_of_an_account()",
+        "line": 85
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Bank.cs",
+      "line": 137,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Bank.EnsureTables()",
+        "line": 125
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Bank.cs",
+      "line": 209,
+      "test": false,
+      "fragment": "FROM BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Bank.SplitByServer(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 179
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Bank.cs",
+      "line": 210,
+      "test": false,
+      "fragment": "DROP TABLE BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Bank.SplitByServer(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 179
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Bank.cs",
+      "line": 232,
+      "test": false,
+      "fragment": "FROM BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Bank.Accounts()",
+        "line": 225
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Bank.cs",
+      "line": 263,
+      "test": false,
+      "fragment": "FROM BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Bank.KamasOf(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, Jondo.Unity.Server.Managers.AccountOnServer)",
+        "line": 259
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Bank.cs",
+      "line": 384,
+      "test": false,
+      "fragment": "INSERT INTO BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Bank.WriteKamas(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, Jondo.Unity.Server.Managers.AccountOnServer, long)",
+        "line": 379
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/BakNativeInGameEconomyTests.cs",
+      "line": 45,
+      "test": true,
+      "fragment": "DELETE FROM BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakNativeInGameEconomyTests.Dispose()",
+        "line": 30
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/BankTests.cs",
+      "line": 159,
+      "test": true,
+      "fragment": "DELETE FROM BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BankTests.Forget(long[], long[])",
+        "line": 149
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Economy/BankTests.cs",
+      "line": 367,
+      "test": true,
+      "fragment": "CREATE TABLE BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BankTests.The_bank_of_before_goes_to_the_server_with_the_most_characters()",
+        "line": 352
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/BankTests.cs",
+      "line": 368,
+      "test": true,
+      "fragment": "INSERT INTO BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BankTests.The_bank_of_before_goes_to_the_server_with_the_most_characters()",
+        "line": 352
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/BankTests.cs",
+      "line": 377,
+      "test": true,
+      "fragment": "FROM BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BankTests.The_bank_of_before_goes_to_the_server_with_the_most_characters()",
+        "line": 352
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/BankTests.cs",
+      "line": 378,
+      "test": true,
+      "fragment": "FROM BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BankTests.The_bank_of_before_goes_to_the_server_with_the_most_characters()",
+        "line": 352
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/BankTests.cs",
+      "line": 379,
+      "test": true,
+      "fragment": "FROM BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BankTests.The_bank_of_before_goes_to_the_server_with_the_most_characters()",
+        "line": 352
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/BankTests.cs",
+      "line": 881,
+      "test": true,
+      "fragment": "DELETE FROM BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BankVisitTests.Forget(long)",
+        "line": 876
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/MarketplaceSystemPurchaseTests.cs",
+      "line": 66,
+      "test": true,
+      "fragment": "DELETE FROM BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.MarketplaceSystemPurchaseTests.Quota_and_bank_payment_are_committed_with_the_listing_under_concurrent_buyback()",
+        "line": 13
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/AfterSelectionFlowTests.cs",
+      "line": 154,
+      "test": true,
+      "fragment": "DELETE FROM BankAccounts",
+      "method": {
+        "name": "Forget()",
+        "line": 149
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/HouseTests.cs",
+      "line": 267,
+      "test": true,
+      "fragment": "DELETE FROM BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.HouseTests.Forget(params long[])",
+        "line": 258
+      }
+    },
+    {
+      "name": "BankAccounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/HouseTests.cs",
+      "line": 445,
+      "test": true,
+      "fragment": "DELETE FROM BankAccounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.HouseVisitTests.Forget(params long[])",
+        "line": 436
+      }
+    }
+  ]
+}

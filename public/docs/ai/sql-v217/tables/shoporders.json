@@ -1,0 +1,209 @@
+{
+  "name": "ShopOrders",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CartId",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Currency",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Amount",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CatalogVersion",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Receipt",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CreatedUtc",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_ShopOrders_2",
+            "unique": true,
+            "origin": "u",
+            "partial": false,
+            "columns": [
+              "AccountId",
+              "CartId"
+            ]
+          },
+          {
+            "name": "sqlite_autoindex_ShopOrders_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "Id"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+          "line": 63,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.ShopStore.EnsureSchema()",
+            "line": 45
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 14,
+  "sampleReferences": [
+    {
+      "name": "ShopOrders",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 204,
+      "test": false,
+      "fragment": "FROM ShopOrders",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.GetOrder(long, string)",
+        "line": 198
+      }
+    },
+    {
+      "name": "ShopOrders",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 234,
+      "test": false,
+      "fragment": "FROM ShopOrders",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.Purchase(long, long, string, Jondo.Unity.Server.Managers.ShopCurrency, Jondo.Unity.Server.Managers.ShopCatalog?, Jondo.Unity.Server.Managers.ShopCart?, long?)",
+        "line": 213
+      }
+    },
+    {
+      "name": "ShopOrders",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 342,
+      "test": false,
+      "fragment": "INSERT INTO ShopOrders",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.Purchase(long, long, string, Jondo.Unity.Server.Managers.ShopCurrency, Jondo.Unity.Server.Managers.ShopCatalog?, Jondo.Unity.Server.Managers.ShopCart?, long?)",
+        "line": 213
+      }
+    },
+    {
+      "name": "ShopOrders",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 63,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS ShopOrders",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.EnsureSchema()",
+        "line": 45
+      }
+    },
+    {
+      "name": "ShopOrders",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopHttpApiTests.cs",
+      "line": 409,
+      "test": true,
+      "fragment": "FROM ShopOrders",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopHttpApiTests.Paid_native_retry_recovers_original_receipt_contents_after_catalogue_change_or_removal_and_expiry(bool)",
+        "line": 351
+      }
+    },
+    {
+      "name": "ShopOrders",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 113,
+      "test": true,
+      "fragment": "FROM ShopOrders",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Cart_changed_after_http_quote_validation_cannot_change_charge_or_contents(bool, int)",
+        "line": 84
+      }
+    },
+    {
+      "name": "ShopOrders",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 138,
+      "test": true,
+      "fragment": "FROM ShopOrders",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Checkout_rejects_a_foreign_snapshot_and_a_changed_confirmed_amount_without_debit()",
+        "line": 126
+      }
+    }
+  ],
+  "fullReferences": "../references/shoporders.json",
+  "lifecycle": []
+}

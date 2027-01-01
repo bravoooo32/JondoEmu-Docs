@@ -1,0 +1,174 @@
+{
+  "table": "BakSales",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "BakSales",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 35,
+      "test": true,
+      "fragment": "INSERT INTO BakSales",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_characters_exchange_archives_and_pending_quotes_atomically()",
+        "line": 26
+      }
+    },
+    {
+      "name": "BakSales",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 214,
+      "test": true,
+      "fragment": "CREATE TABLE BakSales",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.CreateWorld()",
+        "line": 202
+      }
+    },
+    {
+      "name": "BakSales",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 110,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS BakSales",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 84
+      }
+    },
+    {
+      "name": "BakSales",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 117,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_BakSales_ServerTime ON BakSales(ServerId,CreatedUtc)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 84
+      }
+    },
+    {
+      "name": "BakSales",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 209,
+      "test": false,
+      "fragment": "FROM BakSales",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.Rates(long)",
+        "line": 195
+      }
+    },
+    {
+      "name": "BakSales",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 213,
+      "test": false,
+      "fragment": "FROM BakSales",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.Rates(long)",
+        "line": 195
+      }
+    },
+    {
+      "name": "BakSales",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 235,
+      "test": false,
+      "fragment": "FROM BakSales",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.History(long, int)",
+        "line": 224
+      }
+    },
+    {
+      "name": "BakSales",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 567,
+      "test": false,
+      "fragment": "INSERT INTO BakSales",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.Buy(long, long, bool, long, long, long, long)",
+        "line": 490
+      }
+    },
+    {
+      "name": "BakSales",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 597,
+      "test": false,
+      "fragment": "FROM BakSales",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.Purchases(long, long)",
+        "line": 591
+      }
+    },
+    {
+      "name": "BakSales",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/BakExchangeTests.cs",
+      "line": 88,
+      "test": true,
+      "fragment": "FROM BakSales",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakExchangeTests.Player_funded_bid_matching_deducts_escrow_exactly_once_and_credits_linked_ogrines()",
+        "line": 59
+      }
+    },
+    {
+      "name": "BakSales",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/BakExchangeTests.cs",
+      "line": 166,
+      "test": true,
+      "fragment": "FROM BakSales",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakExchangeTests.Invalid_market_orders_and_wallet_shortages_do_not_mutate_balances()",
+        "line": 151
+      }
+    },
+    {
+      "name": "BakSales",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/BakExchangeTests.cs",
+      "line": 292,
+      "test": true,
+      "fragment": "FROM BakSales",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakExchangeTests.Native_instant_buy_ogrines_uses_actual_character_price_not_rate_cap_and_replays_once()",
+        "line": 284
+      }
+    },
+    {
+      "name": "BakSales",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/BakExchangeTests.cs",
+      "line": 305,
+      "test": true,
+      "fragment": "FROM BakSales",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakExchangeTests.Native_instant_buy_ogrines_uses_actual_character_price_not_rate_cap_and_replays_once()",
+        "line": 284
+      }
+    },
+    {
+      "name": "BakSales",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/BakNativeInGameEconomyTests.cs",
+      "line": 43,
+      "test": true,
+      "fragment": "DELETE FROM BakSales",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakNativeInGameEconomyTests.Dispose()",
+        "line": 30
+      }
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "name": "HouseChestCodes",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "MapId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "ElementId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 2,
+        "hidden": 0
+      },
+      {
+        "name": "ChestElementId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 3,
+        "hidden": 0
+      },
+      {
+        "name": "Code",
+        "type": "TEXT",
+        "notNull": true,
+        "default": "''",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_HouseChestCodes_1",
+        "unique": true,
+        "origin": "pk",
+        "partial": false,
+        "columns": [
+          "MapId",
+          "ElementId",
+          "ChestElementId"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "MapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "ElementId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Instance",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "1",
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          },
+          {
+            "name": "ChestElementId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 4,
+            "hidden": 0
+          },
+          {
+            "name": "Code",
+            "type": "TEXT",
+            "notNull": true,
+            "default": "''",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_HouseChestCodes_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "MapId",
+              "ElementId",
+              "Instance",
+              "ChestElementId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+          "line": 196,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+            "line": 173
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 11,
+  "sampleReferences": [
+    {
+      "name": "HouseChestCodes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 244,
+      "test": false,
+      "fragment": "FROM HouseChestCodes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    },
+    {
+      "name": "HouseChestCodes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 501,
+      "test": false,
+      "fragment": "FROM HouseChestCodes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.ChestCodeOf(long, int, int, int)",
+        "line": 493
+      }
+    },
+    {
+      "name": "HouseChestCodes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 315,
+      "test": false,
+      "fragment": "UPDATE OR IGNORE HouseChestCodes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.MoveToTheirDoors()",
+        "line": 291
+      }
+    },
+    {
+      "name": "HouseChestCodes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 316,
+      "test": false,
+      "fragment": "DELETE FROM HouseChestCodes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.MoveToTheirDoors()",
+        "line": 291
+      }
+    },
+    {
+      "name": "HouseChestCodes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 633,
+      "test": false,
+      "fragment": "DELETE FROM HouseChestCodes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.SetChestCodeAsync(long, int, int, int, long, string)",
+        "line": 616
+      }
+    },
+    {
+      "name": "HouseChestCodes",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 196,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS HouseChestCodes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    },
+    {
+      "name": "HouseChestCodes",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 245,
+      "test": false,
+      "fragment": "DROP TABLE HouseChestCodes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    },
+    {
+      "name": "HouseChestCodes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/HouseStreetTests.cs",
+      "line": 236,
+      "test": true,
+      "fragment": "INSERT INTO HouseChestCodes",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.HouseStreetTests.A_house_saved_under_its_second_door_moves_and_keeps_its_street()",
+        "line": 220
+      }
+    }
+  ],
+  "fullReferences": "../references/housechestcodes.json",
+  "lifecycle": []
+}

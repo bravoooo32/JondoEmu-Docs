@@ -1,0 +1,250 @@
+{
+  "name": "Spells",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "Id",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "NameId",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "DescriptionId",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "IconId",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "TypeId",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": []
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "NameId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "DescriptionId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "IconId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "TypeId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+          "line": 677,
+          "method": {
+            "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "line": 23
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "NameId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/World/SpellPairLoadingTests.cs",
+          "line": 19,
+          "method": {
+            "name": "Jondo.Unity.Tests.World.SpellPairLoadingTests.Only_referenced_names_are_read_including_unreleased_variants()",
+            "line": 10
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 11,
+  "sampleReferences": [
+    {
+      "name": "Spells",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AlterationSpells.cs",
+      "line": 77,
+      "test": false,
+      "fragment": "FROM Spells",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AlterationSpells.InThisWorld(System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.AlterationSpells.Row>)",
+        "line": 68
+      }
+    },
+    {
+      "name": "Spells",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4610,
+      "test": false,
+      "fragment": "FROM Spells",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureSpellsSeeded(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 4607
+      }
+    },
+    {
+      "name": "Spells",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DreamSpells.cs",
+      "line": 107,
+      "test": false,
+      "fragment": "FROM Spells",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DreamSpells.TypeOf(int)",
+        "line": 106
+      }
+    },
+    {
+      "name": "Spells",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4637,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Spells",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureSpellsSeeded(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 4607
+      }
+    },
+    {
+      "name": "Spells",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 677,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Spells",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "Spells",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Studio/StudioLanguageTests.cs",
+      "line": 177,
+      "test": true,
+      "fragment": "FROM Spells",
+      "method": {
+        "name": "Jondo.Unity.Tests.Studio.StudioLanguageTests.Spell_search_uses_the_new_language_after_the_page_was_opened()",
+        "line": 169
+      }
+    },
+    {
+      "name": "Spells",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/SpellPairLoadingTests.cs",
+      "line": 19,
+      "test": true,
+      "fragment": "CREATE TABLE Spells",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.SpellPairLoadingTests.Only_referenced_names_are_read_including_unreleased_variants()",
+        "line": 10
+      }
+    },
+    {
+      "name": "Spells",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/SpellPairLoadingTests.cs",
+      "line": 20,
+      "test": true,
+      "fragment": "INSERT INTO Spells",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.SpellPairLoadingTests.Only_referenced_names_are_read_including_unreleased_variants()",
+        "line": 10
+      }
+    }
+  ],
+  "fullReferences": "../references/spells.json",
+  "lifecycle": []
+}

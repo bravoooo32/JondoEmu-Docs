@@ -1,0 +1,3372 @@
+{
+  "table": "CharacterItems",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+      "line": 311,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": null
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/InventoryBoxesMigrationTests.cs",
+      "line": 25,
+      "test": true,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.InventoryBoxesMigrationTests.An_item_deleted_by_any_statement_leaves_its_boxes_and_one_only_changed_stays()",
+        "line": 20
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/InventoryBoxesMigrationTests.cs",
+      "line": 27,
+      "test": true,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.InventoryBoxesMigrationTests.An_item_deleted_by_any_statement_leaves_its_boxes_and_one_only_changed_stays()",
+        "line": 20
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/InventoryBoxesMigrationTests.cs",
+      "line": 28,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.InventoryBoxesMigrationTests.An_item_deleted_by_any_statement_leaves_its_boxes_and_one_only_changed_stays()",
+        "line": 20
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/InventoryBoxesMigrationTests.cs",
+      "line": 36,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.InventoryBoxesMigrationTests.Open()",
+        "line": 32
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 30,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+        "line": 21
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 42,
+      "test": true,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+        "line": 21
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 94,
+      "test": true,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.CreateArchive(int, int)",
+        "line": 90
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 214,
+      "test": true,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Insufficient_funds_preserve_everything(string, string)",
+        "line": 209
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 237,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Restore_uses_the_original_id_and_preserves_progress_inventory_effects_and_binary_values()",
+        "line": 223
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 238,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Restore_uses_the_original_id_and_preserves_progress_inventory_effects_and_binary_values()",
+        "line": 223
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 312,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Sql_failure_after_debit_rolls_back_the_debit_and_all_restored_rows()",
+        "line": 304
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Handlers/OfferingHandler.cs",
+      "line": 75,
+      "test": false,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.OfferingHandler.Exchange(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item, int, int)",
+        "line": 55
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Handlers/OfferingHandler.cs",
+      "line": 75,
+      "test": false,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.OfferingHandler.Exchange(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item, int, int)",
+        "line": 55
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Handlers/OfferingHandler.cs",
+      "line": 77,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.OfferingHandler.Exchange(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item, int, int)",
+        "line": 55
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Handlers/OfferingHandler.cs",
+      "line": 79,
+      "test": false,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.OfferingHandler.Exchange(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item, int, int)",
+        "line": 55
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 423,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.Coins(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long)",
+        "line": 420
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 444,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.Spend(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long, Jondo.Unity.Server.Managers.ShopCurrency, long)",
+        "line": 430
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 457,
+      "test": false,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.Spend(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long, Jondo.Unity.Server.Managers.ShopCurrency, long)",
+        "line": 430
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 458,
+      "test": false,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.Spend(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long, Jondo.Unity.Server.Managers.ShopCurrency, long)",
+        "line": 430
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Bank.cs",
+      "line": 534,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Bank.DepositAsync(Jondo.Unity.Server.Managers.AccountOnServer, long, long, int)",
+        "line": 519
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Bank.cs",
+      "line": 558,
+      "test": false,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Bank.DepositAsync(Jondo.Unity.Server.Managers.AccountOnServer, long, long, int)",
+        "line": 519
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Bank.cs",
+      "line": 559,
+      "test": false,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Bank.DepositAsync(Jondo.Unity.Server.Managers.AccountOnServer, long, long, int)",
+        "line": 519
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Bank.cs",
+      "line": 736,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Bank.WithdrawAsync(Jondo.Unity.Server.Managers.AccountOnServer, long, long, int)",
+        "line": 690
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Bank.cs",
+      "line": 746,
+      "test": false,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Bank.WithdrawAsync(Jondo.Unity.Server.Managers.AccountOnServer, long, long, int)",
+        "line": 690
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Bank.cs",
+      "line": 760,
+      "test": false,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Bank.WithdrawAsync(Jondo.Unity.Server.Managers.AccountOnServer, long, long, int)",
+        "line": 690
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/CharacterRemodel.cs",
+      "line": 63,
+      "test": false,
+      "fragment": "JOIN CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterRemodel.RequestAndSpend(long, long, long, int, Jondo.Unity.Server.Managers.CharacterRemodel.Change, int)",
+        "line": 50
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/CharacterRemodel.cs",
+      "line": 84,
+      "test": false,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterRemodel.RequestAndSpend(long, long, long, int, Jondo.Unity.Server.Managers.CharacterRemodel.Change, int)",
+        "line": 50
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/CharacterRemodel.cs",
+      "line": 92,
+      "test": false,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterRemodel.RequestAndSpend(long, long, long, int, Jondo.Unity.Server.Managers.CharacterRemodel.Change, int)",
+        "line": 50
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 304,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 323,
+      "test": false,
+      "fragment": "CREATE UNIQUE INDEX IF NOT EXISTS idx_items_uid ON CharacterItems(Uid)",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 328,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS idx_items_character ON CharacterItems(CharacterId)",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 344,
+      "test": false,
+      "fragment": "ALTER TABLE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 344,
+      "test": false,
+      "fragment": "ADD Effects TEXT",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 3376,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.LoadInventory(long)",
+        "line": 3369
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 3459,
+      "test": false,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SaveInventoryItem(long, Jondo.Unity.Server.PlayerItem)",
+        "line": 3450
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 3612,
+      "test": false,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.InsertCharacter(long, int, string, int, int, int, System.Collections.Generic.IReadOnlyList<long>, long, int, long, int, System.Collections.Generic.IReadOnlyList<(int Gid, int Slot)>, int, out bool)",
+        "line": 3529
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 3855,
+      "test": false,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.NewCharacterItem(Microsoft.Data.Sqlite.SqliteConnection, long, long, int, int, int, string?)",
+        "line": 3851
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 3877,
+      "test": false,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.BuyWithTokens(long, long, int, int, string, long, int, int, int)",
+        "line": 3866
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 3893,
+      "test": false,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.BuyWithTokens(long, long, int, int, string, long, int, int, int)",
+        "line": 3866
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 3952,
+      "test": false,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.UpdateCharacterItem(long, long, int, string)",
+        "line": 3944
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 3980,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.ApplySoulStoneChanges(long, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SoulCapture.StoneChange>)",
+        "line": 3967
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 3999,
+      "test": false,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.ApplySoulStoneChanges(long, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SoulCapture.StoneChange>)",
+        "line": 3967
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4003,
+      "test": false,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.ApplySoulStoneChanges(long, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SoulCapture.StoneChange>)",
+        "line": 3967
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4078,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SpendItemAndRememberUse(long, int, int, int, System.Collections.Generic.IReadOnlyList<(long Uid, int Quantity)>)",
+        "line": 4051
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4138,
+      "test": false,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.DestroyCharacterItem(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long, long, int)",
+        "line": 4127
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4142,
+      "test": false,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.DestroyCharacterItem(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long, long, int)",
+        "line": 4127
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4153,
+      "test": false,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.DestroyCharacterItem(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long, long, int)",
+        "line": 4127
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4181,
+      "test": false,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SaveItemPosition(long, int, long, string?)",
+        "line": 4173
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4249,
+      "test": false,
+      "fragment": "CREATE UNIQUE INDEX IF NOT EXISTS idx_items_uid ON CharacterItems(Uid)",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SeedInventory(long, System.Collections.Generic.List<Jondo.Unity.Server.PlayerItem>)",
+        "line": 4238
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4258,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SeedInventory(long, System.Collections.Generic.List<Jondo.Unity.Server.PlayerItem>)",
+        "line": 4238
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 6082,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.DarElManojoALosQueYaEstaban(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 6070
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 6096,
+      "test": false,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.DarElManojoALosQueYaEstaban(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 6070
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 6175,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.MayorUidEnUso()",
+        "line": 6167
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 6346,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.RepairClientItemUids(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 6342
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 6357,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.RepairClientItemUids(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 6342
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 6376,
+      "test": false,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.RepairClientItemUids(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 6342
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 6406,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.ObjetosConUidFueraDelCliente()",
+        "line": 6398
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Equipment.cs",
+      "line": 198,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Equipment.WornOf(Jondo.Unity.Server.Network.GameSession?, long)",
+        "line": 172
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Equipment.cs",
+      "line": 231,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Equipment.WornItemsOf(long)",
+        "line": 223
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Equipment.cs",
+      "line": 276,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Equipment.LoadFrom(Jondo.Unity.Server.Network.GameSession)",
+        "line": 264
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Equipment.cs",
+      "line": 692,
+      "test": false,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Equipment.MergeIntoBag(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item, long)",
+        "line": 678
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Equipment.cs",
+      "line": 706,
+      "test": false,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Equipment.MergeIntoBag(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item, long)",
+        "line": 678
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GargandiasWeek.cs",
+      "line": 157,
+      "test": false,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GargandiasWeek.Pay(Microsoft.Data.Sqlite.SqliteConnection, long, long, long, long, long)",
+        "line": 136
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+      "line": 271,
+      "test": false,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Gifts.Claim(long, int, long)",
+        "line": 213
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HavenBagAccess.cs",
+      "line": 185,
+      "test": false,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagAccess.ConsumeThemeItem(long, long, long, int, int, int)",
+        "line": 170
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HavenBagAccess.cs",
+      "line": 191,
+      "test": false,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagAccess.ConsumeThemeItem(long, long, long, int, int, int)",
+        "line": 170
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+      "line": 394,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagStore.FromInventory(long, long)",
+        "line": 386
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/InventoryBoxes.cs",
+      "line": 107,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.InventoryBoxes.Move(long, System.Collections.Generic.IEnumerable<(int Item, string Box)>, string)",
+        "line": 100
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ItemShortcuts.cs",
+      "line": 160,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ItemShortcuts.GidOfStack(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long, int)",
+        "line": 156
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ItemShortcuts.cs",
+      "line": 173,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ItemShortcuts.AnotherStackOf(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long, int)",
+        "line": 169
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/IvoryExchange.cs",
+      "line": 67,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.IvoryExchange.Pay(Microsoft.Data.Sqlite.SqliteConnection, long, long[], long, int, string)",
+        "line": 35
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/IvoryExchange.cs",
+      "line": 73,
+      "test": false,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.IvoryExchange.Pay(Microsoft.Data.Sqlite.SqliteConnection, long, long[], long, int, string)",
+        "line": 35
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/KothRoles.cs",
+      "line": 95,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.KothRoles.HeldRoleOf(long)",
+        "line": 86
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Mounts.cs",
+      "line": 419,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Mounts.RiddenBy(long)",
+        "line": 408
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/OsatopiaDeck.cs",
+      "line": 186,
+      "test": false,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.OsatopiaDeck.Redeem(Microsoft.Data.Sqlite.SqliteConnection, long, Jondo.Unity.Server.Managers.Equipment.Item, int, string, long, int)",
+        "line": 173
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/OsatopiaDeck.cs",
+      "line": 187,
+      "test": false,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.OsatopiaDeck.Redeem(Microsoft.Data.Sqlite.SqliteConnection, long, Jondo.Unity.Server.Managers.Equipment.Item, int, string, long, int)",
+        "line": 173
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/OsatopiaDeck.cs",
+      "line": 195,
+      "test": false,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.OsatopiaDeck.Redeem(Microsoft.Data.Sqlite.SqliteConnection, long, Jondo.Unity.Server.Managers.Equipment.Item, int, string, long, int)",
+        "line": 173
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/OsatopiaDeck.cs",
+      "line": 196,
+      "test": false,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.OsatopiaDeck.Redeem(Microsoft.Data.Sqlite.SqliteConnection, long, Jondo.Unity.Server.Managers.Equipment.Item, int, string, long, int)",
+        "line": 173
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/OsatopiaDeck.cs",
+      "line": 245,
+      "test": false,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.OsatopiaDeck.UseDiploma(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item)",
+        "line": 233
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/OsatopiaTrack.cs",
+      "line": 63,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.OsatopiaTrack.Pay(Microsoft.Data.Sqlite.SqliteConnection, long, Jondo.Unity.Server.Managers.OsatopiaTrack.Step, bool, long, string)",
+        "line": 51
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/OsatopiaTrack.cs",
+      "line": 71,
+      "test": false,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.OsatopiaTrack.Pay(Microsoft.Data.Sqlite.SqliteConnection, long, Jondo.Unity.Server.Managers.OsatopiaTrack.Step, bool, long, string)",
+        "line": 51
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/OsatopiaTrack.cs",
+      "line": 97,
+      "test": false,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.OsatopiaTrack.PayLeague(Microsoft.Data.Sqlite.SqliteConnection, long, long, long, string, string)",
+        "line": 79
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/OsatopiaTrack.cs",
+      "line": 139,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.OsatopiaTrack.ClaimMiaou(Microsoft.Data.Sqlite.SqliteConnection, long, long, int[], long, string)",
+        "line": 129
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/OsatopiaTrack.cs",
+      "line": 149,
+      "test": false,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.OsatopiaTrack.ClaimMiaou(Microsoft.Data.Sqlite.SqliteConnection, long, long, int[], long, string)",
+        "line": 129
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 117,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.GetWallet(long, long)",
+        "line": 107
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 398,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.DebitCoins(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long)",
+        "line": 394
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 410,
+      "test": false,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.DebitCoins(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long)",
+        "line": 394
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 416,
+      "test": false,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.DebitCoins(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long)",
+        "line": 394
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/SlotLooks.cs",
+      "line": 144,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SlotLooks.Read(long)",
+        "line": 137
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/SpellEffects.cs",
+      "line": 819,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SpellEffects.ActitudesDelEquipo(long)",
+        "line": 811
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/StorageStacks.cs",
+      "line": 338,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.StorageStacks.Put(Jondo.Unity.Server.Managers.StorageStacks.Place, long, long, int)",
+        "line": 323
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/StorageStacks.cs",
+      "line": 362,
+      "test": false,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.StorageStacks.Put(Jondo.Unity.Server.Managers.StorageStacks.Place, long, long, int)",
+        "line": 323
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/StorageStacks.cs",
+      "line": 363,
+      "test": false,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.StorageStacks.Put(Jondo.Unity.Server.Managers.StorageStacks.Place, long, long, int)",
+        "line": 323
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/StorageStacks.cs",
+      "line": 467,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.StorageStacks.Take(Jondo.Unity.Server.Managers.StorageStacks.Place, long, long, int)",
+        "line": 424
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/StorageStacks.cs",
+      "line": 478,
+      "test": false,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.StorageStacks.Take(Jondo.Unity.Server.Managers.StorageStacks.Place, long, long, int)",
+        "line": 424
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/StorageStacks.cs",
+      "line": 486,
+      "test": false,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.StorageStacks.Take(Jondo.Unity.Server.Managers.StorageStacks.Place, long, long, int)",
+        "line": 424
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Mods/AscensionMod.cs",
+      "line": 136,
+      "test": false,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Mods.AscensionMod.Redeem(Microsoft.Data.Sqlite.SqliteConnection, long, long, int, int, long, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Mods.AscensionMod.Reward>, System.Collections.Generic.IReadOnlyList<(int Pair, int Spell)>)",
+        "line": 120
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Mods/AscensionMod.cs",
+      "line": 138,
+      "test": false,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Mods.AscensionMod.Redeem(Microsoft.Data.Sqlite.SqliteConnection, long, long, int, int, long, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Mods.AscensionMod.Reward>, System.Collections.Generic.IReadOnlyList<(int Pair, int Spell)>)",
+        "line": 120
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Mods/AscensionMod.cs",
+      "line": 143,
+      "test": false,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Mods.AscensionMod.Redeem(Microsoft.Data.Sqlite.SqliteConnection, long, long, int, int, long, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Mods.AscensionMod.Reward>, System.Collections.Generic.IReadOnlyList<(int Pair, int Spell)>)",
+        "line": 120
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Mods/AscensionMod.cs",
+      "line": 144,
+      "test": false,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Mods.AscensionMod.Redeem(Microsoft.Data.Sqlite.SqliteConnection, long, long, int, int, long, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Mods.AscensionMod.Reward>, System.Collections.Generic.IReadOnlyList<(int Pair, int Spell)>)",
+        "line": 120
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Network/ControlApiItems.cs",
+      "line": 150,
+      "test": false,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.TestEquip(string)",
+        "line": 131
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Content/DialoguePayoutPersistenceTests.cs",
+      "line": 155,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Content.DialoguePayoutPersistenceTests.Clean(long)",
+        "line": 147
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/Action11ShopTests.cs",
+      "line": 96,
+      "test": true,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.Action11ShopTests.Tokageko_grants_one_item_debits_badges_and_persists_the_exchange_date()",
+        "line": 64
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Economy/AscensionSeedTests.cs",
+      "line": 62,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.AscensionSeedTests.Only_one_owned_seed_is_spent_and_old_gear_survives()",
+        "line": 53
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/AscensionSeedTests.cs",
+      "line": 63,
+      "test": true,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.AscensionSeedTests.Only_one_owned_seed_is_spent_and_old_gear_survives()",
+        "line": 53
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/AscensionSeedTests.cs",
+      "line": 78,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.AscensionSeedTests.Only_one_owned_seed_is_spent_and_old_gear_survives()",
+        "line": 53
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/AscensionSeedTests.cs",
+      "line": 79,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.AscensionSeedTests.Only_one_owned_seed_is_spent_and_old_gear_survives()",
+        "line": 53
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/BankTests.cs",
+      "line": 166,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BankTests.Forget(long[], long[])",
+        "line": 149
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/DailyLotteryTests.cs",
+      "line": 90,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.DailyLotteryTests.Prizes()",
+        "line": 89
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/DailyLotteryTests.cs",
+      "line": 95,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.DailyLotteryTests.Clean()",
+        "line": 92
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/GatheringTests.cs",
+      "line": 322,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.GatheringTests.Forget(long)",
+        "line": 317
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/GiftTests.cs",
+      "line": 63,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.GiftTests.ItemsOf(long)",
+        "line": 58
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/GrantOntoAStackTests.cs",
+      "line": 74,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.GrantOntoAStackTests.RowsOf(int)",
+        "line": 69
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/ItemUidCollisionTests.cs",
+      "line": 52,
+      "test": true,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ItemUidCollisionTests.TakeTheNextUid()",
+        "line": 46
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ItemUidCollisionTests.cs",
+      "line": 66,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ItemUidCollisionTests.GidOf(long, long)",
+        "line": 61
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/ItemUidCollisionTests.cs",
+      "line": 77,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ItemUidCollisionTests.Dispose()",
+        "line": 72
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/MarketplaceStorageTests.cs",
+      "line": 107,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.MarketplaceStorageTests.Seller.Clean()",
+        "line": 104
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/MiningWorkshopFlowTests.cs",
+      "line": 142,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.MiningWorkshopFlowTests.Clean(long)",
+        "line": 136
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/RecyclingTests.cs",
+      "line": 56,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.RecyclingTests.ClearBag(long)",
+        "line": 51
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopGiftDeliveryTests.cs",
+      "line": 29,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopGiftDeliveryTests.Count(long)",
+        "line": 25
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Economy/ShopHttpApiTests.cs",
+      "line": 365,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopHttpApiTests.Paid_native_retry_recovers_original_receipt_contents_after_catalogue_change_or_removal_and_expiry(bool)",
+        "line": 351
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/ShopHttpApiTests.cs",
+      "line": 368,
+      "test": true,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopHttpApiTests.Paid_native_retry_recovers_original_receipt_contents_after_catalogue_change_or_removal_and_expiry(bool)",
+        "line": 351
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 26,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.ShopStoreTests()",
+        "line": 19
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 29,
+      "test": true,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.ShopStoreTests()",
+        "line": 19
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 223,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Coins_from_multiple_owned_bag_stacks_pay_the_server_price_and_create_one_gift()",
+        "line": 210
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 224,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Coins_from_multiple_owned_bag_stacks_pay_the_server_price_and_create_one_gift()",
+        "line": 210
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 266,
+      "test": true,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Ogrine_packs_credit_a_persistent_account_wallet_and_ogrine_purchases_keep_the_official_price()",
+        "line": 263
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 382,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Trusted_free_offers_have_a_real_zero_price_and_a_transactional_account_limit()",
+        "line": 379
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 434,
+      "test": true,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Haven_bag_unlocks_import_existing_decorations_and_refuse_a_second_theme_purchase()",
+        "line": 424
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/SmithmagicWipeTests.cs",
+      "line": 54,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.SmithmagicWipeTests.StoredEffects(long)",
+        "line": 49
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/StorageTests.cs",
+      "line": 98,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.StorageTests.Forget(Jondo.Unity.Server.Managers.StorageStacks.Place, params long[])",
+        "line": 84
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/WorkshopStorageTests.cs",
+      "line": 77,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.WorkshopStorageTests.Crafter.Clean()",
+        "line": 75
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 80,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.Real_window_through_json_adapter_persists_both_services_and_replays_a_committed_restoration()",
+        "line": 40
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 124,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.Real_window_through_json_adapter_persists_both_services_and_replays_a_committed_restoration()",
+        "line": 40
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 197,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.PrivateFixture()",
+        "line": 173
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 207,
+      "test": true,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.PrivateFixture()",
+        "line": 173
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/AlmanaxActivityVisibilityTests.cs",
+      "line": 164,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.AlmanaxActivityVisibilityTests.Clean()",
+        "line": 159
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/AlmanaxAuxiliaryFlowTests.cs",
+      "line": 42,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.AlmanaxAuxiliaryFlowTests.Clean()",
+        "line": 36
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/AlmanaxCalendarActivityTests.cs",
+      "line": 194,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.AlmanaxCalendarActivityTests.Clean()",
+        "line": 188
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/AlmanaxOfferingTests.cs",
+      "line": 40,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.AlmanaxOfferingTests.Clean()",
+        "line": 34
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/AlmanaxTreasureFlowTests.cs",
+      "line": 47,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.AlmanaxTreasureFlowTests.Clean()",
+        "line": 37
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/AlterationSwitchTests.cs",
+      "line": 75,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.AlterationSwitchTests.Clean()",
+        "line": 69
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/APaintedShadowTests.cs",
+      "line": 145,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.APaintedShadowTests.Clean()",
+        "line": 140
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/ArmsAgainstDestinyTests.cs",
+      "line": 294,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.ArmsAgainstDestinyTests.Clean()",
+        "line": 289
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/BrotherhoodLividHeartsTests.cs",
+      "line": 109,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.BrotherhoodLividHeartsTests.Clean()",
+        "line": 105
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/BrotherhoodNecronyxTests.cs",
+      "line": 70,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.BrotherhoodNecronyxTests.Clean()",
+        "line": 66
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/BrotherhoodOceanLootTests.cs",
+      "line": 58,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.BrotherhoodOceanLootTests.Clean()",
+        "line": 54
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/BrotherhoodQuestNpcVisibilityTests.cs",
+      "line": 91,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.BrotherhoodQuestNpcVisibilityTests.Clean()",
+        "line": 87
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/BrotherhoodShamanRitualTests.cs",
+      "line": 123,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.BrotherhoodShamanRitualTests.Clean()",
+        "line": 120
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/ChachaBluesTests.cs",
+      "line": 124,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.ChachaBluesTests.ClearCharacter()",
+        "line": 118
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/CostsOfFateTests.cs",
+      "line": 193,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.CostsOfFateTests.Clean()",
+        "line": 188
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/CrocabuliaEggQuestTests.cs",
+      "line": 137,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.CrocabuliaEggQuestTests.Clean()",
+        "line": 130
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/CrocuzkoDistinctAlgaeTests.cs",
+      "line": 67,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.CrocuzkoDistinctAlgaeTests.Clean()",
+        "line": 62
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/DiscordD19QuestTests.cs",
+      "line": 165,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.DiscordD19QuestTests.Clean()",
+        "line": 160
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/DraconicRemedyTests.cs",
+      "line": 203,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.DraconicRemedyTests.Clean()",
+        "line": 198
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/DungeonExitReplyTests.cs",
+      "line": 216,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.DungeonExitReplyTests.ClearCharacter()",
+        "line": 210
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/EcaflipusTests.cs",
+      "line": 459,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Clean()",
+        "line": 453
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/EternaleDustTests.cs",
+      "line": 42,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.EternaleDustTests.Clean()",
+        "line": 36
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/FlameDragonTests.cs",
+      "line": 198,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.FlameDragonTests.Clean()",
+        "line": 193
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/ForestDragonTests.cs",
+      "line": 259,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.ForestDragonTests.Clean()",
+        "line": 254
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/FrigostBountyPresentationTests.cs",
+      "line": 73,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.FrigostBountyPresentationTests.Clean(long)",
+        "line": 67
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/FrigostReviewMigrationTests.cs",
+      "line": 46,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.FrigostReviewMigrationTests.Clean(long)",
+        "line": 40
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/FrigostVaccinationQuestTests.cs",
+      "line": 118,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.FrigostVaccinationQuestTests.Clean()",
+        "line": 112
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/FrigostVillageOpinionsQuestTests.cs",
+      "line": 95,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.FrigostVillageOpinionsQuestTests.Clean()",
+        "line": 89
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/FrozenMapRockTests.cs",
+      "line": 35,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.FrozenMapRockTests.Clean()",
+        "line": 29
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/KalistheFateTests.cs",
+      "line": 166,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.KalistheFateTests.Clean()",
+        "line": 161
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/KingNidasErrandsTests.cs",
+      "line": 236,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.KingNidasErrandsTests.Clean()",
+        "line": 232
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/KraloveReportQuestTests.cs",
+      "line": 96,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.KraloveReportQuestTests.Clean()",
+        "line": 89
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/LastStoneTests.cs",
+      "line": 133,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.LastStoneTests.Clean()",
+        "line": 129
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/LinkedQuestDoneBeforeTests.cs",
+      "line": 86,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.LinkedQuestDoneBeforeTests.Clean()",
+        "line": 81
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/LostDreamTests.cs",
+      "line": 160,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.LostDreamTests.Clean()",
+        "line": 153
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/MetagRobillTests.cs",
+      "line": 154,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.MetagRobillTests.ClearCharacter()",
+        "line": 148
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/MissesTests.cs",
+      "line": 206,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.MissesTests.Clean()",
+        "line": 201
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/NewHeirTests.cs",
+      "line": 262,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.NewHeirTests.Clean()",
+        "line": 255
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/PandalaFieldworkTests.cs",
+      "line": 402,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.PandalaFieldworkTests.Clean()",
+        "line": 397
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/ParasiteEcaflipuceTests.cs",
+      "line": 175,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.ParasiteEcaflipuceTests.Clean()",
+        "line": 170
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/QuestCloseTests.cs",
+      "line": 37,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.QuestCloseTests.Clean()",
+        "line": 30
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/QuestCraftProgressTests.cs",
+      "line": 65,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.QuestCraftProgressTests.Clean()",
+        "line": 61
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/QuestStartingItemTests.cs",
+      "line": 61,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.QuestStartingItemTests.Clean()",
+        "line": 55
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/QuestTitleRewardTests.cs",
+      "line": 107,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.QuestTitleRewardTests.Clean()",
+        "line": 96
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/RebirthTests.cs",
+      "line": 180,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.RebirthTests.Clean()",
+        "line": 173
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/SharedReplyTests.cs",
+      "line": 55,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SharedReplyTests.Clean()",
+        "line": 48
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/SidimoteCandyTests.cs",
+      "line": 116,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SidimoteCandyTests.Clean()",
+        "line": 113
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/SidimoteCemeteryTests.cs",
+      "line": 232,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SidimoteCemeteryTests.Clean()",
+        "line": 229
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/SidimoteMemoryLaboratoryTests.cs",
+      "line": 153,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SidimoteMemoryLaboratoryTests.Clean()",
+        "line": 150
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/SleepingBeastTests.cs",
+      "line": 129,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SleepingBeastTests.Clean()",
+        "line": 122
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/SoulHandOverTests.cs",
+      "line": 101,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SoulHandOverTests.Clean()",
+        "line": 95
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Quests/SoulHandOverTests.cs",
+      "line": 153,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SoulHandOverTests.Soul_handovers_keep_other_souls_and_split_stacks(int)",
+        "line": 106
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Quests/SoulHandOverTests.cs",
+      "line": 170,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SoulHandOverTests.Soul_handovers_keep_other_souls_and_split_stacks(int)",
+        "line": 106
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Quests/SoulHandOverTests.cs",
+      "line": 198,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SoulHandOverTests.Soul_handover_rolls_back_if_a_later_stone_has_changed()",
+        "line": 178
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/SufokiaProfessionQuestTests.cs",
+      "line": 145,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SufokiaProfessionQuestTests.Clean()",
+        "line": 140
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TebesEnutrosorQuestTests.cs",
+      "line": 235,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesEnutrosorQuestTests.Clean()",
+        "line": 230
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TebesEvilForestTests.cs",
+      "line": 108,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesEvilForestTests.Clean()",
+        "line": 104
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TebesGisgoulWageQuestTests.cs",
+      "line": 111,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesGisgoulWageQuestTests.Clean()",
+        "line": 107
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TebesOcreAmberTests.cs",
+      "line": 379,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesOcreAmberTests.Clean()",
+        "line": 373
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TebesOtomaiAccessTests.cs",
+      "line": 143,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesOtomaiAccessTests.Clean()",
+        "line": 139
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TebesRiktusQuestTests.cs",
+      "line": 208,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesRiktusQuestTests.Clean()",
+        "line": 204
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TebesSidimoteChainTests.cs",
+      "line": 255,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesSidimoteChainTests.Clean()",
+        "line": 251
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TebesSidimoteCultTests.cs",
+      "line": 159,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesSidimoteCultTests.Clean()",
+        "line": 155
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Quests/TemporisAdoptionTests.cs",
+      "line": 17,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TemporisAdoptionTests.RedeemToNewAndExistingStacksWithoutLosingAStaleCertificate(int, int)",
+        "line": 9
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TemporisAdoptionTests.cs",
+      "line": 19,
+      "test": true,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TemporisAdoptionTests.RedeemToNewAndExistingStacksWithoutLosingAStaleCertificate(int, int)",
+        "line": 9
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Quests/TemporisAdoptionTests.cs",
+      "line": 25,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Count(int)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+      "line": 16,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.LeagueNeedsTheFirstQuestAndFiveWinsAndPaysBothRewardsOnce()",
+        "line": 9
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+      "line": 34,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.LeagueNeedsTheFirstQuestAndFiveWinsAndPaysBothRewardsOnce()",
+        "line": 9
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+      "line": 46,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.MiaouNeedsAllOtherDistinctSpeciesOnTheCarriageMapAndCannotBeFarmed()",
+        "line": 39
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+      "line": 48,
+      "test": true,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.MiaouNeedsAllOtherDistinctSpeciesOnTheCarriageMapAndCannotBeFarmed()",
+        "line": 39
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+      "line": 49,
+      "test": true,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.MiaouNeedsAllOtherDistinctSpeciesOnTheCarriageMapAndCannotBeFarmed()",
+        "line": 39
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+      "line": 55,
+      "test": true,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.MiaouNeedsAllOtherDistinctSpeciesOnTheCarriageMapAndCannotBeFarmed()",
+        "line": 39
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+      "line": 59,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.MiaouNeedsAllOtherDistinctSpeciesOnTheCarriageMapAndCannotBeFarmed()",
+        "line": 39
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+      "line": 77,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.ProofFirstStillNeedsTheTrackAndEachClaimPaysOnlyOnce(int, int, int, int)",
+        "line": 64
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+      "line": 78,
+      "test": true,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.ProofFirstStillNeedsTheTrackAndEachClaimPaysOnlyOnce(int, int, int, int)",
+        "line": 64
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+      "line": 86,
+      "test": true,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.ProofFirstStillNeedsTheTrackAndEachClaimPaysOnlyOnce(int, int, int, int)",
+        "line": 64
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+      "line": 93,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.ProofFirstStillNeedsTheTrackAndEachClaimPaysOnlyOnce(int, int, int, int)",
+        "line": 64
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+      "line": 95,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.ProofFirstStillNeedsTheTrackAndEachClaimPaysOnlyOnce(int, int, int, int)",
+        "line": 64
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TheEndOrTheBeginningTests.cs",
+      "line": 182,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TheEndOrTheBeginningTests.Clean()",
+        "line": 178
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TimeBirdTests.cs",
+      "line": 156,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TimeBirdTests.Clean()",
+        "line": 149
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TimorousVintydesTests.cs",
+      "line": 62,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TimorousVintydesTests.ClearCharacter()",
+        "line": 56
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TutorialLeaveTests.cs",
+      "line": 37,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TutorialLeaveTests.Clean()",
+        "line": 31
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TutorialLineageTests.cs",
+      "line": 88,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TutorialLineageTests.Clean()",
+        "line": 81
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/ValoniaBoundedHarvestTests.cs",
+      "line": 87,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.ValoniaBoundedHarvestTests.Clean(long)",
+        "line": 83
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Quests/ValoniaNascheriteAmuletTests.cs",
+      "line": 177,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.ValoniaNascheriteAmuletTests.AssertStack(long, long, int, int)",
+        "line": 170
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/ValoniaReplyHandoverFlowTests.cs",
+      "line": 91,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.ValoniaReplyHandoverFlowTests.Clean(long)",
+        "line": 87
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/VulkaniaBloodTests.cs",
+      "line": 118,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.VulkaniaBloodTests.Clean(long)",
+        "line": 112
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/VulkaniaClanTests.cs",
+      "line": 185,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.VulkaniaClanTests.Clean(long)",
+        "line": 179
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/VulkaniaHeroTests.cs",
+      "line": 276,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.VulkaniaHeroTests.Clean(long)",
+        "line": 270
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/VulkaniaInvestigationTests.cs",
+      "line": 307,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.VulkaniaInvestigationTests.Clean(long)",
+        "line": 301
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/VulkaniaSafariTests.cs",
+      "line": 183,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.VulkaniaSafariTests.Clean(long)",
+        "line": 177
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/VulkaniaShellTests.cs",
+      "line": 163,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.VulkaniaShellTests.Clean(long)",
+        "line": 157
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/WalkingOnEggsTests.cs",
+      "line": 318,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.WalkingOnEggsTests.ClearCharacter()",
+        "line": 312
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/WantedHarebourgTests.cs",
+      "line": 98,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.WantedHarebourgTests.ClearCharacterProgress()",
+        "line": 91
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Quests/WantedNoticeHandInTests.cs",
+      "line": 146,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.WantedNoticeHandInTests.Wanted_loot_omits_the_captive_and_hand_in_removes_legacy_copies()",
+        "line": 99
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/WantedNoticeHandInTests.cs",
+      "line": 174,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.WantedNoticeHandInTests.Clear(long)",
+        "line": 167
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/WatchersChainTests.cs",
+      "line": 138,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.WatchersChainTests.ClearCharacter()",
+        "line": 132
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/WaterDragonTests.cs",
+      "line": 256,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.WaterDragonTests.Empty(int)",
+        "line": 252
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/WaterDragonTests.cs",
+      "line": 266,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.WaterDragonTests.Clean()",
+        "line": 261
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Quests/WillfreyDaggerReturnTests.cs",
+      "line": 78,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.WillfreyDaggerReturnTests.Native_return_requires_the_dagger_then_completes_and_spends_exactly_once()",
+        "line": 24
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/WillfreyDaggerReturnTests.cs",
+      "line": 93,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.WillfreyDaggerReturnTests.Clean()",
+        "line": 86
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/WindDragonTests.cs",
+      "line": 267,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.WindDragonTests.Empty(int)",
+        "line": 263
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/WindDragonTests.cs",
+      "line": 277,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.WindDragonTests.Clean()",
+        "line": 272
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/XeloriumFraktalLootTests.cs",
+      "line": 64,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.XeloriumFraktalLootTests.Clean()",
+        "line": 60
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/XeloriumHourglassLootTests.cs",
+      "line": 58,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.XeloriumHourglassLootTests.Clean()",
+        "line": 54
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/AfterSelectionFlowTests.cs",
+      "line": 154,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Forget()",
+        "line": 149
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/CharacterCreationAppearanceTests.cs",
+      "line": 122,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.CharacterCreationAppearanceTests.Creation_persists_sex_and_palette_and_reuses_them_in_client_packets(int, int, int, long, long)",
+        "line": 25
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/EmoteLearningFlowTests.cs",
+      "line": 131,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.EmoteLearningFlowTests.Clean(long)",
+        "line": 123
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/ProgressionFlowTests.cs",
+      "line": 298,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Clean()",
+        "line": 292
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Social/ShopRemodelTests.cs",
+      "line": 61,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Social.ShopRemodelTests.Class_change_keeps_progression_scrolls_inventory_and_palettes_but_resets_class_state(int)",
+        "line": 19
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Social/ShopRemodelTests.cs",
+      "line": 84,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Social.ShopRemodelTests.Class_change_keeps_progression_scrolls_inventory_and_palettes_but_resets_class_state(int)",
+        "line": 19
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Social/ShopRemodelTests.cs",
+      "line": 149,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Social.ShopRemodelTests.Drinking_the_class_potion_spends_it_and_sends_the_client_to_the_class_choice()",
+        "line": 130
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Social/ShopRemodelTests.cs",
+      "line": 189,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Social.ShopRemodelTests.Tier_is_checked_before_the_potion_is_spent(int, bool)",
+        "line": 154
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Social/ShopRemodelTests.cs",
+      "line": 206,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Social.ShopRemodelTests.A_stale_or_foreign_potion_cannot_grant_a_service_and_duplicate_use_keeps_the_other_potion()",
+        "line": 194
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Social/ShopRemodelTests.cs",
+      "line": 210,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Social.ShopRemodelTests.A_stale_or_foreign_potion_cannot_grant_a_service_and_duplicate_use_keeps_the_other_potion()",
+        "line": 194
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Social/ShopRemodelTests.cs",
+      "line": 287,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Social.ShopRemodelTests.Name_potion_requires_native_name_selection_and_preserves_every_other_field()",
+        "line": 248
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Social/ShopRemodelTests.cs",
+      "line": 313,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Social.ShopRemodelTests.Name_potion_requires_native_name_selection_and_preserves_every_other_field()",
+        "line": 248
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Social/ShopRemodelTests.cs",
+      "line": 342,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.Social.ShopRemodelTests.Name_service_keeps_its_right_for_invalid_taken_unchanged_or_foreign_requests()",
+        "line": 318
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/BreedingWindowFlowTests.cs",
+      "line": 246,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.BreedingWindowFlowTests.Cleanup(long)",
+        "line": 240
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/CollectorPrismPresenceTests.cs",
+      "line": 116,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.CollectorPrismPresenceTests.Placement_spends_the_item_then_sends_own_actor_peers_and_feature_notice_with_own_failure_stopping_fanout(bool, bool)",
+        "line": 43
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/ConquestTests.cs",
+      "line": 57,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ConquestTests.Dispose()",
+        "line": 51
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/GatheringSeenByTheMapTests.cs",
+      "line": 135,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GatheringSeenByTheMapTests.Forget()",
+        "line": 130
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/GroundItemTests.cs",
+      "line": 132,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GroundItemTests.Clean(params Jondo.Unity.Server.Network.GameSession[])",
+        "line": 124
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/GuildChestTests.cs",
+      "line": 115,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildChestTests.Forget(params long[])",
+        "line": 107
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/GuildFoundingTests.cs",
+      "line": 140,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildFoundingTests.Founding_spends_the_item_then_sends_typed_empty_houses_before_the_remaining_burst(bool)",
+        "line": 92
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/GuildRequestTests.cs",
+      "line": 223,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildRequestTests.Founding_keeps_the_gem_on_refusal_and_persists_the_selected_emblem_on_success()",
+        "line": 196
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/HavenBagHarvestTests.cs",
+      "line": 204,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.HavenBagHarvestTests.Forget()",
+        "line": 199
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/ItemBarStackTests.cs",
+      "line": 107,
+      "test": true,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ItemBarStackTests.AddStack(int, int)",
+        "line": 102
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/ItemBarStackTests.cs",
+      "line": 121,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ItemBarStackTests.Reset()",
+        "line": 115
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/IvoryExchangeTests.cs",
+      "line": 34,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.IvoryExchangeTests.World()",
+        "line": 27
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/IvoryExchangeTests.cs",
+      "line": 54,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.IvoryExchangeTests.CompleteRegionalLotsOnlyAndNoReplay()",
+        "line": 46
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/IvoryExchangeTests.cs",
+      "line": 67,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.IvoryExchangeTests.StaleBalanceAndWrongStackRollBackTheWholeExchange()",
+        "line": 60
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/IvoryExchangeTests.cs",
+      "line": 75,
+      "test": true,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.IvoryExchangeTests.CreditExistingStackOnce()",
+        "line": 70
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/IvoryExchangeTests.cs",
+      "line": 78,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.IvoryExchangeTests.CreditExistingStackOnce()",
+        "line": 70
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/LootBoxTests.cs",
+      "line": 124,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.LootBoxTests.Using_the_chest_gives_its_resource_and_weighs_the_bag()",
+        "line": 91
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/TaxCollectorTests.cs",
+      "line": 451,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.TaxCollectorTests.Its_pieces_are_not_worn_by_the_character()",
+        "line": 425
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/ValoniaAfterClickFightTests.cs",
+      "line": 354,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ValoniaAfterClickFightTests.Clean()",
+        "line": 349
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/ValoniaFollowerHarvestTests.cs",
+      "line": 390,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ValoniaFollowerHarvestTests.Fixture.Dispose()",
+        "line": 372
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/ValoniaLecternDepositTests.cs",
+      "line": 93,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ValoniaLecternDepositTests.StoredBooks(long)",
+        "line": 89
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/ValoniaLecternDepositTests.cs",
+      "line": 125,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ValoniaLecternDepositTests.Refused_or_failed_deposit_never_marks_shows_or_ticks(string)",
+        "line": 104
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/ValoniaLecternDepositTests.cs",
+      "line": 408,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ValoniaLecternDepositTests.Clean()",
+        "line": 401
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/ValoniaMidDialogueRemovalTests.cs",
+      "line": 197,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ValoniaMidDialogueRemovalTests.Clean()",
+        "line": 190
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/ValoniaSawdustFightGateTests.cs",
+      "line": 207,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ValoniaSawdustFightGateTests.Clean()",
+        "line": 202
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "ModSources/StuffHelper.Server/Tests/StoragesRouteTests.cs",
+      "line": 104,
+      "test": true,
+      "fragment": "FROM CharacterItems",
+      "method": null
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "table": "BakBids",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "BakBids",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 34,
+      "test": true,
+      "fragment": "INSERT INTO BakBids",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_characters_exchange_archives_and_pending_quotes_atomically()",
+        "line": 26
+      }
+    },
+    {
+      "name": "BakBids",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 213,
+      "test": true,
+      "fragment": "CREATE TABLE BakBids",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.CreateWorld()",
+        "line": 202
+      }
+    },
+    {
+      "name": "BakBids",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 97,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS BakBids",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 84
+      }
+    },
+    {
+      "name": "BakBids",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 106,
+      "test": false,
+      "fragment": "CREATE UNIQUE INDEX IF NOT EXISTS IX_BakBids_OneActive ON BakBids(AccountId,ServerId,SellOgrines)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 84
+      }
+    },
+    {
+      "name": "BakBids",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 108,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_BakBids_Market ON BakBids(ServerId,SellOgrines,Status,Rate,CreatedUtc)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 84
+      }
+    },
+    {
+      "name": "BakBids",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 179,
+      "test": false,
+      "fragment": "FROM BakBids",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.Offers(long, bool)",
+        "line": 173
+      }
+    },
+    {
+      "name": "BakBids",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 200,
+      "test": false,
+      "fragment": "FROM BakBids",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.Rates(long)",
+        "line": 195
+      }
+    },
+    {
+      "name": "BakBids",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 204,
+      "test": false,
+      "fragment": "FROM BakBids",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.Rates(long)",
+        "line": 195
+      }
+    },
+    {
+      "name": "BakBids",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 278,
+      "test": false,
+      "fragment": "FROM BakBids",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.AccountBids(long, string?, long)",
+        "line": 259
+      }
+    },
+    {
+      "name": "BakBids",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 297,
+      "test": false,
+      "fragment": "FROM BakBids",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.FindBid(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long)",
+        "line": 295
+      }
+    },
+    {
+      "name": "BakBids",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 441,
+      "test": false,
+      "fragment": "FROM BakBids",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.CreateBid(long, long, bool, long, long, long, long)",
+        "line": 432
+      }
+    },
+    {
+      "name": "BakBids",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 452,
+      "test": false,
+      "fragment": "INSERT INTO BakBids",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.CreateBid(long, long, bool, long, long, long, long)",
+        "line": 432
+      }
+    },
+    {
+      "name": "BakBids",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 482,
+      "test": false,
+      "fragment": "UPDATE BakBids",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.CancelBid(long, long, bool?)",
+        "line": 464
+      }
+    },
+    {
+      "name": "BakBids",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 515,
+      "test": false,
+      "fragment": "FROM BakBids",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.Buy(long, long, bool, long, long, long, long)",
+        "line": 490
+      }
+    },
+    {
+      "name": "BakBids",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/BakExchangeStore.cs",
+      "line": 556,
+      "test": false,
+      "fragment": "UPDATE BakBids",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakExchangeStore.Buy(long, long, bool, long, long, long, long)",
+        "line": 490
+      }
+    },
+    {
+      "name": "BakBids",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/BakExchangeTests.cs",
+      "line": 200,
+      "test": true,
+      "fragment": "FROM BakBids",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakExchangeTests.Http_routes_are_authenticated_account_bound_and_show_real_private_rates()",
+        "line": 170
+      }
+    },
+    {
+      "name": "BakBids",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/BakExchangeTests.cs",
+      "line": 321,
+      "test": true,
+      "fragment": "INSERT INTO BakBids",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakExchangeTests.Account_bid_history_filters_server_and_status_before_pagination()",
+        "line": 311
+      }
+    },
+    {
+      "name": "BakBids",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/BakNativeInGameEconomyTests.cs",
+      "line": 44,
+      "test": true,
+      "fragment": "DELETE FROM BakBids",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakNativeInGameEconomyTests.Dispose()",
+        "line": 30
+      }
+    }
+  ]
+}

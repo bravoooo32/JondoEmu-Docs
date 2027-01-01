@@ -1,0 +1,211 @@
+{
+  "name": "Dofus2Jobs",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "JobId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Experience",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Params",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "MinSlots",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "1",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_Dofus2Jobs_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "JobId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Dofus2/Dofus2JobStore.cs",
+          "line": 25,
+          "method": null,
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "JobId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Experience",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_Dofus2Jobs_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "JobId"
+            ]
+          }
+        ]
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+          "line": 73,
+          "method": null,
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 7,
+  "sampleReferences": [
+    {
+      "name": "Dofus2Jobs",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2JobStore.cs",
+      "line": 46,
+      "test": false,
+      "fragment": "FROM Dofus2Jobs",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2JobStore.Load(long)",
+        "line": 40
+      }
+    },
+    {
+      "name": "Dofus2Jobs",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2JobStore.cs",
+      "line": 64,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2Jobs",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2JobStore.Save(long, Jondo.Unity.Server.Dofus2.Dofus2KnownJob)",
+        "line": 59
+      }
+    },
+    {
+      "name": "Dofus2Jobs",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2JobStore.cs",
+      "line": 75,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2Jobs",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2JobStore.Delete(long, int)",
+        "line": 70
+      }
+    },
+    {
+      "name": "Dofus2Jobs",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2JobStore.cs",
+      "line": 25,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Jobs",
+      "method": null
+    },
+    {
+      "name": "Dofus2Jobs",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 73,
+      "test": true,
+      "fragment": "CREATE TABLE Dofus2Jobs",
+      "method": null
+    },
+    {
+      "name": "Dofus2Jobs",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 124,
+      "test": true,
+      "fragment": "INSERT INTO Dofus2Jobs",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    },
+    {
+      "name": "Dofus2Jobs",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 238,
+      "test": true,
+      "fragment": "FROM Dofus2Jobs",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_players_of_a_second_world_join_those_of_the_first()",
+        "line": 217
+      }
+    }
+  ],
+  "fullReferences": "../references/dofus2jobs.json",
+  "lifecycle": []
+}

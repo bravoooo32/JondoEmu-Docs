@@ -1,0 +1,42 @@
+{
+  "table": "AccountVeteranRewards",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "AccountVeteranRewards",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/VeteranRewards.cs",
+      "line": 102,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO AccountVeteranRewards",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.VeteranRewards.GrantDue(long)",
+        "line": 86
+      }
+    },
+    {
+      "name": "AccountVeteranRewards",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/VeteranRewards.cs",
+      "line": 122,
+      "test": false,
+      "fragment": "FROM AccountVeteranRewards",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.VeteranRewards.Given(long)",
+        "line": 117
+      }
+    },
+    {
+      "name": "AccountVeteranRewards",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/VeteranRewards.cs",
+      "line": 146,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountVeteranRewards",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.VeteranRewards.EnsureTable()",
+        "line": 138
+      }
+    }
+  ]
+}

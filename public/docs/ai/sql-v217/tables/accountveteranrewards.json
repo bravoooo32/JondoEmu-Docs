@@ -1,0 +1,96 @@
+{
+  "name": "AccountVeteranRewards",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "RewardId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_AccountVeteranRewards_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "AccountId",
+              "RewardId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/VeteranRewards.cs",
+          "line": 146,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.VeteranRewards.EnsureTable()",
+            "line": 138
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "AccountVeteranRewards",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/VeteranRewards.cs",
+      "line": 122,
+      "test": false,
+      "fragment": "FROM AccountVeteranRewards",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.VeteranRewards.Given(long)",
+        "line": 117
+      }
+    },
+    {
+      "name": "AccountVeteranRewards",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/VeteranRewards.cs",
+      "line": 102,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO AccountVeteranRewards",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.VeteranRewards.GrantDue(long)",
+        "line": 86
+      }
+    },
+    {
+      "name": "AccountVeteranRewards",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/VeteranRewards.cs",
+      "line": 146,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountVeteranRewards",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.VeteranRewards.EnsureTable()",
+        "line": 138
+      }
+    }
+  ],
+  "fullReferences": "../references/accountveteranrewards.json",
+  "lifecycle": []
+}

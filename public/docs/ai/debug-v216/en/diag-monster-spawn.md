@@ -45,6 +45,9 @@ A monster appears outside its area, in Astrub, indoors, or returns after a fight
 - `SELECT Id, Monsters FROM Subareas WHERE Id = :subarea_id;` (read-only query candidate; verify local schema)
 - `SELECT Id, MapId, MobId, CellId, MembersJson FROM MapMobs WHERE MapId = :map_id;` (read-only query candidate; verify local schema)
 
+SQL V217: [MapSubareas](../../sql-v217/tables/mapsubareas.md) · [Subareas](../../sql-v217/tables/subareas.md) · [MapMobs](../../sql-v217/tables/mapmobs.md) · [Monsters](../../sql-v217/tables/monsters.md)
+
+
 ## Candidate tests (not executed)
 - [Jondo.Unity.Tests/World/MonsterVetoTests.cs:169](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/World/MonsterVetoTests.cs#L169) — A_replenished_group_never_draws
 - [Jondo.Unity.Tests/World/MonsterVetoTests.cs:142](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/World/MonsterVetoTests.cs#L142) — Astrub_sewers_load_and_replenish

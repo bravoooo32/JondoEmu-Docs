@@ -1,0 +1,592 @@
+{
+  "name": "KoliseoRatings",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "CharacterId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "Mode",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 2,
+        "hidden": 0
+      },
+      {
+        "name": "Season",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Rating",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "League",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "BestLeague",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "PlacementLeft",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "SeasonWins",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "SeasonFights",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "DayWins",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "DayFights",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Day",
+        "type": "TEXT",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_KoliseoRatings_1",
+        "unique": true,
+        "origin": "pk",
+        "partial": false,
+        "columns": [
+          "CharacterId",
+          "Mode"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Mode",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Season",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Rating",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "League",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "BestLeague",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "PlacementLeft",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "SeasonWins",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "SeasonFights",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "DayWins",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "DayFights",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Day",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_KoliseoRatings_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "Mode"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/KoliseoLadder.cs",
+          "line": 278,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.KoliseoLadder.Open()",
+            "line": 267
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Mode",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Season",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Rating",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "League",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "PlacementLeft",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Combat/KoliseoLadderTests.cs",
+          "line": 59,
+          "method": {
+            "name": "Jondo.Unity.Tests.Combat.KoliseoLadderTests.Podium_keeps_three_placed_legends_per_ranked_mode_across_worlds()",
+            "line": 50
+          },
+          "test": true
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Season",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Mode",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "PlacementLeft",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "League",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Rating",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Combat/KoliseoLadderTests.cs",
+          "line": 117,
+          "method": {
+            "name": "Jondo.Unity.Tests.Combat.KoliseoLadderTests.Legend_position_counts_other_worlds_and_breaks_ties_without_ghosts()",
+            "line": 109
+          },
+          "test": true
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Mode",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Season",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Rating",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "League",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "PlacementLeft",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "SeasonWins",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "SeasonFights",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Combat/KoliseoPeersTests.cs",
+          "line": 25,
+          "method": {
+            "name": "Jondo.Unity.Tests.Combat.KoliseoPeersTests.Remote_ids_are_scoped_and_expired_or_unplaced_rows_stay_out()",
+            "line": 12
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 17,
+  "sampleReferences": [
+    {
+      "name": "KoliseoRatings",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/KoliseoLadder.cs",
+      "line": 119,
+      "test": false,
+      "fragment": "FROM KoliseoRatings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.KoliseoLadder.LegendPosition(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.Server.Managers.KoliseoLadder.Standing)",
+        "line": 116
+      }
+    },
+    {
+      "name": "KoliseoRatings",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/KoliseoLadder.cs",
+      "line": 204,
+      "test": false,
+      "fragment": "FROM KoliseoRatings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.KoliseoLadder.PlacedIn(int)",
+        "line": 193
+      }
+    },
+    {
+      "name": "KoliseoRatings",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/KoliseoLadder.cs",
+      "line": 319,
+      "test": false,
+      "fragment": "FROM KoliseoRatings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.KoliseoLadder.SavePodium(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, int, int)",
+        "line": 308
+      }
+    },
+    {
+      "name": "KoliseoRatings",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/CharacterRemodel.cs",
+      "line": 193,
+      "test": false,
+      "fragment": "UPDATE KoliseoRatings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterRemodel.Apply(long, int, long, Jondo.Unity.Protocol.Game.CharacterRemodelingInformation)",
+        "line": 109
+      }
+    },
+    {
+      "name": "KoliseoRatings",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/KoliseoLadder.cs",
+      "line": 429,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO KoliseoRatings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.KoliseoLadder.Write(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.Server.Managers.KoliseoLadder.Standing)",
+        "line": 425
+      }
+    },
+    {
+      "name": "KoliseoRatings",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/KoliseoLadder.cs",
+      "line": 454,
+      "test": false,
+      "fragment": "DELETE FROM KoliseoRatings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.KoliseoLadder.Erase(long)",
+        "line": 448
+      }
+    },
+    {
+      "name": "KoliseoRatings",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/KoliseoLadder.cs",
+      "line": 278,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS KoliseoRatings",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.KoliseoLadder.Open()",
+        "line": 267
+      }
+    },
+    {
+      "name": "KoliseoRatings",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Combat/KoliseoLadderTests.cs",
+      "line": 59,
+      "test": true,
+      "fragment": "CREATE TABLE KoliseoRatings",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.KoliseoLadderTests.Podium_keeps_three_placed_legends_per_ranked_mode_across_worlds()",
+        "line": 50
+      }
+    },
+    {
+      "name": "KoliseoRatings",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Combat/KoliseoLadderTests.cs",
+      "line": 61,
+      "test": true,
+      "fragment": "INSERT INTO KoliseoRatings",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.KoliseoLadderTests.Podium_keeps_three_placed_legends_per_ranked_mode_across_worlds()",
+        "line": 50
+      }
+    },
+    {
+      "name": "KoliseoRatings",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Combat/KoliseoLadderTests.cs",
+      "line": 71,
+      "test": true,
+      "fragment": "DELETE FROM KoliseoRatings",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.KoliseoLadderTests.Podium_keeps_three_placed_legends_per_ranked_mode_across_worlds()",
+        "line": 50
+      }
+    }
+  ],
+  "fullReferences": "../references/koliseoratings.json",
+  "lifecycle": []
+}

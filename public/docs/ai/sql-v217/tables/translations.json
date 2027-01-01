@@ -1,0 +1,152 @@
+{
+  "name": "Translations",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "Key",
+        "type": "TEXT",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "Text",
+        "type": "TEXT",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_Translations_1",
+        "unique": true,
+        "origin": "pk",
+        "partial": false,
+        "columns": [
+          "Key"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Key",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Text",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/World/NpcReplyTextTests.cs",
+          "line": 56,
+          "method": {
+            "name": "Jondo.Unity.Tests.World.NpcReplyTextTests.Reload_is_independent_and_short_or_wildcard_prefixes_keep_their_meaning()",
+            "line": 50
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 36,
+  "sampleReferences": [
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Handlers/AlmanaxOfferingHandler.cs",
+      "line": 400,
+      "test": false,
+      "fragment": "JOIN Translations",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.AlmanaxOfferingHandler.NameOf(int)",
+        "line": 393
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Handlers/AlmanaxOfferingHandler.cs",
+      "line": 417,
+      "test": false,
+      "fragment": "FROM Translations",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.AlmanaxOfferingHandler.Texts(System.Collections.Generic.IEnumerable<long>)",
+        "line": 407
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/CharacterStatistics.cs",
+      "line": 105,
+      "test": false,
+      "fragment": "JOIN Translations",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterStatistics.ItemName(long)",
+        "line": 104
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Studio/DungeonsPageTests.cs",
+      "line": 29,
+      "test": true,
+      "fragment": "FROM Translations",
+      "method": {
+        "name": "Jondo.Unity.Tests.Studio.DungeonsPageTests.List_displays_and_searches_translations_before_selection_and_after_language_changes()",
+        "line": 20
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/KanojedoTests.cs",
+      "line": 259,
+      "test": true,
+      "fragment": "FROM Translations",
+      "method": {
+        "name": "Text(long)",
+        "line": 256
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/LuminomachineTests.cs",
+      "line": 230,
+      "test": true,
+      "fragment": "FROM Translations",
+      "method": {
+        "name": "Text(long)",
+        "line": 227
+      }
+    }
+  ],
+  "fullReferences": "../references/translations.json",
+  "lifecycle": []
+}

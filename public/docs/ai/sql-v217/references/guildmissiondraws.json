@@ -1,0 +1,66 @@
+{
+  "table": "GuildMissionDraws",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "GuildMissionDraws",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildMissions.cs",
+      "line": 211,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO GuildMissionDraws",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildMissions.Of(long, System.DateTimeOffset)",
+        "line": 192
+      }
+    },
+    {
+      "name": "GuildMissionDraws",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildMissions.cs",
+      "line": 263,
+      "test": false,
+      "fragment": "UPDATE GuildMissionDraws",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildMissions.Reroll(long, string, System.DateTimeOffset, System.Random, System.Func<bool>)",
+        "line": 237
+      }
+    },
+    {
+      "name": "GuildMissionDraws",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildMissions.cs",
+      "line": 397,
+      "test": false,
+      "fragment": "FROM GuildMissionDraws",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildMissions.Stored(long, string)",
+        "line": 391
+      }
+    },
+    {
+      "name": "GuildMissionDraws",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 186,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildMissionDraws",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    },
+    {
+      "name": "GuildMissionDraws",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/GuildStateFlowTests.cs",
+      "line": 479,
+      "test": true,
+      "fragment": "INSERT INTO GuildMissionDraws",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildStateFlowTests.SeedMission(long, string, Jondo.Unity.Server.Managers.GuildMissions.Mission)",
+        "line": 474
+      }
+    }
+  ]
+}

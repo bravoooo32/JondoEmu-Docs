@@ -1,0 +1,244 @@
+{
+  "name": "GuildRanks",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "GuildId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "RankId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 2,
+        "hidden": 0
+      },
+      {
+        "name": "Name",
+        "type": "TEXT",
+        "notNull": true,
+        "default": "''",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Rights",
+        "type": "BLOB",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Flag",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Icon",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Ord",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_GuildRanks_1",
+        "unique": true,
+        "origin": "pk",
+        "partial": false,
+        "columns": [
+          "GuildId",
+          "RankId"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "GuildId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "RankId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Name",
+            "type": "TEXT",
+            "notNull": true,
+            "default": "''",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Rights",
+            "type": "BLOB",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Flag",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Icon",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Ord",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_GuildRanks_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "GuildId",
+              "RankId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+          "line": 248,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 139
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 6,
+  "sampleReferences": [
+    {
+      "name": "GuildRanks",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 682,
+      "test": false,
+      "fragment": "FROM GuildRanks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.Ranks(long)",
+        "line": 678
+      }
+    },
+    {
+      "name": "GuildRanks",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 717,
+      "test": false,
+      "fragment": "INSERT INTO GuildRanks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.SaveRank(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.Server.Managers.GuildStore.Rank)",
+        "line": 710
+      }
+    },
+    {
+      "name": "GuildRanks",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 781,
+      "test": false,
+      "fragment": "DELETE FROM GuildRanks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.DeleteRank(long, int, int)",
+        "line": 760
+      }
+    },
+    {
+      "name": "GuildRanks",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 248,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildRanks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    },
+    {
+      "name": "GuildRanks",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/GuildRankFlowTests.cs",
+      "line": 206,
+      "test": true,
+      "fragment": "DELETE FROM GuildRanks",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildRankFlowTests.Older_guilds_without_saved_ranks_use_and_persist_the_server_default_template()",
+        "line": 199
+      }
+    },
+    {
+      "name": "GuildRanks",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/GuildRankFlowTests.cs",
+      "line": 213,
+      "test": true,
+      "fragment": "FROM GuildRanks",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildRankFlowTests.Older_guilds_without_saved_ranks_use_and_persist_the_server_default_template()",
+        "line": 199
+      }
+    }
+  ],
+  "fullReferences": "../references/guildranks.json",
+  "lifecycle": []
+}

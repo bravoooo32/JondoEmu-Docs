@@ -1,0 +1,42 @@
+{
+  "table": "WakfuContactNotes",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "WakfuContactNotes",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Social/SqliteContacts.cs",
+      "line": 32,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuContactNotes",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Social.SqliteContacts.SqliteContacts(string)",
+        "line": 28
+      }
+    },
+    {
+      "name": "WakfuContactNotes",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Social/SqliteContacts.cs",
+      "line": 39,
+      "test": false,
+      "fragment": "FROM WakfuContactNotes",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Social.SqliteContacts.Of(long)",
+        "line": 35
+      }
+    },
+    {
+      "name": "WakfuContactNotes",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Social/SqliteContacts.cs",
+      "line": 53,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuContactNotes",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Social.SqliteContacts.Note(long, long, string)",
+        "line": 52
+      }
+    }
+  ]
+}

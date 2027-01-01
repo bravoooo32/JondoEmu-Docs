@@ -1,0 +1,54 @@
+{
+  "table": "ShopReceipts",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "ShopReceipts",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 45,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS ShopReceipts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ShopWallet(string, bool, bool)",
+        "line": 28
+      }
+    },
+    {
+      "name": "ShopReceipts",
+      "operation": "INDEX",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 47,
+      "test": false,
+      "fragment": "CREATE UNIQUE INDEX IF NOT EXISTS FreeClaims ON ShopReceipts(Account,Offer)",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ShopWallet(string, bool, bool)",
+        "line": 28
+      }
+    },
+    {
+      "name": "ShopReceipts",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 117,
+      "test": false,
+      "fragment": "FROM ShopReceipts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Exchange(Jondo.Wakfu.Server.Shop.ShopRequest)",
+        "line": 86
+      }
+    },
+    {
+      "name": "ShopReceipts",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 125,
+      "test": false,
+      "fragment": "INSERT INTO ShopReceipts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Exchange(Jondo.Wakfu.Server.Shop.ShopRequest)",
+        "line": 86
+      }
+    }
+  ]
+}

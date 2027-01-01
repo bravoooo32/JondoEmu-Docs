@@ -1,0 +1,278 @@
+{
+  "name": "CharacterJobs",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "CharacterId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "JobId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 2,
+        "hidden": 0
+      },
+      {
+        "name": "Experience",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_CharacterJobs_1",
+        "unique": true,
+        "origin": "pk",
+        "partial": false,
+        "columns": [
+          "CharacterId",
+          "JobId"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "JobId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Experience",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterJobs_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "JobId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+          "line": 371,
+          "method": {
+            "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "line": 23
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "JobId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Experience",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterJobs_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "JobId"
+            ]
+          }
+        ]
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Combat/EpicModeTests.cs",
+          "line": 277,
+          "method": {
+            "name": "Jondo.Unity.Tests.Combat.EpicModeTests.Starting_again_takes_what_he_carries_and_leaves_the_rest()",
+            "line": 266
+          },
+          "test": true
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "JobId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Experience",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterJobs_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "JobId"
+            ]
+          }
+        ]
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Economy/AccountJobsPerServerTests.cs",
+          "line": 24,
+          "method": {
+            "name": "Jondo.Unity.Tests.Economy.AccountJobsPerServerTests.Migration_merges_highest_experience_per_account_and_server_and_runs_once()",
+            "line": 15
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 9,
+  "sampleReferences": [
+    {
+      "name": "CharacterJobs",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Database/Migrations/AccountJobsPerServerMigration.cs",
+      "line": 50,
+      "test": false,
+      "fragment": "FROM CharacterJobs",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.AccountJobsPerServerMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection, int)",
+        "line": 17
+      }
+    },
+    {
+      "name": "CharacterJobs",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 371,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterJobs",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterJobs",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Combat/EpicModeTests.cs",
+      "line": 277,
+      "test": true,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterJobs",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EpicModeTests.Starting_again_takes_what_he_carries_and_leaves_the_rest()",
+        "line": 266
+      }
+    },
+    {
+      "name": "CharacterJobs",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Combat/EpicModeTests.cs",
+      "line": 278,
+      "test": true,
+      "fragment": "INSERT OR REPLACE INTO CharacterJobs",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EpicModeTests.Starting_again_takes_what_he_carries_and_leaves_the_rest()",
+        "line": 266
+      }
+    },
+    {
+      "name": "CharacterJobs",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Combat/EpicModeTests.cs",
+      "line": 309,
+      "test": true,
+      "fragment": "FROM CharacterJobs",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EpicModeTests.Starting_again_takes_what_he_carries_and_leaves_the_rest()",
+        "line": 266
+      }
+    }
+  ],
+  "fullReferences": "../references/characterjobs.json",
+  "lifecycle": []
+}

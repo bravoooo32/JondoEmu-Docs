@@ -1,0 +1,42 @@
+{
+  "table": "GuildActivityWeeks",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "GuildActivityWeeks",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildActivity.cs",
+      "line": 124,
+      "test": false,
+      "fragment": "FROM GuildActivityWeeks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildActivity.Of(long, System.DateTimeOffset)",
+        "line": 117
+      }
+    },
+    {
+      "name": "GuildActivityWeeks",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildActivity.cs",
+      "line": 144,
+      "test": false,
+      "fragment": "INSERT INTO GuildActivityWeeks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildActivity.Save(Jondo.Unity.Server.Managers.GuildActivity.Week)",
+        "line": 139
+      }
+    },
+    {
+      "name": "GuildActivityWeeks",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 176,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildActivityWeeks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    }
+  ]
+}

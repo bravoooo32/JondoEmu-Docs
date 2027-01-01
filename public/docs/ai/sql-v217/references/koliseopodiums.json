@@ -1,0 +1,66 @@
+{
+  "table": "KoliseoPodiums",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "KoliseoPodiums",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/KoliseoLadder.cs",
+      "line": 295,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS KoliseoPodiums",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.KoliseoLadder.Open()",
+        "line": 267
+      }
+    },
+    {
+      "name": "KoliseoPodiums",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/KoliseoLadder.cs",
+      "line": 315,
+      "test": false,
+      "fragment": "INSERT INTO KoliseoPodiums",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.KoliseoLadder.SavePodium(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, int, int)",
+        "line": 308
+      }
+    },
+    {
+      "name": "KoliseoPodiums",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/KoliseoLadder.cs",
+      "line": 337,
+      "test": false,
+      "fragment": "FROM KoliseoPodiums",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.KoliseoLadder.Podium()",
+        "line": 330
+      }
+    },
+    {
+      "name": "KoliseoPodiums",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Combat/KoliseoLadderTests.cs",
+      "line": 60,
+      "test": true,
+      "fragment": "CREATE TABLE KoliseoPodiums",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.KoliseoLadderTests.Podium_keeps_three_placed_legends_per_ranked_mode_across_worlds()",
+        "line": 50
+      }
+    },
+    {
+      "name": "KoliseoPodiums",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Combat/KoliseoLadderTests.cs",
+      "line": 74,
+      "test": true,
+      "fragment": "FROM KoliseoPodiums",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.KoliseoLadderTests.Podium_keeps_three_placed_legends_per_ranked_mode_across_worlds()",
+        "line": 50
+      }
+    }
+  ]
+}

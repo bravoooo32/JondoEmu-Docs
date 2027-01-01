@@ -1,0 +1,129 @@
+{
+  "name": "Jail",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Name",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "UntilMs",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ReturnMapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ReturnCellId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "JailedBy",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/Jail.cs",
+          "line": 81,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.Jail.Initialize()",
+            "line": 73
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "Jail",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Jail.cs",
+      "line": 93,
+      "test": false,
+      "fragment": "FROM Jail",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Jail.Initialize()",
+        "line": 73
+      }
+    },
+    {
+      "name": "Jail",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Jail.cs",
+      "line": 393,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Jail",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Jail.Save(Jondo.Unity.Server.Managers.Jail.Prisoner)",
+        "line": 385
+      }
+    },
+    {
+      "name": "Jail",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Jail.cs",
+      "line": 417,
+      "test": false,
+      "fragment": "DELETE FROM Jail",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Jail.Forget(long)",
+        "line": 409
+      }
+    },
+    {
+      "name": "Jail",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Jail.cs",
+      "line": 81,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Jail",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Jail.Initialize()",
+        "line": 73
+      }
+    }
+  ],
+  "fullReferences": "../references/jail.json",
+  "lifecycle": []
+}

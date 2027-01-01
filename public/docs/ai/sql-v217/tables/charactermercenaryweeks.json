@@ -1,0 +1,81 @@
+{
+  "name": "CharacterMercenaryWeeks",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Week",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Spent",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/MercenaryRewards.cs",
+          "line": 79,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.MercenaryRewards.SpendSlot(Microsoft.Data.Sqlite.SqliteConnection, long, System.DateTimeOffset)",
+            "line": 75
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 2,
+  "sampleReferences": [
+    {
+      "name": "CharacterMercenaryWeeks",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/MercenaryRewards.cs",
+      "line": 84,
+      "test": false,
+      "fragment": "INSERT INTO CharacterMercenaryWeeks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MercenaryRewards.SpendSlot(Microsoft.Data.Sqlite.SqliteConnection, long, System.DateTimeOffset)",
+        "line": 75
+      }
+    },
+    {
+      "name": "CharacterMercenaryWeeks",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/MercenaryRewards.cs",
+      "line": 79,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterMercenaryWeeks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MercenaryRewards.SpendSlot(Microsoft.Data.Sqlite.SqliteConnection, long, System.DateTimeOffset)",
+        "line": 75
+      }
+    }
+  ],
+  "fullReferences": "../references/charactermercenaryweeks.json",
+  "lifecycle": []
+}

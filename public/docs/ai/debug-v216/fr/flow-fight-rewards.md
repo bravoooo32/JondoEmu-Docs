@@ -22,6 +22,9 @@ De la victoire et du grade au tirage, à l’attribution et à l’inventaire.
 ## Données et stockage
 `MonsterTemplates`, `CharacterItems`, `Characters`, `MonsterCatalogue`, `content/quests/fight_drops.json`, `content/fights/level_drops.json`, `ServerSettings.Current.DropBonusPercent`, `FightEndEvent`, `ObjectQuantityEvent`, `ObjectAddedEvent`, `CharacterExperienceGainEvent`
 
+SQL V217: [MonsterTemplates](../../sql-v217/tables/monstertemplates.md) · [CharacterItems](../../sql-v217/tables/characteritems.md) · [Characters](../../sql-v217/tables/characters.md)
+
+
 ## Tests candidats (non exécutés)
 - [Jondo.Unity.Tests/Economy/MonsterDropGradeTests.cs:42](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Economy/MonsterDropGradeTests.cs#L42) — The_array_gives_each_grade_its_own_value_the_sixth_included
 - [Jondo.Unity.Tests/Economy/ProspectingLootTests.cs:34](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Economy/ProspectingLootTests.cs#L34) — Prospecting_belongs_to_the_player_who_rolls_the_loot

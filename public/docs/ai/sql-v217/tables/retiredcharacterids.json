@@ -1,0 +1,92 @@
+{
+  "name": "RetiredCharacterIds",
+  "status": "test-only",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+          "line": 36,
+          "method": {
+            "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+            "line": 21
+          },
+          "test": true
+        },
+        {
+          "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+          "line": 203,
+          "method": {
+            "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.PrivateFixture()",
+            "line": 173
+          },
+          "test": true
+        },
+        {
+          "path": "ModSources/Heroes.Server/Tests/HeroesAiTestWorld.cs",
+          "line": 118,
+          "method": null,
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 8,
+  "sampleReferences": [
+    {
+      "name": "RetiredCharacterIds",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 36,
+      "test": true,
+      "fragment": "CREATE TABLE RetiredCharacterIds",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+        "line": 21
+      }
+    },
+    {
+      "name": "RetiredCharacterIds",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 112,
+      "test": true,
+      "fragment": "INSERT OR IGNORE INTO RetiredCharacterIds",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ArchiveExisting()",
+        "line": 102
+      }
+    },
+    {
+      "name": "RetiredCharacterIds",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 243,
+      "test": true,
+      "fragment": "FROM RetiredCharacterIds",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Restore_uses_the_original_id_and_preserves_progress_inventory_effects_and_binary_values()",
+        "line": 223
+      }
+    }
+  ],
+  "fullReferences": "../references/retiredcharacterids.json",
+  "lifecycle": []
+}

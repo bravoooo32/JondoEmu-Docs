@@ -1,0 +1,110 @@
+{
+  "name": "Dofus2GuildHires",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "GuildId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "SubArea",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "At",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_Dofus2GuildHires_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "GuildId",
+              "SubArea"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+          "line": 139,
+          "method": null,
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "Dofus2GuildHires",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 183,
+      "test": false,
+      "fragment": "FROM Dofus2GuildHires",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2GuildStore.Load()",
+        "line": 155
+      }
+    },
+    {
+      "name": "Dofus2GuildHires",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 263,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2GuildHires",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2GuildStore.Dissolve(long)",
+        "line": 260
+      }
+    },
+    {
+      "name": "Dofus2GuildHires",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 326,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Dofus2GuildHires",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2GuildStore.Hire(long, long, int, int, int, int, long, string, System.DateTime)",
+        "line": 321
+      }
+    },
+    {
+      "name": "Dofus2GuildHires",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 139,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2GuildHires",
+      "method": null
+    }
+  ],
+  "fullReferences": "../references/dofus2guildhires.json",
+  "lifecycle": []
+}

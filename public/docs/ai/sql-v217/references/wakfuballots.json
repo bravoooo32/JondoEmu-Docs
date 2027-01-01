@@ -1,0 +1,63 @@
+{
+  "table": "WakfuBallots",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "WakfuBallots",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 106,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuBallots",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.SqliteNations(string)",
+        "line": 100
+      }
+    },
+    {
+      "name": "WakfuBallots",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 174,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO WakfuBallots",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Vote(int, System.DateTimeOffset, long, long)",
+        "line": 171
+      }
+    },
+    {
+      "name": "WakfuBallots",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 228,
+      "test": false,
+      "fragment": "JOIN WakfuBallots",
+      "method": null
+    },
+    {
+      "name": "WakfuBallots",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 238,
+      "test": false,
+      "fragment": "FROM WakfuBallots",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.BallotOf(int, System.DateTimeOffset, long)",
+        "line": 237
+      }
+    },
+    {
+      "name": "WakfuBallots",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 262,
+      "test": false,
+      "fragment": "JOIN WakfuBallots",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Review(int, long, int, System.DateTimeOffset)",
+        "line": 250
+      }
+    }
+  ]
+}

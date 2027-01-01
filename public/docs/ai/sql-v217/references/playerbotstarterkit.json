@@ -1,0 +1,42 @@
+{
+  "table": "PlayerbotStarterKit",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "PlayerbotStarterKit",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Bots/PlayerbotStarterKit.cs",
+      "line": 37,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS PlayerbotStarterKit",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.PlayerbotStarterKit.EnsureSchema()",
+        "line": 27
+      }
+    },
+    {
+      "name": "PlayerbotStarterKit",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Bots/PlayerbotStarterKit.cs",
+      "line": 59,
+      "test": false,
+      "fragment": "FROM PlayerbotStarterKit",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.PlayerbotStarterKit.Read(long)",
+        "line": 53
+      }
+    },
+    {
+      "name": "PlayerbotStarterKit",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Bots/PlayerbotStarterKit.cs",
+      "line": 89,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO PlayerbotStarterKit",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.PlayerbotStarterKit.Finish(long)",
+        "line": 83
+      }
+    }
+  ]
+}

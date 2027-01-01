@@ -1,0 +1,109 @@
+{
+  "name": "CharacterColorSlots",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "SlotsUnlocked",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "1",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Database/Migrations/ColorPalettePalettesMigration.cs",
+          "line": 36,
+          "method": {
+            "name": "Jondo.Unity.Server.Database.Migrations.ColorPalettePalettesMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 17
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "name": "CharacterColorSlots",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ColorPaletteManager.cs",
+      "line": 77,
+      "test": false,
+      "fragment": "FROM CharacterColorSlots",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ColorPaletteManager.GetSlotsUnlockedDirect(Microsoft.Data.Sqlite.SqliteConnection, long)",
+        "line": 74
+      }
+    },
+    {
+      "name": "CharacterColorSlots",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ColorPaletteManager.cs",
+      "line": 91,
+      "test": false,
+      "fragment": "INSERT INTO CharacterColorSlots",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ColorPaletteManager.TryUnlockNextSlotDirect(Microsoft.Data.Sqlite.SqliteConnection, long)",
+        "line": 86
+      }
+    },
+    {
+      "name": "CharacterColorSlots",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Database/Migrations/ColorPalettePalettesMigration.cs",
+      "line": 36,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterColorSlots",
+      "method": {
+        "name": "Jondo.Unity.Server.Database.Migrations.ColorPalettePalettesMigration.Apply(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 17
+      }
+    },
+    {
+      "name": "CharacterColorSlots",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ColorPaletteCollectionTests.cs",
+      "line": 46,
+      "test": true,
+      "fragment": "INSERT INTO CharacterColorSlots",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ColorPaletteCollectionTests.Maximum_unlocked_palette_slots_is_strictly_capped_at_twenty()",
+        "line": 40
+      }
+    },
+    {
+      "name": "CharacterColorSlots",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ColorPaletteCollectionTests.cs",
+      "line": 173,
+      "test": true,
+      "fragment": "INSERT INTO CharacterColorSlots",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ColorPaletteCollectionTests.A_gap_between_saved_slots_is_skipped_and_the_later_palettes_are_still_listed()",
+        "line": 167
+      }
+    }
+  ],
+  "fullReferences": "../references/charactercolorslots.json",
+  "lifecycle": []
+}

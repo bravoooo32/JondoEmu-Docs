@@ -1,0 +1,54 @@
+{
+  "table": "WakfuCrafts",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "WakfuCrafts",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Crafts/SqliteCrafts.cs",
+      "line": 34,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuCrafts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Crafts.SqliteCrafts.SqliteCrafts(string)",
+        "line": 29
+      }
+    },
+    {
+      "name": "WakfuCrafts",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Crafts/SqliteCrafts.cs",
+      "line": 44,
+      "test": false,
+      "fragment": "FROM WakfuCrafts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Crafts.SqliteCrafts.Of(long)",
+        "line": 40
+      }
+    },
+    {
+      "name": "WakfuCrafts",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Crafts/SqliteCrafts.cs",
+      "line": 58,
+      "test": false,
+      "fragment": "INSERT INTO WakfuCrafts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Crafts.SqliteCrafts.Add(long, int, long)",
+        "line": 53
+      }
+    },
+    {
+      "name": "WakfuCrafts",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/WakfuMove.cs",
+      "line": 119,
+      "test": false,
+      "fragment": "INSERT INTO WakfuCrafts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.WakfuMove.Joining.Run()",
+        "line": 87
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "table": "ShopReloads",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "ShopReloads",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 48,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS ShopReloads",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ShopWallet(string, bool, bool)",
+        "line": 28
+      }
+    },
+    {
+      "name": "ShopReloads",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 118,
+      "test": false,
+      "fragment": "FROM ShopReloads",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Exchange(Jondo.Wakfu.Server.Shop.ShopRequest)",
+        "line": 86
+      }
+    },
+    {
+      "name": "ShopReloads",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 122,
+      "test": false,
+      "fragment": "INSERT INTO ShopReloads",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Exchange(Jondo.Wakfu.Server.Shop.ShopRequest)",
+        "line": 86
+      }
+    }
+  ]
+}

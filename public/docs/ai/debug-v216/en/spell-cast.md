@@ -16,6 +16,10 @@ Candidate tests not run:
 
 Data: world.db: SpellLevels, Spells.
 
+SQL V217: [SpellLevels](../../sql-v217/tables/spelllevels.md) · [Spells](../../sql-v217/tables/spells.md)
+
+
+
 V212 detailed guide: [V212](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/topics/en/diag-spell.md).
 
 [V214 impact (optional)](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/impact/topics/spell-cast.json).

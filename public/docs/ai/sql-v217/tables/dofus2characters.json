@@ -1,0 +1,195 @@
+{
+  "name": "Dofus2Characters",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "WireId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_Dofus2Characters_1",
+            "unique": true,
+            "origin": "u",
+            "partial": false,
+            "columns": [
+              "CharacterId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Dofus2/Dofus2Ids.cs",
+          "line": 25,
+          "method": {
+            "name": "Jondo.Unity.Server.Dofus2.Dofus2Ids.Open()",
+            "line": 18
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "WireId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_Dofus2Characters_1",
+            "unique": true,
+            "origin": "u",
+            "partial": false,
+            "columns": [
+              "CharacterId"
+            ]
+          }
+        ]
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+          "line": 69,
+          "method": null,
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 9,
+  "sampleReferences": [
+    {
+      "name": "Dofus2Characters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Ids.cs",
+      "line": 42,
+      "test": false,
+      "fragment": "FROM Dofus2Characters",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Ids.Of(long)",
+        "line": 34
+      }
+    },
+    {
+      "name": "Dofus2Characters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Ids.cs",
+      "line": 60,
+      "test": false,
+      "fragment": "FROM Dofus2Characters",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Ids.CharacterOf(long)",
+        "line": 52
+      }
+    },
+    {
+      "name": "Dofus2Characters",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2WorldMove.cs",
+      "line": 238,
+      "test": false,
+      "fragment": "FROM Dofus2Characters",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2WorldMove.Joining.BringCharacters()",
+        "line": 220
+      }
+    },
+    {
+      "name": "Dofus2Characters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Ids.cs",
+      "line": 41,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO Dofus2Characters",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Ids.Of(long)",
+        "line": 34
+      }
+    },
+    {
+      "name": "Dofus2Characters",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Ids.cs",
+      "line": 25,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Characters",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Ids.Open()",
+        "line": 18
+      }
+    },
+    {
+      "name": "Dofus2Characters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2CommerceTests.cs",
+      "line": 171,
+      "test": true,
+      "fragment": "DELETE FROM Dofus2Characters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2CommerceTests.Dispose()",
+        "line": 154
+      }
+    },
+    {
+      "name": "Dofus2Characters",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2EstateSeat.cs",
+      "line": 161,
+      "test": true,
+      "fragment": "DELETE FROM Dofus2Characters",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.EstateSeat.Dispose()",
+        "line": 155
+      }
+    },
+    {
+      "name": "Dofus2Characters",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 69,
+      "test": true,
+      "fragment": "CREATE TABLE Dofus2Characters",
+      "method": null
+    }
+  ],
+  "fullReferences": "../references/dofus2characters.json",
+  "lifecycle": []
+}

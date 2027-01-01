@@ -15,6 +15,10 @@ Pruebas candidatas no ejecutadas:
 
 Datos: world.db: MonsterTemplates, CharacterItems.
 
+SQL V217: [MonsterTemplates](../../sql-v217/tables/monstertemplates.md) · [CharacterItems](../../sql-v217/tables/characteritems.md)
+
+
+
 Guía detallada V212: [V212](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/topics/es/diag-loot.md).
 
 [Impacto V214 (opcional)](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/impact/topics/loot.json).

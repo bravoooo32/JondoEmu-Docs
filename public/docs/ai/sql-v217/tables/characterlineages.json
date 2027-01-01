@@ -1,0 +1,220 @@
+{
+  "name": "CharacterLineages",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "LineageId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Experience",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Followed",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterLineages_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "LineageId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/Lineages.cs",
+          "line": 249,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.Lineages.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 234
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "LineageId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server.Tests/LineageStorageMigrationTests.cs",
+          "line": 17,
+          "method": {
+            "name": "Jondo.Unity.Server.Tests.LineageStorageMigrationTests.Legacy_selection_and_each_lineages_experience_survive_the_upstream_schema(bool)",
+            "line": 9
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 17,
+  "sampleReferences": [
+    {
+      "name": "CharacterLineages",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Lineages.cs",
+      "line": 189,
+      "test": false,
+      "fragment": "FROM CharacterLineages",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Lineages.Read(long, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.Lineages.Info>)",
+        "line": 181
+      }
+    },
+    {
+      "name": "CharacterLineages",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Lineages.cs",
+      "line": 154,
+      "test": false,
+      "fragment": "INSERT INTO CharacterLineages",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Lineages.Follow(long, int, int)",
+        "line": 148
+      }
+    },
+    {
+      "name": "CharacterLineages",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Lineages.cs",
+      "line": 156,
+      "test": false,
+      "fragment": "UPDATE CharacterLineages",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Lineages.Follow(long, int, int)",
+        "line": 148
+      }
+    },
+    {
+      "name": "CharacterLineages",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Lineages.cs",
+      "line": 173,
+      "test": false,
+      "fragment": "INSERT INTO CharacterLineages",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Lineages.Earn(long, int, long)",
+        "line": 165
+      }
+    },
+    {
+      "name": "CharacterLineages",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Lineages.cs",
+      "line": 246,
+      "test": false,
+      "fragment": "ALTER TABLE CharacterLineages",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Lineages.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 234
+      }
+    },
+    {
+      "name": "CharacterLineages",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Lineages.cs",
+      "line": 249,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterLineages",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Lineages.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 234
+      }
+    },
+    {
+      "name": "CharacterLineages",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/LineageStorageMigrationTests.cs",
+      "line": 17,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterLineages",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.LineageStorageMigrationTests.Legacy_selection_and_each_lineages_experience_survive_the_upstream_schema(bool)",
+        "line": 9
+      }
+    },
+    {
+      "name": "CharacterLineages",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/LineageStorageMigrationTests.cs",
+      "line": 18,
+      "test": true,
+      "fragment": "INSERT INTO CharacterLineages",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.LineageStorageMigrationTests.Legacy_selection_and_each_lineages_experience_survive_the_upstream_schema(bool)",
+        "line": 9
+      }
+    },
+    {
+      "name": "CharacterLineages",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/LineageStorageMigrationTests.cs",
+      "line": 27,
+      "test": true,
+      "fragment": "FROM CharacterLineages",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.LineageStorageMigrationTests.Legacy_selection_and_each_lineages_experience_survive_the_upstream_schema(bool)",
+        "line": 9
+      }
+    }
+  ],
+  "fullReferences": "../references/characterlineages.json",
+  "lifecycle": []
+}

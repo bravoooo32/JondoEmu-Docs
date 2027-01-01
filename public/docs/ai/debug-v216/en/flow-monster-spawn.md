@@ -22,6 +22,9 @@ From subarea data to visible groups and replacement after victory.
 ## Data and persistence
 `Monsters`, `Subareas`, `MapSubareas`, `MapMobs`, `Paths.DataDir/monsters.json`, `Paths.DataDir/subareas.json`, `Paths.DataDir/maps_information.json`, `content/monsters/groups.json`, `MapInformationRequest`, `MapComplementaryInformationEvent`, `GameRolePlayShowActorsEvent`
 
+SQL V217: [Monsters](../../sql-v217/tables/monsters.md) · [Subareas](../../sql-v217/tables/subareas.md) · [MapSubareas](../../sql-v217/tables/mapsubareas.md) · [MapMobs](../../sql-v217/tables/mapmobs.md)
+
+
 ## Candidate tests (not executed)
 - [Jondo.Unity.Tests/World/SubareaGroupSeedTests.cs:12](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/World/SubareaGroupSeedTests.cs#L12) — Only_a_subarea_without_a_single_group_is_given_some
 - [Jondo.Unity.Tests/World/MonsterVetoTests.cs:169](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/World/MonsterVetoTests.cs#L169) — A_replenished_group_never_draws_the_monsters_of_a_written_quest_group

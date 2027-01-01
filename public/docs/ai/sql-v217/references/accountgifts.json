@@ -1,0 +1,402 @@
+{
+  "table": "AccountGifts",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "AccountGifts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+      "line": 138,
+      "test": false,
+      "fragment": "INSERT INTO AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Gifts.Insert(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long, int, int, string, string)",
+        "line": 133
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+      "line": 159,
+      "test": false,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Gifts.Of(long)",
+        "line": 150
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+      "line": 190,
+      "test": false,
+      "fragment": "DELETE FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Gifts.Take(long, int)",
+        "line": 178
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+      "line": 246,
+      "test": false,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Gifts.Claim(long, int, long)",
+        "line": 213
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+      "line": 301,
+      "test": false,
+      "fragment": "DELETE FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Gifts.Claim(long, int, long)",
+        "line": 213
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+      "line": 349,
+      "test": false,
+      "fragment": "ALTER TABLE AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Gifts.EnsureBindingColumns(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 333
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+      "line": 349,
+      "test": false,
+      "fragment": "ADD COLUMN {name} {definition}",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Gifts.EnsureBindingColumns(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 333
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Gifts.cs",
+      "line": 364,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Gifts.EnsureTable()",
+        "line": 355
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs",
+      "line": 52,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopGiftCodeStore.EnsureSchema()",
+        "line": 44
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs",
+      "line": 182,
+      "test": false,
+      "fragment": "INSERT INTO AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopGiftCodeStore.Redeem(long, string?)",
+        "line": 139
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 73,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.EnsureSchema()",
+        "line": 45
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 329,
+      "test": false,
+      "fragment": "INSERT INTO AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.Purchase(long, long, string, Jondo.Unity.Server.Managers.ShopCurrency, Jondo.Unity.Server.Managers.ShopCatalog?, Jondo.Unity.Server.Managers.ShopCart?, long?)",
+        "line": 213
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/ShopGiftDeliveryTests.cs",
+      "line": 217,
+      "test": true,
+      "fragment": "UPDATE AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopGiftDeliveryTests.A_late_claim_and_its_retry_keep_the_original_orders_binding_date()",
+        "line": 206
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopHttpApiTests.cs",
+      "line": 411,
+      "test": true,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopHttpApiTests.Paid_native_retry_recovers_original_receipt_contents_after_catalogue_change_or_removal_and_expiry(bool)",
+        "line": 351
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopHttpApiTests.cs",
+      "line": 413,
+      "test": true,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopHttpApiTests.Paid_native_retry_recovers_original_receipt_contents_after_catalogue_change_or_removal_and_expiry(bool)",
+        "line": 351
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopHttpApiTests.cs",
+      "line": 415,
+      "test": true,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopHttpApiTests.Paid_native_retry_recovers_original_receipt_contents_after_catalogue_change_or_removal_and_expiry(bool)",
+        "line": 351
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 114,
+      "test": true,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Cart_changed_after_http_quote_validation_cannot_change_charge_or_contents(bool, int)",
+        "line": 84
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 121,
+      "test": true,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Cart_changed_after_http_quote_validation_cannot_change_charge_or_contents(bool, int)",
+        "line": 84
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 139,
+      "test": true,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Checkout_rejects_a_foreign_snapshot_and_a_changed_confirmed_amount_without_debit()",
+        "line": 126
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 164,
+      "test": true,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Paid_receipt_is_recovered_before_a_stale_content_snapshot_without_another_delivery()",
+        "line": 142
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 165,
+      "test": true,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Paid_receipt_is_recovered_before_a_stale_content_snapshot_without_another_delivery()",
+        "line": 142
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 190,
+      "test": true,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Http_checkout_requires_the_contents_shown_by_the_client_confirmation(string, int, string)",
+        "line": 168
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 222,
+      "test": true,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Coins_from_multiple_owned_bag_stacks_pay_the_server_price_and_create_one_gift()",
+        "line": 210
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 241,
+      "test": true,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Simultaneous_retries_have_one_receipt_one_debit_and_one_delivery()",
+        "line": 230
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 260,
+      "test": true,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Different_carts_cannot_overspend_the_same_coin_stacks()",
+        "line": 246
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 283,
+      "test": true,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Ogrine_packs_credit_a_persistent_account_wallet_and_ogrine_purchases_keep_the_official_price()",
+        "line": 263
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 304,
+      "test": true,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Delivery_failure_rolls_back_debit_order_and_gift_then_allows_a_safe_retry()",
+        "line": 289
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 339,
+      "test": true,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Account_ownership_quantity_unknown_items_and_catalogue_changes_fail_without_payment()",
+        "line": 322
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 405,
+      "test": true,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Verified_binding_metadata_is_persisted_with_the_paid_gift()",
+        "line": 397
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 406,
+      "test": true,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Verified_binding_metadata_is_persisted_with_the_paid_gift()",
+        "line": 397
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 464,
+      "test": true,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Haven_bag_rooms_start_at_two_are_account_wide_and_never_exceed_twenty()",
+        "line": 452
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 485,
+      "test": true,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Native_shop_spends_linked_ogrines_first_without_leaving_retradeable_balance()",
+        "line": 468
+      }
+    },
+    {
+      "name": "AccountGifts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 502,
+      "test": true,
+      "fragment": "FROM AccountGifts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Native_shop_rejects_expired_linked_ogrines_even_if_the_stored_balance_is_nonzero()",
+        "line": 488
+      }
+    }
+  ]
+}

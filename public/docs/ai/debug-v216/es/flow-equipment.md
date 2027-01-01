@@ -20,6 +20,9 @@ De mover un UID a estadísticas, aspecto y persistencia.
 ## Datos y persistencia
 `CharacterItems`, `ItemTemplates`, `SessionState.EquipmentItems`, `content/items/bound.json`, `ItemTemplates`, `ObjectSetPositionRequest`, `ObjectMovementEvent`, `ObjectDeletedEvent`, `ObjectAddedEvent`, `ObjectQuantityEvent`, `SetUpdateEvent`
 
+SQL V217: [CharacterItems](../../sql-v217/tables/characteritems.md) · [ItemTemplates](../../sql-v217/tables/itemtemplates.md)
+
+
 ## Pruebas candidatas (no ejecutadas)
 - [Jondo.Unity.Tests/Economy/EquipOneOfAStackTests.cs:293](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Economy/EquipOneOfAStackTests.cs#L293) — One_goes_on_and_the_other_stays_in_the_bag
 - [Jondo.Unity.Tests/Economy/EquipOneOfAStackTests.cs:156](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Economy/EquipOneOfAStackTests.cs#L156) — A_failed_merge_keeps_the_destination_stack_and_caches_unchanged

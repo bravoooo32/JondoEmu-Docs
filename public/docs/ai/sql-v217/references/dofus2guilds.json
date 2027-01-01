@@ -1,0 +1,84 @@
+{
+  "table": "Dofus2Guilds",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Dofus2Guilds",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 127,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Guilds",
+      "method": null
+    },
+    {
+      "name": "Dofus2Guilds",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 162,
+      "test": false,
+      "fragment": "FROM Dofus2Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2GuildStore.Load()",
+        "line": 155
+      }
+    },
+    {
+      "name": "Dofus2Guilds",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 220,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2GuildStore.Create(string, Jondo.Dofus2.Protocol.GuildEmblem, long)",
+        "line": 216
+      }
+    },
+    {
+      "name": "Dofus2Guilds",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 232,
+      "test": false,
+      "fragment": "UPDATE Dofus2Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2GuildStore.Save(Jondo.Unity.Server.Dofus2.Dofus2Guild)",
+        "line": 232
+      }
+    },
+    {
+      "name": "Dofus2Guilds",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 263,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2Guilds",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2GuildStore.Dissolve(long)",
+        "line": 260
+      }
+    },
+    {
+      "name": "Dofus2Guilds",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 94,
+      "test": true,
+      "fragment": "CREATE TABLE Dofus2Guilds",
+      "method": null
+    },
+    {
+      "name": "Dofus2Guilds",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 139,
+      "test": true,
+      "fragment": "INSERT INTO Dofus2Guilds",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    }
+  ]
+}

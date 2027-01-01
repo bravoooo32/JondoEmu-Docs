@@ -1,0 +1,77 @@
+{
+  "name": "ExternalData",
+  "status": "test-only",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "server_id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+          "line": 217,
+          "method": {
+            "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.CreateWorld()",
+            "line": 202
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "ExternalData",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 145,
+      "test": true,
+      "fragment": "INSERT INTO ExternalData",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Unknown_server_scoped_data_and_corrupt_archives_abort_without_partial_migration()",
+        "line": 141
+      }
+    },
+    {
+      "name": "ExternalData",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 147,
+      "test": true,
+      "fragment": "DELETE FROM ExternalData",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Unknown_server_scoped_data_and_corrupt_archives_abort_without_partial_migration()",
+        "line": 141
+      }
+    },
+    {
+      "name": "ExternalData",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 217,
+      "test": true,
+      "fragment": "CREATE TABLE ExternalData",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.CreateWorld()",
+        "line": 202
+      }
+    }
+  ],
+  "fullReferences": "../references/externaldata.json",
+  "lifecycle": []
+}

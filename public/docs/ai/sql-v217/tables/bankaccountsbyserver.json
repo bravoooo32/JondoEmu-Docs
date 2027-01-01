@@ -1,0 +1,104 @@
+{
+  "name": "BankAccountsByServer",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "ServerId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Kamas",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_BankAccountsByServer_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "AccountId",
+              "ServerId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/Bank.cs",
+          "line": 203,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.Bank.SplitByServer(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 179
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "BankAccountsByServer",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Bank.cs",
+      "line": 208,
+      "test": false,
+      "fragment": "INSERT INTO BankAccountsByServer",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Bank.SplitByServer(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 179
+      }
+    },
+    {
+      "name": "BankAccountsByServer",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Bank.cs",
+      "line": 203,
+      "test": false,
+      "fragment": "CREATE TABLE BankAccountsByServer",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Bank.SplitByServer(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 179
+      }
+    },
+    {
+      "name": "BankAccountsByServer",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Bank.cs",
+      "line": 211,
+      "test": false,
+      "fragment": "ALTER TABLE BankAccountsByServer",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Bank.SplitByServer(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 179
+      }
+    }
+  ],
+  "fullReferences": "../references/bankaccountsbyserver.json",
+  "lifecycle": []
+}

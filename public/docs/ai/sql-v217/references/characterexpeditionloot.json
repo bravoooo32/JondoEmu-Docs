@@ -1,0 +1,30 @@
+{
+  "table": "CharacterExpeditionLoot",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterExpeditionLoot",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Expeditions.cs",
+      "line": 325,
+      "test": false,
+      "fragment": "INSERT INTO CharacterExpeditionLoot",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Expeditions.ClaimRoom(Microsoft.Data.Sqlite.SqliteConnection, long, int, long, System.DateTimeOffset)",
+        "line": 320
+      }
+    },
+    {
+      "name": "CharacterExpeditionLoot",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Expeditions.cs",
+      "line": 340,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterExpeditionLoot",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Expeditions.EnsureTable(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 336
+      }
+    }
+  ]
+}

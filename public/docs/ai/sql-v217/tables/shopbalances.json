@@ -1,0 +1,121 @@
+{
+  "name": "ShopBalances",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Account",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Amount",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+          "line": 44,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ShopWallet(string, bool, bool)",
+            "line": 28
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 6,
+  "sampleReferences": [
+    {
+      "name": "ShopBalances",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Shop/Ascension.cs",
+      "line": 110,
+      "test": false,
+      "fragment": "FROM ShopBalances",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Stock(long)",
+        "line": 103
+      }
+    },
+    {
+      "name": "ShopBalances",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 111,
+      "test": false,
+      "fragment": "FROM ShopBalances",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Exchange(Jondo.Wakfu.Server.Shop.ShopRequest)",
+        "line": 86
+      }
+    },
+    {
+      "name": "ShopBalances",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 77,
+      "test": false,
+      "fragment": "INSERT INTO ShopBalances",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Credit(long, int)",
+        "line": 71
+      }
+    },
+    {
+      "name": "ShopBalances",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 136,
+      "test": false,
+      "fragment": "INSERT INTO ShopBalances",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Exchange(Jondo.Wakfu.Server.Shop.ShopRequest)",
+        "line": 86
+      }
+    },
+    {
+      "name": "ShopBalances",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Shop/StoneMarket.cs",
+      "line": 118,
+      "test": false,
+      "fragment": "INSERT INTO ShopBalances",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.Purchase(long, long, long)",
+        "line": 86
+      }
+    },
+    {
+      "name": "ShopBalances",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Shop/ShopWallet.cs",
+      "line": 44,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS ShopBalances",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ShopWallet(string, bool, bool)",
+        "line": 28
+      }
+    }
+  ],
+  "fullReferences": "../references/shopbalances.json",
+  "lifecycle": []
+}

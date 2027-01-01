@@ -1,0 +1,306 @@
+{
+  "table": "CharacterWardrobe",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterWardrobe",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/CharacterRemodel.cs",
+      "line": 221,
+      "test": false,
+      "fragment": "INSERT INTO CharacterWardrobe",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterRemodel.Apply(long, int, long, Jondo.Unity.Protocol.Game.CharacterRemodelingInformation)",
+        "line": 109
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Outfits.cs",
+      "line": 70,
+      "test": false,
+      "fragment": "ALTER TABLE CharacterWardrobe",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Outfits.Initialize()",
+        "line": 45
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/Outfits.cs",
+      "line": 70,
+      "test": false,
+      "fragment": "ADD EquippedOutfit TEXT NOT NULL DEFAULT ''",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Outfits.Initialize()",
+        "line": 45
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Outfits.cs",
+      "line": 94,
+      "test": false,
+      "fragment": "FROM CharacterWardrobe",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Outfits.EquippedOf(long)",
+        "line": 85
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Outfits.cs",
+      "line": 176,
+      "test": false,
+      "fragment": "INSERT INTO CharacterWardrobe",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Outfits.Equip(Jondo.Unity.Server.DbCharacter, string, System.Func<int, bool>)",
+        "line": 164
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Titles.cs",
+      "line": 68,
+      "test": false,
+      "fragment": "FROM CharacterWardrobe",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Titles.InitializeOwnership()",
+        "line": 54
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 36,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterWardrobe",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.Initialize()",
+        "line": 26
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 70,
+      "test": false,
+      "fragment": "ALTER TABLE CharacterWardrobe",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.Initialize()",
+        "line": 26
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 70,
+      "test": false,
+      "fragment": "ADD CardBackground INTEGER NOT NULL DEFAULT 0",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.Initialize()",
+        "line": 26
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 83,
+      "test": false,
+      "fragment": "ALTER TABLE CharacterWardrobe",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.Initialize()",
+        "line": 26
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 83,
+      "test": false,
+      "fragment": "ADD CardJobs TEXT NOT NULL DEFAULT ''",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.Initialize()",
+        "line": 26
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 96,
+      "test": false,
+      "fragment": "ALTER TABLE CharacterWardrobe",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.Initialize()",
+        "line": 26
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 96,
+      "test": false,
+      "fragment": "ADD AuraId INTEGER NOT NULL DEFAULT 0",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.Initialize()",
+        "line": 26
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 109,
+      "test": false,
+      "fragment": "ALTER TABLE CharacterWardrobe",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.Initialize()",
+        "line": 26
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 109,
+      "test": false,
+      "fragment": "ADD IdleId INTEGER NOT NULL DEFAULT 0",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.Initialize()",
+        "line": 26
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 122,
+      "test": false,
+      "fragment": "ALTER TABLE CharacterWardrobe",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.Initialize()",
+        "line": 26
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 122,
+      "test": false,
+      "fragment": "ADD BodyId INTEGER NOT NULL DEFAULT 0",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.Initialize()",
+        "line": 26
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 146,
+      "test": false,
+      "fragment": "FROM CharacterWardrobe",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.Of(long)",
+        "line": 138
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 176,
+      "test": false,
+      "fragment": "FROM CharacterWardrobe",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.CardBackgroundOf(long)",
+        "line": 168
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 196,
+      "test": false,
+      "fragment": "FROM CharacterWardrobe",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.BodyOf(long)",
+        "line": 188
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 219,
+      "test": false,
+      "fragment": "FROM CharacterWardrobe",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.IdleOf(long)",
+        "line": 211
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 254,
+      "test": false,
+      "fragment": "FROM CharacterWardrobe",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.AuraOf(long)",
+        "line": 246
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 283,
+      "test": false,
+      "fragment": "FROM CharacterWardrobe",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.CardJobsOf(long)",
+        "line": 275
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 305,
+      "test": false,
+      "fragment": "INSERT INTO CharacterWardrobe",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.SaveCardJobs(long, System.Collections.Generic.IEnumerable<int>)",
+        "line": 297
+      }
+    },
+    {
+      "name": "CharacterWardrobe",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 331,
+      "test": false,
+      "fragment": "INSERT INTO CharacterWardrobe",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.Save(long, string, int)",
+        "line": 323
+      }
+    }
+  ]
+}

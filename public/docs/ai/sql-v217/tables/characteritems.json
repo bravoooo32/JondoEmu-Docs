@@ -1,0 +1,732 @@
+{
+  "name": "CharacterItems",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "Id",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "CharacterId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Uid",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Gid",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Quantity",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "1",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Position",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "63",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Effects",
+        "type": "TEXT",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": [
+      {
+        "name": "idx_items_character",
+        "unique": false,
+        "origin": "c",
+        "partial": false,
+        "columns": [
+          "CharacterId"
+        ]
+      },
+      {
+        "name": "idx_items_uid",
+        "unique": true,
+        "origin": "c",
+        "partial": false,
+        "columns": [
+          "Uid"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Uid",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Gid",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Quantity",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "1",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Position",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "63",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Effects",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+          "line": 304,
+          "method": {
+            "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "line": 23
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Uid",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Quantity",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server.Tests/InventoryBoxesMigrationTests.cs",
+          "line": 36,
+          "method": {
+            "name": "Jondo.Unity.Server.Tests.InventoryBoxesMigrationTests.Open()",
+            "line": 32
+          },
+          "test": true
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Uid",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Gid",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Quantity",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Position",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Effects",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+          "line": 30,
+          "method": {
+            "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+            "line": 21
+          },
+          "test": true
+        },
+        {
+          "path": "Jondo.Unity.Tests/Economy/ShopHttpApiTests.cs",
+          "line": 365,
+          "method": {
+            "name": "Jondo.Unity.Tests.Economy.ShopHttpApiTests.Paid_native_retry_recovers_original_receipt_contents_after_catalogue_change_or_removal_and_expiry(bool)",
+            "line": 351
+          },
+          "test": true
+        },
+        {
+          "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+          "line": 26,
+          "method": {
+            "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.ShopStoreTests()",
+            "line": 19
+          },
+          "test": true
+        },
+        {
+          "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+          "line": 197,
+          "method": {
+            "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.PrivateFixture()",
+            "line": 173
+          },
+          "test": true
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Uid",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Gid",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Position",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Quantity",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Effects",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterItems_1",
+            "unique": true,
+            "origin": "u",
+            "partial": false,
+            "columns": [
+              "Uid"
+            ]
+          }
+        ]
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Economy/AscensionSeedTests.cs",
+          "line": 62,
+          "method": {
+            "name": "Jondo.Unity.Tests.Economy.AscensionSeedTests.Only_one_owned_seed_is_spent_and_old_gear_survives()",
+            "line": 53
+          },
+          "test": true
+        },
+        {
+          "path": "Jondo.Unity.Tests/World/IvoryExchangeTests.cs",
+          "line": 34,
+          "method": {
+            "name": "Jondo.Unity.Tests.World.IvoryExchangeTests.World()",
+            "line": 27
+          },
+          "test": true
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Uid",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Gid",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Position",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Quantity",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Effects",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Quests/TemporisAdoptionTests.cs",
+          "line": 17,
+          "method": {
+            "name": "Jondo.Unity.Tests.Quests.TemporisAdoptionTests.RedeemToNewAndExistingStacksWithoutLosingAStaleCertificate(int, int)",
+            "line": 9
+          },
+          "test": true
+        },
+        {
+          "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+          "line": 77,
+          "method": {
+            "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.ProofFirstStillNeedsTheTrackAndEachClaimPaysOnlyOnce(int, int, int, int)",
+            "line": 64
+          },
+          "test": true
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Uid",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Gid",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Position",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Quantity",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Effects",
+            "type": "",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+          "line": 16,
+          "method": {
+            "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.LeagueNeedsTheFirstQuestAndFiveWinsAndPaysBothRewardsOnce()",
+            "line": 9
+          },
+          "test": true
+        },
+        {
+          "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+          "line": 46,
+          "method": {
+            "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.MiaouNeedsAllOtherDistinctSpeciesOnTheCarriageMapAndCannotBeFarmed()",
+            "line": 39
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 281,
+  "sampleReferences": [
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Handlers/OfferingHandler.cs",
+      "line": 77,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.OfferingHandler.Exchange(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item, int, int)",
+        "line": 55
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 423,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.Coins(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long)",
+        "line": 420
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 444,
+      "test": false,
+      "fragment": "FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.Spend(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long, Jondo.Unity.Server.Managers.ShopCurrency, long)",
+        "line": 430
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Handlers/OfferingHandler.cs",
+      "line": 75,
+      "test": false,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.OfferingHandler.Exchange(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item, int, int)",
+        "line": 55
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Handlers/OfferingHandler.cs",
+      "line": 75,
+      "test": false,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.OfferingHandler.Exchange(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item, int, int)",
+        "line": 55
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Handlers/OfferingHandler.cs",
+      "line": 79,
+      "test": false,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.OfferingHandler.Exchange(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.Server.Managers.Equipment.Item, int, int)",
+        "line": 55
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 304,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 344,
+      "test": false,
+      "fragment": "ALTER TABLE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 344,
+      "test": false,
+      "fragment": "ADD Effects TEXT",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 323,
+      "test": false,
+      "fragment": "CREATE UNIQUE INDEX IF NOT EXISTS idx_items_uid ON CharacterItems(Uid)",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 328,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS idx_items_character ON CharacterItems(CharacterId)",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4249,
+      "test": false,
+      "fragment": "CREATE UNIQUE INDEX IF NOT EXISTS idx_items_uid ON CharacterItems(Uid)",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SeedInventory(long, System.Collections.Generic.List<Jondo.Unity.Server.PlayerItem>)",
+        "line": 4238
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+      "line": 311,
+      "test": true,
+      "fragment": "DELETE FROM CharacterItems",
+      "method": null
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/InventoryBoxesMigrationTests.cs",
+      "line": 25,
+      "test": true,
+      "fragment": "INSERT INTO CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.InventoryBoxesMigrationTests.An_item_deleted_by_any_statement_leaves_its_boxes_and_one_only_changed_stays()",
+        "line": 20
+      }
+    },
+    {
+      "name": "CharacterItems",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/InventoryBoxesMigrationTests.cs",
+      "line": 27,
+      "test": true,
+      "fragment": "UPDATE CharacterItems",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.InventoryBoxesMigrationTests.An_item_deleted_by_any_statement_leaves_its_boxes_and_one_only_changed_stays()",
+        "line": 20
+      }
+    }
+  ],
+  "fullReferences": "../references/characteritems.json",
+  "lifecycle": [
+    {
+      "text": "SaveItemPosition updates Position and optionally Effects only where both Uid AND CharacterId match. A server-side modification must preserve ownership and synchronize runtime equipment state; do not identify a row by template alone.",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 4173
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "name": "CharacterFollowedQuests",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "QuestId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterFollowedQuests_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "QuestId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/FollowedQuests.cs",
+          "line": 127,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.FollowedQuests.EnsureTable()",
+            "line": 118
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 6,
+  "sampleReferences": [
+    {
+      "name": "CharacterFollowedQuests",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/FollowedQuests.cs",
+      "line": 41,
+      "test": false,
+      "fragment": "FROM CharacterFollowedQuests",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.FollowedQuests.Of(long)",
+        "line": 32
+      }
+    },
+    {
+      "name": "CharacterFollowedQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/FollowedQuests.cs",
+      "line": 54,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO CharacterFollowedQuests",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.FollowedQuests.Follow(long, int)",
+        "line": 53
+      }
+    },
+    {
+      "name": "CharacterFollowedQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/FollowedQuests.cs",
+      "line": 57,
+      "test": false,
+      "fragment": "DELETE FROM CharacterFollowedQuests",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.FollowedQuests.Unfollow(long, int)",
+        "line": 56
+      }
+    },
+    {
+      "name": "CharacterFollowedQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/FollowedQuests.cs",
+      "line": 78,
+      "test": false,
+      "fragment": "DELETE FROM CharacterFollowedQuests",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.FollowedQuests.Order(long, System.Collections.Generic.IReadOnlyList<int>)",
+        "line": 64
+      }
+    },
+    {
+      "name": "CharacterFollowedQuests",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/FollowedQuests.cs",
+      "line": 127,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterFollowedQuests",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.FollowedQuests.EnsureTable()",
+        "line": 118
+      }
+    }
+  ],
+  "fullReferences": "../references/characterfollowedquests.json",
+  "lifecycle": []
+}

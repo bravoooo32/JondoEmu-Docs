@@ -1,0 +1,66 @@
+{
+  "table": "NpcSpawns",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "NpcSpawns",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 583,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS NpcSpawns",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "NpcSpawns",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 646,
+      "test": false,
+      "fragment": "DELETE FROM NpcSpawns",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "NpcSpawns",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 6775,
+      "test": false,
+      "fragment": "FROM NpcSpawns",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.GetMapWithMostNpcSpawns()",
+        "line": 6766
+      }
+    },
+    {
+      "name": "NpcSpawns",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+      "line": 222,
+      "test": false,
+      "fragment": "FROM NpcSpawns",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Npcs.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 218
+      }
+    },
+    {
+      "name": "NpcSpawns",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/ContributorStatuesTests.cs",
+      "line": 35,
+      "test": true,
+      "fragment": "FROM NpcSpawns",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ContributorStatuesTests.Placed()",
+        "line": 28
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "table": "WakfuAccountRewards",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "WakfuAccountRewards",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Quests/QuestLog.cs",
+      "line": 91,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuAccountRewards",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Quests.SqliteQuests.SqliteQuests(string)",
+        "line": 84
+      }
+    },
+    {
+      "name": "WakfuAccountRewards",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Quests/QuestLog.cs",
+      "line": 119,
+      "test": false,
+      "fragment": "FROM WakfuAccountRewards",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Quests.SqliteQuests.RewardsOf(long)",
+        "line": 115
+      }
+    },
+    {
+      "name": "WakfuAccountRewards",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Quests/QuestLog.cs",
+      "line": 135,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO WakfuAccountRewards",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Quests.SqliteQuests.Give(long, Jondo.Wakfu.Protocol.Messages.AccountReward)",
+        "line": 131
+      }
+    }
+  ]
+}

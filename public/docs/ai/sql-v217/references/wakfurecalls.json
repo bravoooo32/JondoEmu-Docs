@@ -1,0 +1,54 @@
+{
+  "table": "WakfuRecalls",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "WakfuRecalls",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 110,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuRecalls",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.SqliteNations(string)",
+        "line": 100
+      }
+    },
+    {
+      "name": "WakfuRecalls",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 242,
+      "test": false,
+      "fragment": "FROM WakfuRecalls",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Recall(int)",
+        "line": 242
+      }
+    },
+    {
+      "name": "WakfuRecalls",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 246,
+      "test": false,
+      "fragment": "FROM WakfuRecalls",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Suspended(int, long, System.DateTimeOffset)",
+        "line": 245
+      }
+    },
+    {
+      "name": "WakfuRecalls",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 273,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuRecalls",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Review(int, long, int, System.DateTimeOffset)",
+        "line": 250
+      }
+    }
+  ]
+}

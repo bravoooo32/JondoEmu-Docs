@@ -1,5 +1,7 @@
 # JondoEmu V216 — ES
 
+[SQL / SQLite V217](../sql-v217/index-es.md) — abre una sola ficha si intervienen datos.
+
 Empieza aquí; selecciona una ficha que coincida con el síntoma. Si es ambiguo, pide solo evidencia que falte.
 
 Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5 · [upstream](https://github.com/Keka-Bron/JondoEmu/tree/41ae9815d52d44d9ccd346810010acb5da96aea5) · [audit status](status.md)

@@ -1,0 +1,1527 @@
+{
+  "table": "CharacterQuests",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Replay.Tests/QuestReplay.cs",
+      "line": 310,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": null
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 32,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+        "line": 21
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 95,
+      "test": true,
+      "fragment": "INSERT INTO CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.CreateArchive(int, int)",
+        "line": 90
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 239,
+      "test": true,
+      "fragment": "FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Restore_uses_the_original_id_and_preserves_progress_inventory_effects_and_binary_values()",
+        "line": 223
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 435,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5569,
+      "test": false,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.DeleteQuestProgress(long, int)",
+        "line": 5562
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5589,
+      "test": false,
+      "fragment": "INSERT INTO CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SaveQuestProgress(long, Jondo.Unity.Server.DatabaseManager.QuestRow)",
+        "line": 5580
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5637,
+      "test": false,
+      "fragment": "ALTER TABLE CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureQuestCompletedAtColumn()",
+        "line": 5613
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5637,
+      "test": false,
+      "fragment": "ADD CompletedAt INTEGER NOT NULL DEFAULT 0",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureQuestCompletedAtColumn()",
+        "line": 5613
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5659,
+      "test": false,
+      "fragment": "FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.LoadQuestProgress(long)",
+        "line": 5649
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/OsatopiaTrack.cs",
+      "line": 87,
+      "test": false,
+      "fragment": "FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.OsatopiaTrack.PayLeague(Microsoft.Data.Sqlite.SqliteConnection, long, long, long, string, string)",
+        "line": 79
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Content/DialoguePayoutPersistenceTests.cs",
+      "line": 154,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Content.DialoguePayoutPersistenceTests.Clean(long)",
+        "line": 147
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/GatheringTests.cs",
+      "line": 324,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.GatheringTests.Forget(long)",
+        "line": 317
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 126,
+      "test": true,
+      "fragment": "FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.Real_window_through_json_adapter_persists_both_services_and_replays_a_committed_restoration()",
+        "line": 40
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 199,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.PrivateFixture()",
+        "line": 173
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 209,
+      "test": true,
+      "fragment": "INSERT INTO CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.PrivateFixture()",
+        "line": 173
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/AlmanaxActivityVisibilityTests.cs",
+      "line": 164,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.AlmanaxActivityVisibilityTests.Clean()",
+        "line": 159
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/AlmanaxAuxiliaryFlowTests.cs",
+      "line": 41,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.AlmanaxAuxiliaryFlowTests.Clean()",
+        "line": 36
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/AlmanaxCalendarActivityTests.cs",
+      "line": 193,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.AlmanaxCalendarActivityTests.Clean()",
+        "line": 188
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/AlmanaxOfferingTests.cs",
+      "line": 39,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.AlmanaxOfferingTests.Clean()",
+        "line": 34
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/AlmanaxTreasureFlowTests.cs",
+      "line": 46,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.AlmanaxTreasureFlowTests.Clean()",
+        "line": 37
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/AlterationSwitchTests.cs",
+      "line": 74,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.AlterationSwitchTests.Clean()",
+        "line": 69
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/APaintedShadowTests.cs",
+      "line": 145,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.APaintedShadowTests.Clean()",
+        "line": 140
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/ArmsAgainstDestinyTests.cs",
+      "line": 294,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.ArmsAgainstDestinyTests.Clean()",
+        "line": 289
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/BeatChainTests.cs",
+      "line": 56,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.BeatChainTests.One_win_closes_one_link_of_a_beat_chain()",
+        "line": 25
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/BrotherhoodLividHeartsTests.cs",
+      "line": 109,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.BrotherhoodLividHeartsTests.Clean()",
+        "line": 105
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/BrotherhoodNecronyxTests.cs",
+      "line": 70,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.BrotherhoodNecronyxTests.Clean()",
+        "line": 66
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/BrotherhoodOceanLootTests.cs",
+      "line": 58,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.BrotherhoodOceanLootTests.Clean()",
+        "line": 54
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/BrotherhoodQuestNpcVisibilityTests.cs",
+      "line": 91,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.BrotherhoodQuestNpcVisibilityTests.Clean()",
+        "line": 87
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/BrotherhoodShamanRitualTests.cs",
+      "line": 123,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.BrotherhoodShamanRitualTests.Clean()",
+        "line": 120
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/ChachaBluesTests.cs",
+      "line": 123,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.ChachaBluesTests.ClearCharacter()",
+        "line": 118
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/CostsOfFateTests.cs",
+      "line": 193,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.CostsOfFateTests.Clean()",
+        "line": 188
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/CraftingQuestTests.cs",
+      "line": 146,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.CraftingQuestTests.WithQuestAsync(int, int, long, System.Func<Jondo.Unity.Tests.Economy.ClientPipe, System.Threading.Tasks.Task>)",
+        "line": 126
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/CrocabuliaEggQuestTests.cs",
+      "line": 136,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.CrocabuliaEggQuestTests.Clean()",
+        "line": 130
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/CrocuzkoDistinctAlgaeTests.cs",
+      "line": 67,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.CrocuzkoDistinctAlgaeTests.Clean()",
+        "line": 62
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/DialogueResumeTests.cs",
+      "line": 130,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.DialogueResumeTests.Clean()",
+        "line": 125
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/DiscordD19QuestTests.cs",
+      "line": 165,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.DiscordD19QuestTests.Clean()",
+        "line": 160
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/DraconicRemedyTests.cs",
+      "line": 203,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.DraconicRemedyTests.Clean()",
+        "line": 198
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/DungeonExitReplyTests.cs",
+      "line": 215,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.DungeonExitReplyTests.ClearCharacter()",
+        "line": 210
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/EcaflipusTests.cs",
+      "line": 458,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Clean()",
+        "line": 453
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/EternaleDustTests.cs",
+      "line": 41,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.EternaleDustTests.Clean()",
+        "line": 36
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/FlameDragonTests.cs",
+      "line": 198,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.FlameDragonTests.Clean()",
+        "line": 193
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/ForestDragonTests.cs",
+      "line": 259,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.ForestDragonTests.Clean()",
+        "line": 254
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/FrigostBountyPresentationTests.cs",
+      "line": 72,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.FrigostBountyPresentationTests.Clean(long)",
+        "line": 67
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/FrigostReviewMigrationTests.cs",
+      "line": 45,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.FrigostReviewMigrationTests.Clean(long)",
+        "line": 40
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/FrigostVaccinationQuestTests.cs",
+      "line": 117,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.FrigostVaccinationQuestTests.Clean()",
+        "line": 112
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/FrigostVillageOpinionsQuestTests.cs",
+      "line": 94,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.FrigostVillageOpinionsQuestTests.Clean()",
+        "line": 89
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/FrozenMapRockTests.cs",
+      "line": 34,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.FrozenMapRockTests.Clean()",
+        "line": 29
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/KalistheFateTests.cs",
+      "line": 166,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.KalistheFateTests.Clean()",
+        "line": 161
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/KingNidasErrandsTests.cs",
+      "line": 236,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.KingNidasErrandsTests.Clean()",
+        "line": 232
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/KraloveReportQuestTests.cs",
+      "line": 95,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.KraloveReportQuestTests.Clean()",
+        "line": 89
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/LastStoneTests.cs",
+      "line": 133,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.LastStoneTests.Clean()",
+        "line": 129
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/LinkedQuestDoneBeforeTests.cs",
+      "line": 86,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.LinkedQuestDoneBeforeTests.Clean()",
+        "line": 81
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/LoneFoodieSeasonTests.cs",
+      "line": 34,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.LoneFoodieSeasonTests.Clean()",
+        "line": 28
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/LostDreamTests.cs",
+      "line": 159,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.LostDreamTests.Clean()",
+        "line": 153
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/MetagRobillTests.cs",
+      "line": 153,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.MetagRobillTests.ClearCharacter()",
+        "line": 148
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/MissesTests.cs",
+      "line": 206,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.MissesTests.Clean()",
+        "line": 201
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/MultiBringReplyTests.cs",
+      "line": 134,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.MultiBringReplyTests.WithQuestAsync(System.Func<Jondo.Unity.Tests.Economy.ClientPipe, System.Threading.Tasks.Task>)",
+        "line": 114
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/NativeKillPrerequisiteTests.cs",
+      "line": 116,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.NativeKillPrerequisiteTests.Clean()",
+        "line": 112
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/NewHeirTests.cs",
+      "line": 261,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.NewHeirTests.Clean()",
+        "line": 255
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/ObjectivesAtStartTests.cs",
+      "line": 60,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.ObjectivesAtStartTests.Clean()",
+        "line": 55
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/ObjectivesOnArrivalTests.cs",
+      "line": 63,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.ObjectivesOnArrivalTests.Clean()",
+        "line": 58
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/PandalaFieldworkTests.cs",
+      "line": 402,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.PandalaFieldworkTests.Clean()",
+        "line": 397
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/ParasiteEcaflipuceTests.cs",
+      "line": 175,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.ParasiteEcaflipuceTests.Clean()",
+        "line": 170
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/QuestCloseTests.cs",
+      "line": 36,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.QuestCloseTests.Clean()",
+        "line": 30
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/QuestCraftProgressTests.cs",
+      "line": 65,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.QuestCraftProgressTests.Clean()",
+        "line": 61
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/QuestFromDocumentTests.cs",
+      "line": 34,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.QuestFromDocumentTests.Forget()",
+        "line": 28
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/QuestStartingItemTests.cs",
+      "line": 60,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.QuestStartingItemTests.Clean()",
+        "line": 55
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/QuestTitleRewardTests.cs",
+      "line": 106,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.QuestTitleRewardTests.Clean()",
+        "line": 96
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/RebirthTests.cs",
+      "line": 179,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.RebirthTests.Clean()",
+        "line": 173
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/SandsOfTimeTests.cs",
+      "line": 170,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SandsOfTimeTests.Clean()",
+        "line": 166
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/SharedReplyTests.cs",
+      "line": 54,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SharedReplyTests.Clean()",
+        "line": 48
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/SidimoteCandyTests.cs",
+      "line": 116,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SidimoteCandyTests.Clean()",
+        "line": 113
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/SidimoteCemeteryTests.cs",
+      "line": 232,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SidimoteCemeteryTests.Clean()",
+        "line": 229
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/SidimoteMemoryLaboratoryTests.cs",
+      "line": 153,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SidimoteMemoryLaboratoryTests.Clean()",
+        "line": 150
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/SleepingBeastTests.cs",
+      "line": 128,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SleepingBeastTests.Clean()",
+        "line": 122
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/SoulHandOverTests.cs",
+      "line": 100,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SoulHandOverTests.Clean()",
+        "line": 95
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/SufokiaProfessionQuestTests.cs",
+      "line": 145,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.SufokiaProfessionQuestTests.Clean()",
+        "line": 140
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TebesEnutrosorQuestTests.cs",
+      "line": 235,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesEnutrosorQuestTests.Clean()",
+        "line": 230
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TebesEvilForestTests.cs",
+      "line": 108,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesEvilForestTests.Clean()",
+        "line": 104
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TebesGisgoulWageQuestTests.cs",
+      "line": 111,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesGisgoulWageQuestTests.Clean()",
+        "line": 107
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TebesOcreAmberTests.cs",
+      "line": 379,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesOcreAmberTests.Clean()",
+        "line": 373
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TebesOtomaiAccessTests.cs",
+      "line": 143,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesOtomaiAccessTests.Clean()",
+        "line": 139
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TebesRiktusQuestTests.cs",
+      "line": 208,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesRiktusQuestTests.Clean()",
+        "line": 204
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TebesSidimoteChainTests.cs",
+      "line": 255,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesSidimoteChainTests.Clean()",
+        "line": 251
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TebesSidimoteCultTests.cs",
+      "line": 159,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesSidimoteCultTests.Clean()",
+        "line": 155
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TemporisArrivalTests.cs",
+      "line": 37,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "ClearFixture()",
+        "line": 32
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+      "line": 18,
+      "test": true,
+      "fragment": "CREATE TABLE CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.LeagueNeedsTheFirstQuestAndFiveWinsAndPaysBothRewardsOnce()",
+        "line": 9
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+      "line": 23,
+      "test": true,
+      "fragment": "INSERT INTO CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.LeagueNeedsTheFirstQuestAndFiveWinsAndPaysBothRewardsOnce()",
+        "line": 9
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+      "line": 26,
+      "test": true,
+      "fragment": "UPDATE CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.LeagueNeedsTheFirstQuestAndFiveWinsAndPaysBothRewardsOnce()",
+        "line": 9
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TemporisTrackTests.cs",
+      "line": 29,
+      "test": true,
+      "fragment": "UPDATE CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TemporisTrackTests.LeagueNeedsTheFirstQuestAndFiveWinsAndPaysBothRewardsOnce()",
+        "line": 9
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TheEndOrTheBeginningTests.cs",
+      "line": 182,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TheEndOrTheBeginningTests.Clean()",
+        "line": 178
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TimeBirdTests.cs",
+      "line": 155,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TimeBirdTests.Clean()",
+        "line": 149
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TimorousVintydesTests.cs",
+      "line": 61,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TimorousVintydesTests.ClearCharacter()",
+        "line": 56
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TutorialLeaveTests.cs",
+      "line": 36,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TutorialLeaveTests.Clean()",
+        "line": 31
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TutorialLineageTests.cs",
+      "line": 87,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TutorialLineageTests.Clean()",
+        "line": 81
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/TutorialPathChoiceTests.cs",
+      "line": 59,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TutorialPathChoiceTests.Forget(long)",
+        "line": 54
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/ValoniaBoundedHarvestTests.cs",
+      "line": 87,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.ValoniaBoundedHarvestTests.Clean(long)",
+        "line": 83
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/ValoniaHeritageFightOrderTests.cs",
+      "line": 71,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.ValoniaHeritageFightOrderTests.Scripted_victory_keeps_the_native_objective_and_its_prerequisite(int, int, int, int)",
+        "line": 22
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/ValoniaReplyHandoverFlowTests.cs",
+      "line": 91,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.ValoniaReplyHandoverFlowTests.Clean(long)",
+        "line": 87
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/VulkaniaBloodTests.cs",
+      "line": 118,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.VulkaniaBloodTests.Clean(long)",
+        "line": 112
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/VulkaniaClanTests.cs",
+      "line": 185,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.VulkaniaClanTests.Clean(long)",
+        "line": 179
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/VulkaniaHeroTests.cs",
+      "line": 276,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.VulkaniaHeroTests.Clean(long)",
+        "line": 270
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/VulkaniaInvestigationTests.cs",
+      "line": 307,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.VulkaniaInvestigationTests.Clean(long)",
+        "line": 301
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/VulkaniaSafariTests.cs",
+      "line": 183,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.VulkaniaSafariTests.Clean(long)",
+        "line": 177
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/VulkaniaShellTests.cs",
+      "line": 163,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.VulkaniaShellTests.Clean(long)",
+        "line": 157
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/WalkingOnEggsTests.cs",
+      "line": 317,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.WalkingOnEggsTests.ClearCharacter()",
+        "line": 312
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/WantedHarebourgTests.cs",
+      "line": 97,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.WantedHarebourgTests.ClearCharacterProgress()",
+        "line": 91
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/WantedNoticeHandInTests.cs",
+      "line": 173,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.WantedNoticeHandInTests.Clear(long)",
+        "line": 167
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/WatchersChainTests.cs",
+      "line": 137,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.WatchersChainTests.ClearCharacter()",
+        "line": 132
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/WaterDragonTests.cs",
+      "line": 266,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.WaterDragonTests.Clean()",
+        "line": 261
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/WillfreyDaggerReturnTests.cs",
+      "line": 92,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.WillfreyDaggerReturnTests.Clean()",
+        "line": 86
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/WindDragonTests.cs",
+      "line": 277,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.WindDragonTests.Clean()",
+        "line": 272
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/WorkshopQuestClickTests.cs",
+      "line": 31,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.WorkshopQuestClickTests.Clean()",
+        "line": 26
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/XeloriumFraktalLootTests.cs",
+      "line": 64,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.XeloriumFraktalLootTests.Clean()",
+        "line": 60
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Quests/XeloriumHourglassLootTests.cs",
+      "line": 58,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.XeloriumHourglassLootTests.Clean()",
+        "line": 54
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/ProgressionFlowTests.cs",
+      "line": 270,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.ProgressionFlowTests.Ontoral_hands_over_today_s_offering_and_only_once_a_day()",
+        "line": 223
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/ProgressionFlowTests.cs",
+      "line": 297,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Clean()",
+        "line": 292
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Social/ShopRemodelTests.cs",
+      "line": 40,
+      "test": true,
+      "fragment": "INSERT INTO CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Social.ShopRemodelTests.Class_change_keeps_progression_scrolls_inventory_and_palettes_but_resets_class_state(int)",
+        "line": 19
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Social/ShopRemodelTests.cs",
+      "line": 85,
+      "test": true,
+      "fragment": "FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Social.ShopRemodelTests.Class_change_keeps_progression_scrolls_inventory_and_palettes_but_resets_class_state(int)",
+        "line": 19
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Social/ShopRemodelTests.cs",
+      "line": 86,
+      "test": true,
+      "fragment": "FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Social.ShopRemodelTests.Class_change_keeps_progression_scrolls_inventory_and_palettes_but_resets_class_state(int)",
+        "line": 19
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Social/ShopRemodelTests.cs",
+      "line": 261,
+      "test": true,
+      "fragment": "INSERT INTO CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.Social.ShopRemodelTests.Name_potion_requires_native_name_selection_and_preserves_every_other_field()",
+        "line": 248
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/ValoniaAfterClickFightTests.cs",
+      "line": 354,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ValoniaAfterClickFightTests.Clean()",
+        "line": 349
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/ValoniaFollowerHarvestTests.cs",
+      "line": 390,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ValoniaFollowerHarvestTests.Fixture.Dispose()",
+        "line": 372
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/ValoniaLecternDepositTests.cs",
+      "line": 408,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ValoniaLecternDepositTests.Clean()",
+        "line": 401
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/ValoniaMidDialogueRemovalTests.cs",
+      "line": 197,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ValoniaMidDialogueRemovalTests.Clean()",
+        "line": 190
+      }
+    },
+    {
+      "name": "CharacterQuests",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/ValoniaSawdustFightGateTests.cs",
+      "line": 207,
+      "test": true,
+      "fragment": "DELETE FROM CharacterQuests",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ValoniaSawdustFightGateTests.Clean()",
+        "line": 202
+      }
+    }
+  ]
+}

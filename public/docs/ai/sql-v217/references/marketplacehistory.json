@@ -1,0 +1,102 @@
+{
+  "table": "MarketplaceHistory",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "MarketplaceHistory",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 237,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS MarketplaceHistory",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.Open()",
+        "line": 194
+      }
+    },
+    {
+      "name": "MarketplaceHistory",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 248,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS idx_marketplace_history_seller ON MarketplaceHistory(SellerAccountId, At)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.Open()",
+        "line": 194
+      }
+    },
+    {
+      "name": "MarketplaceHistory",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 913,
+      "test": false,
+      "fragment": "FROM MarketplaceHistory",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.Restore(Jondo.Unity.Server.Managers.MarketplaceListings.Listing, long)",
+        "line": 899
+      }
+    },
+    {
+      "name": "MarketplaceHistory",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 913,
+      "test": false,
+      "fragment": "DELETE FROM MarketplaceHistory",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.Restore(Jondo.Unity.Server.Managers.MarketplaceListings.Listing, long)",
+        "line": 899
+      }
+    },
+    {
+      "name": "MarketplaceHistory",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 975,
+      "test": false,
+      "fragment": "FROM MarketplaceHistory",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.HistoryOf(long, System.DateTime)",
+        "line": 967
+      }
+    },
+    {
+      "name": "MarketplaceHistory",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 1013,
+      "test": false,
+      "fragment": "DELETE FROM MarketplaceHistory",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.EraseAccount(long)",
+        "line": 1003
+      }
+    },
+    {
+      "name": "MarketplaceHistory",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/MarketplaceListings.cs",
+      "line": 1063,
+      "test": false,
+      "fragment": "INSERT INTO MarketplaceHistory",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MarketplaceListings.WriteHistory(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, Jondo.Unity.Server.Managers.MarketplaceListings.Listing, bool, System.DateTime)",
+        "line": 1058
+      }
+    },
+    {
+      "name": "MarketplaceHistory",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/MarketplaceSystemPurchaseTests.cs",
+      "line": 65,
+      "test": true,
+      "fragment": "DELETE FROM MarketplaceHistory",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.MarketplaceSystemPurchaseTests.Quota_and_bank_payment_are_committed_with_the_listing_under_concurrent_buyback()",
+        "line": 13
+      }
+    }
+  ]
+}

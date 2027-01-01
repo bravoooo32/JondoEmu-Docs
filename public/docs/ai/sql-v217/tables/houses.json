@@ -1,0 +1,402 @@
+{
+  "name": "Houses",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "MapId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "ElementId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 2,
+        "hidden": 0
+      },
+      {
+        "name": "AccountId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Price",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "AccessCode",
+        "type": "TEXT",
+        "notNull": true,
+        "default": "''",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": [
+      {
+        "name": "HousesByAccount",
+        "unique": false,
+        "origin": "c",
+        "partial": false,
+        "columns": [
+          "AccountId"
+        ]
+      },
+      {
+        "name": "sqlite_autoindex_Houses_1",
+        "unique": true,
+        "origin": "pk",
+        "partial": false,
+        "columns": [
+          "MapId",
+          "ElementId"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "MapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "ElementId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Instance",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "1",
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          },
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Price",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "AccessCode",
+            "type": "TEXT",
+            "notNull": true,
+            "default": "''",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "GuildId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "GuildRights",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "StreetMapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_Houses_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "MapId",
+              "ElementId",
+              "Instance"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+          "line": 184,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+            "line": 173
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "MapId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "GuildId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "GuildRights",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/World/GuildTests.cs",
+          "line": 405,
+          "method": {
+            "name": "Jondo.Unity.Tests.World.GuildTests.A_dissolved_guild_takes_what_is_its_and_nothing_else()",
+            "line": 388
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 37,
+  "sampleReferences": [
+    {
+      "name": "Houses",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 229,
+      "test": false,
+      "fragment": "FROM Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 299,
+      "test": false,
+      "fragment": "FROM Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.MoveToTheirDoors()",
+        "line": 291
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 347,
+      "test": false,
+      "fragment": "FROM Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.OwnedCount()",
+        "line": 347
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1443,
+      "test": false,
+      "fragment": "UPDATE Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.Dissolve(long)",
+        "line": 1409
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 312,
+      "test": false,
+      "fragment": "UPDATE OR IGNORE Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.MoveToTheirDoors()",
+        "line": 291
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 314,
+      "test": false,
+      "fragment": "DELETE FROM Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.MoveToTheirDoors()",
+        "line": 291
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 184,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 211,
+      "test": false,
+      "fragment": "ALTER TABLE Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 230,
+      "test": false,
+      "fragment": "DROP TABLE Houses",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 211,
+      "test": false,
+      "fragment": "ADD COLUMN {column} INTEGER NOT NULL DEFAULT 0",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/HouseStore.cs",
+      "line": 251,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS HousesByAccount ON Houses (AccountId)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HouseStore.EnsureTables()",
+        "line": 173
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/GuildTests.cs",
+      "line": 405,
+      "test": true,
+      "fragment": "CREATE TABLE Houses",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildTests.A_dissolved_guild_takes_what_is_its_and_nothing_else()",
+        "line": 388
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/GuildTests.cs",
+      "line": 406,
+      "test": true,
+      "fragment": "INSERT INTO Houses",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildTests.A_dissolved_guild_takes_what_is_its_and_nothing_else()",
+        "line": 388
+      }
+    },
+    {
+      "name": "Houses",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/GuildTests.cs",
+      "line": 423,
+      "test": true,
+      "fragment": "FROM Houses",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildTests.A_dissolved_guild_takes_what_is_its_and_nothing_else()",
+        "line": 388
+      }
+    }
+  ],
+  "fullReferences": "../references/houses.json",
+  "lifecycle": []
+}

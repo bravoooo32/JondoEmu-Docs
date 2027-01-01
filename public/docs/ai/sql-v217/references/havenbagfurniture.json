@@ -1,0 +1,162 @@
+{
+  "table": "HavenBagFurniture",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "HavenBagFurniture",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 35,
+      "test": true,
+      "fragment": "CREATE TABLE HavenBagFurniture",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+        "line": 21
+      }
+    },
+    {
+      "name": "HavenBagFurniture",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 98,
+      "test": true,
+      "fragment": "INSERT INTO HavenBagFurniture",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.CreateArchive(int, int)",
+        "line": 90
+      }
+    },
+    {
+      "name": "HavenBagFurniture",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 242,
+      "test": true,
+      "fragment": "FROM HavenBagFurniture",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Restore_uses_the_original_id_and_preserves_progress_inventory_effects_and_binary_values()",
+        "line": 223
+      }
+    },
+    {
+      "name": "HavenBagFurniture",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+      "line": 53,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS HavenBagFurniture",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagStore.Initialize()",
+        "line": 40
+      }
+    },
+    {
+      "name": "HavenBagFurniture",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+      "line": 315,
+      "test": false,
+      "fragment": "FROM HavenBagFurniture",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagStore.FurnitureOf(long, int)",
+        "line": 306
+      }
+    },
+    {
+      "name": "HavenBagFurniture",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+      "line": 352,
+      "test": false,
+      "fragment": "DELETE FROM HavenBagFurniture",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagStore.SaveFurniture(long, int, System.Collections.Generic.IEnumerable<Jondo.Unity.Server.Managers.HavenBagStore.Furniture>)",
+        "line": 343
+      }
+    },
+    {
+      "name": "HavenBagFurniture",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+      "line": 360,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO HavenBagFurniture",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagStore.SaveFurniture(long, int, System.Collections.Generic.IEnumerable<Jondo.Unity.Server.Managers.HavenBagStore.Furniture>)",
+        "line": 343
+      }
+    },
+    {
+      "name": "HavenBagFurniture",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 430,
+      "test": true,
+      "fragment": "CREATE TABLE HavenBagFurniture",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Haven_bag_unlocks_import_existing_decorations_and_refuse_a_second_theme_purchase()",
+        "line": 424
+      }
+    },
+    {
+      "name": "HavenBagFurniture",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 433,
+      "test": true,
+      "fragment": "INSERT INTO HavenBagFurniture",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Haven_bag_unlocks_import_existing_decorations_and_refuse_a_second_theme_purchase()",
+        "line": 424
+      }
+    },
+    {
+      "name": "HavenBagFurniture",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 444,
+      "test": true,
+      "fragment": "FROM HavenBagFurniture",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Haven_bag_unlocks_import_existing_decorations_and_refuse_a_second_theme_purchase()",
+        "line": 424
+      }
+    },
+    {
+      "name": "HavenBagFurniture",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 131,
+      "test": true,
+      "fragment": "FROM HavenBagFurniture",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.Real_window_through_json_adapter_persists_both_services_and_replays_a_committed_restoration()",
+        "line": 40
+      }
+    },
+    {
+      "name": "HavenBagFurniture",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 202,
+      "test": true,
+      "fragment": "CREATE TABLE HavenBagFurniture",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.PrivateFixture()",
+        "line": 173
+      }
+    },
+    {
+      "name": "HavenBagFurniture",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 212,
+      "test": true,
+      "fragment": "INSERT INTO HavenBagFurniture",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.PrivateFixture()",
+        "line": 173
+      }
+    }
+  ]
+}

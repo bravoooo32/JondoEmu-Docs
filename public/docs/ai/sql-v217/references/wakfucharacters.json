@@ -1,0 +1,201 @@
+{
+  "table": "WakfuCharacters",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "WakfuCharacters",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Characters/SqliteCharacters.cs",
+      "line": 22,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuCharacters",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Characters.SqliteCharacters.SqliteCharacters(string)",
+        "line": 15
+      }
+    },
+    {
+      "name": "WakfuCharacters",
+      "operation": "INDEX",
+      "path": "Jondo.Wakfu.Server/Characters/SqliteCharacters.cs",
+      "line": 38,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS WakfuCharactersByAccount ON WakfuCharacters (AccountId)",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Characters.SqliteCharacters.SqliteCharacters(string)",
+        "line": 15
+      }
+    },
+    {
+      "name": "WakfuCharacters",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Characters/SqliteCharacters.cs",
+      "line": 45,
+      "test": false,
+      "fragment": "ALTER TABLE WakfuCharacters",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Characters.SqliteCharacters.SqliteCharacters(string)",
+        "line": 15
+      }
+    },
+    {
+      "name": "WakfuCharacters",
+      "operation": "MIGRATION",
+      "path": "Jondo.Wakfu.Server/Characters/SqliteCharacters.cs",
+      "line": 45,
+      "test": false,
+      "fragment": "ADD Change INTEGER NOT NULL DEFAULT 0",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Characters.SqliteCharacters.SqliteCharacters(string)",
+        "line": 15
+      }
+    },
+    {
+      "name": "WakfuCharacters",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Characters/SqliteCharacters.cs",
+      "line": 76,
+      "test": false,
+      "fragment": "FROM WakfuCharacters",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Characters.SqliteCharacters.Where(string, long)",
+        "line": 72
+      }
+    },
+    {
+      "name": "WakfuCharacters",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Characters/SqliteCharacters.cs",
+      "line": 104,
+      "test": false,
+      "fragment": "INSERT INTO WakfuCharacters",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Characters.SqliteCharacters.Add(Jondo.Wakfu.Server.Characters.WakfuCharacter)",
+        "line": 95
+      }
+    },
+    {
+      "name": "WakfuCharacters",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Characters/SqliteCharacters.cs",
+      "line": 107,
+      "test": false,
+      "fragment": "FROM WakfuCharacters",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Characters.SqliteCharacters.Add(Jondo.Wakfu.Server.Characters.WakfuCharacter)",
+        "line": 95
+      }
+    },
+    {
+      "name": "WakfuCharacters",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Characters/SqliteCharacters.cs",
+      "line": 136,
+      "test": false,
+      "fragment": "UPDATE WakfuCharacters",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Characters.SqliteCharacters.Save(Jondo.Wakfu.Server.Characters.WakfuCharacter)",
+        "line": 130
+      }
+    },
+    {
+      "name": "WakfuCharacters",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Characters/SqliteCharacters.cs",
+      "line": 151,
+      "test": false,
+      "fragment": "FROM WakfuCharacters",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Characters.SqliteCharacters.IsTaken(string)",
+        "line": 147
+      }
+    },
+    {
+      "name": "WakfuCharacters",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Characters/SqliteCharacters.cs",
+      "line": 160,
+      "test": false,
+      "fragment": "DELETE FROM WakfuCharacters",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Characters.SqliteCharacters.Delete(long, long)",
+        "line": 156
+      }
+    },
+    {
+      "name": "WakfuCharacters",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Characters/SqliteCharacters.cs",
+      "line": 174,
+      "test": false,
+      "fragment": "UPDATE WakfuCharacters",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Characters.SqliteCharacters.Sort(long, System.Collections.Generic.IReadOnlyList<long>)",
+        "line": 166
+      }
+    },
+    {
+      "name": "WakfuCharacters",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Characters/SqliteCharacters.cs",
+      "line": 188,
+      "test": false,
+      "fragment": "FROM WakfuCharacters",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Characters.SqliteCharacters.Citizens()",
+        "line": 184
+      }
+    },
+    {
+      "name": "WakfuCharacters",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Quests/Neutrality.cs",
+      "line": 37,
+      "test": false,
+      "fragment": "UPDATE WakfuCharacters",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Quests.SqliteQuests.Renounce(Jondo.Wakfu.Server.Characters.WakfuCharacter, long, long)",
+        "line": 19
+      }
+    },
+    {
+      "name": "WakfuCharacters",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Shop/Ascension.cs",
+      "line": 39,
+      "test": false,
+      "fragment": "UPDATE WakfuCharacters",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Shop.ShopWallet.ConsumeSeed(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long, long)",
+        "line": 26
+      }
+    },
+    {
+      "name": "WakfuCharacters",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Tests/AscensionTests.cs",
+      "line": 43,
+      "test": true,
+      "fragment": "CREATE TABLE WakfuCharacters",
+      "method": null
+    },
+    {
+      "name": "WakfuCharacters",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Tests/AscensionTests.cs",
+      "line": 44,
+      "test": true,
+      "fragment": "INSERT INTO WakfuCharacters",
+      "method": null
+    },
+    {
+      "name": "WakfuCharacters",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Tests/AscensionTests.cs",
+      "line": 66,
+      "test": true,
+      "fragment": "FROM WakfuCharacters",
+      "method": null
+    }
+  ]
+}

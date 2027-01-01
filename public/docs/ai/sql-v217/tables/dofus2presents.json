@@ -1,0 +1,187 @@
+{
+  "name": "Dofus2Presents",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Content",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Dofus2/Dofus2Wraps.cs",
+          "line": 27,
+          "method": {
+            "name": "Jondo.Unity.Server.Dofus2.Dofus2Wraps.Ready()",
+            "line": 26
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Content",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+          "line": 75,
+          "method": null,
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 10,
+  "sampleReferences": [
+    {
+      "name": "Dofus2Presents",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2WorldMove.cs",
+      "line": 134,
+      "test": false,
+      "fragment": "FROM Dofus2Presents",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2WorldMove.Sweep(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 120
+      }
+    },
+    {
+      "name": "Dofus2Presents",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2WorldMove.cs",
+      "line": 391,
+      "test": false,
+      "fragment": "FROM Dofus2Presents",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2WorldMove.Joining.ContentOf(int)",
+        "line": 390
+      }
+    },
+    {
+      "name": "Dofus2Presents",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Wraps.cs",
+      "line": 80,
+      "test": false,
+      "fragment": "FROM Dofus2Presents",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Wraps.Open(Jondo.Unity.Server.Dofus2.Dofus2Player, Jondo.Unity.Server.Dofus2.Dofus2Item, int)",
+        "line": 77
+      }
+    },
+    {
+      "name": "Dofus2Presents",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Wraps.cs",
+      "line": 54,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2Presents",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Wraps.Wrap(int, string, int, System.Collections.Generic.IEnumerable<(Jondo.Unity.Server.Dofus2.Dofus2Item Item, int Quantity)>)",
+        "line": 49
+      }
+    },
+    {
+      "name": "Dofus2Presents",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Wraps.cs",
+      "line": 81,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2Presents",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Wraps.Open(Jondo.Unity.Server.Dofus2.Dofus2Player, Jondo.Unity.Server.Dofus2.Dofus2Item, int)",
+        "line": 77
+      }
+    },
+    {
+      "name": "Dofus2Presents",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Wraps.cs",
+      "line": 27,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Presents",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Wraps.Ready()",
+        "line": 26
+      }
+    },
+    {
+      "name": "Dofus2Presents",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 75,
+      "test": true,
+      "fragment": "CREATE TABLE Dofus2Presents",
+      "method": null
+    },
+    {
+      "name": "Dofus2Presents",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 117,
+      "test": true,
+      "fragment": "INSERT INTO Dofus2Presents",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    },
+    {
+      "name": "Dofus2Presents",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 176,
+      "test": true,
+      "fragment": "FROM Dofus2Presents",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.NothingHangs()",
+        "line": 148
+      }
+    }
+  ],
+  "fullReferences": "../references/dofus2presents.json",
+  "lifecycle": []
+}

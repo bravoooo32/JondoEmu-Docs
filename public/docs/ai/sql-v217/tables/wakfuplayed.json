@@ -1,0 +1,85 @@
+{
+  "name": "WakfuPlayed",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Character",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Milliseconds",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Characters/SqliteCharacters.cs",
+          "line": 39,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Characters.SqliteCharacters.SqliteCharacters(string)",
+            "line": 15
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "WakfuPlayed",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Characters/SqliteCharacters.cs",
+      "line": 55,
+      "test": false,
+      "fragment": "FROM WakfuPlayed",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Characters.SqliteCharacters.Played(long)",
+        "line": 51
+      }
+    },
+    {
+      "name": "WakfuPlayed",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Characters/SqliteCharacters.cs",
+      "line": 64,
+      "test": false,
+      "fragment": "INSERT INTO WakfuPlayed",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Characters.SqliteCharacters.Play(long, System.TimeSpan)",
+        "line": 60
+      }
+    },
+    {
+      "name": "WakfuPlayed",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Characters/SqliteCharacters.cs",
+      "line": 39,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuPlayed",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Characters.SqliteCharacters.SqliteCharacters(string)",
+        "line": 15
+      }
+    }
+  ],
+  "fullReferences": "../references/wakfuplayed.json",
+  "lifecycle": []
+}

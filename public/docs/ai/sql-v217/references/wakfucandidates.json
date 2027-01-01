@@ -1,0 +1,78 @@
+{
+  "table": "WakfuCandidates",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "WakfuCandidates",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 105,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuCandidates",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.SqliteNations(string)",
+        "line": 100
+      }
+    },
+    {
+      "name": "WakfuCandidates",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 164,
+      "test": false,
+      "fragment": "FROM WakfuCandidates",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Candidates(int, System.DateTimeOffset)",
+        "line": 163
+      }
+    },
+    {
+      "name": "WakfuCandidates",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 168,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO WakfuCandidates",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Stand(int, System.DateTimeOffset, long, string)",
+        "line": 167
+      }
+    },
+    {
+      "name": "WakfuCandidates",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 174,
+      "test": false,
+      "fragment": "FROM WakfuCandidates",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Vote(int, System.DateTimeOffset, long, long)",
+        "line": 171
+      }
+    },
+    {
+      "name": "WakfuCandidates",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 177,
+      "test": false,
+      "fragment": "UPDATE WakfuCandidates",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Vote(int, System.DateTimeOffset, long, long)",
+        "line": 171
+      }
+    },
+    {
+      "name": "WakfuCandidates",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Nations/SqliteNations.cs",
+      "line": 290,
+      "test": false,
+      "fragment": "DELETE FROM WakfuCandidates",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Nations.SqliteNations.Leave(int, long)",
+        "line": 286
+      }
+    }
+  ]
+}

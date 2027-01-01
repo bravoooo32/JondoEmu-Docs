@@ -1,0 +1,102 @@
+{
+  "table": "SubAreaTemplates",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "SubAreaTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AdventureMode.cs",
+      "line": 63,
+      "test": false,
+      "fragment": "FROM SubAreaTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AdventureMode.ReadEvolutive(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 57
+      }
+    },
+    {
+      "name": "SubAreaTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 6852,
+      "test": false,
+      "fragment": "FROM SubAreaTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.GetSubAreaName(int)",
+        "line": 6844
+      }
+    },
+    {
+      "name": "SubAreaTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Interactives.cs",
+      "line": 322,
+      "test": false,
+      "fragment": "FROM SubAreaTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Interactives.LoadSubAreaLevels()",
+        "line": 313
+      }
+    },
+    {
+      "name": "SubAreaTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/MapSearch.cs",
+      "line": 109,
+      "test": false,
+      "fragment": "FROM SubAreaTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MapSearch.SubAreas()",
+        "line": 99
+      }
+    },
+    {
+      "name": "SubAreaTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+      "line": 43,
+      "test": false,
+      "fragment": "JOIN SubAreaTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MobSpawnManager.LoadIncarnam(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 37
+      }
+    },
+    {
+      "name": "SubAreaTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/MapCatalogue.cs",
+      "line": 100,
+      "test": false,
+      "fragment": "FROM SubAreaTemplates",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.MapCatalogue.ReadAreas(Jondo.Unity.World.Client.ClientText?)",
+        "line": 95
+      }
+    },
+    {
+      "name": "SubAreaTemplates",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/DungeonCompositionTests.cs",
+      "line": 79,
+      "test": true,
+      "fragment": "CREATE TABLE SubAreaTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.DungeonCompositionTests.Evolutive_subareas_come_from_the_client_data_and_a_3_6_world_has_none()",
+        "line": 72
+      }
+    },
+    {
+      "name": "SubAreaTemplates",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/DungeonCompositionTests.cs",
+      "line": 80,
+      "test": true,
+      "fragment": "INSERT INTO SubAreaTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.DungeonCompositionTests.Evolutive_subareas_come_from_the_client_data_and_a_3_6_world_has_none()",
+        "line": 72
+      }
+    }
+  ]
+}

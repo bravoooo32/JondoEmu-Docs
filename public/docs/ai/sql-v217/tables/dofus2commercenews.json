@@ -1,0 +1,205 @@
+{
+  "name": "Dofus2CommerceNews",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "MsgId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Parameters",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs",
+          "line": 229,
+          "method": null,
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "MsgId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Parameters",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+          "line": 86,
+          "method": null,
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 9,
+  "sampleReferences": [
+    {
+      "name": "Dofus2CommerceNews",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs",
+      "line": 277,
+      "test": false,
+      "fragment": "FROM Dofus2CommerceNews",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2CommerceStore.TakeNews(long, long)",
+        "line": 272
+      }
+    },
+    {
+      "name": "Dofus2CommerceNews",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs",
+      "line": 268,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2CommerceNews",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2CommerceStore.PostNews(long, long, uint, params object[])",
+        "line": 267
+      }
+    },
+    {
+      "name": "Dofus2CommerceNews",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs",
+      "line": 279,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2CommerceNews",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2CommerceStore.TakeNews(long, long)",
+        "line": 272
+      }
+    },
+    {
+      "name": "Dofus2CommerceNews",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs",
+      "line": 229,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2CommerceNews",
+      "method": null
+    },
+    {
+      "name": "Dofus2CommerceNews",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2CommerceTests.cs",
+      "line": 167,
+      "test": true,
+      "fragment": "DELETE FROM Dofus2CommerceNews",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2CommerceTests.Dispose()",
+        "line": 154
+      }
+    },
+    {
+      "name": "Dofus2CommerceNews",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 86,
+      "test": true,
+      "fragment": "CREATE TABLE Dofus2CommerceNews",
+      "method": null
+    },
+    {
+      "name": "Dofus2CommerceNews",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 133,
+      "test": true,
+      "fragment": "INSERT INTO Dofus2CommerceNews",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    }
+  ],
+  "fullReferences": "../references/dofus2commercenews.json",
+  "lifecycle": []
+}

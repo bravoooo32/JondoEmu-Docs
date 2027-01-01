@@ -1,0 +1,174 @@
+{
+  "table": "AccountServiceQuotes",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 50,
+      "test": true,
+      "fragment": "INSERT INTO AccountServiceQuotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_characters_exchange_archives_and_pending_quotes_atomically()",
+        "line": 26
+      }
+    },
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 77,
+      "test": true,
+      "fragment": "FROM AccountServiceQuotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.Migration_moves_characters_exchange_archives_and_pending_quotes_atomically()",
+        "line": 26
+      }
+    },
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",
+      "line": 216,
+      "test": true,
+      "fragment": "CREATE TABLE AccountServiceQuotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ServerIdMigrationTests.CreateWorld()",
+        "line": 202
+      }
+    },
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 184,
+      "test": true,
+      "fragment": "FROM AccountServiceQuotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Invalid_public_names_never_reserve_or_spend(string)",
+        "line": 173
+      }
+    },
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AccountPublicIdentity.cs",
+      "line": 113,
+      "test": false,
+      "fragment": "FROM AccountServiceQuotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountPublicIdentity.ProtectedNickname(string)",
+        "line": 96
+      }
+    },
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 69,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountServiceQuotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.Open()",
+        "line": 55
+      }
+    },
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 74,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_AccountServiceQuotes_Reservation ON AccountServiceQuotes(ReservedName,ExpiresUtc)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.Open()",
+        "line": 55
+      }
+    },
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 169,
+      "test": false,
+      "fragment": "UPDATE AccountServiceQuotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.Quote(long, string, string, string?, long, string?, long)",
+        "line": 138
+      }
+    },
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 188,
+      "test": false,
+      "fragment": "INSERT INTO AccountServiceQuotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.Quote(long, string, string, string?, long, string?, long)",
+        "line": 138
+      }
+    },
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 276,
+      "test": false,
+      "fragment": "UPDATE AccountServiceQuotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.Purchase(long, string, string, long, long)",
+        "line": 224
+      }
+    },
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 369,
+      "test": false,
+      "fragment": "FROM AccountServiceQuotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.ValidateNickname(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, string, string, System.DateTimeOffset, bool)",
+        "line": 334
+      }
+    },
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 471,
+      "test": false,
+      "fragment": "FROM AccountServiceQuotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.ReadQuote(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long, string)",
+        "line": 467
+      }
+    },
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/CharacterArchives.cs",
+      "line": 253,
+      "test": false,
+      "fragment": "UPDATE AccountServiceQuotes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterArchives.MigrateServer(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, int, int)",
+        "line": 204
+      }
+    },
+    {
+      "name": "AccountServiceQuotes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 117,
+      "test": true,
+      "fragment": "FROM AccountServiceQuotes",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.Real_window_through_json_adapter_persists_both_services_and_replays_a_committed_restoration()",
+        "line": 40
+      }
+    }
+  ]
+}

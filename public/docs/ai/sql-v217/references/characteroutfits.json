@@ -1,0 +1,90 @@
+{
+  "table": "CharacterOutfits",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterOutfits",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Outfits.cs",
+      "line": 54,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterOutfits",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Outfits.Initialize()",
+        "line": 45
+      }
+    },
+    {
+      "name": "CharacterOutfits",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Outfits.cs",
+      "line": 146,
+      "test": false,
+      "fragment": "UPDATE CharacterOutfits",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Outfits.Update(long, string, string, int, bool)",
+        "line": 143
+      }
+    },
+    {
+      "name": "CharacterOutfits",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Outfits.cs",
+      "line": 156,
+      "test": false,
+      "fragment": "DELETE FROM CharacterOutfits",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Outfits.Delete(long, string)",
+        "line": 153
+      }
+    },
+    {
+      "name": "CharacterOutfits",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Outfits.cs",
+      "line": 217,
+      "test": false,
+      "fragment": "FROM CharacterOutfits",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Outfits.Read(long)",
+        "line": 207
+      }
+    },
+    {
+      "name": "CharacterOutfits",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Outfits.cs",
+      "line": 239,
+      "test": false,
+      "fragment": "INSERT INTO CharacterOutfits",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Outfits.Insert(long, Jondo.Unity.Server.Managers.Outfits.Outfit)",
+        "line": 238
+      }
+    },
+    {
+      "name": "CharacterOutfits",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Outfits.cs",
+      "line": 246,
+      "test": false,
+      "fragment": "UPDATE CharacterOutfits",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Outfits.Keep(long, string, Jondo.Unity.Server.Managers.Outfits.Look?)",
+        "line": 245
+      }
+    },
+    {
+      "name": "CharacterOutfits",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Sessions/CharacterCreationAppearanceTests.cs",
+      "line": 111,
+      "test": true,
+      "fragment": "DELETE FROM CharacterOutfits",
+      "method": {
+        "name": "Jondo.Unity.Tests.Sessions.CharacterCreationAppearanceTests.Creation_persists_sex_and_palette_and_reuses_them_in_client_packets(int, int, int, long, long)",
+        "line": 25
+      }
+    }
+  ]
+}

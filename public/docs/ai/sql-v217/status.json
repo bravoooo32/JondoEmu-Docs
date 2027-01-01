@@ -1,0 +1,17 @@
+{
+  "version": "V217 SQL atlas",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "sourceFilesScanned": 3586,
+  "bundledWorldTables": 69,
+  "confirmedSchemaEntries": 305,
+  "codeOnly": 227,
+  "testOnly": 9,
+  "staticReferences": 3185,
+  "methodMapped": 3059,
+  "rejectedDdl": 2,
+  "unconfirmedReferenceNames": 101,
+  "runtimeTests": false,
+  "sourceArchive": "Upstream archive labelled with the pinned SHA; schema from nested world.zip, parsed source declarations and static references. No runtime database migration or gameplay data inspected.",
+  "linkedRouteCards": 48,
+  "tableLinks": 99
+}

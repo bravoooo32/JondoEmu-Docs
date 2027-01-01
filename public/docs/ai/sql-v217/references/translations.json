@@ -1,0 +1,435 @@
+{
+  "table": "Translations",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Handlers/AlmanaxOfferingHandler.cs",
+      "line": 400,
+      "test": false,
+      "fragment": "JOIN Translations",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.AlmanaxOfferingHandler.NameOf(int)",
+        "line": 393
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Handlers/AlmanaxOfferingHandler.cs",
+      "line": 417,
+      "test": false,
+      "fragment": "FROM Translations",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.AlmanaxOfferingHandler.Texts(System.Collections.Generic.IEnumerable<long>)",
+        "line": 407
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/CharacterStatistics.cs",
+      "line": 105,
+      "test": false,
+      "fragment": "JOIN Translations",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterStatistics.ItemName(long)",
+        "line": 104
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/CharacterStatistics.cs",
+      "line": 109,
+      "test": false,
+      "fragment": "JOIN Translations",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.CharacterStatistics.Name(string, long)",
+        "line": 108
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 6862,
+      "test": false,
+      "fragment": "FROM Translations",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.GetSubAreaName(int)",
+        "line": 6844
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DungeonDoor.cs",
+      "line": 392,
+      "test": false,
+      "fragment": "FROM Translations",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DungeonDoor.WordsOf(long)",
+        "line": 385
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DungeonManager.cs",
+      "line": 342,
+      "test": false,
+      "fragment": "JOIN Translations",
+      "method": null
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Expeditions.cs",
+      "line": 280,
+      "test": false,
+      "fragment": "FROM Translations",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Expeditions.TextsOf(System.Collections.Generic.IEnumerable<long>)",
+        "line": 270
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidEnclave.cs",
+      "line": 277,
+      "test": false,
+      "fragment": "JOIN Translations",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidEnclave.ReadColoured(int)",
+        "line": 268
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidEnclave.cs",
+      "line": 278,
+      "test": false,
+      "fragment": "JOIN Translations",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidEnclave.ReadColoured(int)",
+        "line": 268
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Kanojedo.cs",
+      "line": 243,
+      "test": false,
+      "fragment": "FROM Translations",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Kanojedo.Read()",
+        "line": 234
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/LinePlaceholders.cs",
+      "line": 141,
+      "test": false,
+      "fragment": "FROM Translations",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.LinePlaceholders.SpanishText(long)",
+        "line": 133
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/MapSearch.cs",
+      "line": 153,
+      "test": false,
+      "fragment": "FROM Translations",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MapSearch.Translation(Microsoft.Data.Sqlite.SqliteConnection, long)",
+        "line": 150
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/NpcReplyTexts.cs",
+      "line": 64,
+      "test": false,
+      "fragment": "FROM Translations",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.NpcReplyTexts.Read(Microsoft.Data.Sqlite.SqliteConnection, params string[])",
+        "line": 37
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/RandomLoot.cs",
+      "line": 152,
+      "test": false,
+      "fragment": "FROM Translations",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.RandomLoot.ReadCandidates()",
+        "line": 142
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/SpellTable.cs",
+      "line": 244,
+      "test": false,
+      "fragment": "JOIN Translations",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.SpellTable.ReadSpellNames(Microsoft.Data.Sqlite.SqliteConnection, System.Text.Json.JsonElement)",
+        "line": 225
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/VeteranRewards.cs",
+      "line": 133,
+      "test": false,
+      "fragment": "FROM Translations",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.VeteranRewards.Title()",
+        "line": 129
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Network/ControlApiItems.cs",
+      "line": 42,
+      "test": false,
+      "fragment": "FROM Translations",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.ItemOf(int)",
+        "line": 27
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Network/ControlApiQuests.cs",
+      "line": 36,
+      "test": false,
+      "fragment": "FROM Translations",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.TextOf(long)",
+        "line": 28
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Network/WebApi.cs",
+      "line": 303,
+      "test": false,
+      "fragment": "JOIN Translations",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.WebApi.Templates(System.Collections.Generic.IEnumerable<int>)",
+        "line": 295
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/CriterionValueCatalogue.cs",
+      "line": 37,
+      "test": false,
+      "fragment": "FROM Translations",
+      "method": {
+        "name": "Say(long)",
+        "line": 27
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/DungeonNames.cs",
+      "line": 28,
+      "test": false,
+      "fragment": "FROM Translations",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.DungeonNames.DungeonNames(Jondo.Unity.Studio.Data.DungeonEditorData, Jondo.Unity.World.Client.ClientText?, System.Action<string>)",
+        "line": 16
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/MonsterCatalogue.cs",
+      "line": 95,
+      "test": false,
+      "fragment": "JOIN Translations",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.MonsterCatalogue.All()",
+        "line": 86
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/NpcCatalogue.cs",
+      "line": 178,
+      "test": false,
+      "fragment": "JOIN Translations",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.NpcCatalogue.Read(bool)",
+        "line": 169
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/NpcCatalogue.cs",
+      "line": 211,
+      "test": false,
+      "fragment": "JOIN Translations",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.NpcCatalogue.Source(int)",
+        "line": 203
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/NpcCatalogue.cs",
+      "line": 410,
+      "test": false,
+      "fragment": "FROM Translations",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.NpcCatalogue.Text(string)",
+        "line": 397
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/NpcDetail.cs",
+      "line": 84,
+      "test": false,
+      "fragment": "JOIN Translations",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.NpcDetails.Of(int)",
+        "line": 76
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/NpcDetail.cs",
+      "line": 238,
+      "test": false,
+      "fragment": "JOIN Translations",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.NpcDetails.ItemNames()",
+        "line": 227
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/SpellCatalogue.cs",
+      "line": 297,
+      "test": false,
+      "fragment": "JOIN Translations",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.SpellCatalogue.All()",
+        "line": 267
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Studio/DungeonsPageTests.cs",
+      "line": 29,
+      "test": true,
+      "fragment": "FROM Translations",
+      "method": {
+        "name": "Jondo.Unity.Tests.Studio.DungeonsPageTests.List_displays_and_searches_translations_before_selection_and_after_language_changes()",
+        "line": 20
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/KanojedoTests.cs",
+      "line": 259,
+      "test": true,
+      "fragment": "FROM Translations",
+      "method": {
+        "name": "Text(long)",
+        "line": 256
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/LuminomachineTests.cs",
+      "line": 230,
+      "test": true,
+      "fragment": "FROM Translations",
+      "method": {
+        "name": "Text(long)",
+        "line": 227
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/NpcReplyTextTests.cs",
+      "line": 56,
+      "test": true,
+      "fragment": "CREATE TABLE Translations",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.NpcReplyTextTests.Reload_is_independent_and_short_or_wildcard_prefixes_keep_their_meaning()",
+        "line": 50
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/NpcReplyTextTests.cs",
+      "line": 56,
+      "test": true,
+      "fragment": "INSERT INTO Translations",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.NpcReplyTextTests.Reload_is_independent_and_short_or_wildcard_prefixes_keep_their_meaning()",
+        "line": 50
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/NpcReplyTextTests.cs",
+      "line": 59,
+      "test": true,
+      "fragment": "UPDATE Translations",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.NpcReplyTextTests.Reload_is_independent_and_short_or_wildcard_prefixes_keep_their_meaning()",
+        "line": 50
+      }
+    },
+    {
+      "name": "Translations",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/RaidChestTests.cs",
+      "line": 174,
+      "test": true,
+      "fragment": "FROM Translations",
+      "method": {
+        "name": "Text(long)",
+        "line": 171
+      }
+    }
+  ]
+}

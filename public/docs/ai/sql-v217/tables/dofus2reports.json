@@ -1,0 +1,197 @@
+{
+  "name": "Dofus2Reports",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "At",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ReporterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ReportedId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ReportedName",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Line",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Reason",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Channel",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "-1",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Said",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ClosedBy",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Dofus2/Dofus2Reports.cs",
+          "line": 139,
+          "method": {
+            "name": "Jondo.Unity.Server.Dofus2.Dofus2Reports.Connect()",
+            "line": 136
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 7,
+  "sampleReferences": [
+    {
+      "name": "Dofus2Reports",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Reports.cs",
+      "line": 69,
+      "test": false,
+      "fragment": "FROM Dofus2Reports",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Reports.Store(Jondo.Unity.Server.Dofus2.Dofus2Player, long, string, string, uint, int, uint)",
+        "line": 60
+      }
+    },
+    {
+      "name": "Dofus2Reports",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Reports.cs",
+      "line": 110,
+      "test": false,
+      "fragment": "FROM Dofus2Reports",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Reports.Pending(int)",
+        "line": 103
+      }
+    },
+    {
+      "name": "Dofus2Reports",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Reports.cs",
+      "line": 88,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2Reports",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Reports.Store(Jondo.Unity.Server.Dofus2.Dofus2Player, long, string, string, uint, int, uint)",
+        "line": 60
+      }
+    },
+    {
+      "name": "Dofus2Reports",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Reports.cs",
+      "line": 129,
+      "test": false,
+      "fragment": "UPDATE Dofus2Reports",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Reports.Close(long, long)",
+        "line": 123
+      }
+    },
+    {
+      "name": "Dofus2Reports",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Reports.cs",
+      "line": 139,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Reports",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Reports.Connect()",
+        "line": 136
+      }
+    },
+    {
+      "name": "Dofus2Reports",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Reports.cs",
+      "line": 151,
+      "test": false,
+      "fragment": "ALTER TABLE Dofus2Reports",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Reports.Connect()",
+        "line": 136
+      }
+    },
+    {
+      "name": "Dofus2Reports",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Reports.cs",
+      "line": 151,
+      "test": false,
+      "fragment": "ADD COLUMN {column}",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Reports.Connect()",
+        "line": 136
+      }
+    }
+  ],
+  "fullReferences": "../references/dofus2reports.json",
+  "lifecycle": []
+}

@@ -25,6 +25,8 @@ Un autre joueur ne voit pas le personnage, le voit encore sur l’ancienne carte
 ## Données et stockage
 —
 
+SQL V217: [Characters](../../sql-v217/tables/characters.md)
+
 
 ## Tests candidats (non exécutés)
 - [Jondo.Unity.Server.Tests/MapPresenceServiceTests.cs:14](https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server.Tests/MapPresenceServiceTests.cs#L14) — Travel_notifies

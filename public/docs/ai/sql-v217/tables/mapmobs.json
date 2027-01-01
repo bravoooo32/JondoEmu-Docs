@@ -1,0 +1,290 @@
+{
+  "name": "MapMobs",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "Id",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "MapId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "MobId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "CellId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "MembersJson",
+        "type": "TEXT",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": []
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "MapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "MobId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CellId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "MembersJson",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+          "line": 670,
+          "method": {
+            "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+            "line": 23
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "MapId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "MobId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CellId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "MembersJson",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/World/SubareaGroupSeedTests.cs",
+          "line": 20,
+          "method": {
+            "name": "Jondo.Unity.Tests.World.SubareaGroupSeedTests.Only_a_subarea_without_a_single_group_is_given_some()",
+            "line": 11
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 19,
+  "sampleReferences": [
+    {
+      "name": "MapMobs",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1167,
+      "test": false,
+      "fragment": "FROM MapMobs",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureMobsSeeded(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 1163
+      }
+    },
+    {
+      "name": "MapMobs",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1305,
+      "test": false,
+      "fragment": "JOIN MapMobs",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SubareasWithoutGroups(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1297
+      }
+    },
+    {
+      "name": "MapMobs",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1389,
+      "test": false,
+      "fragment": "FROM MapMobs",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.PopulateMapMobs(Microsoft.Data.Sqlite.SqliteConnection, System.Collections.Generic.IReadOnlySet<int>?)",
+        "line": 1314
+      }
+    },
+    {
+      "name": "MapMobs",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1396,
+      "test": false,
+      "fragment": "INSERT INTO MapMobs",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.PopulateMapMobs(Microsoft.Data.Sqlite.SqliteConnection, System.Collections.Generic.IReadOnlySet<int>?)",
+        "line": 1314
+      }
+    },
+    {
+      "name": "MapMobs",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 670,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS MapMobs",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "MapMobs",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Studio/MonsterGroupsPageTests.cs",
+      "line": 25,
+      "test": true,
+      "fragment": "FROM MapMobs",
+      "method": {
+        "name": "Jondo.Unity.Tests.Studio.MonsterGroupsPageTests.Selecting_and_editing_groups_keeps_selection_without_replacing_its_source_during_selection()",
+        "line": 18
+      }
+    },
+    {
+      "name": "MapMobs",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Studio/MonsterGroupsPageTests.cs",
+      "line": 73,
+      "test": true,
+      "fragment": "FROM MapMobs",
+      "method": {
+        "name": "Jondo.Unity.Tests.Studio.MonsterGroupsPageTests.Monster_search_lists_all_maps_and_opens_results_without_losing_the_search()",
+        "line": 64
+      }
+    },
+    {
+      "name": "MapMobs",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Studio/MonsterGroupsPageTests.cs",
+      "line": 187,
+      "test": true,
+      "fragment": "FROM MapMobs",
+      "method": {
+        "name": "Jondo.Unity.Tests.Studio.MonsterGroupsPageTests.The_advanced_criterion_editor_forks_a_group_and_keeps_the_criterion_when_members_change()",
+        "line": 180
+      }
+    }
+  ],
+  "fullReferences": "../references/mapmobs.json",
+  "lifecycle": [
+    {
+      "text": "Startup counts MapMobs. If rows already exist, EnsureMobsSeeded only populates subareas with a roster but no group; it does not rebuild every existing group after a roster edit.",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1163
+    },
+    {
+      "text": "PopulateMapMobs inserts MapId, MobId, CellId, MembersJson after resolving the map subarea and filtering its allowed roaming roster. Inspect the roster and existing groups separately.",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1396
+    },
+    {
+      "text": "MapMob.Read loads seed definitions, skips NULL/invalid MembersJson, and orders them by map and mob ID. Runtime map groups are subsequently transformed and cached; the SQL table is not a trace of current live groups.",
+      "path": "Jondo.Unity.Server/Managers/MapMob.cs",
+      "line": 16
+    }
+  ]
+}

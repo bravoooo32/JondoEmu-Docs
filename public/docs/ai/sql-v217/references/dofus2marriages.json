@@ -1,0 +1,99 @@
+{
+  "table": "Dofus2Marriages",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Dofus2Marriages",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2MarriageStore.cs",
+      "line": 15,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Marriages",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2MarriageStore.All()",
+        "line": 12
+      }
+    },
+    {
+      "name": "Dofus2Marriages",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2MarriageStore.cs",
+      "line": 19,
+      "test": false,
+      "fragment": "FROM Dofus2Marriages",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2MarriageStore.All()",
+        "line": 12
+      }
+    },
+    {
+      "name": "Dofus2Marriages",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2MarriageStore.cs",
+      "line": 50,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO Dofus2Marriages",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2MarriageStore.Write(Jondo.Unity.Server.Dofus2.Dofus2Player, long, System.DateTime)",
+        "line": 46
+      }
+    },
+    {
+      "name": "Dofus2Marriages",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2MarriageStore.cs",
+      "line": 62,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2Marriages",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2MarriageStore.End(long)",
+        "line": 56
+      }
+    },
+    {
+      "name": "Dofus2Marriages",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 93,
+      "test": true,
+      "fragment": "CREATE TABLE Dofus2Marriages",
+      "method": null
+    },
+    {
+      "name": "Dofus2Marriages",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 138,
+      "test": true,
+      "fragment": "INSERT INTO Dofus2Marriages",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    },
+    {
+      "name": "Dofus2Marriages",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 156,
+      "test": true,
+      "fragment": "FROM Dofus2Marriages",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.NothingHangs()",
+        "line": 148
+      }
+    },
+    {
+      "name": "Dofus2Marriages",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 250,
+      "test": true,
+      "fragment": "FROM Dofus2Marriages",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_players_of_a_second_world_join_those_of_the_first()",
+        "line": 217
+      }
+    }
+  ]
+}

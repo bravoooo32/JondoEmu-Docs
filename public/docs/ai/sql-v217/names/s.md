@@ -1,0 +1,27 @@
+# SQL tables starting with S
+
+- [Sample](../tables/sample.md) — test-only, 1 cols, 8 static refs
+- [Servers](../tables/servers.md) — bundled-world, 6 cols, 31 static refs
+- [ShopBalances](../tables/shopbalances.md) — code-ddl, 2 cols, 6 static refs
+- [ShopBenefits](../tables/shopbenefits.md) — code-ddl, 4 cols, 4 static refs
+- [ShopCarts](../tables/shopcarts.md) — code-ddl, 8 cols, 10 static refs
+- [ShopGiftCodeClaims](../tables/shopgiftcodeclaims.md) — code-ddl, 4 cols, 4 static refs
+- [ShopGiftCodes](../tables/shopgiftcodes.md) — code-ddl, 8 cols, 7 static refs
+- [ShopGifts](../tables/shopgifts.md) — code-ddl, 5 cols, 7 static refs
+- [ShopOrderLines](../tables/shoporderlines.md) — code-ddl, 5 cols, 6 static refs
+- [ShopOrders](../tables/shoporders.md) — code-ddl, 9 cols, 14 static refs
+- [ShopReceipts](../tables/shopreceipts.md) — code-ddl, 6 cols, 4 static refs
+- [ShopReloads](../tables/shopreloads.md) — code-ddl, 6 cols, 3 static refs
+- [ShopSeedClaims](../tables/shopseedclaims.md) — code-ddl, 2 cols, 7 static refs
+- [ShopSeeds](../tables/shopseeds.md) — code-ddl, 3 cols, 12 static refs
+- [ShopStones](../tables/shopstones.md) — code-ddl, 8 cols, 8 static refs
+- [SkillCraftableItems](../tables/skillcraftableitems.md) — bundled-world, 3 cols, 1 static refs
+- [SkillModifiableItemTypes](../tables/skillmodifiableitemtypes.md) — bundled-world, 3 cols, 1 static refs
+- [Skills](../tables/skills.md) — bundled-world, 14 cols, 7 static refs
+- [SpellLevels](../tables/spelllevels.md) — bundled-world, 25 cols, 33 static refs
+- [Spells](../tables/spells.md) — bundled-world, 5 cols, 11 static refs
+- [SpellTemplates](../tables/spelltemplates.md) — bundled-world, 3 cols, 4 static refs
+- [SpellVariants](../tables/spellvariants.md) — bundled-world, 2 cols, 4 static refs
+- [StorageItems](../tables/storageitems.md) — bundled-world, 5 cols, 7 static refs
+- [Subareas](../tables/subareas.md) — bundled-world, 2 cols, 9 static refs
+- [SubAreaTemplates](../tables/subareatemplates.md) — bundled-world, 3 cols, 8 static refs

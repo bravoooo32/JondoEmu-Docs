@@ -1,0 +1,109 @@
+{
+  "name": "WakfuGuilds",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Data",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Social/Guild.cs",
+          "line": 162,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Social.SqliteGuilds.SqliteGuilds(string)",
+            "line": 159
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "name": "WakfuGuilds",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Social/Guild.cs",
+      "line": 169,
+      "test": false,
+      "fragment": "FROM WakfuGuilds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Social.SqliteGuilds.All()",
+        "line": 165
+      }
+    },
+    {
+      "name": "WakfuGuilds",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Social/Guild.cs",
+      "line": 178,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuGuilds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Social.SqliteGuilds.Save(Jondo.Wakfu.Server.Social.Guild)",
+        "line": 178
+      }
+    },
+    {
+      "name": "WakfuGuilds",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Social/Guild.cs",
+      "line": 188,
+      "test": false,
+      "fragment": "UPDATE WakfuGuilds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Social.SqliteGuilds.Transfer(Jondo.Wakfu.Server.Social.Guild, long, long)",
+        "line": 180
+      }
+    },
+    {
+      "name": "WakfuGuilds",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Social/Guild.cs",
+      "line": 198,
+      "test": false,
+      "fragment": "DELETE FROM WakfuGuilds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Social.SqliteGuilds.Delete(long)",
+        "line": 198
+      }
+    },
+    {
+      "name": "WakfuGuilds",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Social/Guild.cs",
+      "line": 162,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuGuilds",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Social.SqliteGuilds.SqliteGuilds(string)",
+        "line": 159
+      }
+    }
+  ],
+  "fullReferences": "../references/wakfuguilds.json",
+  "lifecycle": []
+}

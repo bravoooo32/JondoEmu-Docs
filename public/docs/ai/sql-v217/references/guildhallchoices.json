@@ -1,0 +1,42 @@
+{
+  "table": "GuildHallChoices",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "GuildHallChoices",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildHalls.cs",
+      "line": 89,
+      "test": false,
+      "fragment": "FROM GuildHallChoices",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildHalls.ChoiceOf(long)",
+        "line": 85
+      }
+    },
+    {
+      "name": "GuildHallChoices",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildHalls.cs",
+      "line": 119,
+      "test": false,
+      "fragment": "INSERT INTO GuildHallChoices",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildHalls.Save(Jondo.Unity.Server.Managers.GuildHalls.Choice)",
+        "line": 114
+      }
+    },
+    {
+      "name": "GuildHallChoices",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 227,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildHallChoices",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "table": "CharacterTreasureDays",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterTreasureDays",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/TreasureQuests.cs",
+      "line": 138,
+      "test": false,
+      "fragment": "FROM CharacterTreasureDays",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TreasureQuests.HuntedOn(long, int)",
+        "line": 131
+      }
+    },
+    {
+      "name": "CharacterTreasureDays",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/TreasureQuests.cs",
+      "line": 158,
+      "test": false,
+      "fragment": "INSERT INTO CharacterTreasureDays",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TreasureQuests.MarkHunted(long, int, string)",
+        "line": 151
+      }
+    },
+    {
+      "name": "CharacterTreasureDays",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/TreasureQuests.cs",
+      "line": 179,
+      "test": false,
+      "fragment": "DELETE FROM CharacterTreasureDays",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TreasureQuests.ReleaseDay(long, int, string)",
+        "line": 172
+      }
+    },
+    {
+      "name": "CharacterTreasureDays",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/TreasureQuests.cs",
+      "line": 197,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterTreasureDays",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TreasureQuests.EnsureTable()",
+        "line": 191
+      }
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "name": "Recipes",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "ResultId",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "ResultNameId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "ResultTypeId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "ResultLevel",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "JobId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "SkillId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [
+      {
+        "id": 0,
+        "seq": 0,
+        "table": "Skills",
+        "from": "SkillId",
+        "to": "Id",
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION"
+      },
+      {
+        "id": 1,
+        "seq": 0,
+        "table": "Jobs",
+        "from": "JobId",
+        "to": "Id",
+        "onUpdate": "NO ACTION",
+        "onDelete": "NO ACTION"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "IX_Recipes_SkillId",
+        "unique": false,
+        "origin": "c",
+        "partial": false,
+        "columns": [
+          "SkillId"
+        ]
+      },
+      {
+        "name": "IX_Recipes_JobId",
+        "unique": false,
+        "origin": "c",
+        "partial": false,
+        "columns": [
+          "JobId"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "ResultId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "ResultNameId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ResultTypeId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ResultLevel",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "JobId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "SkillId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [
+          {
+            "id": 0,
+            "seq": 0,
+            "table": "Skills",
+            "from": "SkillId",
+            "to": "Id",
+            "onUpdate": "NO ACTION",
+            "onDelete": "NO ACTION"
+          },
+          {
+            "id": 1,
+            "seq": 0,
+            "table": "Jobs",
+            "from": "JobId",
+            "to": "Id",
+            "onUpdate": "NO ACTION",
+            "onDelete": "NO ACTION"
+          }
+        ],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+          "line": 1064,
+          "method": {
+            "name": "Jondo.Unity.Server.DatabaseManager.EnsureProfessionCatalogSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 1019
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 6,
+  "sampleReferences": [
+    {
+      "name": "Recipes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Bots/Outfitter.cs",
+      "line": 161,
+      "test": false,
+      "fragment": "FROM Recipes",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.Outfitter.ReadCraftable()",
+        "line": 153
+      }
+    },
+    {
+      "name": "Recipes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/RecipeManager.cs",
+      "line": 181,
+      "test": false,
+      "fragment": "FROM Recipes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.RecipeManager.LoadFromDatabase()",
+        "line": 173
+      }
+    },
+    {
+      "name": "Recipes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/RecipeManager.cs",
+      "line": 138,
+      "test": false,
+      "fragment": "INSERT INTO Recipes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.RecipeManager.Import(System.Collections.Generic.List<Jondo.Unity.Server.Managers.RecipeDefinition>)",
+        "line": 123
+      }
+    },
+    {
+      "name": "Recipes",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1064,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Recipes",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureProfessionCatalogSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1019
+      }
+    },
+    {
+      "name": "Recipes",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1086,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_Recipes_JobId ON Recipes(JobId)",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureProfessionCatalogSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1019
+      }
+    },
+    {
+      "name": "Recipes",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 1087,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_Recipes_SkillId ON Recipes(SkillId)",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.EnsureProfessionCatalogSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 1019
+      }
+    }
+  ],
+  "fullReferences": "../references/recipes.json",
+  "lifecycle": []
+}

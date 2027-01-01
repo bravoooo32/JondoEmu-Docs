@@ -1,0 +1,51 @@
+{
+  "table": "Dofus2Prisms",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Dofus2Prisms",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 140,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Prisms",
+      "method": null
+    },
+    {
+      "name": "Dofus2Prisms",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 184,
+      "test": false,
+      "fragment": "FROM Dofus2Prisms",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2GuildStore.Load()",
+        "line": 155
+      }
+    },
+    {
+      "name": "Dofus2Prisms",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 363,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2Prisms",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2GuildStore.Place(Jondo.Unity.Server.Dofus2.Dofus2Prism)",
+        "line": 360
+      }
+    },
+    {
+      "name": "Dofus2Prisms",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs",
+      "line": 371,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2Prisms",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2GuildStore.Remove(Jondo.Unity.Server.Dofus2.Dofus2Prism)",
+        "line": 368
+      }
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "name": "WakfuPacts",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Account",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Pact",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Since",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Items",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Pacts/PactStore.cs",
+          "line": 53,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Pacts.SqlitePacts.SqlitePacts(string)",
+            "line": 49
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "WakfuPacts",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Pacts/PactStore.cs",
+      "line": 62,
+      "test": false,
+      "fragment": "FROM WakfuPacts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Pacts.SqlitePacts.Of(long)",
+        "line": 59
+      }
+    },
+    {
+      "name": "WakfuPacts",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Pacts/PactStore.cs",
+      "line": 77,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO WakfuPacts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Pacts.SqlitePacts.Save(Jondo.Wakfu.Server.Pacts.PactLedger)",
+        "line": 72
+      }
+    },
+    {
+      "name": "WakfuPacts",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Pacts/PactStore.cs",
+      "line": 53,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuPacts",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Pacts.SqlitePacts.SqlitePacts(string)",
+        "line": 49
+      }
+    }
+  ],
+  "fullReferences": "../references/wakfupacts.json",
+  "lifecycle": []
+}

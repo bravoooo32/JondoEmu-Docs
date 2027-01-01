@@ -16,6 +16,10 @@ Candidate tests not run:
 
 Data: content/world/dungeons.json; world.db: MapPositions, Subareas, MonsterTemplates.
 
+SQL V217: [Dungeons](../../sql-v217/tables/dungeons.md) · [MapPositions](../../sql-v217/tables/mappositions.md) · [Subareas](../../sql-v217/tables/subareas.md) · [MonsterTemplates](../../sql-v217/tables/monstertemplates.md)
+
+
+
 V212 detailed guide: [V212](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/topics/en/diag-monster-spawn.md).
 
 [V214 impact (optional)](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/impact/topics/dungeon-archmonster.json).

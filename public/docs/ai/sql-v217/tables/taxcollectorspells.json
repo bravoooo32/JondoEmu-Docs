@@ -1,0 +1,92 @@
+{
+  "name": "TaxCollectorSpells",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "TaxCollectorId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Slot",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "SpellLevelId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_TaxCollectorSpells_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "TaxCollectorId",
+              "Slot"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+          "line": 84,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 58
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 2,
+  "sampleReferences": [
+    {
+      "name": "TaxCollectorSpells",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+      "line": 289,
+      "test": false,
+      "fragment": "DELETE FROM TaxCollectorSpells",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.Delete(Jondo.Unity.Server.Managers.TaxCollectorStore.TaxCollector)",
+        "line": 283
+      }
+    },
+    {
+      "name": "TaxCollectorSpells",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/TaxCollectorStore.cs",
+      "line": 84,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS TaxCollectorSpells",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TaxCollectorStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 58
+      }
+    }
+  ],
+  "fullReferences": "../references/taxcollectorspells.json",
+  "lifecycle": []
+}

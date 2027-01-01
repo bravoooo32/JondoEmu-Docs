@@ -1,0 +1,246 @@
+{
+  "table": "NpcTemplates",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Handlers/AlmanaxOfferingHandler.cs",
+      "line": 400,
+      "test": false,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.AlmanaxOfferingHandler.NameOf(int)",
+        "line": 393
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/NpcFights.cs",
+      "line": 476,
+      "test": false,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.NpcFights.WorldIds.Read()",
+        "line": 465
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+      "line": 284,
+      "test": false,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Npcs.Read(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 218
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+      "line": 373,
+      "test": false,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Npcs.SembrarLosDelMundo(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 351
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+      "line": 675,
+      "test": false,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Npcs.EnsureTemplate(int)",
+        "line": 666
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/TeleportManager.cs",
+      "line": 735,
+      "test": false,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.TeleportManager.NpcTemplateIds(bool)",
+        "line": 726
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/NpcCatalogue.cs",
+      "line": 177,
+      "test": false,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.NpcCatalogue.Read(bool)",
+        "line": 169
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/NpcCatalogue.cs",
+      "line": 210,
+      "test": false,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.NpcCatalogue.Source(int)",
+        "line": 203
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/NpcCatalogue.cs",
+      "line": 293,
+      "test": false,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.NpcCatalogue.EveryReply()",
+        "line": 284
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Studio/Data/NpcDetail.cs",
+      "line": 83,
+      "test": false,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Studio.Data.NpcDetails.Of(int)",
+        "line": 76
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Studio/StudioLanguageTests.cs",
+      "line": 49,
+      "test": true,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.Studio.StudioLanguageTests.Dialogue_catalogue_follows_language_without_discarding_unsaved_changes()",
+        "line": 39
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/AbsentNpcPlacementTests.cs",
+      "line": 27,
+      "test": true,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.AbsentNpcPlacementTests.A_placement_whose_npc_or_map_this_world_lacks_is_left_out()",
+        "line": 19
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/ContributorStatuesTests.cs",
+      "line": 56,
+      "test": true,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ContributorStatuesTests.TemplateEntries(string)",
+        "line": 50
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/ContributorStatuesTests.cs",
+      "line": 186,
+      "test": true,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ContributorStatuesTests.Openings()",
+        "line": 180
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/KanojedoTests.cs",
+      "line": 252,
+      "test": true,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.KanojedoTests.MasterTexts()",
+        "line": 246
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/LuminomachineTests.cs",
+      "line": 223,
+      "test": true,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.LuminomachineTests.MachineTexts()",
+        "line": 217
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/MapAdminTests.cs",
+      "line": 27,
+      "test": true,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.MapAdminTests.AnyNpc()",
+        "line": 22
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/RaidChestTests.cs",
+      "line": 167,
+      "test": true,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.RaidChestTests.ChestTexts()",
+        "line": 161
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/RaidChestTests.cs",
+      "line": 199,
+      "test": true,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.RaidChestTests.ChestLook()",
+        "line": 194
+      }
+    },
+    {
+      "name": "NpcTemplates",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/ValoniaEngineFixture.cs",
+      "line": 87,
+      "test": true,
+      "fragment": "FROM NpcTemplates",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ValoniaEngineFixture.ValoniaEngineFixture(string?)",
+        "line": 39
+      }
+    }
+  ]
+}

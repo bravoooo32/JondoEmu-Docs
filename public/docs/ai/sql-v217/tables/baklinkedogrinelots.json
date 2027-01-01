@@ -1,0 +1,205 @@
+{
+  "name": "BakLinkedOgrineLots",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Remaining",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "CreatedUtc",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ExpiresUtc",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/BakOgrineLedger.cs",
+          "line": 23,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.BakOgrineLedger.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 16
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 17,
+  "sampleReferences": [
+    {
+      "name": "BakLinkedOgrineLots",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/BakOgrineLedger.cs",
+      "line": 50,
+      "test": false,
+      "fragment": "FROM BakLinkedOgrineLots",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakOgrineLedger.EffectiveBalance(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long, long)",
+        "line": 47
+      }
+    },
+    {
+      "name": "BakLinkedOgrineLots",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/BakOgrineLedger.cs",
+      "line": 58,
+      "test": false,
+      "fragment": "FROM BakLinkedOgrineLots",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakOgrineLedger.Linked(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long)",
+        "line": 56
+      }
+    },
+    {
+      "name": "BakLinkedOgrineLots",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/BakOgrineLedger.cs",
+      "line": 66,
+      "test": false,
+      "fragment": "FROM BakLinkedOgrineLots",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakOgrineLedger.Expire(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long)",
+        "line": 63
+      }
+    },
+    {
+      "name": "BakLinkedOgrineLots",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/BakOgrineLedger.cs",
+      "line": 85,
+      "test": false,
+      "fragment": "DELETE FROM BakLinkedOgrineLots",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakOgrineLedger.Expire(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long)",
+        "line": 63
+      }
+    },
+    {
+      "name": "BakLinkedOgrineLots",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/BakOgrineLedger.cs",
+      "line": 150,
+      "test": false,
+      "fragment": "UPDATE BakLinkedOgrineLots",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakOgrineLedger.SpendForShop(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long, long)",
+        "line": 124
+      }
+    },
+    {
+      "name": "BakLinkedOgrineLots",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/BakOgrineLedger.cs",
+      "line": 187,
+      "test": false,
+      "fragment": "INSERT INTO BakLinkedOgrineLots",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakOgrineLedger.Credit(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long, long, bool)",
+        "line": 163
+      }
+    },
+    {
+      "name": "BakLinkedOgrineLots",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/BakOgrineLedger.cs",
+      "line": 23,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS BakLinkedOgrineLots",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakOgrineLedger.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 16
+      }
+    },
+    {
+      "name": "BakLinkedOgrineLots",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Managers/BakOgrineLedger.cs",
+      "line": 27,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS IX_BakLinkedOgrines_AccountExpiry ON BakLinkedOgrineLots(AccountId,ExpiresUtc)",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakOgrineLedger.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 16
+      }
+    },
+    {
+      "name": "BakLinkedOgrineLots",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/BakExchangeTests.cs",
+      "line": 81,
+      "test": true,
+      "fragment": "FROM BakLinkedOgrineLots",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakExchangeTests.Player_funded_bid_matching_deducts_escrow_exactly_once_and_credits_linked_ogrines()",
+        "line": 59
+      }
+    },
+    {
+      "name": "BakLinkedOgrineLots",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/BakExchangeTests.cs",
+      "line": 108,
+      "test": true,
+      "fragment": "FROM BakLinkedOgrineLots",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakExchangeTests.Linked_ogrines_can_be_spent_in_shop_but_never_resold_and_expire_after_90_days()",
+        "line": 93
+      }
+    },
+    {
+      "name": "BakLinkedOgrineLots",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/BakExchangeTests.cs",
+      "line": 118,
+      "test": true,
+      "fragment": "FROM BakLinkedOgrineLots",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.BakExchangeTests.Linked_ogrines_can_be_spent_in_shop_but_never_resold_and_expire_after_90_days()",
+        "line": 93
+      }
+    }
+  ],
+  "fullReferences": "../references/baklinkedogrinelots.json",
+  "lifecycle": []
+}

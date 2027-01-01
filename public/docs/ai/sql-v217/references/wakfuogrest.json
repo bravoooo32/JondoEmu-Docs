@@ -1,0 +1,42 @@
+{
+  "table": "WakfuOgrest",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "WakfuOgrest",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Ladders/SqliteFeats.cs",
+      "line": 16,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuOgrest",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Ladders.SqliteFeats.SqliteFeats(string)",
+        "line": 11
+      }
+    },
+    {
+      "name": "WakfuOgrest",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Ladders/SqliteFeats.Ogrest.cs",
+      "line": 15,
+      "test": false,
+      "fragment": "INSERT INTO WakfuOgrest",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Ladders.SqliteFeats.RecordScores(Microsoft.Data.Sqlite.SqliteConnection, long[], long, System.DateTimeOffset)",
+        "line": 9
+      }
+    },
+    {
+      "name": "WakfuOgrest",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Ladders/SqliteFeats.Ogrest.cs",
+      "line": 29,
+      "test": false,
+      "fragment": "FROM WakfuOgrest",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Ladders.SqliteFeats.Progrest(System.DateTimeOffset)",
+        "line": 23
+      }
+    }
+  ]
+}

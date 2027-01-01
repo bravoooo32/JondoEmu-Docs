@@ -1,0 +1,216 @@
+{
+  "name": "CharacterAppearance",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "CharacterId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "Slot",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 2,
+        "hidden": 0
+      },
+      {
+        "name": "Uid",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Gid",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Hidden",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "0",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": [
+      {
+        "name": "sqlite_autoindex_CharacterAppearance_1",
+        "unique": true,
+        "origin": "pk",
+        "partial": false,
+        "columns": [
+          "CharacterId",
+          "Slot"
+        ]
+      }
+    ]
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Slot",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Uid",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Gid",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterAppearance_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "Slot"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+          "line": 41,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.Wardrobe.Initialize()",
+            "line": 26
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 9,
+  "sampleReferences": [
+    {
+      "name": "CharacterAppearance",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 358,
+      "test": false,
+      "fragment": "FROM CharacterAppearance",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.AppearanceOf(long)",
+        "line": 349
+      }
+    },
+    {
+      "name": "CharacterAppearance",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 386,
+      "test": false,
+      "fragment": "INSERT INTO CharacterAppearance",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.Wear(long, int, long, int)",
+        "line": 377
+      }
+    },
+    {
+      "name": "CharacterAppearance",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 419,
+      "test": false,
+      "fragment": "INSERT INTO CharacterAppearance",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.SetHidden(long, int, bool)",
+        "line": 409
+      }
+    },
+    {
+      "name": "CharacterAppearance",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 422,
+      "test": false,
+      "fragment": "DELETE FROM CharacterAppearance",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.SetHidden(long, int, bool)",
+        "line": 409
+      }
+    },
+    {
+      "name": "CharacterAppearance",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 41,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterAppearance",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.Initialize()",
+        "line": 26
+      }
+    },
+    {
+      "name": "CharacterAppearance",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 57,
+      "test": false,
+      "fragment": "ALTER TABLE CharacterAppearance",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.Initialize()",
+        "line": 26
+      }
+    },
+    {
+      "name": "CharacterAppearance",
+      "operation": "MIGRATION",
+      "path": "Jondo.Unity.Server/Managers/Wardrobe.cs",
+      "line": 57,
+      "test": false,
+      "fragment": "ADD Hidden INTEGER NOT NULL DEFAULT 0",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Wardrobe.Initialize()",
+        "line": 26
+      }
+    }
+  ],
+  "fullReferences": "../references/characterappearance.json",
+  "lifecycle": []
+}

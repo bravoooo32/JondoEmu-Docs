@@ -1,0 +1,30 @@
+{
+  "table": "GuildRaidLadderPaid",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "GuildRaidLadderPaid",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidLadder.cs",
+      "line": 71,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildRaidLadderPaid",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidLadder.Open()",
+        "line": 63
+      }
+    },
+    {
+      "name": "GuildRaidLadderPaid",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidLadder.cs",
+      "line": 90,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO GuildRaidLadderPaid",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidLadder.MarkPaid(long, bool, string, int, Jondo.Unity.Server.Managers.GuildRaidCatalogue.LadderReward)",
+        "line": 83
+      }
+    }
+  ]
+}

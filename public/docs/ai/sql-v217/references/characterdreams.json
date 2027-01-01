@@ -1,0 +1,54 @@
+{
+  "table": "CharacterDreams",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterDreams",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 406,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterDreams",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.Initialize(Jondo.Unity.Server.MapManager.CellPreload?)",
+        "line": 23
+      }
+    },
+    {
+      "name": "CharacterDreams",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5429,
+      "test": false,
+      "fragment": "INSERT INTO CharacterDreams",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.SaveDream(long, string)",
+        "line": 5421
+      }
+    },
+    {
+      "name": "CharacterDreams",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5450,
+      "test": false,
+      "fragment": "DELETE FROM CharacterDreams",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.DeleteDream(long)",
+        "line": 5443
+      }
+    },
+    {
+      "name": "CharacterDreams",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 5468,
+      "test": false,
+      "fragment": "FROM CharacterDreams",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.LoadDream(long)",
+        "line": 5461
+      }
+    }
+  ]
+}

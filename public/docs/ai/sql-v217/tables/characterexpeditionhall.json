@@ -1,0 +1,85 @@
+{
+  "name": "CharacterExpeditionHall",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "MapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/Expeditions.cs",
+          "line": 347,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.Expeditions.EnsureTable(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 336
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "CharacterExpeditionHall",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Expeditions.cs",
+      "line": 385,
+      "test": false,
+      "fragment": "FROM CharacterExpeditionHall",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Expeditions.HallOf(long)",
+        "line": 377
+      }
+    },
+    {
+      "name": "CharacterExpeditionHall",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Expeditions.cs",
+      "line": 364,
+      "test": false,
+      "fragment": "INSERT INTO CharacterExpeditionHall",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Expeditions.SetOffFrom(long, long)",
+        "line": 355
+      }
+    },
+    {
+      "name": "CharacterExpeditionHall",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Expeditions.cs",
+      "line": 347,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterExpeditionHall",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Expeditions.EnsureTable(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 336
+      }
+    }
+  ],
+  "fullReferences": "../references/characterexpeditionhall.json",
+  "lifecycle": []
+}

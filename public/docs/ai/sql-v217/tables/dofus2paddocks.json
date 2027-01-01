@@ -1,0 +1,96 @@
+{
+  "name": "Dofus2Paddocks",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "MapId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "GuildId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Price",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs",
+          "line": 160,
+          "method": null,
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "Dofus2Paddocks",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2PaddockStore.cs",
+      "line": 31,
+      "test": false,
+      "fragment": "FROM Dofus2Paddocks",
+      "method": null
+    },
+    {
+      "name": "Dofus2Paddocks",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2PaddockStore.cs",
+      "line": 52,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2Paddocks",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2PaddockStore.Save(Jondo.Unity.Server.Dofus2.PaddockDeed)",
+        "line": 49
+      }
+    },
+    {
+      "name": "Dofus2Paddocks",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2PaddockStore.cs",
+      "line": 60,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2Paddocks",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2PaddockStore.Remove(long)",
+        "line": 58
+      }
+    },
+    {
+      "name": "Dofus2Paddocks",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs",
+      "line": 160,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Paddocks",
+      "method": null
+    }
+  ],
+  "fullReferences": "../references/dofus2paddocks.json",
+  "lifecycle": []
+}

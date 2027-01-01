@@ -1,0 +1,54 @@
+{
+  "table": "CharacterDungeonHubWins",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "CharacterDungeonHubWins",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DungeonProgress.cs",
+      "line": 19,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterDungeonHubWins",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DungeonProgress.EnsureTable(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 9
+      }
+    },
+    {
+      "name": "CharacterDungeonHubWins",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DungeonProgress.cs",
+      "line": 39,
+      "test": false,
+      "fragment": "FROM CharacterDungeonHubWins",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DungeonProgress.HubWins(long, Jondo.Unity.Server.Managers.DungeonManager.Dungeon)",
+        "line": 30
+      }
+    },
+    {
+      "name": "CharacterDungeonHubWins",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DungeonProgress.cs",
+      "line": 64,
+      "test": false,
+      "fragment": "DELETE FROM CharacterDungeonHubWins",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DungeonProgress.SetHubWin(long, Jondo.Unity.Server.Managers.DungeonManager.Dungeon, long)",
+        "line": 54
+      }
+    },
+    {
+      "name": "CharacterDungeonHubWins",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DungeonProgress.cs",
+      "line": 65,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO CharacterDungeonHubWins",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DungeonProgress.SetHubWin(long, Jondo.Unity.Server.Managers.DungeonManager.Dungeon, long)",
+        "line": 54
+      }
+    }
+  ]
+}

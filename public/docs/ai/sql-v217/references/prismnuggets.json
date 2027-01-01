@@ -1,0 +1,90 @@
+{
+  "table": "PrismNuggets",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "PrismNuggets",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AllianceNuggets.cs",
+      "line": 34,
+      "test": false,
+      "fragment": "FROM PrismNuggets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceNuggets.PotOf(long)",
+        "line": 31
+      }
+    },
+    {
+      "name": "PrismNuggets",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AllianceNuggets.cs",
+      "line": 40,
+      "test": false,
+      "fragment": "FROM PrismNuggets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceNuggets.RetainedIn(long)",
+        "line": 39
+      }
+    },
+    {
+      "name": "PrismNuggets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AllianceNuggets.cs",
+      "line": 77,
+      "test": false,
+      "fragment": "INSERT INTO PrismNuggets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceNuggets.Collect(long, long, System.Collections.Generic.IReadOnlyCollection<(long PrismId, int Level)>)",
+        "line": 59
+      }
+    },
+    {
+      "name": "PrismNuggets",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AllianceNuggets.cs",
+      "line": 102,
+      "test": false,
+      "fragment": "FROM PrismNuggets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceNuggets.TryTake(long, long)",
+        "line": 85
+      }
+    },
+    {
+      "name": "PrismNuggets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AllianceNuggets.cs",
+      "line": 124,
+      "test": false,
+      "fragment": "UPDATE PrismNuggets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceNuggets.TryTake(long, long)",
+        "line": 85
+      }
+    },
+    {
+      "name": "PrismNuggets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AllianceNuggets.cs",
+      "line": 146,
+      "test": false,
+      "fragment": "DELETE FROM PrismNuggets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceNuggets.TakeRetained(long)",
+        "line": 141
+      }
+    },
+    {
+      "name": "PrismNuggets",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/AllianceNuggets.cs",
+      "line": 221,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS PrismNuggets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceNuggets.EnsureTables()",
+        "line": 209
+      }
+    }
+  ]
+}

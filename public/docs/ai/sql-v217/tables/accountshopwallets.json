@@ -1,0 +1,241 @@
+{
+  "name": "AccountShopWallets",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Ogrines",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+          "line": 66,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.AccountServicesStore.Open()",
+            "line": 55
+          },
+          "test": false
+        },
+        {
+          "path": "Jondo.Unity.Server/Managers/BakOgrineLedger.cs",
+          "line": 20,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.BakOgrineLedger.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 16
+          },
+          "test": false
+        },
+        {
+          "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+          "line": 53,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.ShopStore.EnsureSchema()",
+            "line": 45
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Ogrines",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+          "line": 37,
+          "method": {
+            "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+            "line": 21
+          },
+          "test": true
+        },
+        {
+          "path": "Jondo.Unity.Tests/Economy/BakExchangeTests.cs",
+          "line": 30,
+          "method": {
+            "name": "Jondo.Unity.Tests.Economy.BakExchangeTests.BakExchangeTests()",
+            "line": 20
+          },
+          "test": true
+        },
+        {
+          "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+          "line": 204,
+          "method": {
+            "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.PrivateFixture.PrivateFixture()",
+            "line": 173
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 31,
+  "sampleReferences": [
+    {
+      "name": "AccountShopWallets",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/BakOgrineLedger.cs",
+      "line": 44,
+      "test": false,
+      "fragment": "FROM AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakOgrineLedger.Total(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long)",
+        "line": 43
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/BakOgrineLedger.cs",
+      "line": 74,
+      "test": false,
+      "fragment": "UPDATE AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakOgrineLedger.Expire(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long)",
+        "line": 63
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/BakOgrineLedger.cs",
+      "line": 114,
+      "test": false,
+      "fragment": "UPDATE AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakOgrineLedger.Debit(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long)",
+        "line": 109
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/BakOgrineLedger.cs",
+      "line": 172,
+      "test": false,
+      "fragment": "INSERT INTO AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakOgrineLedger.Credit(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, long, long, bool)",
+        "line": 163
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 66,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.Open()",
+        "line": 55
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/BakOgrineLedger.cs",
+      "line": 20,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.BakOgrineLedger.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 16
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/ShopStore.cs",
+      "line": 53,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ShopStore.EnsureSchema()",
+        "line": 45
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 37,
+      "test": true,
+      "fragment": "CREATE TABLE AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+        "line": 21
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 44,
+      "test": true,
+      "fragment": "INSERT INTO AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.ShopAccountServicesTests()",
+        "line": 21
+      }
+    },
+    {
+      "name": "AccountShopWallets",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 214,
+      "test": true,
+      "fragment": "UPDATE AccountShopWallets",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Insufficient_funds_preserve_everything(string, string)",
+        "line": 209
+      }
+    }
+  ],
+  "fullReferences": "../references/accountshopwallets.json",
+  "lifecycle": []
+}

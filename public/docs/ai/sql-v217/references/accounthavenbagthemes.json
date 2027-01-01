@@ -1,0 +1,114 @@
+{
+  "table": "AccountHavenBagThemes",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "AccountHavenBagThemes",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/HavenBagAccess.cs",
+      "line": 22,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountHavenBagThemes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagAccess.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 15
+      }
+    },
+    {
+      "name": "AccountHavenBagThemes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HavenBagAccess.cs",
+      "line": 73,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO AccountHavenBagThemes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagAccess.EnsureAccount(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long)",
+        "line": 50
+      }
+    },
+    {
+      "name": "AccountHavenBagThemes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HavenBagAccess.cs",
+      "line": 85,
+      "test": false,
+      "fragment": "FROM AccountHavenBagThemes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagAccess.OwnsTheme(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, int)",
+        "line": 81
+      }
+    },
+    {
+      "name": "AccountHavenBagThemes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/HavenBagAccess.cs",
+      "line": 101,
+      "test": false,
+      "fragment": "INSERT INTO AccountHavenBagThemes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagAccess.GrantTheme(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, int)",
+        "line": 97
+      }
+    },
+    {
+      "name": "AccountHavenBagThemes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/HavenBagAccess.cs",
+      "line": 151,
+      "test": false,
+      "fragment": "FROM AccountHavenBagThemes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagAccess.ThemesFor(long)",
+        "line": 143
+      }
+    },
+    {
+      "name": "AccountHavenBagThemes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 442,
+      "test": true,
+      "fragment": "FROM AccountHavenBagThemes",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Haven_bag_unlocks_import_existing_decorations_and_refuse_a_second_theme_purchase()",
+        "line": 424
+      }
+    },
+    {
+      "name": "AccountHavenBagThemes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 443,
+      "test": true,
+      "fragment": "FROM AccountHavenBagThemes",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Haven_bag_unlocks_import_existing_decorations_and_refuse_a_second_theme_purchase()",
+        "line": 424
+      }
+    },
+    {
+      "name": "AccountHavenBagThemes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Economy/ShopStoreTests.cs",
+      "line": 449,
+      "test": true,
+      "fragment": "FROM AccountHavenBagThemes",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.ShopStoreTests.Haven_bag_unlocks_import_existing_decorations_and_refuse_a_second_theme_purchase()",
+        "line": 424
+      }
+    },
+    {
+      "name": "AccountHavenBagThemes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/ShopHavenBagTests.cs",
+      "line": 40,
+      "test": true,
+      "fragment": "DELETE FROM AccountHavenBagThemes",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ShopHavenBagTests.Cleanup(params long[])",
+        "line": 33
+      }
+    }
+  ]
+}

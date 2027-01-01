@@ -1,0 +1,131 @@
+{
+  "name": "Words",
+  "status": "test-only",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Key",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Text",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/World/NpcReplyTextTests.cs",
+          "line": 18,
+          "method": {
+            "name": "Jondo.Unity.Tests.World.NpcReplyTextTests.One_scan_preserves_sqlite_like_and_returns_every_matching_key()",
+            "line": 9
+          },
+          "test": true
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Key",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Text",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_Words_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "Key"
+            ]
+          }
+        ]
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/World/SpellPairLoadingTests.cs",
+          "line": 21,
+          "method": {
+            "name": "Jondo.Unity.Tests.World.SpellPairLoadingTests.Only_referenced_names_are_read_including_unreleased_variants()",
+            "line": 10
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 7,
+  "sampleReferences": [
+    {
+      "name": "Words",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/NpcReplyTextTests.cs",
+      "line": 18,
+      "test": true,
+      "fragment": "CREATE TABLE Words",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.NpcReplyTextTests.One_scan_preserves_sqlite_like_and_returns_every_matching_key()",
+        "line": 9
+      }
+    },
+    {
+      "name": "Words",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/NpcReplyTextTests.cs",
+      "line": 19,
+      "test": true,
+      "fragment": "INSERT INTO Words",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.NpcReplyTextTests.One_scan_preserves_sqlite_like_and_returns_every_matching_key()",
+        "line": 9
+      }
+    },
+    {
+      "name": "Words",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/NpcReplyTextTests.cs",
+      "line": 26,
+      "test": true,
+      "fragment": "FROM Words",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.NpcReplyTextTests.One_scan_preserves_sqlite_like_and_returns_every_matching_key()",
+        "line": 9
+      }
+    }
+  ],
+  "fullReferences": "../references/words.json",
+  "lifecycle": []
+}

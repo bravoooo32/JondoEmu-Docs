@@ -1,0 +1,211 @@
+{
+  "name": "HavenBagChest",
+  "status": "bundled-world",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": {
+    "columns": [
+      {
+        "name": "Uid",
+        "type": "INTEGER",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 1,
+        "hidden": 0
+      },
+      {
+        "name": "CharacterId",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Gid",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Quantity",
+        "type": "INTEGER",
+        "notNull": true,
+        "default": "1",
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      },
+      {
+        "name": "Effects",
+        "type": "TEXT",
+        "notNull": false,
+        "default": null,
+        "primaryKeyPosition": 0,
+        "hidden": 0
+      }
+    ],
+    "foreignKeys": [],
+    "indexes": []
+  },
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Uid",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Gid",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Quantity",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "1",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Effects",
+            "type": "TEXT",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+          "line": 61,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.HavenBagStore.Initialize()",
+            "line": 40
+          },
+          "test": false
+        },
+        {
+          "path": "Jondo.Unity.Server/Managers/StorageStacks.cs",
+          "line": 176,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.StorageStacks.EnsureTables()",
+            "line": 155
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 8,
+  "sampleReferences": [
+    {
+      "name": "HavenBagChest",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/StorageStacks.cs",
+      "line": 219,
+      "test": false,
+      "fragment": "FROM HavenBagChest",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.StorageStacks.ShareHavenBagChests(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 206
+      }
+    },
+    {
+      "name": "HavenBagChest",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/StorageStacks.cs",
+      "line": 225,
+      "test": false,
+      "fragment": "DELETE FROM HavenBagChest",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.StorageStacks.ShareHavenBagChests(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 206
+      }
+    },
+    {
+      "name": "HavenBagChest",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/HavenBagStore.cs",
+      "line": 61,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS HavenBagChest",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HavenBagStore.Initialize()",
+        "line": 40
+      }
+    },
+    {
+      "name": "HavenBagChest",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/StorageStacks.cs",
+      "line": 176,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS HavenBagChest",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.StorageStacks.EnsureTables()",
+        "line": 155
+      }
+    },
+    {
+      "name": "HavenBagChest",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Combat/EpicModeTests.cs",
+      "line": 279,
+      "test": true,
+      "fragment": "INSERT OR REPLACE INTO HavenBagChest",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EpicModeTests.Starting_again_takes_what_he_carries_and_leaves_the_rest()",
+        "line": 266
+      }
+    },
+    {
+      "name": "HavenBagChest",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Combat/EpicModeTests.cs",
+      "line": 310,
+      "test": true,
+      "fragment": "FROM HavenBagChest",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EpicModeTests.Starting_again_takes_what_he_carries_and_leaves_the_rest()",
+        "line": 266
+      }
+    },
+    {
+      "name": "HavenBagChest",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Economy/StorageTests.cs",
+      "line": 259,
+      "test": true,
+      "fragment": "INSERT INTO HavenBagChest",
+      "method": {
+        "name": "Jondo.Unity.Tests.Economy.StorageTests.The_chests_each_character_had_are_gathered_in_the_account_s()",
+        "line": 245
+      }
+    }
+  ],
+  "fullReferences": "../references/havenbagchest.json",
+  "lifecycle": []
+}

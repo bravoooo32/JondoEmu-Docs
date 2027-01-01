@@ -1,0 +1,117 @@
+{
+  "name": "WakfuUnseen",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Account",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Lesson",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Id",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_WakfuUnseen_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "Account",
+              "Lesson",
+              "Id"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Wakfu.Server/Looks/SqliteLooks.cs",
+          "line": 53,
+          "method": {
+            "name": "Jondo.Wakfu.Server.Looks.SqliteLooks.SqliteLooks(string)",
+            "line": 48
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "WakfuUnseen",
+      "operation": "READ",
+      "path": "Jondo.Wakfu.Server/Looks/SqliteLooks.cs",
+      "line": 66,
+      "test": false,
+      "fragment": "FROM WakfuUnseen",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Looks.SqliteLooks.Unseen(long)",
+        "line": 65
+      }
+    },
+    {
+      "name": "WakfuUnseen",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Looks/SqliteLooks.cs",
+      "line": 68,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO WakfuUnseen",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Looks.SqliteLooks.MarkUnseen(long, Jondo.Wakfu.Server.Looks.Lesson, int)",
+        "line": 68
+      }
+    },
+    {
+      "name": "WakfuUnseen",
+      "operation": "WRITE",
+      "path": "Jondo.Wakfu.Server/Looks/SqliteLooks.cs",
+      "line": 70,
+      "test": false,
+      "fragment": "DELETE FROM WakfuUnseen",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Looks.SqliteLooks.MarkSeen(long, Jondo.Wakfu.Server.Looks.Lesson, int)",
+        "line": 70
+      }
+    },
+    {
+      "name": "WakfuUnseen",
+      "operation": "DDL",
+      "path": "Jondo.Wakfu.Server/Looks/SqliteLooks.cs",
+      "line": 53,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS WakfuUnseen",
+      "method": {
+        "name": "Jondo.Wakfu.Server.Looks.SqliteLooks.SqliteLooks(string)",
+        "line": 48
+      }
+    }
+  ],
+  "fullReferences": "../references/wakfuunseen.json",
+  "lifecycle": []
+}

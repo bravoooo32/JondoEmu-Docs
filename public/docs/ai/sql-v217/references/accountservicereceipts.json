@@ -1,0 +1,150 @@
+{
+  "table": "AccountServiceReceipts",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "AccountServiceReceipts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 137,
+      "test": true,
+      "fragment": "FROM AccountServiceReceipts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Nickname_payment_is_atomic_and_changes_only_public_identity(string, long, long)",
+        "line": 118
+      }
+    },
+    {
+      "name": "AccountServiceReceipts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 149,
+      "test": true,
+      "fragment": "FROM AccountServiceReceipts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Paid_retry_survives_expiration_catalogue_change_and_disconnected_payer(string)",
+        "line": 140
+      }
+    },
+    {
+      "name": "AccountServiceReceipts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 206,
+      "test": true,
+      "fragment": "FROM AccountServiceReceipts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Changed_payer_catalogue_or_confirmation_is_rejected_before_spending()",
+        "line": 196
+      }
+    },
+    {
+      "name": "AccountServiceReceipts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 220,
+      "test": true,
+      "fragment": "FROM AccountServiceReceipts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Insufficient_funds_preserve_everything(string, string)",
+        "line": 209
+      }
+    },
+    {
+      "name": "AccountServiceReceipts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 313,
+      "test": true,
+      "fragment": "FROM AccountServiceReceipts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Sql_failure_after_debit_rolls_back_the_debit_and_all_restored_rows()",
+        "line": 304
+      }
+    },
+    {
+      "name": "AccountServiceReceipts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server.Tests/ShopAccountServicesTests.cs",
+      "line": 337,
+      "test": true,
+      "fragment": "FROM AccountServiceReceipts",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.ShopAccountServicesTests.Concurrent_confirmations_restore_once_and_return_the_same_receipt()",
+        "line": 329
+      }
+    },
+    {
+      "name": "AccountServiceReceipts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 76,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountServiceReceipts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.Open()",
+        "line": 55
+      }
+    },
+    {
+      "name": "AccountServiceReceipts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 275,
+      "test": false,
+      "fragment": "INSERT INTO AccountServiceReceipts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.Purchase(long, string, string, long, long)",
+        "line": 224
+      }
+    },
+    {
+      "name": "AccountServiceReceipts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AccountServicesStore.cs",
+      "line": 484,
+      "test": false,
+      "fragment": "FROM AccountServiceReceipts",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountServicesStore.Receipt(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long, string)",
+        "line": 481
+      }
+    },
+    {
+      "name": "AccountServiceReceipts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 69,
+      "test": true,
+      "fragment": "FROM AccountServiceReceipts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.Real_window_through_json_adapter_persists_both_services_and_replays_a_committed_restoration()",
+        "line": 40
+      }
+    },
+    {
+      "name": "AccountServiceReceipts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 101,
+      "test": true,
+      "fragment": "FROM AccountServiceReceipts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.Real_window_through_json_adapter_persists_both_services_and_replays_a_committed_restoration()",
+        "line": 40
+      }
+    },
+    {
+      "name": "AccountServiceReceipts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 116,
+      "test": true,
+      "fragment": "FROM AccountServiceReceipts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.Real_window_through_json_adapter_persists_both_services_and_replays_a_committed_restoration()",
+        "line": 40
+      }
+    }
+  ]
+}

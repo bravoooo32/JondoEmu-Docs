@@ -1,0 +1,116 @@
+{
+  "name": "CharacterDungeonProgress",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "DungeonId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "RoomMapId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterDungeonProgress_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "DungeonId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/DungeonProgress.cs",
+          "line": 13,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.DungeonProgress.EnsureTable(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 9
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "CharacterDungeonProgress",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/DungeonProgress.cs",
+      "line": 90,
+      "test": false,
+      "fragment": "FROM CharacterDungeonProgress",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DungeonProgress.SavedRoom(long, Jondo.Unity.Server.Managers.DungeonManager.Dungeon)",
+        "line": 83
+      }
+    },
+    {
+      "name": "CharacterDungeonProgress",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DungeonProgress.cs",
+      "line": 113,
+      "test": false,
+      "fragment": "DELETE FROM CharacterDungeonProgress",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DungeonProgress.SetRoom(long, Jondo.Unity.Server.Managers.DungeonManager.Dungeon, long)",
+        "line": 103
+      }
+    },
+    {
+      "name": "CharacterDungeonProgress",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/DungeonProgress.cs",
+      "line": 114,
+      "test": false,
+      "fragment": "INSERT INTO CharacterDungeonProgress",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DungeonProgress.SetRoom(long, Jondo.Unity.Server.Managers.DungeonManager.Dungeon, long)",
+        "line": 103
+      }
+    },
+    {
+      "name": "CharacterDungeonProgress",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/DungeonProgress.cs",
+      "line": 13,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterDungeonProgress",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DungeonProgress.EnsureTable(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 9
+      }
+    }
+  ],
+  "fullReferences": "../references/characterdungeonprogress.json",
+  "lifecycle": []
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "path": "Jondo.Unity.Server/Dofus2/Dofus2Roster.cs",
+    "line": 26,
+    "test": false,
+    "table": "Dofus2Roster",
+    "reason": "unbalanced or split DDL"
+  },
+  {
+    "path": "Jondo.Unity.Server/Dofus2/Dofus2Roster.cs",
+    "line": 28,
+    "test": false,
+    "table": "Dofus2Deleted",
+    "reason": "unbalanced or split DDL"
+  }
+]

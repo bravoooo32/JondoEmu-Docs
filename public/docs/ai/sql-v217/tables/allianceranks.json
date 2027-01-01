@@ -1,0 +1,196 @@
+{
+  "name": "AllianceRanks",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AllianceId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "RankId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Name",
+            "type": "TEXT",
+            "notNull": true,
+            "default": "''",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Rights",
+            "type": "TEXT",
+            "notNull": true,
+            "default": "''",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Flag",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Icon",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Ord",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_AllianceRanks_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "AllianceId",
+              "RankId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+          "line": 123,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.AllianceStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+            "line": 99
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 8,
+  "sampleReferences": [
+    {
+      "name": "AllianceRanks",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 467,
+      "test": false,
+      "fragment": "FROM AllianceRanks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.Ranks(long)",
+        "line": 463
+      }
+    },
+    {
+      "name": "AllianceRanks",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 425,
+      "test": false,
+      "fragment": "DELETE FROM AllianceRanks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.Dissolve(Microsoft.Data.Sqlite.SqliteConnection, long)",
+        "line": 421
+      }
+    },
+    {
+      "name": "AllianceRanks",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 491,
+      "test": false,
+      "fragment": "INSERT OR REPLACE INTO AllianceRanks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.SaveRank(Microsoft.Data.Sqlite.SqliteConnection, Jondo.Unity.Server.Managers.AllianceStore.Rank)",
+        "line": 487
+      }
+    },
+    {
+      "name": "AllianceRanks",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 652,
+      "test": false,
+      "fragment": "DELETE FROM AllianceRanks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.RemoveRank(long, int, int)",
+        "line": 638
+      }
+    },
+    {
+      "name": "AllianceRanks",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/AllianceStore.cs",
+      "line": 123,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AllianceRanks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AllianceStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 99
+      }
+    },
+    {
+      "name": "AllianceRanks",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/AllianceRankFlowTests.cs",
+      "line": 238,
+      "test": true,
+      "fragment": "DELETE FROM AllianceRanks",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.AllianceRankFlowTests.Missing_stored_ranks_use_catalogue_defaults_without_persisting_them()",
+        "line": 231
+      }
+    },
+    {
+      "name": "AllianceRanks",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/World/AllianceRankFlowTests.cs",
+      "line": 249,
+      "test": true,
+      "fragment": "FROM AllianceRanks",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.AllianceRankFlowTests.Missing_stored_ranks_use_catalogue_defaults_without_persisting_them()",
+        "line": 231
+      }
+    },
+    {
+      "name": "AllianceRanks",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/AllianceRankFlowTests.cs",
+      "line": 356,
+      "test": true,
+      "fragment": "UPDATE AllianceRanks",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.AllianceRankFlowTests.Malformed_rights_storage_stops_entry_before_encoding_and_restores_the_callers_context()",
+        "line": 349
+      }
+    }
+  ],
+  "fullReferences": "../references/allianceranks.json",
+  "lifecycle": []
+}

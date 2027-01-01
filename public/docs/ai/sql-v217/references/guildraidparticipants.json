@@ -1,0 +1,54 @@
+{
+  "table": "GuildRaidParticipants",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "GuildRaidParticipants",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidBoard.cs",
+      "line": 634,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildRaidParticipants",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidStore.Open()",
+        "line": 614
+      }
+    },
+    {
+      "name": "GuildRaidParticipants",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidBoard.cs",
+      "line": 694,
+      "test": false,
+      "fragment": "FROM GuildRaidParticipants",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidStore.LoadAll()",
+        "line": 655
+      }
+    },
+    {
+      "name": "GuildRaidParticipants",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidBoard.cs",
+      "line": 752,
+      "test": false,
+      "fragment": "DELETE FROM GuildRaidParticipants",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidStore.Save(Jondo.Unity.Server.Managers.GuildRaidBoard.Raid)",
+        "line": 722
+      }
+    },
+    {
+      "name": "GuildRaidParticipants",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidBoard.cs",
+      "line": 761,
+      "test": false,
+      "fragment": "INSERT INTO GuildRaidParticipants",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidStore.Save(Jondo.Unity.Server.Managers.GuildRaidBoard.Raid)",
+        "line": 722
+      }
+    }
+  ]
+}

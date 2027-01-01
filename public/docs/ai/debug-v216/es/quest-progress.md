@@ -15,6 +15,10 @@ Pruebas candidatas no ejecutadas:
 
 Datos: content/quests/objectives.json; world.db: CharacterQuests.
 
+SQL V217: [CharacterQuests](../../sql-v217/tables/characterquests.md)
+
+
+
 Guía detallada V212: [V212](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/topics/es/diag-quest-stuck.md).
 
 [Impacto V214 (opcional)](https://bravoooo32.github.io/JondoEmu-Docs/docs/ai/impact/topics/quest-progress.json).

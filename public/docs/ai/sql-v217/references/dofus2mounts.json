@@ -1,0 +1,222 @@
+{
+  "table": "Dofus2Mounts",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Dofus2Mounts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs",
+      "line": 163,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Mounts",
+      "method": null
+    },
+    {
+      "name": "Dofus2Mounts",
+      "operation": "INDEX",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs",
+      "line": 165,
+      "test": false,
+      "fragment": "CREATE INDEX IF NOT EXISTS Dofus2MountsByOwner ON Dofus2Mounts (OwnerId)",
+      "method": null
+    },
+    {
+      "name": "Dofus2Mounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2MountStore.cs",
+      "line": 124,
+      "test": false,
+      "fragment": "FROM Dofus2Mounts",
+      "method": null
+    },
+    {
+      "name": "Dofus2Mounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2MountStore.cs",
+      "line": 153,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2Mounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2MountStore.Create(int, long, Jondo.Unity.Server.Dofus2.MountPlace, Jondo.Unity.Server.Dofus2.MountSheet)",
+        "line": 150
+      }
+    },
+    {
+      "name": "Dofus2Mounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2MountStore.cs",
+      "line": 173,
+      "test": false,
+      "fragment": "UPDATE Dofus2Mounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2MountStore.Save(Jondo.Unity.Server.Dofus2.Dofus2Mount)",
+        "line": 172
+      }
+    },
+    {
+      "name": "Dofus2Mounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2MountStore.cs",
+      "line": 187,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2Mounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2MountStore.Move(Jondo.Unity.Server.Dofus2.Dofus2Mount, Jondo.Unity.Server.Dofus2.MountPlace, long)",
+        "line": 177
+      }
+    },
+    {
+      "name": "Dofus2Mounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2WorldMove.cs",
+      "line": 130,
+      "test": false,
+      "fragment": "FROM Dofus2Mounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2WorldMove.Sweep(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 120
+      }
+    },
+    {
+      "name": "Dofus2Mounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2WorldMove.cs",
+      "line": 139,
+      "test": false,
+      "fragment": "UPDATE Dofus2Mounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2WorldMove.Sweep(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 120
+      }
+    },
+    {
+      "name": "Dofus2Mounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2WorldMove.cs",
+      "line": 140,
+      "test": false,
+      "fragment": "DELETE FROM Dofus2Mounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2WorldMove.Sweep(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 120
+      }
+    },
+    {
+      "name": "Dofus2Mounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2WorldMove.cs",
+      "line": 142,
+      "test": false,
+      "fragment": "FROM Dofus2Mounts",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2WorldMove.Sweep(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 120
+      }
+    },
+    {
+      "name": "Dofus2Mounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2EstatesFlowTests.cs",
+      "line": 232,
+      "test": true,
+      "fragment": "FROM Dofus2Mounts",
+      "method": {
+        "name": "Kept()",
+        "line": 232
+      }
+    },
+    {
+      "name": "Dofus2Mounts",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 91,
+      "test": true,
+      "fragment": "CREATE TABLE Dofus2Mounts",
+      "method": null
+    },
+    {
+      "name": "Dofus2Mounts",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 136,
+      "test": true,
+      "fragment": "INSERT INTO Dofus2Mounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.World(string, string, int)",
+        "line": 102
+      }
+    },
+    {
+      "name": "Dofus2Mounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 155,
+      "test": true,
+      "fragment": "FROM Dofus2Mounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.NothingHangs()",
+        "line": 148
+      }
+    },
+    {
+      "name": "Dofus2Mounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 159,
+      "test": true,
+      "fragment": "FROM Dofus2Mounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.NothingHangs()",
+        "line": 148
+      }
+    },
+    {
+      "name": "Dofus2Mounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 199,
+      "test": true,
+      "fragment": "FROM Dofus2Mounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_first_world_comes_as_it_is_and_only_once()",
+        "line": 180
+      }
+    },
+    {
+      "name": "Dofus2Mounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 259,
+      "test": true,
+      "fragment": "FROM Dofus2Mounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_players_of_a_second_world_join_those_of_the_first()",
+        "line": 217
+      }
+    },
+    {
+      "name": "Dofus2Mounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 261,
+      "test": true,
+      "fragment": "FROM Dofus2Mounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_players_of_a_second_world_join_those_of_the_first()",
+        "line": 217
+      }
+    },
+    {
+      "name": "Dofus2Mounts",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2WorldMoveTests.cs",
+      "line": 262,
+      "test": true,
+      "fragment": "FROM Dofus2Mounts",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2WorldMoveTests.The_players_of_a_second_world_join_those_of_the_first()",
+        "line": 217
+      }
+    }
+  ]
+}

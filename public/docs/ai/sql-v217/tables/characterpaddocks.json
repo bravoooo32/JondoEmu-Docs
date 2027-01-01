@@ -1,0 +1,132 @@
+{
+  "name": "CharacterPaddocks",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Paddock",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Gauges",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Active",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "TickedMs",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": "0",
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterPaddocks_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "Paddock"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/Stable.cs",
+          "line": 343,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.Stable.Open()",
+            "line": 324
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "CharacterPaddocks",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/Stable.cs",
+      "line": 203,
+      "test": false,
+      "fragment": "FROM CharacterPaddocks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Stable.GaugesOf(long, int)",
+        "line": 196
+      }
+    },
+    {
+      "name": "CharacterPaddocks",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/Stable.cs",
+      "line": 229,
+      "test": false,
+      "fragment": "INSERT INTO CharacterPaddocks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Stable.SaveGauges(long, int, Jondo.Unity.Server.Managers.Stable.Gauges)",
+        "line": 222
+      }
+    },
+    {
+      "name": "CharacterPaddocks",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/Stable.cs",
+      "line": 343,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterPaddocks",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.Stable.Open()",
+        "line": 324
+      }
+    },
+    {
+      "name": "CharacterPaddocks",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/BreedingWindowFlowTests.cs",
+      "line": 245,
+      "test": true,
+      "fragment": "DELETE FROM CharacterPaddocks",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.BreedingWindowFlowTests.Cleanup(long)",
+        "line": 240
+      }
+    }
+  ],
+  "fullReferences": "../references/characterpaddocks.json",
+  "lifecycle": []
+}

@@ -1,0 +1,85 @@
+{
+  "name": "PlayerbotStarterKit",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "GrantedAtUtc",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Bots/PlayerbotStarterKit.cs",
+          "line": 37,
+          "method": {
+            "name": "Jondo.Unity.Server.Bots.PlayerbotStarterKit.EnsureSchema()",
+            "line": 27
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "PlayerbotStarterKit",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Bots/PlayerbotStarterKit.cs",
+      "line": 59,
+      "test": false,
+      "fragment": "FROM PlayerbotStarterKit",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.PlayerbotStarterKit.Read(long)",
+        "line": 53
+      }
+    },
+    {
+      "name": "PlayerbotStarterKit",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Bots/PlayerbotStarterKit.cs",
+      "line": 89,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO PlayerbotStarterKit",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.PlayerbotStarterKit.Finish(long)",
+        "line": 83
+      }
+    },
+    {
+      "name": "PlayerbotStarterKit",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Bots/PlayerbotStarterKit.cs",
+      "line": 37,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS PlayerbotStarterKit",
+      "method": {
+        "name": "Jondo.Unity.Server.Bots.PlayerbotStarterKit.EnsureSchema()",
+        "line": 27
+      }
+    }
+  ],
+  "fullReferences": "../references/playerbotstarterkit.json",
+  "lifecycle": []
+}

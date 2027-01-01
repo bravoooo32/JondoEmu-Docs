@@ -1,0 +1,66 @@
+{
+  "table": "GuildContributions",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "GuildContributions",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 233,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildContributions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.EnsureTables(Microsoft.Data.Sqlite.SqliteConnection)",
+        "line": 139
+      }
+    },
+    {
+      "name": "GuildContributions",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 649,
+      "test": false,
+      "fragment": "FROM GuildContributions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.ContributedBy(long)",
+        "line": 645
+      }
+    },
+    {
+      "name": "GuildContributions",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1092,
+      "test": false,
+      "fragment": "FROM GuildContributions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.ContributionsLeft(long)",
+        "line": 1088
+      }
+    },
+    {
+      "name": "GuildContributions",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1110,
+      "test": false,
+      "fragment": "INSERT INTO GuildContributions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildStore.Contribute(long, long)",
+        "line": 1104
+      }
+    },
+    {
+      "name": "GuildContributions",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/GuildStateFlowTests.cs",
+      "line": 398,
+      "test": true,
+      "fragment": "UPDATE GuildContributions",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildStateFlowTests.Oversized_persisted_contribution_totals_fail_instead_of_wrapping()",
+        "line": 390
+      }
+    }
+  ]
+}

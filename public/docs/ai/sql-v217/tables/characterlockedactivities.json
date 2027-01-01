@@ -1,0 +1,108 @@
+{
+  "name": "CharacterLockedActivities",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "ActivityId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_CharacterLockedActivities_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "ActivityId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/ActivitySuggestions.cs",
+          "line": 163,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.ActivitySuggestions.EnsureTable()",
+            "line": 155
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "name": "CharacterLockedActivities",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/ActivitySuggestions.cs",
+      "line": 122,
+      "test": false,
+      "fragment": "FROM CharacterLockedActivities",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ActivitySuggestions.LockedBy(long)",
+        "line": 114
+      }
+    },
+    {
+      "name": "CharacterLockedActivities",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ActivitySuggestions.cs",
+      "line": 143,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO CharacterLockedActivities",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ActivitySuggestions.SetLocked(long, int, bool)",
+        "line": 135
+      }
+    },
+    {
+      "name": "CharacterLockedActivities",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/ActivitySuggestions.cs",
+      "line": 144,
+      "test": false,
+      "fragment": "DELETE FROM CharacterLockedActivities",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ActivitySuggestions.SetLocked(long, int, bool)",
+        "line": 135
+      }
+    },
+    {
+      "name": "CharacterLockedActivities",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/ActivitySuggestions.cs",
+      "line": 163,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS CharacterLockedActivities",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.ActivitySuggestions.EnsureTable()",
+        "line": 155
+      }
+    }
+  ],
+  "fullReferences": "../references/characterlockedactivities.json",
+  "lifecycle": []
+}

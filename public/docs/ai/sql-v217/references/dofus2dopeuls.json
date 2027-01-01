@@ -1,0 +1,54 @@
+{
+  "table": "Dofus2Dopeuls",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticLiteralCandidates": [
+    {
+      "name": "Dofus2Dopeuls",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Dopeuls.cs",
+      "line": 115,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS Dofus2Dopeuls",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Dopeuls.Connect()",
+        "line": 110
+      }
+    },
+    {
+      "name": "Dofus2Dopeuls",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Dopeuls.cs",
+      "line": 128,
+      "test": false,
+      "fragment": "FROM Dofus2Dopeuls",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Dopeuls.Load(long)",
+        "line": 121
+      }
+    },
+    {
+      "name": "Dofus2Dopeuls",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2Dopeuls.cs",
+      "line": 145,
+      "test": false,
+      "fragment": "INSERT INTO Dofus2Dopeuls",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Dopeuls.Store(Jondo.Unity.Server.Dofus2.Dofus2Player, int, Jondo.Unity.Server.Dofus2.Dofus2Dopeuls.Bout)",
+        "line": 140
+      }
+    },
+    {
+      "name": "Dofus2Dopeuls",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2PlacesTests.cs",
+      "line": 336,
+      "test": true,
+      "fragment": "UPDATE Dofus2Dopeuls",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2PlacesTests.A_dopeul_is_fought_once_a_day_and_pays_in_doploons()",
+        "line": 286
+      }
+    }
+  ]
+}

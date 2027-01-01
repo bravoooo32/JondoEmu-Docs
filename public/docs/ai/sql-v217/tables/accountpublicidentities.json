@@ -1,0 +1,179 @@
+{
+  "name": "AccountPublicIdentities",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "AccountId",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Nickname",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "NormalizedName",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Tag",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "ChangedUtc",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_AccountPublicIdentities_1",
+            "unique": true,
+            "origin": "u",
+            "partial": false,
+            "columns": [
+              "NormalizedName"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/AccountPublicIdentity.cs",
+          "line": 27,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.AccountPublicIdentity.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?)",
+            "line": 22
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 11,
+  "sampleReferences": [
+    {
+      "name": "AccountPublicIdentities",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AccountPublicIdentity.cs",
+      "line": 39,
+      "test": false,
+      "fragment": "FROM AccountPublicIdentities",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountPublicIdentity.Read(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?, long)",
+        "line": 35
+      }
+    },
+    {
+      "name": "AccountPublicIdentities",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AccountPublicIdentity.cs",
+      "line": 52,
+      "test": false,
+      "fragment": "FROM AccountPublicIdentities",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountPublicIdentity.All()",
+        "line": 46
+      }
+    },
+    {
+      "name": "AccountPublicIdentities",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/AccountPublicIdentity.cs",
+      "line": 88,
+      "test": false,
+      "fragment": "FROM AccountPublicIdentities",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountPublicIdentity.Resolve(string)",
+        "line": 81
+      }
+    },
+    {
+      "name": "AccountPublicIdentities",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/AccountPublicIdentity.cs",
+      "line": 64,
+      "test": false,
+      "fragment": "INSERT INTO AccountPublicIdentities",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountPublicIdentity.Apply(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction, long, string, string, long)",
+        "line": 58
+      }
+    },
+    {
+      "name": "AccountPublicIdentities",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/AccountPublicIdentity.cs",
+      "line": 27,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS AccountPublicIdentities",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.AccountPublicIdentity.EnsureSchema(Microsoft.Data.Sqlite.SqliteConnection, Microsoft.Data.Sqlite.SqliteTransaction?)",
+        "line": 22
+      }
+    },
+    {
+      "name": "AccountPublicIdentities",
+      "operation": "READ",
+      "path": "Jondo.Unity.Tests/Launcher/AccountServicesEndToEndTests.cs",
+      "line": 77,
+      "test": true,
+      "fragment": "FROM AccountPublicIdentities",
+      "method": {
+        "name": "Jondo.Unity.Tests.Launcher.AccountServicesEndToEndTests.Real_window_through_json_adapter_persists_both_services_and_replays_a_committed_restoration()",
+        "line": 40
+      }
+    },
+    {
+      "name": "AccountPublicIdentities",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Network/WebApiFlowTests.cs",
+      "line": 42,
+      "test": true,
+      "fragment": "DELETE FROM AccountPublicIdentities",
+      "method": {
+        "name": "Jondo.Unity.Tests.Network.WebApiFlowTests.Dispose()",
+        "line": 32
+      }
+    },
+    {
+      "name": "AccountPublicIdentities",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/Social/SocialDispatchTests.cs",
+      "line": 70,
+      "test": true,
+      "fragment": "INSERT INTO AccountPublicIdentities",
+      "method": {
+        "name": "Jondo.Unity.Tests.Social.SocialDispatchTests.Whisper_checks_the_tag_before_delivery_and_rejects_self_offline_and_muted_senders()",
+        "line": 61
+      }
+    }
+  ],
+  "fullReferences": "../references/accountpublicidentities.json",
+  "lifecycle": []
+}

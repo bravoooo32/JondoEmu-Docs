@@ -1,0 +1,113 @@
+{
+  "name": "GuildRaidClaims",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "CharacterId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Week",
+            "type": "TEXT",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "RaidId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "RewardId",
+            "type": "INTEGER",
+            "notNull": true,
+            "default": null,
+            "primaryKeyPosition": 3,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_GuildRaidClaims_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "CharacterId",
+              "Week",
+              "RewardId"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/GuildRaidRewards.cs",
+          "line": 49,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.GuildRaidRewards.Open()",
+            "line": 36
+          },
+          "test": false
+        }
+      ]
+    }
+  ],
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "name": "GuildRaidClaims",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidRewards.cs",
+      "line": 107,
+      "test": false,
+      "fragment": "FROM GuildRaidClaims",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidRewards.Claimed(long, System.DateTimeOffset)",
+        "line": 103
+      }
+    },
+    {
+      "name": "GuildRaidClaims",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidRewards.cs",
+      "line": 160,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO GuildRaidClaims",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidRewards.ClaimAsync(System.Net.Sockets.NetworkStream, long, int, System.DateTimeOffset)",
+        "line": 140
+      }
+    },
+    {
+      "name": "GuildRaidClaims",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GuildRaidRewards.cs",
+      "line": 49,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS GuildRaidClaims",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidRewards.Open()",
+        "line": 36
+      }
+    }
+  ],
+  "fullReferences": "../references/guildraidclaims.json",
+  "lifecycle": []
+}

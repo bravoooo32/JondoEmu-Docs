@@ -1,0 +1,184 @@
+{
+  "name": "TitanPrizes",
+  "status": "code-ddl",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "bundledWorldSchema": null,
+  "codeVariants": [
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Player",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 1,
+            "hidden": 0
+          },
+          {
+            "name": "Week",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 2,
+            "hidden": 0
+          },
+          {
+            "name": "Place",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Ornament",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": [
+          {
+            "name": "sqlite_autoindex_TitanPrizes_1",
+            "unique": true,
+            "origin": "pk",
+            "partial": false,
+            "columns": [
+              "Player",
+              "Week"
+            ]
+          }
+        ]
+      },
+      "test": false,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Server/Managers/GargandiasWeek.cs",
+          "line": 76,
+          "method": {
+            "name": "Jondo.Unity.Server.Managers.GargandiasWeek.Record(Microsoft.Data.Sqlite.SqliteConnection, long, long[], long)",
+            "line": 68
+          },
+          "test": false
+        }
+      ]
+    },
+    {
+      "schema": {
+        "columns": [
+          {
+            "name": "Player",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          },
+          {
+            "name": "Ornament",
+            "type": "INTEGER",
+            "notNull": false,
+            "default": null,
+            "primaryKeyPosition": 0,
+            "hidden": 0
+          }
+        ],
+        "foreignKeys": [],
+        "indexes": []
+      },
+      "test": true,
+      "locations": [
+        {
+          "path": "Jondo.Unity.Tests/World/EarnedWardrobeTests.cs",
+          "line": 22,
+          "method": {
+            "name": "Jondo.Unity.Tests.World.EarnedWardrobeTests.Podium_ornaments_expire_without_losing_permanent_awards()",
+            "line": 11
+          },
+          "test": true
+        }
+      ]
+    }
+  ],
+  "referenceCount": 6,
+  "sampleReferences": [
+    {
+      "name": "TitanPrizes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/EarnedWardrobe.cs",
+      "line": 104,
+      "test": false,
+      "fragment": "FROM TitanPrizes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EarnedWardrobe.Read(Microsoft.Data.Sqlite.SqliteConnection, long, System.DateTimeOffset)",
+        "line": 72
+      }
+    },
+    {
+      "name": "TitanPrizes",
+      "operation": "READ",
+      "path": "Jondo.Unity.Server/Managers/GargandiasWeek.cs",
+      "line": 124,
+      "test": false,
+      "fragment": "FROM TitanPrizes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GargandiasWeek.Pending(Microsoft.Data.Sqlite.SqliteConnection, long, long)",
+        "line": 116
+      }
+    },
+    {
+      "name": "TitanPrizes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Server/Managers/GargandiasWeek.cs",
+      "line": 141,
+      "test": false,
+      "fragment": "INSERT OR IGNORE INTO TitanPrizes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GargandiasWeek.Pay(Microsoft.Data.Sqlite.SqliteConnection, long, long, long, long, long)",
+        "line": 136
+      }
+    },
+    {
+      "name": "TitanPrizes",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Server/Managers/GargandiasWeek.cs",
+      "line": 76,
+      "test": false,
+      "fragment": "CREATE TABLE IF NOT EXISTS TitanPrizes",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GargandiasWeek.Record(Microsoft.Data.Sqlite.SqliteConnection, long, long[], long)",
+        "line": 68
+      }
+    },
+    {
+      "name": "TitanPrizes",
+      "operation": "DDL",
+      "path": "Jondo.Unity.Tests/World/EarnedWardrobeTests.cs",
+      "line": 22,
+      "test": true,
+      "fragment": "CREATE TABLE TitanPrizes",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.EarnedWardrobeTests.Podium_ornaments_expire_without_losing_permanent_awards()",
+        "line": 11
+      }
+    },
+    {
+      "name": "TitanPrizes",
+      "operation": "WRITE",
+      "path": "Jondo.Unity.Tests/World/EarnedWardrobeTests.cs",
+      "line": 23,
+      "test": true,
+      "fragment": "INSERT INTO TitanPrizes",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.EarnedWardrobeTests.Podium_ornaments_expire_without_losing_permanent_awards()",
+        "line": 11
+      }
+    }
+  ],
+  "fullReferences": "../references/titanprizes.json",
+  "lifecycle": []
+}
