@@ -1,0 +1,1 @@
+{"name":"wakfupacts","occurrences":[["CREATE","Jondo.Wakfu.Server/Pacts/PactStore.cs",53,false,"CREATE TABLE IF NOT EXISTS WakfuPacts"],["SELECT","Jondo.Wakfu.Server/Pacts/PactStore.cs",62,false,"FROM WakfuPacts"],["INSERT","Jondo.Wakfu.Server/Pacts/PactStore.cs",77,false,"INSERT OR REPLACE INTO WakfuPacts"]]}

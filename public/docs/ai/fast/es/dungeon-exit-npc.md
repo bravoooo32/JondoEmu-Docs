@@ -14,3 +14,5 @@ Pruebas candidatas no ejecutadas:
 Datos: content/world/dungeon_exits.json; content/npcs/spawns.json; content/npcs/dialogues.json; world.db: NpcTemplates, NpcSpawns.
 
 Guía detallada V212: [V212](../../topics/es/diag-npc-visibility.md).
+
+[Impacto V214 (opcional)](../../impact/topics/dungeon-exit-npc.json).

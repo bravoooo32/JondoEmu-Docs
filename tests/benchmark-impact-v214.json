@@ -1,0 +1,79 @@
+{
+  "tokenizer": "0.14.0:o200k_base",
+  "cases": [
+    {
+      "topic": "floor-passage",
+      "methodId": 63833,
+      "rawShardTokens": 10567,
+      "filteredTokens": 549,
+      "topicRecordTokens": 2376
+    },
+    {
+      "topic": "dungeon-exit-npc",
+      "methodId": 47730,
+      "rawShardTokens": 22322,
+      "filteredTokens": 1074,
+      "topicRecordTokens": 5087
+    },
+    {
+      "topic": "interactive-bin",
+      "methodId": 57668,
+      "rawShardTokens": 35533,
+      "filteredTokens": 615,
+      "topicRecordTokens": 3673
+    },
+    {
+      "topic": "dungeon-archmonster",
+      "methodId": 59824,
+      "rawShardTokens": 20912,
+      "filteredTokens": 587,
+      "topicRecordTokens": 3777
+    },
+    {
+      "topic": "loot",
+      "methodId": 48459,
+      "rawShardTokens": 22870,
+      "filteredTokens": 765,
+      "topicRecordTokens": 2895
+    },
+    {
+      "topic": "equipment",
+      "methodId": 47766,
+      "rawShardTokens": 19396,
+      "filteredTokens": 1137,
+      "topicRecordTokens": 1418
+    },
+    {
+      "topic": "quest-progress",
+      "methodId": 49708,
+      "rawShardTokens": 27080,
+      "filteredTokens": 422,
+      "topicRecordTokens": 3224
+    },
+    {
+      "topic": "player-presence",
+      "methodId": 67133,
+      "rawShardTokens": 25838,
+      "filteredTokens": 427,
+      "topicRecordTokens": 1815
+    },
+    {
+      "topic": "spell-cast",
+      "methodId": 48167,
+      "rawShardTokens": 45231,
+      "filteredTokens": 1135,
+      "topicRecordTokens": 3817
+    },
+    {
+      "topic": "fight-end",
+      "methodId": 48437,
+      "rawShardTokens": 33839,
+      "filteredTokens": 856,
+      "topicRecordTokens": 1444
+    }
+  ],
+  "medianRawShardTokens": 24354.0,
+  "medianFilteredTokens": 690.0,
+  "medianTopicTokens": 3059.5,
+  "limitations": "Raw JSON includes other nodes; filtered JSON is one node and max 10 per edge/candidate list. This is a retrieval-volume measurement, not equivalent full evidence or AI usage."
+}

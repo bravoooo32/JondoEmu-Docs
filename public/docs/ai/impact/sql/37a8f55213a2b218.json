@@ -1,0 +1,1 @@
+{"name":"shopreceipts","occurrences":[["CREATE","Jondo.Wakfu.Server/Shop/ShopWallet.cs",45,false,"CREATE TABLE IF NOT EXISTS ShopReceipts"],["SELECT","Jondo.Wakfu.Server/Shop/ShopWallet.cs",117,false,"FROM ShopReceipts"],["INSERT","Jondo.Wakfu.Server/Shop/ShopWallet.cs",125,false,"INSERT INTO ShopReceipts"]]}

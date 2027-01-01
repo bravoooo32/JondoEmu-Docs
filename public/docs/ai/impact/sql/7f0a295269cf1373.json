@@ -1,0 +1,1 @@
+{"name":"shopreloads","occurrences":[["CREATE","Jondo.Wakfu.Server/Shop/ShopWallet.cs",48,false,"CREATE TABLE IF NOT EXISTS ShopReloads"],["SELECT","Jondo.Wakfu.Server/Shop/ShopWallet.cs",118,false,"FROM ShopReloads"],["INSERT","Jondo.Wakfu.Server/Shop/ShopWallet.cs",122,false,"INSERT INTO ShopReloads"]]}

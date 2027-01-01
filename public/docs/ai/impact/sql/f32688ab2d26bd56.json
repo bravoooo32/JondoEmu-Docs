@@ -1,0 +1,1 @@
+{"name":"charactermercenaryweeks","occurrences":[["CREATE","Jondo.Unity.Server/Managers/MercenaryRewards.cs",79,false,"CREATE TABLE IF NOT EXISTS CharacterMercenaryWeeks"],["INSERT","Jondo.Unity.Server/Managers/MercenaryRewards.cs",84,false,"INSERT INTO CharacterMercenaryWeeks"]]}

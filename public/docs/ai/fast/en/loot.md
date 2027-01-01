@@ -13,3 +13,5 @@ Candidate tests not run:
 Data: world.db: MonsterTemplates, CharacterItems.
 
 V212 detailed guide: [V212](../../topics/en/diag-loot.md).
+
+[V214 impact (optional)](../../impact/topics/loot.json).

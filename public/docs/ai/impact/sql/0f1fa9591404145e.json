@@ -1,0 +1,1 @@
+{"name":"taxcollectorspells","occurrences":[["CREATE","Jondo.Unity.Server/Managers/TaxCollectorStore.cs",84,false,"CREATE TABLE IF NOT EXISTS TaxCollectorSpells"],["DELETE","Jondo.Unity.Server/Managers/TaxCollectorStore.cs",289,false,"DELETE FROM TaxCollectorSpells"]]}

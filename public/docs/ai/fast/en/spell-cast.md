@@ -14,3 +14,5 @@ Candidate tests not run:
 Data: world.db: SpellLevels, Spells.
 
 V212 detailed guide: [V212](../../topics/en/diag-spell.md).
+
+[V214 impact (optional)](../../impact/topics/spell-cast.json).

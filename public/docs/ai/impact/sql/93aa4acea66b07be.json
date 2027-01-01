@@ -1,0 +1,1 @@
+{"name":"characterexpeditionhall","occurrences":[["CREATE","Jondo.Unity.Server/Managers/Expeditions.cs",347,false,"CREATE TABLE IF NOT EXISTS CharacterExpeditionHall"],["INSERT","Jondo.Unity.Server/Managers/Expeditions.cs",364,false,"INSERT INTO CharacterExpeditionHall"],["SELECT","Jondo.Unity.Server/Managers/Expeditions.cs",385,false,"FROM CharacterExpeditionHall"]]}

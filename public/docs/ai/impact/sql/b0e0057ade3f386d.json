@@ -1,0 +1,1 @@
+{"name":"dofus2chatchannels","occurrences":[["CREATE","Jondo.Unity.Server/Dofus2/Dofus2ChatChannels.cs",46,false,"CREATE TABLE IF NOT EXISTS Dofus2ChatChannels"],["SELECT","Jondo.Unity.Server/Dofus2/Dofus2ChatChannels.cs",57,false,"FROM Dofus2ChatChannels"],["INSERT","Jondo.Unity.Server/Dofus2/Dofus2ChatChannels.cs",67,false,"INSERT OR REPLACE INTO Dofus2ChatChannels"]]}

@@ -1,0 +1,1 @@
+{"name":"raidbestteam36","occurrences":[["CREATE","Jondo.Unity.Server/Managers/GuildRaidLadder.cs",47,false,"CREATE TABLE IF NOT EXISTS RaidBestTeam36"],["SELECT","Jondo.Unity.Server/Managers/GuildRaidLadder.cs",55,false,"FROM RaidBestTeam36"],["INSERT","Jondo.Unity.Server/Managers/GuildStore.cs",1228,false,"INSERT OR REPLACE INTO RaidBestTeam36"]]}

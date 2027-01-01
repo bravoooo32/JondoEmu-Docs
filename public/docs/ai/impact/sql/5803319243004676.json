@@ -1,0 +1,1 @@
+{"name":"breakingcoefficients","occurrences":[["SELECT","Jondo.Unity.Server/Managers/Breaking.cs",166,false,"FROM BreakingCoefficients"],["CREATE","Jondo.Unity.Server/Managers/Breaking.cs",208,false,"CREATE TABLE IF NOT EXISTS BreakingCoefficients"],["DELETE","Jondo.Unity.Server/Managers/Breaking.cs",226,false,"DELETE FROM BreakingCoefficients"]]}

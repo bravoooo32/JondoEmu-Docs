@@ -1,0 +1,1 @@
+{"name":"guildtokenweeks","occurrences":[["SELECT","Jondo.Unity.Server/Managers/GuildActivity.cs",221,false,"FROM GuildTokenWeeks"],["INSERT","Jondo.Unity.Server/Managers/GuildActivity.cs",257,false,"INSERT INTO GuildTokenWeeks"],["CREATE","Jondo.Unity.Server/Managers/GuildStore.cs",217,false,"CREATE TABLE IF NOT EXISTS GuildTokenWeeks"]]}

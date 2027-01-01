@@ -1,0 +1,1 @@
+{"name":"wakfucontactnotes","occurrences":[["CREATE","Jondo.Wakfu.Server/Social/SqliteContacts.cs",32,false,"CREATE TABLE IF NOT EXISTS WakfuContactNotes"],["SELECT","Jondo.Wakfu.Server/Social/SqliteContacts.cs",39,false,"FROM WakfuContactNotes"],["INSERT","Jondo.Wakfu.Server/Social/SqliteContacts.cs",53,false,"INSERT OR REPLACE INTO WakfuContactNotes"]]}

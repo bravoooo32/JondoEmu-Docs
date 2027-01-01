@@ -1,0 +1,1 @@
+{"name":"alliancetaxcollectorspells","occurrences":[["CREATE","Jondo.Unity.Server/Managers/TaxCollectorStore.cs",90,false,"CREATE TABLE IF NOT EXISTS AllianceTaxCollectorSpells"]]}

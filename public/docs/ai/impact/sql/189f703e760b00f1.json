@@ -1,0 +1,1 @@
+{"name":"guildprofiles","occurrences":[["CREATE","Jondo.Unity.Server/Managers/GuildStore.cs",266,false,"CREATE TABLE IF NOT EXISTS GuildProfiles"],["SELECT","Jondo.Unity.Server/Managers/GuildStore.cs",908,false,"FROM GuildProfiles"],["INSERT","Jondo.Unity.Server/Managers/GuildStore.cs",928,false,"INSERT INTO GuildProfiles"]]}

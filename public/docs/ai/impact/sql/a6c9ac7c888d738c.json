@@ -1,0 +1,1 @@
+{"name":"dungeons","occurrences":[["CREATE","Jondo.Unity.Server/Managers/DatabaseManager.cs",607,false,"CREATE TABLE IF NOT EXISTS Dungeons"],["DELETE","Jondo.Unity.Server/Managers/DungeonManager.cs",1304,false,"DELETE FROM Dungeons"],["INSERT","Jondo.Unity.Server/Managers/DungeonManager.cs",1308,false,"INSERT INTO Dungeons"]]}

@@ -13,3 +13,5 @@ Candidate tests not run:
 Data: content/interactives/floor_passages.json; datos/floor_passages_worldgraph_2.73.json; datos/map_walkable_cells.json.
 
 V212 detailed guide: [V212](../../topics/en/debug-world.md).
+
+[V214 impact (optional)](../../impact/topics/floor-passage.json).

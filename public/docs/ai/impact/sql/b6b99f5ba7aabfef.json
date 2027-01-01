@@ -1,0 +1,1 @@
+{"name":"playerbotstarterkit","occurrences":[["CREATE","Jondo.Unity.Server/Bots/PlayerbotStarterKit.cs",37,false,"CREATE TABLE IF NOT EXISTS PlayerbotStarterKit"],["SELECT","Jondo.Unity.Server/Bots/PlayerbotStarterKit.cs",59,false,"FROM PlayerbotStarterKit"],["INSERT","Jondo.Unity.Server/Bots/PlayerbotStarterKit.cs",89,false,"INSERT OR IGNORE INTO PlayerbotStarterKit"]]}

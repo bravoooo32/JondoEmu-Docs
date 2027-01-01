@@ -1,0 +1,1 @@
+{"name":"wakfuranches","occurrences":[["CREATE","Jondo.Wakfu.Server/Homes/Ranch.cs",102,false,"CREATE TABLE IF NOT EXISTS WakfuRanches"],["SELECT","Jondo.Wakfu.Server/Homes/Ranch.cs",110,false,"FROM WakfuRanches"],["INSERT","Jondo.Wakfu.Server/Homes/Ranch.cs",119,false,"INSERT OR REPLACE INTO WakfuRanches"]]}

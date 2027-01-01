@@ -1,0 +1,1 @@
+{"name":"wakfufurniture","occurrences":[["CREATE","Jondo.Wakfu.Server/Homes/Furniture.cs",46,false,"CREATE TABLE IF NOT EXISTS WakfuFurniture"],["SELECT","Jondo.Wakfu.Server/Homes/Furniture.cs",54,false,"FROM WakfuFurniture"],["INSERT","Jondo.Wakfu.Server/Homes/Furniture.cs",64,false,"INSERT OR REPLACE INTO WakfuFurniture"]]}

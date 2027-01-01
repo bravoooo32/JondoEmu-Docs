@@ -1,0 +1,1 @@
+{"name":"playerbotnamemigration","occurrences":[["CREATE","Jondo.Unity.Server/Bots/PlayerbotNameMigration.cs",48,false,"CREATE TABLE IF NOT EXISTS PlayerbotNameMigration"],["INSERT","Jondo.Unity.Server/Bots/PlayerbotNameMigration.cs",57,false,"INSERT INTO PlayerbotNameMigration"]]}

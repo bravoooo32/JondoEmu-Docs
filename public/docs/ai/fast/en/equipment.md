@@ -13,3 +13,5 @@ Candidate tests not run:
 Data: world.db: CharacterItems.
 
 V212 detailed guide: [V212](../../topics/en/flow-equipment.md).
+
+[V214 impact (optional)](../../impact/topics/equipment.json).

@@ -13,3 +13,5 @@ Tests candidats non exécutés:
 Données: world.db: MonsterTemplates, CharacterItems.
 
 Guide détaillé V212: [V212](../../topics/fr/diag-loot.md).
+
+[Impact V214 (optionnel)](../../impact/topics/loot.json).

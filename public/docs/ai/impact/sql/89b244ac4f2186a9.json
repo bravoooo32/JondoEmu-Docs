@@ -1,0 +1,1 @@
+{"name":"dofus2arena","occurrences":[["CREATE","Jondo.Unity.Server/Dofus2/Dofus2Arena.cs",388,false,"CREATE TABLE IF NOT EXISTS Dofus2Arena"],["SELECT","Jondo.Unity.Server/Dofus2/Dofus2Arena.cs",403,false,"FROM Dofus2Arena"],["INSERT","Jondo.Unity.Server/Dofus2/Dofus2Arena.cs",431,false,"INSERT OR REPLACE INTO Dofus2Arena"]]}

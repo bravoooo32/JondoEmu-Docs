@@ -1,0 +1,1 @@
+{"name":"resourceages","occurrences":[["SELECT","Jondo.Unity.Server/Managers/ResourceAges.cs",68,false,"FROM ResourceAges"],["CREATE","Jondo.Unity.Server/Managers/ResourceAges.cs",92,false,"CREATE TABLE IF NOT EXISTS ResourceAges"],["INSERT","Jondo.Unity.Server/Managers/ResourceAges.cs",101,false,"INSERT INTO ResourceAges"]]}

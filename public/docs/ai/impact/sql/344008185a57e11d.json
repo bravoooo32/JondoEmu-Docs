@@ -1,0 +1,1 @@
+{"name":"wakfuchestfeats","occurrences":[["CREATE","Jondo.Wakfu.Server/Ladders/SqliteFeats.cs",23,false,"CREATE TABLE IF NOT EXISTS WakfuChestFeats"],["SELECT","Jondo.Wakfu.Server/Ladders/SqliteFeats.cs",51,false,"FROM WakfuChestFeats"],["INSERT","Jondo.Wakfu.Server/Prizes/PrizeHandler.cs",84,false,"INSERT OR IGNORE INTO WakfuChestFeats"]]}

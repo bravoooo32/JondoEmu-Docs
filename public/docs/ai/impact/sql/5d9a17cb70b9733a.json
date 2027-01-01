@@ -1,0 +1,1 @@
+{"name":"jobs","occurrences":[["CREATE","Jondo.Unity.Server/Managers/DatabaseManager.cs",1023,false,"CREATE TABLE IF NOT EXISTS Jobs"],["INSERT","Jondo.Unity.Server/Managers/JobManager.cs",65,false,"INSERT INTO Jobs"],["SELECT","Jondo.Unity.Server/Managers/JobManager.cs",97,false,"FROM Jobs"]]}

@@ -26,7 +26,7 @@ Follow this workflow:
 3. Retrieve only the relevant Markdown documents and JSON fragments.
 4. Identify the exact source files, classes, methods, dependencies, SQL tables and associated tests.
 5. Verify the documentation against the actual source code and check whether the documented commit matches the working repository.
-6. Analyze potential regressions before proposing modifications.
+6. Analyze potential regressions before proposing modifications; use the optional V214 impact graph to inspect callers, callee relationships and candidate tests. Verify static edges and do not assume runtime execution.
 7. Execute relevant tests when possible.
 
 Prioritize targeted source code inspection instead of loading entire files or scanning the whole repository unnecessarily.
@@ -40,7 +40,7 @@ Optimize context and token consumption without sacrificing accuracy.
 My request:
 
 [Describe your bug, question or requested feature here.]</pre><div id="detailed-status" class="status" role="status" aria-live="polite"></div></section>
-<section aria-labelledby="resources-title"><h2 id="resources-title">Resources</h2><p class="resources"><a href="fast-router-v213.html">Fast router V213 / Routage rapide / Rutas rápidas</a><a href="../llms.txt">AI entry point (llms.txt)</a><a href="ai/functional-en.md">English index</a><a href="ai/functional-fr.md">French index</a><a href="ai/functional-es.md">Spanish index</a><a href="https://github.com/Keka-Bron/JondoEmu">Upstream repository</a></p><p class="note">Your assistant needs access to the documentation and repository, either online or through local files. Tool availability varies by assistant. Documentation is incomplete; verify source references before changes. Token savings are not guaranteed.</p></section><footer>Independent community documentation · V213</footer></main>
+<section aria-labelledby="resources-title"><h2 id="resources-title">Resources</h2><p class="resources"><a href="impact-v214.html">Dependency explorer V214 / Dépendances / Dependencias</a><a href="fast-router-v213.html">Fast router V213 / Routage rapide / Rutas rápidas</a><a href="../llms.txt">AI entry point (llms.txt)</a><a href="ai/functional-en.md">English index</a><a href="ai/functional-fr.md">French index</a><a href="ai/functional-es.md">Spanish index</a><a href="https://github.com/Keka-Bron/JondoEmu">Upstream repository</a></p><p class="note">Your assistant needs access to the documentation and repository, either online or through local files. Tool availability varies by assistant. Documentation is incomplete; verify source references before changes. Token savings are not guaranteed.</p></section><footer>Independent community documentation · V214</footer></main>
 <script>async function copyPrompt(id) {
   const prompt = document.getElementById(id);
   const message = document.getElementById(id + '-status');

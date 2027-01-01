@@ -1,0 +1,1 @@
+{"name":"wakfulessons","occurrences":[["CREATE","Jondo.Wakfu.Server/Looks/SqliteLooks.cs",52,false,"CREATE TABLE IF NOT EXISTS WakfuLessons"],["SELECT","Jondo.Wakfu.Server/Looks/SqliteLooks.cs",60,false,"FROM WakfuLessons"],["INSERT","Jondo.Wakfu.Server/Looks/SqliteLooks.cs",63,false,"INSERT OR IGNORE INTO WakfuLessons"]]}

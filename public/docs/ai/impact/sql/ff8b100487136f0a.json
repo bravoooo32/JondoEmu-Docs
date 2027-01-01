@@ -1,0 +1,1 @@
+{"name":"bans","occurrences":[["CREATE","Jondo.Unity.Server/Managers/Sanctions.cs",56,false,"CREATE TABLE IF NOT EXISTS Bans"],["SELECT","Jondo.Unity.Server/Managers/Sanctions.cs",66,false,"FROM Bans"],["INSERT","Jondo.Unity.Server/Managers/Sanctions.cs",105,false,"INSERT INTO Bans"],["DELETE","Jondo.Unity.Server/Managers/Sanctions.cs",139,false,"DELETE FROM Bans"]]}

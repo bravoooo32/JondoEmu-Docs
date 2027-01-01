@@ -1,0 +1,1 @@
+{"name":"characterchallenges","occurrences":[["CREATE","Jondo.Unity.Server/Managers/DatabaseManager.cs",421,false,"CREATE TABLE IF NOT EXISTS CharacterChallenges"],["SELECT","Jondo.Unity.Server/Managers/DatabaseManager.cs",5994,false,"FROM CharacterChallenges"],["INSERT","Jondo.Unity.Server/Managers/DatabaseManager.cs",6015,false,"INSERT INTO CharacterChallenges"]]}

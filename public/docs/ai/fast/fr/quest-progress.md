@@ -13,3 +13,5 @@ Tests candidats non exécutés:
 Données: content/quests/objectives.json; world.db: CharacterQuests.
 
 Guide détaillé V212: [V212](../../topics/fr/diag-quest-stuck.md).
+
+[Impact V214 (optionnel)](../../impact/topics/quest-progress.json).

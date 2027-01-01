@@ -1,0 +1,1 @@
+{"name":"wakfucraftfees","occurrences":[["CREATE","Jondo.Wakfu.Server/Crafts/SqliteCrafts.cs",36,false,"CREATE TABLE IF NOT EXISTS WakfuCraftFees"],["SELECT","Jondo.Wakfu.Server/Crafts/SqliteCrafts.cs",96,false,"FROM WakfuCraftFees"],["INSERT","Jondo.Wakfu.Server/Crafts/SqliteCrafts.cs",105,false,"INSERT OR REPLACE INTO WakfuCraftFees"]]}

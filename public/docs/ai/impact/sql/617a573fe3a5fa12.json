@@ -1,0 +1,1 @@
+{"name":"wakfuconquests","occurrences":[["CREATE","Jondo.Wakfu.Server/Nations/SqliteNations.cs",113,false,"CREATE TABLE IF NOT EXISTS WakfuConquests"],["SELECT","Jondo.Wakfu.Server/Nations/SqliteNations.cs",221,false,"FROM WakfuConquests\""],["INSERT","Jondo.Wakfu.Server/Nations/SqliteNations.cs",223,false,"INSERT OR REPLACE INTO WakfuConquests"]]}

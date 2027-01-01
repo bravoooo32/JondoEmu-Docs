@@ -14,3 +14,5 @@ Pruebas candidatas no ejecutadas:
 Datos: content/world/dungeons.json; world.db: MapPositions, Subareas, MonsterTemplates.
 
 Guía detallada V212: [V212](../../topics/es/diag-monster-spawn.md).
+
+[Impacto V214 (opcional)](../../impact/topics/dungeon-archmonster.json).

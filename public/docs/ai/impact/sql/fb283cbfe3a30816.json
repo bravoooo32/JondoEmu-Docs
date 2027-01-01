@@ -1,0 +1,1 @@
+{"name":"guildraidclaims","occurrences":[["CREATE","Jondo.Unity.Server/Managers/GuildRaidRewards.cs",49,false,"CREATE TABLE IF NOT EXISTS GuildRaidClaims"],["SELECT","Jondo.Unity.Server/Managers/GuildRaidRewards.cs",107,false,"FROM GuildRaidClaims"],["INSERT","Jondo.Unity.Server/Managers/GuildRaidRewards.cs",160,false,"INSERT OR IGNORE INTO GuildRaidClaims"]]}

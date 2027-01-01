@@ -1,0 +1,1 @@
+{"name":"wakfuchesttabs","occurrences":[["CREATE","Jondo.Wakfu.Server/Items/AccountChest.cs",32,false,"CREATE TABLE IF NOT EXISTS WakfuChestTabs"],["SELECT","Jondo.Wakfu.Server/Items/AccountChest.cs",40,false,"FROM WakfuChestTabs"],["INSERT","Jondo.Wakfu.Server/Items/AccountChest.cs",58,false,"INSERT OR REPLACE INTO WakfuChestTabs"]]}

@@ -1,0 +1,1 @@
+{"name":"accountpermanentdeathwarnings","occurrences":[["CREATE","Jondo.Unity.Server/Managers/ContactBook.cs",245,false,"CREATE TABLE IF NOT EXISTS AccountPermanentDeathWarnings"]]}

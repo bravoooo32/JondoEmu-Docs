@@ -1,0 +1,1 @@
+{"name":"wakfuraretimers","occurrences":[["CREATE","Jondo.Wakfu.Server/Nations/SqliteLands.cs",76,false,"CREATE TABLE IF NOT EXISTS WakfuRareTimers"],["SELECT","Jondo.Wakfu.Server/Nations/SqliteLands.cs",101,false,"FROM WakfuRareTimers"],["INSERT","Jondo.Wakfu.Server/Nations/SqliteLands.cs",146,false,"INSERT INTO WakfuRareTimers"]]}

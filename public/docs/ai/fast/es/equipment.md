@@ -13,3 +13,5 @@ Pruebas candidatas no ejecutadas:
 Datos: world.db: CharacterItems.
 
 Guía detallada V212: [V212](../../topics/es/flow-equipment.md).
+
+[Impacto V214 (opcional)](../../impact/topics/equipment.json).

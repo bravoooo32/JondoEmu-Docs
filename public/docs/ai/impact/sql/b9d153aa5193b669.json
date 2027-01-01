@@ -1,0 +1,1 @@
+{"name":"externaldata","occurrences":[["INSERT","Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",145,true,"INSERT INTO ExternalData"],["DELETE","Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",147,true,"DELETE FROM ExternalData"],["CREATE","Jondo.Unity.Server.Tests/ServerIdMigrationTests.cs",217,true,"CREATE TABLE ExternalData"]]}

@@ -1,0 +1,1 @@
+{"name":"dofus2notices","occurrences":[["CREATE","Jondo.Unity.Server/Dofus2/Dofus2Notices.cs",47,false,"CREATE TABLE IF NOT EXISTS Dofus2Notices"],["SELECT","Jondo.Unity.Server/Dofus2/Dofus2Notices.cs",58,false,"FROM Dofus2Notices"],["INSERT","Jondo.Unity.Server/Dofus2/Dofus2Notices.cs",70,false,"INSERT INTO Dofus2Notices"]]}

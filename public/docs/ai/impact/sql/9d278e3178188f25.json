@@ -1,0 +1,1 @@
+{"name":"guildhallchoices","occurrences":[["SELECT","Jondo.Unity.Server/Managers/GuildHalls.cs",89,false,"FROM GuildHallChoices"],["INSERT","Jondo.Unity.Server/Managers/GuildHalls.cs",119,false,"INSERT INTO GuildHallChoices"],["CREATE","Jondo.Unity.Server/Managers/GuildStore.cs",227,false,"CREATE TABLE IF NOT EXISTS GuildHallChoices"]]}

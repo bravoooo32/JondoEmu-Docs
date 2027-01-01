@@ -1,0 +1,1 @@
+{"name":"wakfucopiedbuilds","occurrences":[["CREATE","Jondo.Wakfu.Server/Builds/SqliteBuilds.cs",29,false,"CREATE TABLE IF NOT EXISTS WakfuCopiedBuilds"],["INSERT","Jondo.Wakfu.Server/Builds/SqliteBuilds.cs",106,false,"INSERT OR IGNORE INTO WakfuCopiedBuilds"]]}

@@ -1,0 +1,1 @@
+{"name":"dofus2ordersleft","occurrences":[["INSERT","Jondo.Unity.Server/Dofus2/Dofus2AlignOrders.cs",28,false,"INSERT OR REPLACE INTO Dofus2OrdersLeft"],["SELECT","Jondo.Unity.Server/Dofus2/Dofus2AlignOrders.cs",42,false,"FROM Dofus2OrdersLeft"],["CREATE","Jondo.Unity.Server/Dofus2/Dofus2AlignOrders.cs",48,false,"CREATE TABLE IF NOT EXISTS Dofus2OrdersLeft"]]}

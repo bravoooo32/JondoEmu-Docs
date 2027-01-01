@@ -13,3 +13,5 @@ Pruebas candidatas no ejecutadas:
 Datos: content/interactives/floor_passages.json; datos/floor_passages_worldgraph_2.73.json; datos/map_walkable_cells.json.
 
 Guía detallada V212: [V212](../../topics/es/debug-world.md).
+
+[Impacto V214 (opcional)](../../impact/topics/floor-passage.json).

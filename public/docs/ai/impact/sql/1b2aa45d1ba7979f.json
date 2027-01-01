@@ -1,0 +1,1 @@
+{"name":"bankaccountsbyserver","occurrences":[["CREATE","Jondo.Unity.Server/Managers/Bank.cs",203,false,"CREATE TABLE BankAccountsByServer"],["INSERT","Jondo.Unity.Server/Managers/Bank.cs",208,false,"INSERT INTO BankAccountsByServer"],["ALTER","Jondo.Unity.Server/Managers/Bank.cs",211,false,"ALTER TABLE BankAccountsByServer"]]}

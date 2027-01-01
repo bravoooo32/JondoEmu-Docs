@@ -11,3 +11,5 @@ Candidate tests not run:
 - Jondo.Unity.Server.Tests/MapPresenceServiceTests.cs:145 — `public void Map_snapshot_excludes_fighters_spectators_inactive_sessions_and_other_maps_without_using_ambient_owner(`
 
 V212 detailed guide: [V212](../../topics/en/diag-player-presence.md).
+
+[V214 impact (optional)](../../impact/topics/player-presence.json).

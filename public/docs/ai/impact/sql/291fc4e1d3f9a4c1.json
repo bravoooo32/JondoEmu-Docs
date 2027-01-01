@@ -1,0 +1,1 @@
+{"name":"wakfueconomy","occurrences":[["CREATE","Jondo.Wakfu.Server/Nations/SqliteNations.cs",112,false,"CREATE TABLE IF NOT EXISTS WakfuEconomy"],["INSERT","Jondo.Wakfu.Server/Nations/SqliteNations.cs",214,false,"INSERT INTO WakfuEconomy"],["SELECT","Jondo.Wakfu.Server/Nations/SqliteNations.cs",218,false,"FROM WakfuEconomy"]]}

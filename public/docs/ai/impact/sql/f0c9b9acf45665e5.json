@@ -1,0 +1,1 @@
+{"name":"charactercardsettings","occurrences":[["CREATE","Jondo.Unity.Server/Managers/PlayerCardPrivacy.cs",15,false,"CREATE TABLE IF NOT EXISTS CharacterCardSettings"],["SELECT","Jondo.Unity.Server/Managers/PlayerCardPrivacy.cs",55,false,"FROM CharacterCardSettings"],["INSERT","Jondo.Unity.Server/Managers/PlayerCardPrivacy.cs",64,false,"INSERT INTO CharacterCardSettings"]]}

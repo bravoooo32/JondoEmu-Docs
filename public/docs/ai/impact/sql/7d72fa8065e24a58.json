@@ -1,0 +1,1 @@
+{"name":"jail","occurrences":[["CREATE","Jondo.Unity.Server/Managers/Jail.cs",81,false,"CREATE TABLE IF NOT EXISTS Jail"],["SELECT","Jondo.Unity.Server/Managers/Jail.cs",93,false,"FROM Jail"],["INSERT","Jondo.Unity.Server/Managers/Jail.cs",393,false,"INSERT OR REPLACE INTO Jail"],["DELETE","Jondo.Unity.Server/Managers/Jail.cs",417,false,"DELETE FROM Jail"]]}

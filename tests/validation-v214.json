@@ -1,0 +1,12 @@
+{
+  "method_records": 51696,
+  "name_records": 51696,
+  "reciprocal_relationships": 135005,
+  "sql_candidates_in_methods": 3063,
+  "json_candidates_in_methods": 561,
+  "topic_roots": 28,
+  "source_files_bounds_checked": 3187,
+  "explicit_callsite_checks": 5,
+  "status": "passed",
+  "warning": "Location/graph integrity only, not a new compiler or game test."
+}

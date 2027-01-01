@@ -1,0 +1,1 @@
+{"name":"characterornaments36","occurrences":[["CREATE","Jondo.Unity.Server/Managers/EarnedWardrobe.cs",34,false,"CREATE TABLE IF NOT EXISTS CharacterOrnaments36"],["INSERT","Jondo.Unity.Server/Managers/EarnedWardrobe.cs",37,false,"INSERT OR IGNORE INTO CharacterOrnaments36"],["SELECT","Jondo.Unity.Server/Managers/EarnedWardrobe.cs",91,false,"FROM CharacterOrnaments36"]]}

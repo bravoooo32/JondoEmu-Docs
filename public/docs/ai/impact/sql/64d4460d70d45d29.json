@@ -1,0 +1,1 @@
+{"name":"accountveteranrewards","occurrences":[["INSERT","Jondo.Unity.Server/Managers/VeteranRewards.cs",102,false,"INSERT OR IGNORE INTO AccountVeteranRewards"],["SELECT","Jondo.Unity.Server/Managers/VeteranRewards.cs",122,false,"FROM AccountVeteranRewards"],["CREATE","Jondo.Unity.Server/Managers/VeteranRewards.cs",146,false,"CREATE TABLE IF NOT EXISTS AccountVeteranRewards"]]}

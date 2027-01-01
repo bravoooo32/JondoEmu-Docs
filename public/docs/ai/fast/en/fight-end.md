@@ -11,3 +11,5 @@ Candidate tests not run:
 - Jondo.Unity.Tests/Combat/FightEndTests.cs:92 — `public async Task A_fight_lost_in_the_bots_turn_waits_for_the_client_to_play_it()`
 
 V212 detailed guide: [V212](../../topics/en/diag-fight-end.md).
+
+[V214 impact (optional)](../../impact/topics/fight-end.json).

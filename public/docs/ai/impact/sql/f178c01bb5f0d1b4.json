@@ -1,0 +1,1 @@
+{"name":"guildnotices","occurrences":[["CREATE","Jondo.Unity.Server/Managers/GuildStore.cs",309,false,"CREATE TABLE IF NOT EXISTS GuildNotices"],["SELECT","Jondo.Unity.Server/Managers/GuildStore.cs",803,false,"FROM GuildNotices"],["INSERT","Jondo.Unity.Server/Managers/GuildStore.cs",817,false,"INSERT INTO GuildNotices"]]}

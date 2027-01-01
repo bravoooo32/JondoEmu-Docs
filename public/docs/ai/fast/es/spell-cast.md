@@ -14,3 +14,5 @@ Pruebas candidatas no ejecutadas:
 Datos: world.db: SpellLevels, Spells.
 
 Guía detallada V212: [V212](../../topics/es/diag-spell.md).
+
+[Impacto V214 (opcional)](../../impact/topics/spell-cast.json).

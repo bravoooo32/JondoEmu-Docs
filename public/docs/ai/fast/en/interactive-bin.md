@@ -14,3 +14,5 @@ Candidate tests not run:
 Data: datos/interactive_elements.json; datos/tipos_interactivos_3.6.10.10.json; world.db: StorageItems.
 
 V212 detailed guide: [V212](../../topics/en/debug-world.md).
+
+[V214 impact (optional)](../../impact/topics/interactive-bin.json).

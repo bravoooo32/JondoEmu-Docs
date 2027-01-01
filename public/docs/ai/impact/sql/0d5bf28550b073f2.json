@@ -1,0 +1,1 @@
+{"name":"characterexpeditionloot","occurrences":[["INSERT","Jondo.Unity.Server/Managers/Expeditions.cs",325,false,"INSERT INTO CharacterExpeditionLoot"],["CREATE","Jondo.Unity.Server/Managers/Expeditions.cs",340,false,"CREATE TABLE IF NOT EXISTS CharacterExpeditionLoot"]]}

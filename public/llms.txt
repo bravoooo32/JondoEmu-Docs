@@ -1,8 +1,9 @@
-# JondoEmu Docs — V213
+# JondoEmu Docs — V214
 Independent documentation. Source commit: 41ae9815d52d44d9ccd346810010acb5da96aea5.
 Source: https://github.com/Keka-Bron/JondoEmu/tree/41ae9815d52d44d9ccd346810010acb5da96aea5
 1. Read ONE fast index: [FR](docs/ai/fast-index-fr.md), [EN](docs/ai/fast-index-en.md), [ES](docs/ai/fast-index-es.md), or [JSON](docs/ai/fast-routes-v213.json).
 2. Open one matching card. Its path:line references point to the source commit above; verify the exact code, data and tests. Do not load full files unless necessary.
-3. No match/insufficient evidence: use [V212 FR](docs/ai/functional-fr.md), [EN](docs/ai/functional-en.md), [ES](docs/ai/functional-es.md) or [method index](docs/ai/routes/README.md).
+3. For change/impact only, read [V214 dependency routing](docs/ai/impact/README.md) or one topic at docs/ai/impact/topics/ROUTE-ID.json. Filter method shards to exact IDs; static relationships, no runtime guarantee.
+4. No match/insufficient evidence: use [V212 FR](docs/ai/functional-fr.md), [EN](docs/ai/functional-en.md), [ES](docs/ai/functional-es.md) or [method index](docs/ai/routes/README.md).
 [Copy prompts](docs/how-to-use-ai.html) · [Fast search](docs/fast-router-v213.html)
 Distinguish verified facts from hypotheses; no guaranteed token savings, no runtime tests of cards.

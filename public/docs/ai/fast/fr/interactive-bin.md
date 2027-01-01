@@ -14,3 +14,5 @@ Tests candidats non exécutés:
 Données: datos/interactive_elements.json; datos/tipos_interactivos_3.6.10.10.json; world.db: StorageItems.
 
 Guide détaillé V212: [V212](../../topics/fr/debug-world.md).
+
+[Impact V214 (optionnel)](../../impact/topics/interactive-bin.json).

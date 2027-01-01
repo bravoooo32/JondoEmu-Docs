@@ -1,0 +1,1 @@
+{"name":"wakfuplayed","occurrences":[["CREATE","Jondo.Wakfu.Server/Characters/SqliteCharacters.cs",39,false,"CREATE TABLE IF NOT EXISTS WakfuPlayed"],["SELECT","Jondo.Wakfu.Server/Characters/SqliteCharacters.cs",55,false,"FROM WakfuPlayed"],["INSERT","Jondo.Wakfu.Server/Characters/SqliteCharacters.cs",64,false,"INSERT INTO WakfuPlayed"]]}

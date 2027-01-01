@@ -14,3 +14,5 @@ Candidate tests not run:
 Data: content/world/dungeon_exits.json; content/npcs/spawns.json; content/npcs/dialogues.json; world.db: NpcTemplates, NpcSpawns.
 
 V212 detailed guide: [V212](../../topics/en/diag-npc-visibility.md).
+
+[V214 impact (optional)](../../impact/topics/dungeon-exit-npc.json).

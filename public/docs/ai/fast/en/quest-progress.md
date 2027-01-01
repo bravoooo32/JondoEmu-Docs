@@ -13,3 +13,5 @@ Candidate tests not run:
 Data: content/quests/objectives.json; world.db: CharacterQuests.
 
 V212 detailed guide: [V212](../../topics/en/diag-quest-stuck.md).
+
+[V214 impact (optional)](../../impact/topics/quest-progress.json).

@@ -1,0 +1,1 @@
+{"name":"wakfuaccountrewards","occurrences":[["CREATE","Jondo.Wakfu.Server/Quests/QuestLog.cs",91,false,"CREATE TABLE IF NOT EXISTS WakfuAccountRewards"],["SELECT","Jondo.Wakfu.Server/Quests/QuestLog.cs",119,false,"FROM WakfuAccountRewards"],["INSERT","Jondo.Wakfu.Server/Quests/QuestLog.cs",135,false,"INSERT OR IGNORE INTO WakfuAccountRewards"]]}

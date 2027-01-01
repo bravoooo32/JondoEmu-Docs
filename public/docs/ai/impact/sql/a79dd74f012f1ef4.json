@@ -1,0 +1,1 @@
+{"name":"shopgiftcodeclaims","occurrences":[["CREATE","Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs",65,false,"CREATE TABLE IF NOT EXISTS ShopGiftCodeClaims"],["SELECT","Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs",153,false,"FROM ShopGiftCodeClaims"],["INSERT","Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs",189,false,"INSERT INTO ShopGiftCodeClaims"]]}

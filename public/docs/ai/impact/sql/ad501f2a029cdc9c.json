@@ -1,0 +1,1 @@
+{"name":"titanmembers","occurrences":[["CREATE","Jondo.Unity.Server/Managers/GargandiasWeek.cs",74,false,"CREATE TABLE IF NOT EXISTS TitanMembers"],["INSERT","Jondo.Unity.Server/Managers/GargandiasWeek.cs",86,false,"INSERT OR IGNORE INTO TitanMembers"],["SELECT","Jondo.Unity.Server/Managers/GargandiasWeek.cs",121,false,"FROM TitanMembers"]]}

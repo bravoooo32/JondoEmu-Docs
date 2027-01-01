@@ -1,0 +1,1 @@
+{"name":"guildmissionrerolls","occurrences":[["INSERT","Jondo.Unity.Server/Managers/GuildMissions.cs",265,false,"INSERT OR IGNORE INTO GuildMissionRerolls"],["SELECT","Jondo.Unity.Server/Managers/GuildMissions.cs",325,false,"FROM GuildMissionRerolls"],["CREATE","Jondo.Unity.Server/Managers/GuildStore.cs",202,false,"CREATE TABLE IF NOT EXISTS GuildMissionRerolls"]]}

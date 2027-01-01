@@ -1,0 +1,1 @@
+{"name":"housesbycopy","occurrences":[["CREATE","Jondo.Unity.Server/Managers/HouseStore.cs",217,false,"CREATE TABLE HousesByCopy"],["INSERT","Jondo.Unity.Server/Managers/HouseStore.cs",228,false,"INSERT INTO HousesByCopy"],["ALTER","Jondo.Unity.Server/Managers/HouseStore.cs",231,false,"ALTER TABLE HousesByCopy"]]}

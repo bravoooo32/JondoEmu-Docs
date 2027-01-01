@@ -1,0 +1,1 @@
+{"name":"wakfuogrest","occurrences":[["INSERT","Jondo.Wakfu.Server/Ladders/SqliteFeats.Ogrest.cs",15,false,"INSERT INTO WakfuOgrest"],["SELECT","Jondo.Wakfu.Server/Ladders/SqliteFeats.Ogrest.cs",29,false,"FROM WakfuOgrest"],["CREATE","Jondo.Wakfu.Server/Ladders/SqliteFeats.cs",16,false,"CREATE TABLE IF NOT EXISTS WakfuOgrest"]]}
