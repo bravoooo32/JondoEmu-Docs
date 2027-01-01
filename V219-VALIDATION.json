@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "sourceAnchorChecks": 27,
+  "relativeLinksChecked": 124,
+  "routes": 24,
+  "inheritedRoutes": 23,
+  "newLocalizedCards": 3,
+  "silentGuards": 5,
+  "staticRoutingFixtures": [
+    {
+      "query": "we cant participate with the max for kamas guilde",
+      "expected": "diag-guild-contribution",
+      "actual": "diag-guild-contribution"
+    },
+    {
+      "query": "Dofus 3.6: contribution de kamas de guilde MAX ne fonctionne pas",
+      "expected": "diag-guild-contribution",
+      "actual": "diag-guild-contribution"
+    },
+    {
+      "query": "Guild donation, max contribution confirmation does nothing",
+      "expected": "diag-guild-contribution",
+      "actual": "diag-guild-contribution"
+    },
+    {
+      "query": "Aportación de gremio: confirmar no hace nada",
+      "expected": "diag-guild-contribution",
+      "actual": "diag-guild-contribution"
+    },
+    {
+      "query": "GuildContributionRequest ContributionCount",
+      "expected": "diag-guild-contribution",
+      "actual": "diag-guild-contribution"
+    },
+    {
+      "query": "missing_mapping protocole 3.8",
+      "expected": "diag-protocol",
+      "actual": "diag-protocol"
+    },
+    {
+      "query": "PNJ absent invisible",
+      "expected": "diag-npc-visibility",
+      "actual": "diag-npc-visibility"
+    },
+    {
+      "query": "taux de drop objet ne tombe pas",
+      "expected": "diag-loot",
+      "actual": "diag-loot"
+    },
+    {
+      "query": "an unknown topic xyz",
+      "expected": "null",
+      "actual": null
+    }
+  ],
+  "utf8Bytes": {
+    "fr": {
+      "index": 5555,
+      "card": 7978
+    },
+    "en": {
+      "index": 4780,
+      "card": 7661
+    },
+    "es": {
+      "index": 5034,
+      "card": 7815
+    }
+  },
+  "doesNotMeasure": "C# build/tests, live game, actual AI consumption or token savings"
+}

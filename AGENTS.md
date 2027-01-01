@@ -15,3 +15,6 @@ For persistence diagnostics and proposed SQL, open [one SQL table card](public/d
 
 ## V218 spell effects and mod routing
 For a spell or effect feature, use [the V218 effect atlas](public/docs/ai/effects-v218/index-en.md) (FR/ES equivalents); one exact EffectId card or [custom spell route](public/docs/ai/effects-v218/mod-en.md). The classifier is not exhaustive implementation proof. Inspect source, public mod capabilities, grant/authorization, client and cache before writing.
+
+## V219 symptom routing and silent returns
+Start with [V219 FR](public/docs/ai/debug-v219/index-fr.md), [EN](public/docs/ai/debug-v219/index-en.md) or [ES](public/docs/ai/debug-v219/index-es.md). Select one card; prefer the specific guild contribution MAX symptom over generic protocol. The new [catalogue](public/docs/ai/debug-v219/silent-rejects.json) contains five source-checked silent returns, not an exhaustive audit. Never infer runtime behavior from guards alone.

@@ -1,0 +1,1131 @@
+{
+  "version": "V219",
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "profile": "default",
+  "routingRule": "Specific guild contribution intent takes precedence over generic diag-protocol, loot or validation; match phrases in any language, choose one card. Inherited routes point to unmodified V216 cards.",
+  "routes": [
+    {
+      "id": "diag-guild-contribution",
+      "kind": "diagnostic",
+      "title": {
+        "fr": "Contribution de kamas de guilde : MAX / validation sans effet",
+        "en": "Guild kamas contribution: MAX / confirmation does nothing",
+        "es": "Aportación de kamas al gremio: MAX / confirmar no hace nada"
+      },
+      "keywords": {
+        "fr": [
+          "contribution de guilde",
+          "contribution de kamas",
+          "kamas guilde",
+          "kamas de guilde",
+          "don de guilde",
+          "don multiple",
+          "contribution max",
+          "max guilde",
+          "max ne fonctionne pas",
+          "valider sans effet",
+          "contributions restantes",
+          "GuildContributionRequest",
+          "ContributionCount",
+          "ContributeAsync"
+        ],
+        "en": [
+          "guild contribution",
+          "guild kamas",
+          "kamas guild",
+          "guild donation",
+          "max contribution",
+          "maximum contribution",
+          "batch donation",
+          "confirm does nothing",
+          "participate with the max",
+          "GuildContributionRequest",
+          "ContributionCount",
+          "ContributeAsync"
+        ],
+        "es": [
+          "aportación de gremio",
+          "aportacion de gremio",
+          "kamas de gremio",
+          "donación de gremio",
+          "aportación máxima",
+          "contribución máxima",
+          "max gremio",
+          "confirmar no hace nada",
+          "GuildContributionRequest",
+          "ContributionCount",
+          "ContributeAsync"
+        ]
+      },
+      "cards": {
+        "fr": "fr/diag-guild-contribution.md",
+        "en": "en/diag-guild-contribution.md",
+        "es": "es/diag-guild-contribution.md"
+      },
+      "cardJson": "cards/diag-guild-contribution.json",
+      "silentRejects": "silent-rejects.json",
+      "priority": "specialized",
+      "status": "source-reviewed-runtime-unverified"
+    },
+    {
+      "id": "flow-monster-spawn",
+      "kind": "mechanism",
+      "title": {
+        "fr": "Génération et repeuplement des monstres",
+        "en": "Monster generation and replenishment",
+        "es": "Generación y reposición de monstruos"
+      },
+      "keywords": {
+        "fr": [
+          "monstre",
+          "astrub",
+          "spawn",
+          "groupe",
+          "sous-zone",
+          "respawn",
+          "apparition",
+          "mapmob",
+          "monstres",
+          "groupes"
+        ],
+        "en": [
+          "monster",
+          "spawn",
+          "subarea",
+          "respawn",
+          "group",
+          "astrub"
+        ],
+        "es": [
+          "monstruo",
+          "subzona",
+          "grupo",
+          "aparición",
+          "reaparición",
+          "astrub"
+        ]
+      },
+      "cards": {
+        "fr": "../debug-v216/fr/flow-monster-spawn.md",
+        "en": "../debug-v216/en/flow-monster-spawn.md",
+        "es": "../debug-v216/es/flow-monster-spawn.md"
+      },
+      "graph": "../debug-v216/graph/flow-monster-spawn.md",
+      "graphJson": "../debug-v216/graph/flow-monster-spawn.json",
+      "evidenceMapped": 25,
+      "evidenceTotal": 25,
+      "roots": 18
+    },
+    {
+      "id": "flow-map-information",
+      "kind": "mechanism",
+      "title": {
+        "fr": "Chargement de carte et visibilité",
+        "en": "Map loading and visibility",
+        "es": "Carga y visibilidad del mapa"
+      },
+      "keywords": {
+        "fr": [
+          "carte",
+          "map",
+          "acteur",
+          "visibilité",
+          "chargement",
+          "pnj",
+          "map information",
+          "cartes",
+          "acteurs"
+        ],
+        "en": [
+          "map",
+          "actor",
+          "visibility",
+          "loading",
+          "npc"
+        ],
+        "es": [
+          "mapa",
+          "actor",
+          "visibilidad",
+          "carga",
+          "pnj"
+        ]
+      },
+      "cards": {
+        "fr": "../debug-v216/fr/flow-map-information.md",
+        "en": "../debug-v216/en/flow-map-information.md",
+        "es": "../debug-v216/es/flow-map-information.md"
+      },
+      "graph": "../debug-v216/graph/flow-map-information.md",
+      "graphJson": "../debug-v216/graph/flow-map-information.json",
+      "evidenceMapped": 13,
+      "evidenceTotal": 13,
+      "roots": 9
+    },
+    {
+      "id": "flow-fight-rewards",
+      "kind": "mechanism",
+      "title": {
+        "fr": "Butin et récompenses de combat",
+        "en": "Combat loot and rewards",
+        "es": "Botín y recompensas de combate"
+      },
+      "keywords": {
+        "fr": [
+          "drop",
+          "butin",
+          "prospection",
+          "xp",
+          "kamas",
+          "récompense",
+          "grade",
+          "loot",
+          "drops",
+          "récompenses"
+        ],
+        "en": [
+          "drop",
+          "loot",
+          "prospecting",
+          "xp",
+          "kamas",
+          "reward",
+          "grade"
+        ],
+        "es": [
+          "botín",
+          "drop",
+          "prospección",
+          "xp",
+          "kamas",
+          "recompensa",
+          "grado"
+        ]
+      },
+      "cards": {
+        "fr": "../debug-v216/fr/flow-fight-rewards.md",
+        "en": "../debug-v216/en/flow-fight-rewards.md",
+        "es": "../debug-v216/es/flow-fight-rewards.md"
+      },
+      "graph": "../debug-v216/graph/flow-fight-rewards.md",
+      "graphJson": "../debug-v216/graph/flow-fight-rewards.json",
+      "evidenceMapped": 26,
+      "evidenceTotal": 26,
+      "roots": 16
+    },
+    {
+      "id": "flow-equipment",
+      "kind": "mechanism",
+      "title": {
+        "fr": "Équiper un objet et synchroniser l’inventaire",
+        "en": "Equipping an item and syncing inventory",
+        "es": "Equipar un objeto y sincronizar inventario"
+      },
+      "keywords": {
+        "fr": [
+          "inventaire",
+          "équipement",
+          "stuff",
+          "objet",
+          "amulette",
+          "position",
+          "uid",
+          "objets",
+          "équipements"
+        ],
+        "en": [
+          "inventory",
+          "equipment",
+          "equip",
+          "item",
+          "amulet",
+          "slot",
+          "uid"
+        ],
+        "es": [
+          "inventario",
+          "equipo",
+          "equipar",
+          "objeto",
+          "amuleto",
+          "uid"
+        ]
+      },
+      "cards": {
+        "fr": "../debug-v216/fr/flow-equipment.md",
+        "en": "../debug-v216/en/flow-equipment.md",
+        "es": "../debug-v216/es/flow-equipment.md"
+      },
+      "graph": "../debug-v216/graph/flow-equipment.md",
+      "graphJson": "../debug-v216/graph/flow-equipment.json",
+      "evidenceMapped": 19,
+      "evidenceTotal": 19,
+      "roots": 8
+    },
+    {
+      "id": "flow-quest-progress",
+      "kind": "mechanism",
+      "title": {
+        "fr": "Progression et validation des quêtes",
+        "en": "Quest progress and validation",
+        "es": "Progreso y validación de misiones"
+      },
+      "keywords": {
+        "fr": [
+          "quête",
+          "objectif",
+          "journal",
+          "étape",
+          "validation",
+          "pnj",
+          "quêtes",
+          "objectifs"
+        ],
+        "en": [
+          "quest",
+          "objective",
+          "journal",
+          "step",
+          "validation",
+          "npc"
+        ],
+        "es": [
+          "misión",
+          "objetivo",
+          "diario",
+          "etapa",
+          "validación",
+          "pnj"
+        ]
+      },
+      "cards": {
+        "fr": "../debug-v216/fr/flow-quest-progress.md",
+        "en": "../debug-v216/en/flow-quest-progress.md",
+        "es": "../debug-v216/es/flow-quest-progress.md"
+      },
+      "graph": "../debug-v216/graph/flow-quest-progress.md",
+      "graphJson": "../debug-v216/graph/flow-quest-progress.json",
+      "evidenceMapped": 15,
+      "evidenceTotal": 15,
+      "roots": 13
+    },
+    {
+      "id": "diag-monster-spawn",
+      "kind": "diagnostic",
+      "title": {
+        "fr": "Monstres inattendus, absents ou mal placés",
+        "en": "Unexpected, missing or misplaced monsters",
+        "es": "Monstruos inesperados, ausentes o mal ubicados"
+      },
+      "keywords": {
+        "fr": [
+          "astrub",
+          "monstre",
+          "monstres",
+          "mob",
+          "mobs",
+          "spawn",
+          "respawn",
+          "mauvaise zone",
+          "apparition",
+          "élémentaire du temps",
+          "égouts",
+          "monstre absent",
+          "monstres qui ne sont pas censés être là"
+        ],
+        "en": [
+          "astrub",
+          "monster",
+          "monsters",
+          "mob",
+          "mobs",
+          "spawn",
+          "respawn",
+          "wrong area",
+          "wrong zone",
+          "time elemental",
+          "sewers",
+          "missing monsters"
+        ],
+        "es": [
+          "astrub",
+          "monstruo",
+          "monstruos",
+          "mob",
+          "mobs",
+          "spawn",
+          "respawn",
+          "zona incorrecta",
+          "zona equivocada",
+          "elementales del tiempo",
+          "alcantarillas",
+          "monstruo ausente"
+        ]
+      },
+      "cards": {
+        "fr": "../debug-v216/fr/diag-monster-spawn.md",
+        "en": "../debug-v216/en/diag-monster-spawn.md",
+        "es": "../debug-v216/es/diag-monster-spawn.md"
+      },
+      "graph": "../debug-v216/graph/diag-monster-spawn.md",
+      "graphJson": "../debug-v216/graph/diag-monster-spawn.json",
+      "evidenceMapped": 19,
+      "evidenceTotal": 21,
+      "roots": 16
+    },
+    {
+      "id": "diag-npc-visibility",
+      "kind": "diagnostic",
+      "title": {
+        "fr": "PNJ absent, invisible ou inaccessible",
+        "en": "Missing, invisible or inaccessible NPC",
+        "es": "PNJ ausente, invisible o inaccesible"
+      },
+      "keywords": {
+        "fr": [
+          "pnj",
+          "npc",
+          "pnj absent",
+          "pnj invisible",
+          "dialogue",
+          "gardien",
+          "quête invisible"
+        ],
+        "en": [
+          "npc",
+          "missing npc",
+          "invisible npc",
+          "dialogue",
+          "guardian",
+          "quest npc"
+        ],
+        "es": [
+          "pnj",
+          "npc",
+          "pnj ausente",
+          "pnj invisible",
+          "diálogo",
+          "guardián"
+        ]
+      },
+      "cards": {
+        "fr": "../debug-v216/fr/diag-npc-visibility.md",
+        "en": "../debug-v216/en/diag-npc-visibility.md",
+        "es": "../debug-v216/es/diag-npc-visibility.md"
+      },
+      "graph": "../debug-v216/graph/diag-npc-visibility.md",
+      "graphJson": "../debug-v216/graph/diag-npc-visibility.json",
+      "evidenceMapped": 7,
+      "evidenceTotal": 7,
+      "roots": 7
+    },
+    {
+      "id": "diag-quest-stuck",
+      "kind": "diagnostic",
+      "title": {
+        "fr": "Quête bloquée ou objectif non validé",
+        "en": "Stuck quest or objective not credited",
+        "es": "Misión bloqueada u objetivo no validado"
+      },
+      "keywords": {
+        "fr": [
+          "quête",
+          "quetes",
+          "quête bloquée",
+          "objectif",
+          "validation",
+          "journal",
+          "étape",
+          "quest objective"
+        ],
+        "en": [
+          "quest",
+          "stuck quest",
+          "objective",
+          "quest objective",
+          "journal",
+          "step",
+          "not credited"
+        ],
+        "es": [
+          "misión",
+          "misiones",
+          "misión bloqueada",
+          "objetivo",
+          "validación",
+          "diario",
+          "etapa"
+        ]
+      },
+      "cards": {
+        "fr": "../debug-v216/fr/diag-quest-stuck.md",
+        "en": "../debug-v216/en/diag-quest-stuck.md",
+        "es": "../debug-v216/es/diag-quest-stuck.md"
+      },
+      "graph": "../debug-v216/graph/diag-quest-stuck.md",
+      "graphJson": "../debug-v216/graph/diag-quest-stuck.json",
+      "evidenceMapped": 7,
+      "evidenceTotal": 7,
+      "roots": 6
+    },
+    {
+      "id": "diag-loot",
+      "kind": "diagnostic",
+      "title": {
+        "fr": "Drop absent, taux inattendu ou mauvais receveur",
+        "en": "Missing loot, unexpected rate or wrong recipient",
+        "es": "Botín ausente, tasa inesperada o receptor incorrecto"
+      },
+      "keywords": {
+        "fr": [
+          "drop",
+          "drops",
+          "butin",
+          "loot",
+          "prospection",
+          "taux de drop",
+          "objet ne tombe pas",
+          "récompense",
+          "bestiaire"
+        ],
+        "en": [
+          "loot",
+          "drop",
+          "drops",
+          "prospecting",
+          "drop rate",
+          "missing loot",
+          "reward",
+          "bestiary"
+        ],
+        "es": [
+          "botín",
+          "drop",
+          "drops",
+          "prospección",
+          "tasa de drop",
+          "recompensa",
+          "bestiario"
+        ]
+      },
+      "cards": {
+        "fr": "../debug-v216/fr/diag-loot.md",
+        "en": "../debug-v216/en/diag-loot.md",
+        "es": "../debug-v216/es/diag-loot.md"
+      },
+      "graph": "../debug-v216/graph/diag-loot.md",
+      "graphJson": "../debug-v216/graph/diag-loot.json",
+      "evidenceMapped": 9,
+      "evidenceTotal": 10,
+      "roots": 8
+    },
+    {
+      "id": "diag-spell",
+      "kind": "diagnostic",
+      "title": {
+        "fr": "Sort refusé, dégâts ou effet incorrect",
+        "en": "Spell refused, wrong damage or effect",
+        "es": "Hechizo rechazado, daño o efecto incorrecto"
+      },
+      "keywords": {
+        "fr": [
+          "sort",
+          "sorts",
+          "effet",
+          "dégâts",
+          "pa",
+          "portée",
+          "sort refusé",
+          "sort bug",
+          "spell",
+          "critique"
+        ],
+        "en": [
+          "spell",
+          "cast",
+          "damage",
+          "effect",
+          "ap cost",
+          "range",
+          "critical",
+          "wrong damage"
+        ],
+        "es": [
+          "hechizo",
+          "hechizos",
+          "efecto",
+          "daño",
+          "pa",
+          "alcance",
+          "crítico",
+          "lanzamiento"
+        ]
+      },
+      "cards": {
+        "fr": "../debug-v216/fr/diag-spell.md",
+        "en": "../debug-v216/en/diag-spell.md",
+        "es": "../debug-v216/es/diag-spell.md"
+      },
+      "graph": "../debug-v216/graph/diag-spell.md",
+      "graphJson": "../debug-v216/graph/diag-spell.json",
+      "evidenceMapped": 6,
+      "evidenceTotal": 8,
+      "roots": 6
+    },
+    {
+      "id": "diag-player-presence",
+      "kind": "diagnostic",
+      "title": {
+        "fr": "Personnage invisible ou fantôme après changement de carte",
+        "en": "Invisible or ghost player after map change",
+        "es": "Personaje invisible o fantasma tras cambiar de mapa"
+      },
+      "keywords": {
+        "fr": [
+          "personnage invisible",
+          "joueur invisible",
+          "joueur fantôme",
+          "changement de carte",
+          "téléportation",
+          "présence",
+          "instance",
+          "invisible",
+          "map change"
+        ],
+        "en": [
+          "invisible player",
+          "ghost player",
+          "map change",
+          "teleport",
+          "presence",
+          "instance",
+          "invisible character"
+        ],
+        "es": [
+          "personaje invisible",
+          "jugador invisible",
+          "jugador fantasma",
+          "cambio de mapa",
+          "teletransporte",
+          "presencia",
+          "instancia"
+        ]
+      },
+      "cards": {
+        "fr": "../debug-v216/fr/diag-player-presence.md",
+        "en": "../debug-v216/en/diag-player-presence.md",
+        "es": "../debug-v216/es/diag-player-presence.md"
+      },
+      "graph": "../debug-v216/graph/diag-player-presence.md",
+      "graphJson": "../debug-v216/graph/diag-player-presence.json",
+      "evidenceMapped": 6,
+      "evidenceTotal": 6,
+      "roots": 5
+    },
+    {
+      "id": "diag-fight-end",
+      "kind": "diagnostic",
+      "title": {
+        "fr": "Combat bloqué à la fin, écran de résultat absent",
+        "en": "Fight stuck at the end or missing result screen",
+        "es": "Combate bloqueado al final o sin pantalla de resultados"
+      },
+      "keywords": {
+        "fr": [
+          "combat bloqué",
+          "combat ne se termine pas",
+          "fin combat",
+          "écran de résultat",
+          "défaite",
+          "victoire",
+          "combat infinie",
+          "dernier monstre",
+          "fin du combat"
+        ],
+        "en": [
+          "fight stuck",
+          "fight end",
+          "combat stuck",
+          "result screen",
+          "defeat",
+          "victory",
+          "last monster",
+          "fight never ends"
+        ],
+        "es": [
+          "combate bloqueado",
+          "fin combate",
+          "pantalla de resultados",
+          "derrota",
+          "victoria",
+          "último monstruo",
+          "combate no termina"
+        ]
+      },
+      "cards": {
+        "fr": "../debug-v216/fr/diag-fight-end.md",
+        "en": "../debug-v216/en/diag-fight-end.md",
+        "es": "../debug-v216/es/diag-fight-end.md"
+      },
+      "graph": "../debug-v216/graph/diag-fight-end.md",
+      "graphJson": "../debug-v216/graph/diag-fight-end.json",
+      "evidenceMapped": 7,
+      "evidenceTotal": 7,
+      "roots": 2
+    },
+    {
+      "id": "diag-protocol",
+      "kind": "diagnostic",
+      "title": {
+        "fr": "Action qui ne répond pas ou fonctionne uniquement sur une version",
+        "en": "Action unresponsive or works only on one version",
+        "es": "Acción sin respuesta o funciona solo en una versión"
+      },
+      "keywords": {
+        "fr": [
+          "protocole",
+          "protocol",
+          "3.6",
+          "3.8",
+          "message réseau",
+          "paquet",
+          "packet",
+          "missing_mapping",
+          "missing_handler",
+          "action ne répond pas",
+          "incompatibilité",
+          "version"
+        ],
+        "en": [
+          "protocol",
+          "3.6",
+          "3.8",
+          "network message",
+          "packet",
+          "missing_mapping",
+          "missing_handler",
+          "unresponsive action",
+          "incompatible",
+          "version"
+        ],
+        "es": [
+          "protocolo",
+          "3.6",
+          "3.8",
+          "mensaje de red",
+          "paquete",
+          "missing_mapping",
+          "missing_handler",
+          "acción no responde",
+          "incompatibilidad",
+          "versión"
+        ]
+      },
+      "cards": {
+        "fr": "../debug-v216/fr/diag-protocol.md",
+        "en": "../debug-v216/en/diag-protocol.md",
+        "es": "../debug-v216/es/diag-protocol.md"
+      },
+      "graph": "../debug-v216/graph/diag-protocol.md",
+      "graphJson": "../debug-v216/graph/diag-protocol.json",
+      "evidenceMapped": 5,
+      "evidenceTotal": 6,
+      "roots": 5
+    },
+    {
+      "id": "floor-passage",
+      "kind": "fast",
+      "title": {
+        "fr": "Passage au sol / grille",
+        "en": "Floor passage / grate",
+        "es": "Paso de suelo / rejilla"
+      },
+      "keywords": {
+        "fr": [
+          "grille",
+          "trappe",
+          "chute",
+          "passage au sol",
+          "cachot",
+          "104599041"
+        ],
+        "en": [
+          "grate",
+          "trapdoor",
+          "fall",
+          "floor passage",
+          "104599041"
+        ],
+        "es": [
+          "rejilla",
+          "trampilla",
+          "caida",
+          "paso de suelo",
+          "104599041"
+        ]
+      },
+      "cards": {
+        "fr": "../debug-v216/fr/floor-passage.md",
+        "en": "../debug-v216/en/floor-passage.md",
+        "es": "../debug-v216/es/floor-passage.md"
+      },
+      "graph": "../debug-v216/graph/floor-passage.md",
+      "graphJson": "../debug-v216/graph/floor-passage.json",
+      "evidenceMapped": 3,
+      "evidenceTotal": 3,
+      "roots": 3
+    },
+    {
+      "id": "dungeon-exit-npc",
+      "kind": "fast",
+      "title": {
+        "fr": "PNJ de sortie absent",
+        "en": "Missing dungeon exit NPC",
+        "es": "PNJ de salida ausente"
+      },
+      "keywords": {
+        "fr": [
+          "pnj de sortie",
+          "bworkie",
+          "sortie de donjon",
+          "apres le boss",
+          "104334851"
+        ],
+        "en": [
+          "exit npc",
+          "bworkie",
+          "dungeon exit",
+          "after the boss",
+          "104334851"
+        ],
+        "es": [
+          "pnj de salida",
+          "bworky",
+          "salida de mazmorra",
+          "despues del jefe",
+          "104334851"
+        ]
+      },
+      "cards": {
+        "fr": "../debug-v216/fr/dungeon-exit-npc.md",
+        "en": "../debug-v216/en/dungeon-exit-npc.md",
+        "es": "../debug-v216/es/dungeon-exit-npc.md"
+      },
+      "graph": "../debug-v216/graph/dungeon-exit-npc.md",
+      "graphJson": "../debug-v216/graph/dungeon-exit-npc.json",
+      "evidenceMapped": 4,
+      "evidenceTotal": 4,
+      "roots": 4
+    },
+    {
+      "id": "interactive-bin",
+      "kind": "fast",
+      "title": {
+        "fr": "Poubelle / objet non cliquable",
+        "en": "Bin / unclickable object",
+        "es": "Papelera / objeto no interactivo"
+      },
+      "keywords": {
+        "fr": [
+          "poubelle",
+          "frigost",
+          "objet non cliquable",
+          "interactif inactif",
+          "interactif non interactif"
+        ],
+        "en": [
+          "trash bin",
+          "trashbin",
+          "garbage bin",
+          "unclickable object",
+          "interactive object"
+        ],
+        "es": [
+          "papelera",
+          "contenedor de basura",
+          "objeto no interactivo",
+          "interactivo inactivo"
+        ]
+      },
+      "cards": {
+        "fr": "../debug-v216/fr/interactive-bin.md",
+        "en": "../debug-v216/en/interactive-bin.md",
+        "es": "../debug-v216/es/interactive-bin.md"
+      },
+      "graph": "../debug-v216/graph/interactive-bin.md",
+      "graphJson": "../debug-v216/graph/interactive-bin.json",
+      "evidenceMapped": 3,
+      "evidenceTotal": 3,
+      "roots": 3
+    },
+    {
+      "id": "dungeon-archmonster",
+      "kind": "fast",
+      "title": {
+        "fr": "Archimonstre en donjon",
+        "en": "Archmonster in dungeon",
+        "es": "Archimonstruo en mazmorra"
+      },
+      "keywords": {
+        "fr": [
+          "archimonstre",
+          "archmonstre",
+          "koulosse",
+          "monstre rare",
+          "monstres inattendus"
+        ],
+        "en": [
+          "archmonster",
+          "archimonster",
+          "koolich",
+          "rare monster",
+          "unexpected monsters"
+        ],
+        "es": [
+          "archimonstruo",
+          "trankitronko",
+          "monstruo raro",
+          "monstruos inesperados"
+        ]
+      },
+      "cards": {
+        "fr": "../debug-v216/fr/dungeon-archmonster.md",
+        "en": "../debug-v216/en/dungeon-archmonster.md",
+        "es": "../debug-v216/es/dungeon-archmonster.md"
+      },
+      "graph": "../debug-v216/graph/dungeon-archmonster.md",
+      "graphJson": "../debug-v216/graph/dungeon-archmonster.json",
+      "evidenceMapped": 4,
+      "evidenceTotal": 4,
+      "roots": 4
+    },
+    {
+      "id": "loot",
+      "kind": "fast",
+      "title": {
+        "fr": "Butin / drop absent",
+        "en": "Missing loot / drop chance",
+        "es": "Botín / drop ausente"
+      },
+      "keywords": {
+        "fr": [
+          "drop",
+          "butin",
+          "prospection",
+          "taux de drop"
+        ],
+        "en": [
+          "loot",
+          "drop chance",
+          "prospecting",
+          "missing drop"
+        ],
+        "es": [
+          "botin",
+          "drop",
+          "prospeccion",
+          "tasa de caida"
+        ]
+      },
+      "cards": {
+        "fr": "../debug-v216/fr/loot.md",
+        "en": "../debug-v216/en/loot.md",
+        "es": "../debug-v216/es/loot.md"
+      },
+      "graph": "../debug-v216/graph/loot.md",
+      "graphJson": "../debug-v216/graph/loot.json",
+      "evidenceMapped": 3,
+      "evidenceTotal": 3,
+      "roots": 3
+    },
+    {
+      "id": "equipment",
+      "kind": "fast",
+      "title": {
+        "fr": "Équipement refusé / inventaire",
+        "en": "Equipment rejected / inventory",
+        "es": "Equipo rechazado / inventario"
+      },
+      "keywords": {
+        "fr": [
+          "equiper",
+          "equipement",
+          "emplacement",
+          "objet equipe",
+          "inventaire"
+        ],
+        "en": [
+          "equip",
+          "equipment",
+          "item slot",
+          "inventory"
+        ],
+        "es": [
+          "equipar",
+          "equipo",
+          "ranura",
+          "inventario"
+        ]
+      },
+      "cards": {
+        "fr": "../debug-v216/fr/equipment.md",
+        "en": "../debug-v216/en/equipment.md",
+        "es": "../debug-v216/es/equipment.md"
+      },
+      "graph": "../debug-v216/graph/equipment.md",
+      "graphJson": "../debug-v216/graph/equipment.json",
+      "evidenceMapped": 1,
+      "evidenceTotal": 1,
+      "roots": 1
+    },
+    {
+      "id": "quest-progress",
+      "kind": "fast",
+      "title": {
+        "fr": "Objectif de quête bloqué",
+        "en": "Quest objective stuck",
+        "es": "Objetivo de misión bloqueado"
+      },
+      "keywords": {
+        "fr": [
+          "quete",
+          "objectif de quete",
+          "validation objectif"
+        ],
+        "en": [
+          "quest",
+          "quest objective",
+          "quest progress"
+        ],
+        "es": [
+          "mision",
+          "objetivo de mision",
+          "progreso de mision"
+        ]
+      },
+      "cards": {
+        "fr": "../debug-v216/fr/quest-progress.md",
+        "en": "../debug-v216/en/quest-progress.md",
+        "es": "../debug-v216/es/quest-progress.md"
+      },
+      "graph": "../debug-v216/graph/quest-progress.md",
+      "graphJson": "../debug-v216/graph/quest-progress.json",
+      "evidenceMapped": 3,
+      "evidenceTotal": 3,
+      "roots": 3
+    },
+    {
+      "id": "player-presence",
+      "kind": "fast",
+      "title": {
+        "fr": "Personnage fantôme / invisible",
+        "en": "Ghost / invisible player",
+        "es": "Personaje fantasma / invisible"
+      },
+      "keywords": {
+        "fr": [
+          "personnage fantome",
+          "joueur invisible",
+          "personnage invisible",
+          "changement de carte"
+        ],
+        "en": [
+          "ghost player",
+          "invisible player",
+          "map change"
+        ],
+        "es": [
+          "personaje fantasma",
+          "jugador invisible",
+          "cambio de mapa"
+        ]
+      },
+      "cards": {
+        "fr": "../debug-v216/fr/player-presence.md",
+        "en": "../debug-v216/en/player-presence.md",
+        "es": "../debug-v216/es/player-presence.md"
+      },
+      "graph": "../debug-v216/graph/player-presence.md",
+      "graphJson": "../debug-v216/graph/player-presence.json",
+      "evidenceMapped": 3,
+      "evidenceTotal": 3,
+      "roots": 3
+    },
+    {
+      "id": "spell-cast",
+      "kind": "fast",
+      "title": {
+        "fr": "Sort refusé / dégâts incorrects",
+        "en": "Spell rejected / wrong damage",
+        "es": "Hechizo rechazado / daño erróneo"
+      },
+      "keywords": {
+        "fr": [
+          "sort refuse",
+          "sort",
+          "degats",
+          "lancer un sort"
+        ],
+        "en": [
+          "spell cast",
+          "spell",
+          "damage",
+          "cast rejected"
+        ],
+        "es": [
+          "hechizo",
+          "dano",
+          "lanzar hechizo"
+        ]
+      },
+      "cards": {
+        "fr": "../debug-v216/fr/spell-cast.md",
+        "en": "../debug-v216/en/spell-cast.md",
+        "es": "../debug-v216/es/spell-cast.md"
+      },
+      "graph": "../debug-v216/graph/spell-cast.md",
+      "graphJson": "../debug-v216/graph/spell-cast.json",
+      "evidenceMapped": 3,
+      "evidenceTotal": 3,
+      "roots": 3
+    },
+    {
+      "id": "fight-end",
+      "kind": "fast",
+      "title": {
+        "fr": "Combat bloqué à la fin",
+        "en": "Fight stuck at end",
+        "es": "Combate bloqueado al final"
+      },
+      "keywords": {
+        "fr": [
+          "fin de combat",
+          "combat bloque",
+          "ecran de resultat",
+          "victoire sans resultat"
+        ],
+        "en": [
+          "fight stuck",
+          "fight end",
+          "result screen",
+          "victory without results"
+        ],
+        "es": [
+          "fin de combate",
+          "combate bloqueado",
+          "pantalla de resultados"
+        ]
+      },
+      "cards": {
+        "fr": "../debug-v216/fr/fight-end.md",
+        "en": "../debug-v216/en/fight-end.md",
+        "es": "../debug-v216/es/fight-end.md"
+      },
+      "graph": "../debug-v216/graph/fight-end.md",
+      "graphJson": "../debug-v216/graph/fight-end.json",
+      "evidenceMapped": 1,
+      "evidenceTotal": 1,
+      "roots": 1
+    }
+  ]
+}

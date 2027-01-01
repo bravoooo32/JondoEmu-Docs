@@ -1,0 +1,322 @@
+{
+  "id": "diag-guild-contribution",
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "status": "source-reviewed-runtime-unverified",
+  "profile": "default; confirm exact client profile; no multi-contribution client capture",
+  "title": {
+    "fr": "Contribution de kamas de guilde : MAX / validation sans effet",
+    "en": "Guild kamas contribution: MAX / confirmation does nothing",
+    "es": "Aportación de kamas al gremio: MAX / confirmar no hace nada"
+  },
+  "keywords": {
+    "fr": [
+      "contribution de guilde",
+      "contribution de kamas",
+      "kamas guilde",
+      "kamas de guilde",
+      "don de guilde",
+      "don multiple",
+      "contribution max",
+      "max guilde",
+      "max ne fonctionne pas",
+      "valider sans effet",
+      "contributions restantes",
+      "GuildContributionRequest",
+      "ContributionCount",
+      "ContributeAsync"
+    ],
+    "en": [
+      "guild contribution",
+      "guild kamas",
+      "kamas guild",
+      "guild donation",
+      "max contribution",
+      "maximum contribution",
+      "batch donation",
+      "confirm does nothing",
+      "participate with the max",
+      "GuildContributionRequest",
+      "ContributionCount",
+      "ContributeAsync"
+    ],
+    "es": [
+      "aportación de gremio",
+      "aportacion de gremio",
+      "kamas de gremio",
+      "donación de gremio",
+      "aportación máxima",
+      "contribución máxima",
+      "max gremio",
+      "confirmar no hace nada",
+      "GuildContributionRequest",
+      "ContributionCount",
+      "ContributeAsync"
+    ]
+  },
+  "knownLimitation": "Pinned upstream accepts only ContributionCount 0 or 1; 0 means one legacy donation. Request count > 1 is silently rejected. This is not established by a client packet in the bug report.",
+  "path": [
+    "GuildContributionRequest",
+    "GuildDispatch",
+    "GuildHandler.ContributeAsync",
+    "GuildStore.Contribute",
+    "DatabaseManager.SaveCharacter",
+    "GuildActivity.Credit",
+    "GuildMissionWatcher.GiveTokensAsync",
+    "GuildContributionResultEvent",
+    "GuildContributionLeftEvent"
+  ],
+  "guards": [
+    {
+      "id": "guild-contribution-count",
+      "route": "diag-guild-contribution",
+      "method": "GuildHandler.ContributeAsync",
+      "condition": "request.ContributionCount is neither 0 nor 1",
+      "location": {
+        "path": "Jondo.Unity.Server/Handlers/GuildHandler.cs",
+        "line": 1361,
+        "source": "if (request.ContributionCount is not (0 or 1)) return;",
+        "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/GuildHandler.cs#L1361"
+      },
+      "status": "verified-static-early-return",
+      "effect": "no success event emitted by this handler on this path",
+      "description": {
+        "fr": "Le nombre doit être 0 ou 1 ; un lot de 2 à 5 est rejeté.",
+        "en": "Only 0 and 1 are accepted; batches 2–5 are rejected.",
+        "es": "Solo se admite 0 o 1; los lotes de 2 a 5 se rechazan."
+      }
+    },
+    {
+      "id": "guild-contribution-membership",
+      "route": "diag-guild-contribution",
+      "method": "GuildHandler.ContributeAsync",
+      "condition": "character missing or not a guild member",
+      "location": {
+        "path": "Jondo.Unity.Server/Handlers/GuildHandler.cs",
+        "line": 1364,
+        "source": "if (guild == null) return;",
+        "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/GuildHandler.cs#L1364"
+      },
+      "status": "verified-static-early-return",
+      "effect": "no success event emitted by this handler on this path",
+      "description": {
+        "fr": "Personnage absent ou hors guilde.",
+        "en": "Character missing or not a guild member.",
+        "es": "Personaje ausente o sin gremio."
+      }
+    },
+    {
+      "id": "guild-contribution-funds",
+      "route": "diag-guild-contribution",
+      "method": "GuildHandler.ContributeAsync",
+      "condition": "insufficient personal kamas for one unit",
+      "location": {
+        "path": "Jondo.Unity.Server/Handlers/GuildHandler.cs",
+        "line": 1365,
+        "source": "if (session.State.Kamas < GuildStore.ContributionKamas) return;",
+        "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/GuildHandler.cs#L1365"
+      },
+      "status": "verified-static-early-return",
+      "effect": "no success event emitted by this handler on this path",
+      "description": {
+        "fr": "Solde inférieur à 10 000 kamas.",
+        "en": "Balance below 10,000 kamas.",
+        "es": "Saldo inferior a 10 000 kamas."
+      }
+    },
+    {
+      "id": "guild-contribution-tier",
+      "route": "diag-guild-contribution",
+      "method": "GuildHandler.ContributeAsync",
+      "condition": "no weekly activity tier",
+      "location": {
+        "path": "Jondo.Unity.Server/Handlers/GuildHandler.cs",
+        "line": 1367,
+        "source": "if (!GuildActivity.Of(guild.Id, now).HasActivity) return;",
+        "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/GuildHandler.cs#L1367"
+      },
+      "status": "verified-static-early-return",
+      "effect": "no success event emitted by this handler on this path",
+      "description": {
+        "fr": "Aucun palier d’activité choisi.",
+        "en": "No activity tier chosen.",
+        "es": "Sin tramo de actividad elegido."
+      }
+    },
+    {
+      "id": "guild-contribution-quota",
+      "route": "diag-guild-contribution",
+      "method": "GuildHandler.ContributeAsync",
+      "condition": "GuildStore.Contribute returned -1",
+      "location": {
+        "path": "Jondo.Unity.Server/Handlers/GuildHandler.cs",
+        "line": 1370,
+        "source": "if (left < 0) return;",
+        "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/GuildHandler.cs#L1370"
+      },
+      "status": "verified-static-early-return",
+      "effect": "no success event emitted by this handler on this path",
+      "description": {
+        "fr": "Aucune contribution restante (retour -1 du stockage).",
+        "en": "No contributions remaining (store returns -1).",
+        "es": "Sin aportaciones restantes (el almacén devuelve -1)."
+      }
+    }
+  ],
+  "refs": {
+    "request": {
+      "path": "Jondo.Unity.Protocol.Game/InteractionMessages.cs",
+      "line": 17,
+      "source": "record GuildContributionRequest(int ContributionCount)",
+      "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game/InteractionMessages.cs#L17"
+    },
+    "dispatch": {
+      "path": "Jondo.Unity.Server/Network/GuildDispatch.cs",
+      "line": 35,
+      "source": "case GuildContributionRequest contribution:",
+      "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/GuildDispatch.cs#L35"
+    },
+    "handler": {
+      "path": "Jondo.Unity.Server/Handlers/GuildHandler.cs",
+      "line": 1358,
+      "source": "public static async Task ContributeAsync(",
+      "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/GuildHandler.cs#L1358"
+    },
+    "countGuard": {
+      "path": "Jondo.Unity.Server/Handlers/GuildHandler.cs",
+      "line": 1361,
+      "source": "if (request.ContributionCount is not (0 or 1)) return;",
+      "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/GuildHandler.cs#L1361"
+    },
+    "constants": {
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1079,
+      "source": "public const int ContributionKamas = 10000;",
+      "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L1079"
+    },
+    "allowance": {
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1088,
+      "source": "public static int ContributionsLeft(long characterId)",
+      "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L1088"
+    },
+    "persist": {
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1104,
+      "source": "public static int Contribute(long characterId, long guildId)",
+      "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L1104"
+    },
+    "week": {
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 1084,
+      "source": "public static string WeekOf(DateTimeOffset when)",
+      "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L1084"
+    },
+    "guildTable": {
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 143,
+      "source": "CREATE TABLE IF NOT EXISTS Guilds (",
+      "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L143"
+    },
+    "contributionsTable": {
+      "path": "Jondo.Unity.Server/Managers/GuildStore.cs",
+      "line": 233,
+      "source": "CREATE TABLE IF NOT EXISTS GuildContributions (",
+      "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L233"
+    },
+    "activity": {
+      "path": "Jondo.Unity.Server/Managers/GuildActivity.cs",
+      "line": 236,
+      "source": "public static Credited Credit(",
+      "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildActivity.cs#L236"
+    },
+    "tokens": {
+      "path": "Jondo.Unity.Server/Managers/GuildActivity.cs",
+      "line": 97,
+      "source": "public const int ContributionTokens = 10;",
+      "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildActivity.cs#L97"
+    },
+    "activityCap": {
+      "path": "Jondo.Unity.Server/Managers/GuildActivity.cs",
+      "line": 251,
+      "source": "int given = Math.Clamp(TokenCapOf(guild)",
+      "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildActivity.cs#L251"
+    },
+    "reward": {
+      "path": "Jondo.Unity.Server/Handlers/GuildMissionWatcher.cs",
+      "line": 302,
+      "source": "public static async Task GiveTokensAsync(",
+      "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/GuildMissionWatcher.cs#L302"
+    },
+    "save": {
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 3320,
+      "source": "internal static void SaveCharacter(SessionState state)",
+      "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L3320"
+    },
+    "result": {
+      "path": "Jondo.Unity.Protocol.Game/Messages.cs",
+      "line": 2160,
+      "source": "record GuildContributionResultEvent(long Kamas",
+      "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game/Messages.cs#L2160"
+    },
+    "left": {
+      "path": "Jondo.Unity.Protocol.Game/Messages.cs",
+      "line": 1605,
+      "source": "record GuildContributionLeftEvent(int ContributionLeft)",
+      "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game/Messages.cs#L1605"
+    },
+    "oldTest": {
+      "path": "Jondo.Unity.Tests/World/GuildRequestTests.cs",
+      "line": 263,
+      "source": "public async Task Tier_preserves_both_lists_and_reply_uid_and_unsupported_counts_do_not_charge(",
+      "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/World/GuildRequestTests.cs#L263"
+    },
+    "singleTest": {
+      "path": "Jondo.Unity.Tests/World/GuildStateFlowTests.cs",
+      "line": 169,
+      "source": "public async Task Contribution_keeps_result_then_typed_allowance_then_milestone_header",
+      "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/World/GuildStateFlowTests.cs#L169"
+    },
+    "quotaTest": {
+      "path": "Jondo.Unity.Tests/World/GuildTests.cs",
+      "line": 482,
+      "source": "public void Contributions_feed_the_guild_kamas_and_the_shop_spends_them(",
+      "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/World/GuildTests.cs#L482"
+    },
+    "capTest": {
+      "path": "Jondo.Unity.Tests/World/GuildActivityTests.cs",
+      "line": 94,
+      "source": "public void Activity_gives_tokens_points_and_milestones(",
+      "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/World/GuildActivityTests.cs#L94"
+    },
+    "codecTest": {
+      "path": "Jondo.Unity.Protocol.Game.Tests/ReviewedCandidateMappingsTests.cs",
+      "line": 121,
+      "source": "public void Contribution_counter_moves_from_tag_two_to_tag_three(",
+      "url": "https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Tests/ReviewedCandidateMappingsTests.cs#L121"
+    }
+  },
+  "tables": [
+    "GuildContributions",
+    "Guilds",
+    "Characters",
+    "GuildMembers",
+    "GuildActivityWeeks",
+    "GuildTokenWeeks"
+  ],
+  "amounts": {
+    "perUnitPersonalKamas": 10000,
+    "perUnitGuildKamas": 10,
+    "perUnitTokens": 10,
+    "perUnitActivityPoints": 100,
+    "maxUnitsPerWeek": 5
+  },
+  "testStatus": "Existing tests read; none executed for this documentation. The companion fix changes the old test expectation; the audited commit is unmodified.",
+  "proposedFix": "Validate entire count, normalize legacy zero, check funds and weekly quota, update GuildContributions and Guilds atomically, scale all costs/rewards and validate aggregate result amount with client. Character save and reward writes remain separate in the minimal patch.",
+  "runtimeEvidenceNeeded": [
+    "Exact client profile and request count",
+    "one-unit vs MAX reproduction",
+    "wallet, weekly allowance and guild balance before/after",
+    "server logs; no credentials"
+  ]
+}

@@ -1,5 +1,9 @@
 # JondoEmu-Docs
 
+## V219 — Debug : contributions de guilde et retours silencieux
+
+Commencer par [llms.txt](public/llms.txt), puis **un seul index** : [FR](public/docs/ai/debug-v219/index-fr.md) · [EN](public/docs/ai/debug-v219/index-en.md) · [ES](public/docs/ai/debug-v219/index-es.md). Le nouveau diagnostic MAX renvoie directement au guard et aux tests du commit audité. V216/V217/V218 restent disponibles. [Périmètre](public/docs/ai/debug-v219/status.md).
+
 
 ## Déboguer JondoEmu avec DeepSeek, ChatGPT ou une autre IA (V216)
 
