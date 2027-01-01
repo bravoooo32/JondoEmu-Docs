@@ -1,0 +1,115 @@
+{
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "tokenizer": "0.14.0:o200k_base",
+  "routes": 10,
+  "routing_examples_passed": 30,
+  "unknown_examples_passed": 3,
+  "checked_reference_anchors": 44,
+  "cases": [
+    {
+      "id": "floor-passage",
+      "v212_docs": 1897,
+      "v213_docs": 924,
+      "same_source_excerpts": 1320,
+      "v212_total": 3217,
+      "v213_total": 2244,
+      "saving_pct": 30.25
+    },
+    {
+      "id": "dungeon-exit-npc",
+      "v212_docs": 2179,
+      "v213_docs": 923,
+      "same_source_excerpts": 1624,
+      "v212_total": 3803,
+      "v213_total": 2547,
+      "saving_pct": 33.03
+    },
+    {
+      "id": "interactive-bin",
+      "v212_docs": 1897,
+      "v213_docs": 959,
+      "same_source_excerpts": 1389,
+      "v212_total": 3286,
+      "v213_total": 2348,
+      "saving_pct": 28.55
+    },
+    {
+      "id": "dungeon-archmonster",
+      "v212_docs": 3652,
+      "v213_docs": 946,
+      "same_source_excerpts": 1532,
+      "v212_total": 5184,
+      "v213_total": 2478,
+      "saving_pct": 52.2
+    },
+    {
+      "id": "loot",
+      "v212_docs": 2379,
+      "v213_docs": 866,
+      "same_source_excerpts": 1448,
+      "v212_total": 3827,
+      "v213_total": 2314,
+      "saving_pct": 39.53
+    },
+    {
+      "id": "equipment",
+      "v212_docs": 4533,
+      "v213_docs": 876,
+      "same_source_excerpts": 1276,
+      "v212_total": 5809,
+      "v213_total": 2152,
+      "saving_pct": 62.95
+    },
+    {
+      "id": "quest-progress",
+      "v212_docs": 2167,
+      "v213_docs": 878,
+      "same_source_excerpts": 1147,
+      "v212_total": 3314,
+      "v213_total": 2025,
+      "saving_pct": 38.9
+    },
+    {
+      "id": "player-presence",
+      "v212_docs": 2195,
+      "v213_docs": 864,
+      "same_source_excerpts": 1214,
+      "v212_total": 3409,
+      "v213_total": 2078,
+      "saving_pct": 39.04
+    },
+    {
+      "id": "spell-cast",
+      "v212_docs": 2176,
+      "v213_docs": 885,
+      "same_source_excerpts": 1727,
+      "v212_total": 3903,
+      "v213_total": 2612,
+      "saving_pct": 33.08
+    },
+    {
+      "id": "fight-end",
+      "v212_docs": 2303,
+      "v213_docs": 836,
+      "same_source_excerpts": 1065,
+      "v212_total": 3368,
+      "v213_total": 1901,
+      "saving_pct": 43.56
+    }
+  ],
+  "totals": {
+    "v212_docs": 25378,
+    "v213_docs": 8957,
+    "same_source_excerpts": 13742,
+    "v212_total": 39120,
+    "v213_total": 22699
+  },
+  "doc_saving_pct": 64.71,
+  "context_saving_pct": 41.98,
+  "local_retrieval_median_ms_10_cases": {
+    "v212": 20.612,
+    "v213": 20.799
+  },
+  "timing_repetitions": 31,
+  "limitations": "Selected V212 guide (optimistic, no extra search) vs selected V213 card. Same +/-12-line excerpts in both; excludes source discovery, SQL data, model reasoning, final generation and network. Examples authored with routes; not blind AI trials or API billing."
+}

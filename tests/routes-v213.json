@@ -1,0 +1,540 @@
+{
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "routes": [
+    {
+      "id": "floor-passage",
+      "old": "debug-world",
+      "title": {
+        "fr": "Passage au sol / grille",
+        "en": "Floor passage / grate",
+        "es": "Paso de suelo / rejilla"
+      },
+      "aliases": {
+        "fr": "grille|trappe|chute|passage au sol|cachot|104599041",
+        "en": "grate|trapdoor|fall|floor passage|104599041",
+        "es": "rejilla|trampilla|caida|paso de suelo|104599041"
+      },
+      "checks": {
+        "fr": "Relever map/cellule finale/profil. Un passage au sol se déclenche à l’arrêt confirmé, non au simple franchissement. Vérifier contenu authored, fallback graphe, conflits et cellule de destination. Cas Bworks : 104599041:372→104599043:325 dans le graphe; 325 non marchable, 326 voisine. Ne pas inventer un élément cliquable.",
+        "en": "Record map, final cell and profile. Floor passages fire on confirmed stop, not merely crossing. Check authored routes, graph fallback, conflicts and landing cell. Bworks: 104599041:372→104599043:325 in graph; 325 unwalkable, nearby 326. Do not invent a clickable element.",
+        "es": "Registrar mapa, celda final y perfil. El paso se activa al detenerse con confirmación, no al cruzarlo. Revisar contenido, grafo, conflictos y llegada. Bworks: 104599041:372→104599043:325 en el grafo; 325 no transitable, 326 vecina. No inventar un interactivo."
+      },
+      "refs": [
+        [
+          "Jondo.Unity.Server/Managers/TeleportManager.cs",
+          808,
+          "private static void AddFloorPassages(Dictionary<(long, int), InteractiveTeleport> byCell)"
+        ],
+        [
+          "Jondo.Unity.Server/Managers/TeleportManager.cs",
+          190,
+          "public static bool TryGetCellTrigger(long mapId, int cellId, out InteractiveTeleport route)"
+        ],
+        [
+          "Jondo.Unity.Server/Handlers/WorldMoveHandler.cs",
+          256,
+          "private static async Task CompleteMovementAsync(GameSession session, NetworkStream? stream)"
+        ]
+      ],
+      "tests": [
+        [
+          "Jondo.Unity.Tests/World/BworkDungeonTests.cs",
+          84,
+          "public void The_grille_drops_to_the_pit_the_ladder_climbs_back_and_the_door_leads_on()"
+        ]
+      ],
+      "data": [
+        "content/interactives/floor_passages.json",
+        "datos/floor_passages_worldgraph_2.73.json",
+        "datos/map_walkable_cells.json"
+      ],
+      "case": {
+        "fr": "La grille du cachot Bworks ne déclenche pas la chute quand je marche sur 372.",
+        "en": "The grate in the Bwork dungeon never triggers a fall on cell 372.",
+        "es": "La rejilla de la mazmorra Bwork no activa la caída al pisar 372."
+      }
+    },
+    {
+      "id": "dungeon-exit-npc",
+      "old": "diag-npc-visibility",
+      "title": {
+        "fr": "PNJ de sortie absent",
+        "en": "Missing dungeon exit NPC",
+        "es": "PNJ de salida ausente"
+      },
+      "aliases": {
+        "fr": "pnj de sortie|bworkie|sortie de donjon|apres le boss|104334851",
+        "en": "exit npc|bworkie|dungeon exit|after the boss|104334851",
+        "es": "pnj de salida|bworky|salida de mazmorra|despues del jefe|104334851"
+      },
+      "checks": {
+        "fr": "Vérifier déclaration de sortie, placement, modèle, dialogue, puis visibilité. Bworker : 104334851, npc 0; modèle 712, message 12884, réponse 14834 dans les données natives; placement exact non confirmé. Préserver dialogue d’entrée et porte alternative.",
+        "en": "Check exit declaration, spawn, template, dialogue, then visibility. Bworker: 104334851, npc 0; template 712, message 12884, reply 14834 in native data; exact placement unconfirmed. Keep entrance dialogue and alternate door.",
+        "es": "Revisar declaración de salida, ubicación, modelo, diálogo y visibilidad. Bworker: 104334851, npc 0; modelo 712, mensaje 12884, respuesta 14834; posición exacta no confirmada. Conservar diálogo de entrada y puerta alternativa."
+      },
+      "refs": [
+        [
+          "Jondo.Unity.Server/Handlers/DungeonHandler.cs",
+          553,
+          "public static (long Map, int Cell) AfterAWinIn(long characterId, long roomMapId)"
+        ],
+        [
+          "Jondo.Unity.Server/Handlers/DungeonHandler.cs",
+          590,
+          "internal static long ExitForReply(int npcId, long mapId, long reply)"
+        ],
+        [
+          "Jondo.Unity.Server/Managers/Npcs.cs",
+          71,
+          "public static bool VisibleNow(Spawn spawn)"
+        ],
+        [
+          "Jondo.Unity.Server/Managers/Npcs.cs",
+          627,
+          "public static IReadOnlyList<Spawn> OnMap(long mapId)"
+        ]
+      ],
+      "tests": [
+        [
+          "Jondo.Unity.Tests/Quests/DungeonExitReplyTests.cs",
+          87,
+          "public async Task A_reply_that_leaves_the_dungeon_also_hands_over_its_item_once()"
+        ]
+      ],
+      "data": [
+        "content/world/dungeon_exits.json",
+        "content/npcs/spawns.json",
+        "content/npcs/dialogues.json",
+        "world.db: NpcTemplates, NpcSpawns"
+      ],
+      "case": {
+        "fr": "Le PNJ de sortie Bworkie manque après le boss.",
+        "en": "The exit NPC Bworkie is missing after the boss.",
+        "es": "El PNJ de salida Bworky no aparece tras el jefe."
+      }
+    },
+    {
+      "id": "interactive-bin",
+      "old": "debug-world",
+      "title": {
+        "fr": "Poubelle / objet non cliquable",
+        "en": "Bin / unclickable object",
+        "es": "Papelera / objeto no interactivo"
+      },
+      "aliases": {
+        "fr": "poubelle|frigost|objet non cliquable|interactif inactif|interactif non interactif",
+        "en": "trash bin|trashbin|garbage bin|unclickable object|interactive object",
+        "es": "papelera|contenedor de basura|objeto no interactivo|interactivo inactivo"
+      },
+      "checks": {
+        "fr": "Relever mapId, elementId, gfx, compétence et profil. Vérifier liste Bins, registre, snapshot puis dispatch. Poubelle : type 105, skill 153 en 3.6; OpenAsync neutre en 3.8, type Trashbin absent. Pour un autre objet, identifier son action dans le registre avant toute modification. Ne pas généraliser un graphisme non vérifié.",
+        "en": "Record mapId, elementId, gfx, skill and profile. Check Bins list, registry, snapshot then dispatch. Bin: type 105, skill 153 in 3.6; OpenAsync no-op in 3.8, Trashbin type absent. For other objects, identify the action in the registry first. Do not globally enable an unverified graphic.",
+        "es": "Registrar mapId, elementId, gfx, habilidad y perfil. Revisar lista Bins, registro, snapshot y dispatch. Papelera: tipo 105, habilidad 153 en 3.6; OpenAsync sin efecto en 3.8, sin tipo Trashbin. Para otros objetos, identificar su acción en el registro. No activar globalmente un gráfico no verificado."
+      },
+      "refs": [
+        [
+          "Jondo.Unity.Server/Managers/Bins.cs",
+          41,
+          "private static readonly HashSet<int> Graphics = new() { 8438, 46529, 63081, 260022, 29506 };"
+        ],
+        [
+          "Jondo.Unity.Server/Managers/InteractiveRegistry.cs",
+          379,
+          "Register(mapId, element, Bins.Type, InteractiveActionKind.Bin, Bins.UseSkill);"
+        ],
+        [
+          "Jondo.Unity.Server/Handlers/InteractiveActionHandler.cs",
+          452,
+          "case InteractiveActionKind.Bin:"
+        ],
+        [
+          "Jondo.Unity.Server/Handlers/BinHandler.cs",
+          33,
+          "public static Task OpenAsync(GameSession session, int elementId, int skillId) => Task.CompletedTask;"
+        ]
+      ],
+      "tests": [
+        [
+          "Jondo.Unity.Tests/Economy/StorageTests.cs",
+          355,
+          "public async Task A_bin_is_public_and_gives_one_unit_per_minus_one()"
+        ]
+      ],
+      "data": [
+        "datos/interactive_elements.json",
+        "datos/tipos_interactivos_3.6.10.10.json",
+        "world.db: StorageItems"
+      ],
+      "case": {
+        "fr": "La poubelle de Frigost est visible mais non cliquable.",
+        "en": "The trash bin is visible but cannot be used.",
+        "es": "La papelera aparece pero no se puede usar."
+      }
+    },
+    {
+      "id": "dungeon-archmonster",
+      "old": "diag-monster-spawn",
+      "title": {
+        "fr": "Archimonstre en donjon",
+        "en": "Archmonster in dungeon",
+        "es": "Archimonstruo en mazmorra"
+      },
+      "aliases": {
+        "fr": "archimonstre|archmonstre|koulosse|monstre rare|monstres inattendus",
+        "en": "archmonster|archimonster|koolich|rare monster|unexpected monsters",
+        "es": "archimonstruo|trankitronko|monstruo raro|monstruos inesperados"
+      },
+      "checks": {
+        "fr": "Comparer roster sous-zone et composition des salles. RoomRoster filtre boss et quarry, pas les archimonstres des listes automatiques. Thin traite les groupes de base, pas nécessairement les salles recomposées. Koulosse : 808 contient 2442 (rare de 747). Préserver roster authored, respawn extérieur et groupes de quête.",
+        "en": "Compare subarea roster and dungeon composition. RoomRoster filters bosses and quarry, not archmonsters in inferred rosters. Thin handles base groups, not necessarily recomposed rooms. Koolich: 808 includes 2442 (rare of 747). Preserve authored rosters, wild respawn and quest groups.",
+        "es": "Comparar lista de subzona y composición. RoomRoster filtra jefes y objetivos, no archimonstruos de listas automáticas. Thin trata grupos base, no necesariamente salas recompuestas. Trankitronko: 808 incluye 2442 (raro de 747). Conservar listas manuales, respawn exterior y misiones."
+      },
+      "refs": [
+        [
+          "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+          1033,
+          "internal static List<int> RoomRoster(DungeonManager.Dungeon dungeon, long room, IReadOnlyList<int> subarea,"
+        ],
+        [
+          "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+          892,
+          "var roster = RoomRoster(dungeon, room, RosterOf(room), fallback, DungeonManager.IsBoss);"
+        ],
+        [
+          "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+          556,
+          "if (Archimonsters.Thin(mapId, mobId, ids, mayStand: keeps) != 0) archmonsters++;"
+        ],
+        [
+          "Jondo.Unity.Server/Managers/Archimonsters.cs",
+          56,
+          "public static bool Is(int monsterId)"
+        ]
+      ],
+      "tests": [
+        [
+          "Jondo.Unity.Tests/World/DungeonRoomRosterTests.cs",
+          47,
+          "public void A_written_roster_keeps_whoever_a_person_put_in_it()"
+        ]
+      ],
+      "data": [
+        "content/world/dungeons.json",
+        "world.db: MapPositions, Subareas, MonsterTemplates"
+      ],
+      "case": {
+        "fr": "Un archimonstre apparaît dans six salles du Koulosse.",
+        "en": "An archmonster appears in six Koolich rooms.",
+        "es": "Un archimonstruo aparece en seis salas de Trankitronko."
+      }
+    },
+    {
+      "id": "loot",
+      "old": "diag-loot",
+      "title": {
+        "fr": "Butin / drop absent",
+        "en": "Missing loot / drop chance",
+        "es": "Botín / drop ausente"
+      },
+      "aliases": {
+        "fr": "drop|butin|prospection|taux de drop",
+        "en": "loot|drop chance|prospecting|missing drop",
+        "es": "botin|drop|prospeccion|tasa de caida"
+      },
+      "checks": {
+        "fr": "Comparer aperçu, taux du grade, conditions, globalDrops et NoProspecting. PlanRewards → RollLoot avec contexte bénéficiaire, puis attribution et inventaire. Probabilité non nulle ≠ drop garanti; ne pas augmenter globalement.",
+        "en": "Compare preview, grade rate, conditions, globalDrops and NoProspecting. PlanRewards → RollLoot with recipient context; then settlement and inventory. Nonzero chance does not guarantee a drop; do not globally increase rates.",
+        "es": "Comparar vista previa, tasa de grado, condiciones, globalDrops y NoProspecting. PlanRewards → RollLoot con contexto receptor; luego entrega e inventario. Probabilidad no nula no garantiza botín; no aumentar globalmente."
+      },
+      "refs": [
+        [
+          "Jondo.Unity.Server/Handlers/FightHandler.cs",
+          15874,
+          "private static Dictionary<int, int> RollLoot(FightInstance fight, int extra,"
+        ],
+        [
+          "Jondo.Unity.Server/Handlers/FightRewards.cs",
+          206,
+          "else using (SessionContext.Push(session)) loot = RollLoot(fight, bonus.Drop, perfect, own);"
+        ],
+        [
+          "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+          5346,
+          "internal static double DropPercentForGrade(System.Text.Json.JsonElement drop, int gradeIndex)"
+        ]
+      ],
+      "tests": [
+        [
+          "Jondo.Unity.Tests/Economy/ProspectingLootTests.cs",
+          34,
+          "public void Prospecting_belongs_to_the_player_who_rolls_the_loot()"
+        ]
+      ],
+      "data": [
+        "world.db: MonsterTemplates, CharacterItems"
+      ],
+      "case": {
+        "fr": "Un objet à 10% de drop ne tombe jamais malgré la prospection.",
+        "en": "Loot never drops despite prospecting and a nonzero drop chance.",
+        "es": "El botín no cae pese a la prospección y tasa positiva."
+      }
+    },
+    {
+      "id": "equipment",
+      "old": "flow-equipment",
+      "title": {
+        "fr": "Équipement refusé / inventaire",
+        "en": "Equipment rejected / inventory",
+        "es": "Equipo rechazado / inventario"
+      },
+      "aliases": {
+        "fr": "equiper|equipement|emplacement|objet equipe|inventaire",
+        "en": "equip|equipment|item slot|inventory",
+        "es": "equipar|equipo|ranura|inventario"
+      },
+      "checks": {
+        "fr": "Relever uid, template, position, niveau et critères. MoveItemAsync valide possession, slot et conditions, puis split/occupants, SaveItemPosition et mise à jour des vues. Ne pas contourner les critères ni dupliquer les stacks.",
+        "en": "Record uid, template, position, level and criteria. MoveItemAsync validates ownership, slot and conditions, then split/occupants, SaveItemPosition and view updates. Do not bypass criteria or duplicate stacks.",
+        "es": "Registrar uid, modelo, posición, nivel y condiciones. MoveItemAsync valida propiedad, ranura y criterios; split/ocupantes, SaveItemPosition y actualización. No saltar criterios ni duplicar pilas."
+      },
+      "refs": [
+        [
+          "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+          129,
+          "public static async Task<bool> MoveItemAsync(GameSession session, long uid, int position, bool sheet = true)"
+        ],
+        [
+          "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+          213,
+          "if (loSuyo != null && !await ItemUseHandler.CriterionHoldsAsync(session, loSuyo))"
+        ],
+        [
+          "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+          262,
+          "bool stored = DatabaseManager.SaveItemPosition(uid, position, session.CharacterId, wornEffects);"
+        ]
+      ],
+      "tests": [
+        [
+          "Jondo.Unity.Tests/Economy/EquipOneOfAStackTests.cs",
+          293,
+          "public async Task One_goes_on_and_the_other_stays_in_the_bag()"
+        ]
+      ],
+      "data": [
+        "world.db: CharacterItems"
+      ],
+      "case": {
+        "fr": "Impossible d’équiper un objet alors que je possède le niveau.",
+        "en": "I cannot equip an item although I meet its level requirement.",
+        "es": "No puedo equipar un objeto aunque cumpla el nivel."
+      }
+    },
+    {
+      "id": "quest-progress",
+      "old": "diag-quest-stuck",
+      "title": {
+        "fr": "Objectif de quête bloqué",
+        "en": "Quest objective stuck",
+        "es": "Objetivo de misión bloqueado"
+      },
+      "aliases": {
+        "fr": "quete|objectif de quete|validation objectif",
+        "en": "quest|quest objective|quest progress",
+        "es": "mision|objetivo de mision|progreso de mision"
+      },
+      "checks": {
+        "fr": "Identifier questId, objectiveId, condition et producteur réel (dialogue, combat, inventaire). ObjectiveAsync refuse les validations réservées au serveur; inspecter bindings et QuestStateService si état correct mais UI obsolète. Ne pas forcer l’objectif.",
+        "en": "Identify questId, objectiveId, criterion and real producer (dialogue, fight, inventory). ObjectiveAsync rejects server-only claims; inspect bindings and QuestStateService if server state is correct but UI stale. Do not force completion.",
+        "es": "Identificar questId, objectiveId, criterio y productor (diálogo, combate, inventario). ObjectiveAsync rechaza validaciones del servidor; revisar bindings y QuestStateService si estado correcto pero UI obsoleta. No forzar objetivo."
+      },
+      "refs": [
+        [
+          "Jondo.Unity.Server/Handlers/QuestHandler.cs",
+          31,
+          "public static async Task ObjectiveAsync(GameSession session, int questId, int objectiveId)"
+        ],
+        [
+          "Jondo.Unity.Server/Network/QuestStateService.cs",
+          38,
+          "internal static Task SendProgressAsync(GameSession session, GameEvent message)"
+        ],
+        [
+          "Jondo.Unity.Server/Managers/Quests.cs",
+          3370,
+          "public static async Task TickAsync(GameSession session, int questId, int objectiveId,"
+        ]
+      ],
+      "tests": [
+        [
+          "Jondo.Unity.Tests/Quests/QuestStateFlowTests.cs",
+          181,
+          "public async Task Woodcutter_victory_credits_the_objective_without_redrawing_quest_ui_in_combat()"
+        ]
+      ],
+      "data": [
+        "content/quests/objectives.json",
+        "world.db: CharacterQuests"
+      ],
+      "case": {
+        "fr": "Mon objectif de quête reste bloqué après avoir parlé au PNJ.",
+        "en": "My quest objective stays incomplete after talking to the NPC.",
+        "es": "Mi objetivo de misión sigue bloqueado tras hablar con el PNJ."
+      }
+    },
+    {
+      "id": "player-presence",
+      "old": "diag-player-presence",
+      "title": {
+        "fr": "Personnage fantôme / invisible",
+        "en": "Ghost / invisible player",
+        "es": "Personaje fantasma / invisible"
+      },
+      "aliases": {
+        "fr": "personnage fantome|joueur invisible|personnage invisible|changement de carte",
+        "en": "ghost player|invisible player|map change",
+        "es": "personaje fantasma|jugador invisible|cambio de mapa"
+      },
+      "checks": {
+        "fr": "Relever ancienne/nouvelle map, session, personnage, instance et combat. MapPresenceService annonce au nouvel audience, retire de l’ancien; MapInformationMessages filtre sessions actives. Distinguer annonce manquante et snapshot erroné. Ne pas diffuser globalement.",
+        "en": "Record old/new maps, session, character, instance and fight. MapPresenceService announces to new audience and removes from old; MapInformationMessages filters active sessions. Distinguish missing announcement from snapshot error; no global broadcast.",
+        "es": "Registrar mapa anterior/nuevo, sesión, personaje, instancia y combate. MapPresenceService anuncia al nuevo público y elimina del anterior; MapInformationMessages filtra sesiones activas. Diferenciar anuncio y snapshot; no difundir globalmente."
+      },
+      "refs": [
+        [
+          "Jondo.Unity.Server/Network/MapPresenceService.cs",
+          20,
+          "internal async Task<int> AnnounceAsync(GameSession session, DbCharacter character)"
+        ],
+        [
+          "Jondo.Unity.Server/Network/MapPresenceService.cs",
+          56,
+          "internal async Task<int> RemoveAsync(GameMapAudience audience, long characterId, Guid exceptSessionId, int? direction = null)"
+        ],
+        [
+          "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+          121,
+          "foreach (var other in OtherPlayers(session, character.Id))"
+        ]
+      ],
+      "tests": [
+        [
+          "Jondo.Unity.Server.Tests/MapPresenceServiceTests.cs",
+          145,
+          "public void Map_snapshot_excludes_fighters_spectators_inactive_sessions_and_other_maps_without_using_ambient_owner()"
+        ]
+      ],
+      "data": [],
+      "case": {
+        "fr": "Un personnage fantôme reste après un changement de carte.",
+        "en": "A ghost player remains after a map change.",
+        "es": "Un personaje fantasma permanece tras cambiar de mapa."
+      }
+    },
+    {
+      "id": "spell-cast",
+      "old": "diag-spell",
+      "title": {
+        "fr": "Sort refusé / dégâts incorrects",
+        "en": "Spell rejected / wrong damage",
+        "es": "Hechizo rechazado / daño erróneo"
+      },
+      "aliases": {
+        "fr": "sort refuse|sort|degats|lancer un sort",
+        "en": "spell cast|spell|damage|cast rejected",
+        "es": "hechizo|dano|lanzar hechizo"
+      },
+      "checks": {
+        "fr": "Relever spellId, grade, cellule, PA, portée, état et profil. CastAsync vérifie tour, règles et coût; puis SpellEffects, SpellModifiers, EffectEngine. Si seul affichage faux, voir CombatActions. Ne pas désactiver validation.",
+        "en": "Record spellId, grade, cell, AP, range, state and profile. CastAsync checks turn, rules, cost; then SpellEffects, SpellModifiers, EffectEngine. If only display is wrong inspect CombatActions. Keep validation.",
+        "es": "Registrar spellId, grado, celda, PA, alcance, estado y perfil. CastAsync valida turno, reglas, coste; después SpellEffects, SpellModifiers, EffectEngine. Si sólo falla vista, revisar CombatActions. Mantener validación."
+      },
+      "refs": [
+        [
+          "Jondo.Unity.Server/Handlers/FightHandler.cs",
+          5817,
+          "internal static async Task CastAsync(NetworkStream stream, FightInstance fight, int cell, int spell,"
+        ],
+        [
+          "Jondo.Unity.Server/Managers/SpellEffects.cs",
+          520,
+          "public static IReadOnlyList<SpellEffect> De(int hechizo, int grado)"
+        ],
+        [
+          "Jondo.Unity.Server/Managers/SpellModifiers.cs",
+          40,
+          "public static class SpellModifiers"
+        ],
+        [
+          "Jondo.Unity.Server/Managers/EffectEngine.cs",
+          3284,
+          "public static List<Outcome> Resolver(FightInstance combate, Fighter quienLanza,"
+        ]
+      ],
+      "tests": [
+        [
+          "Jondo.Unity.Tests/Combat/SpellDamageOrderTests.cs",
+          32,
+          "public void The_flat_reduction_goes_before_the_percentage()"
+        ]
+      ],
+      "data": [
+        "world.db: SpellLevels, Spells"
+      ],
+      "case": {
+        "fr": "Mon sort est refusé alors que la portée semble correcte.",
+        "en": "My spell cast is refused although range looks valid.",
+        "es": "El hechizo se rechaza aunque el alcance parece válido."
+      }
+    },
+    {
+      "id": "fight-end",
+      "old": "diag-fight-end",
+      "title": {
+        "fr": "Combat bloqué à la fin",
+        "en": "Fight stuck at end",
+        "es": "Combate bloqueado al final"
+      },
+      "aliases": {
+        "fr": "fin de combat|combat bloque|ecran de resultat|victoire sans resultat",
+        "en": "fight stuck|fight end|result screen|victory without results",
+        "es": "fin de combate|combate bloqueado|pantalla de resultados"
+      },
+      "checks": {
+        "fr": "Contrôler victoire, vagues, alliés et combattants vivants puis EndFightAsync/claim unique. Suivre PlanRewards, émission par participant, retour carte; vérifier ACK de séquence si abandon. Ne pas doubler le règlement.",
+        "en": "Check victory, waves, allies and living fighters then EndFightAsync/single settlement claim. Follow PlanRewards, per-participant result, return to map; check sequence ACK on surrender. Never settle twice.",
+        "es": "Revisar victoria, oleadas, aliados y combatientes vivos; EndFightAsync y liquidación única. Seguir PlanRewards, resultado individual y vuelta al mapa; ACK de secuencia si abandono. No liquidar dos veces."
+      },
+      "refs": [
+        [
+          "Jondo.Unity.Server/Handlers/FightHandler.cs",
+          14760,
+          "private static async Task EndFightAsync(FightInstance fight)"
+        ],
+        [
+          "Jondo.Unity.Server/Handlers/FightHandler.cs",
+          14762,
+          "if (!fight.TryClaimSettlement()) return;"
+        ],
+        [
+          "Jondo.Unity.Server/Handlers/FightHandler.cs",
+          14785,
+          "return TerminarParaUnoAsync(sesion, fight,"
+        ]
+      ],
+      "tests": [
+        [
+          "Jondo.Unity.Tests/Combat/FightEndTests.cs",
+          92,
+          "public async Task A_fight_lost_in_the_bots_turn_waits_for_the_client_to_play_it()"
+        ]
+      ],
+      "data": [],
+      "case": {
+        "fr": "Mon combat reste bloqué à la fin sans écran de résultat.",
+        "en": "Fight stuck at end without the result screen.",
+        "es": "Combate bloqueado al final sin pantalla de resultados."
+      }
+    }
+  ]
+}

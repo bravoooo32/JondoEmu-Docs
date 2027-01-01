@@ -1,0 +1,15 @@
+# JondoEmu documentation — V212
+Independent static documentation. Pinned source commit: 41ae9815d52d44d9ccd346810010acb5da96aea5.
+
+Human guide with copyable prompts: [How to use with AI](docs/how-to-use-ai.html).
+
+Start with one functional index, not the full site:
+- [English topics](docs/ai/functional-en.md)
+- [French topics](docs/ai/functional-fr.md)
+- [Spanish topics](docs/ai/functional-es.md)
+- [Functional JSON router](docs/ai/functional-routes-v212.json)
+- [Exact method routing](docs/ai/routes/README.md)
+- [Method manifest](docs/ai/manifest.json)
+- [Upstream source](https://github.com/Keka-Bron/JondoEmu/tree/41ae9815d52d44d9ccd346810010acb5da96aea5)
+
+Read one matching topic, then verify its source anchors at the pinned commit. Use raw.githubusercontent.com/Keka-Bron/JondoEmu/41ae9815d52d44d9ccd346810010acb5da96aea5/PATH for raw source. Historical HTML is 41 MB: avoid loading it for AI tasks. SQL line numbers are historical and may be inaccurate; verify before editing. No runtime validation or measured token savings. GitHub Pages serves static files only.
