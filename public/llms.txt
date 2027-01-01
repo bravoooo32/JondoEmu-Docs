@@ -1,6 +1,8 @@
 # JondoEmu documentation — V212
 Independent static documentation. Pinned source commit: 41ae9815d52d44d9ccd346810010acb5da96aea5.
 
+Human guide with copyable prompts: [How to use with AI](docs/how-to-use-ai.html).
+
 Start with one functional index, not the full site:
 - [English topics](docs/ai/functional-en.md)
 - [French topics](docs/ai/functional-fr.md)

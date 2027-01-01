@@ -9,6 +9,8 @@ Independent community documentation for JondoEmu, not an official project. Sourc
 4. Actions > Deploy documentation > Run workflow. Open the deployment URL.
 
 ## AI access
+Copy either ready-to-use prompt from the [How to use with AI guide](https://bravoooo32.github.io/JondoEmu-Docs/docs/how-to-use-ai.html).
+
 Start with `public/llms.txt` and `public/docs/ai/manifest.json`. Fetch only relevant JSON shards. The local API and MCP are distributed separately; this static site does not host them.
 
 ## Limitations
