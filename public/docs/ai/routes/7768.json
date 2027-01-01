@@ -1,0 +1,77 @@
+{
+  "when": [
+    "methods-06-08.json"
+  ],
+  "where": [
+    "methods-09-04.json"
+  ],
+  "whereasync": [
+    "methods-06-02.json"
+  ],
+  "wherefought": [
+    "methods-07-01.json"
+  ],
+  "whereis": [
+    "methods-06-02.json",
+    "methods-07-19.json"
+  ],
+  "wherethebehaviourstands": [
+    "methods-07-05.json"
+  ],
+  "which": [
+    "methods-06-03.json"
+  ],
+  "whisperasync": [
+    "methods-04-07.json",
+    "methods-06-08.json"
+  ],
+  "whoasync": [
+    "methods-06-02.json"
+  ],
+  "whodidnotanswer": [
+    "methods-07-11.json"
+  ],
+  "whoisasync": [
+    "methods-04-08.json",
+    "methods-06-02.json"
+  ],
+  "whole": [
+    "methods-12-00.json"
+  ],
+  "whoseturncountsit": [
+    "methods-06-04.json"
+  ],
+  "whynot": [
+    "methods-04-01.json",
+    "methods-04-02.json",
+    "methods-04-03.json"
+  ],
+  "whynotfeed": [
+    "methods-07-11.json"
+  ],
+  "whynotfollow": [
+    "methods-06-05.json"
+  ],
+  "whynothere": [
+    "methods-06-08.json",
+    "methods-06-09.json"
+  ],
+  "whynotjoin": [
+    "methods-06-05.json"
+  ],
+  "whynotplaced": [
+    "methods-06-00.json"
+  ],
+  "whynotvisit": [
+    "methods-06-07.json"
+  ],
+  "whynotwatch": [
+    "methods-06-05.json"
+  ],
+  "whynotwield": [
+    "methods-04-03.json"
+  ],
+  "whynotwiththeattackers": [
+    "methods-06-05.json"
+  ]
+}

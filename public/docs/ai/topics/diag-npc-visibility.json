@@ -1,0 +1,154 @@
+{
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "kind": "diagnostic",
+  "record": {
+    "slug": "diag-npc-visibility",
+    "texts": {
+      "fr": {
+        "title": "PNJ absent, invisible ou inaccessible",
+        "summary": "Un PNJ n’apparaît pas, le dialogue est inaccessible ou sa visibilité diffère entre personnages.",
+        "keywords": [
+          "pnj",
+          "npc",
+          "pnj absent",
+          "pnj invisible",
+          "dialogue",
+          "gardien",
+          "quête invisible"
+        ],
+        "collect": [
+          "mapId, npcId et contextualId si connu ; état de quête/étape, événement, client, commit.",
+          "Comparer deux personnages de progression différente et vérifier si le PNJ manque dès le chargement ou après un objectif."
+        ],
+        "steps": [
+          "Examiner les lignes NpcSpawns et le placement de contenu : lire Npcs.Read puis Npcs.Of(mapId). Si le PNJ manque des placements réellement chargés, vérifier les données et le modèle disponible plutôt que sa visibilité.",
+          "S’il figure dans Of mais reste invisible, inspecter Npcs.VisibleNow et VisibleAsThingsStand : critère de quête, règles saisonnières, salle vaincue, gardien de donjon et contexte du personnage. Npcs.Find refuse un acteur invisible.",
+          "Si la visibilité serveur est correcte, inspecter la boucle Npcs.Of → VisibleNow → MapActorMessages.Npc dans MapInformationMessages. Si seul le dialogue manque, vérifier NpcDialogues.For et la progression de quête plutôt que de déplacer le PNJ."
+        ],
+        "invariants": [
+          "Vérifier visibilité et interaction pour un personnage éligible et un autre non éligible, avant/après l’objectif et rechargement de carte.",
+          "Ne pas supprimer les critères pour tous les joueurs : corriger seulement la donnée ou règle fautive."
+        ],
+        "known": "BrotherhoodQuestNpcVisibilityTests vérifie l’apparition et disparition d’un PNJ uniquement pour le propriétaire de la quête ; AbsentNpcPlacementTests couvre un placement vers un NPC ou une carte absents du monde."
+      },
+      "en": {
+        "title": "Missing, invisible or inaccessible NPC",
+        "summary": "An NPC is absent, its dialogue cannot be opened, or visibility differs across characters.",
+        "keywords": [
+          "npc",
+          "missing npc",
+          "invisible npc",
+          "dialogue",
+          "guardian",
+          "quest npc"
+        ],
+        "collect": [
+          "mapId, npcId and contextualId if known; quest/step state, event, client, commit.",
+          "Compare two characters at different progression levels and determine whether the NPC is absent at load or after an objective."
+        ],
+        "steps": [
+          "Inspect NpcSpawns and authored placement: Npcs.Read then Npcs.Of(mapId). If absent from actual loaded placements, check data and template availability before visibility.",
+          "If Of lists it but it is hidden, inspect Npcs.VisibleNow and VisibleAsThingsStand: quest criterion, seasonal rules, cleared rooms, dungeon guardian and character context. Npcs.Find refuses invisible actors.",
+          "If server visibility is correct, inspect Npcs.Of → VisibleNow → MapActorMessages.Npc in MapInformationMessages. If only dialogue is missing, verify NpcDialogues.For and quest state instead of relocating the NPC."
+        ],
+        "invariants": [
+          "Check visibility and interaction for eligible and ineligible characters before/after objective and map reload.",
+          "Do not remove criteria for everyone; correct only the faulty data/rule."
+        ],
+        "known": "BrotherhoodQuestNpcVisibilityTests checks NPC appearance/disappearance for only the quest owner; AbsentNpcPlacementTests covers a placement referring to a missing world NPC or map."
+      },
+      "es": {
+        "title": "PNJ ausente, invisible o inaccesible",
+        "summary": "El PNJ no aparece, no se abre su diálogo o la visibilidad difiere entre personajes.",
+        "keywords": [
+          "pnj",
+          "npc",
+          "pnj ausente",
+          "pnj invisible",
+          "diálogo",
+          "guardián"
+        ],
+        "collect": [
+          "mapId, npcId y contextualId si se conoce; estado de misión/etapa, evento, cliente, commit.",
+          "Comparar dos personajes con diferente progreso y determinar si falta al cargar el mapa o tras un objetivo."
+        ],
+        "steps": [
+          "Inspeccionar NpcSpawns y colocación escrita: Npcs.Read y Npcs.Of(mapId). Si no está en las colocaciones cargadas, comprobar datos y plantilla antes de la visibilidad.",
+          "Si figura en Of pero está oculto, leer Npcs.VisibleNow y VisibleAsThingsStand: criterio, reglas estacionales, sala vencida, guardián de mazmorra y contexto del personaje. Npcs.Find rechaza actores invisibles.",
+          "Si la visibilidad del servidor es correcta, seguir Npcs.Of → VisibleNow → MapActorMessages.Npc en MapInformationMessages. Si solo falta el diálogo, comprobar NpcDialogues.For y progreso en lugar de mover el PNJ."
+        ],
+        "invariants": [
+          "Comprobar visibilidad e interacción de personaje elegible y no elegible, antes/después del objetivo y recarga.",
+          "No eliminar criterios para todos los jugadores; corregir el dato o regla defectuosa."
+        ],
+        "known": "BrotherhoodQuestNpcVisibilityTests verifica que un PNJ aparece y desaparece solo para el dueño de misión; AbsentNpcPlacementTests cubre una colocación con PNJ o mapa ausente."
+      }
+    },
+    "sources": [
+      {
+        "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+        "line": 71,
+        "token": "VisibleNow"
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+        "line": 75,
+        "token": "VisibleAsThingsStand"
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+        "line": 222,
+        "token": "FROM NpcSpawns"
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+        "line": 620,
+        "token": "Of("
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/Npcs.cs",
+        "line": 638,
+        "token": "Find("
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/NpcDialogues.cs",
+        "line": 87,
+        "token": "For("
+      },
+      {
+        "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+        "line": 134,
+        "token": "Npcs.Of"
+      }
+    ],
+    "tests": [
+      {
+        "path": "Jondo.Unity.Tests/Quests/BrotherhoodQuestNpcVisibilityTests.cs",
+        "line": 19,
+        "token": "Feca_appears"
+      },
+      {
+        "path": "Jondo.Unity.Tests/World/AbsentNpcPlacementTests.cs",
+        "line": 20,
+        "token": "A_placement_whose"
+      }
+    ],
+    "symbols": [
+      "VisibleNow",
+      "VisibleAsThingsStand",
+      "NpcDialogues",
+      "MapInformationMessages"
+    ],
+    "tables": [
+      "NpcSpawns",
+      "NpcTemplates"
+    ],
+    "related": [
+      "change-quest",
+      "monde",
+      "debug-session"
+    ],
+    "queries": [],
+    "status": "source-reviewed-runtime-unverified"
+  }
+}

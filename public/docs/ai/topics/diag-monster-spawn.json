@@ -1,0 +1,268 @@
+{
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "kind": "diagnostic",
+  "record": {
+    "slug": "diag-monster-spawn",
+    "texts": {
+      "fr": {
+        "title": "Monstres inattendus, absents ou mal placés",
+        "summary": "Un monstre est visible hors de sa zone, dans Astrub, dans un intérieur, ou revient après un combat.",
+        "keywords": [
+          "astrub",
+          "monstre",
+          "monstres",
+          "mob",
+          "mobs",
+          "spawn",
+          "respawn",
+          "mauvaise zone",
+          "apparition",
+          "élémentaire du temps",
+          "égouts",
+          "monstre absent",
+          "monstres qui ne sont pas censés être là"
+        ],
+        "collect": [
+          "Version exacte du client et commit du serveur ; mapId, subAreaId, ID du monstre, grade, MobId si disponible.",
+          "Est-il visible pour tous ou seulement le personnage en quête ? Existe-t-il dès le redémarrage, au premier chargement ou après un combat ?",
+          "Noter les mods et événements saisonniers actifs ; inspecter une copie de world.db en lecture seule."
+        ],
+        "steps": [
+          "Vérifier la correspondance MapSubareas.MapId → SubAreaId et Subareas.Monsters. Examiner aussi MapMobs (MembersJson). Si le monstre existe déjà dans les lignes, inspecter DatabaseManager.EnsureMobsSeeded/PopulateMapMobs, MapMob.Read puis le chargement dans MobSpawnManager.InitializeAndSpawnAll. Ne pas présumer que le profil réseau sélectionne aussi la base du monde.",
+          "Si les données initiales sont correctes mais le monstre apparaît au premier chargement ou après victoire, suivre GetMobsForMap → GenerateDynamicMobsForMap ou RespawnOneGroup → GetSpawnableMonsterIds. Cette méthode utilise le pool des groupes connus des cartes de la même sous-zone, exclut les groupes QuestSpawn/à Criterion et refiltre QuestOnly ; comparer le pool avant et après le bug.",
+          "Si le groupe est lié à une quête, vérifier content/monsters/groups.json (placement écrit appliqué au démarrage), puis MonsterFlags.IsQuest, QuestOnly, SeenBy et les Criterion ; si événement/monstre rare ou recherché, inspecter DressForEvents et les règles de placement. Ne pas bannir globalement un monstre légitime.",
+          "Si le groupe serveur est correct mais le client affiche un autre monstre, inspecter MapInformationMessages et MapActorMessages.MonsterGroup puis le profil réseau, au lieu de changer les données."
+        ],
+        "invariants": [
+          "Test de régression : sur une carte affectée et une carte légitime, comparer les IDs des membres avant/après chargement et plusieurs repeuplements ; conserver les critères de quête, vérifier les deux personnages.",
+          "Contrôler le cas d’une carte sans roster valide : ne jamais introduire des monstres d’une autre sous-zone comme solution de secours."
+        ],
+        "known": "Le test MonsterVetoTests.A_replenished_group_never_draws_the_monsters_of_a_written_quest_group cite les élémentaires du temps de la quête 2064 à Astrub et vérifie que le groupe écrit revient avec son critère Qa=2064. Ce précédent ne prouve pas la cause du nouveau bug."
+      },
+      "en": {
+        "title": "Unexpected, missing or misplaced monsters",
+        "summary": "A monster appears outside its area, in Astrub, indoors, or returns after a fight.",
+        "keywords": [
+          "astrub",
+          "monster",
+          "monsters",
+          "mob",
+          "mobs",
+          "spawn",
+          "respawn",
+          "wrong area",
+          "wrong zone",
+          "time elemental",
+          "sewers",
+          "missing monsters"
+        ],
+        "collect": [
+          "Exact client version and server commit; mapId, subAreaId, monster template ID, grade and MobId if available.",
+          "Visible to everyone or only the quest owner? At restart, first map load or after a fight?",
+          "Record active mods and seasonal events; inspect a read-only copy of world.db."
+        ],
+        "steps": [
+          "Check MapSubareas.MapId → SubAreaId and Subareas.Monsters. Inspect MapMobs (MembersJson). If the monster is already in the rows, examine DatabaseManager.EnsureMobsSeeded/PopulateMapMobs, MapMob.Read and MobSpawnManager.InitializeAndSpawnAll. Do not assume the wire profile selects world data.",
+          "If initial rows are correct but the monster appears on first load or after victory, trace GetMobsForMap → GenerateDynamicMobsForMap or RespawnOneGroup → GetSpawnableMonsterIds. It samples known map groups in the same subarea, excludes QuestSpawn/criterion groups and re-filters QuestOnly; compare the pool before and after the bug.",
+          "For a quest group check content/monsters/groups.json (authored placement applied at startup), then MonsterFlags.IsQuest, QuestOnly, SeenBy and Criterion; for event/rare/wanted monsters inspect DressForEvents and placement rules. Do not globally ban a legitimate monster.",
+          "If server members are correct but the client draws another monster, inspect MapInformationMessages, MapActorMessages.MonsterGroup and the wire profile instead of changing data."
+        ],
+        "invariants": [
+          "Regression: compare member IDs before/after load and repeated respawns on affected and legitimate maps; preserve quest criteria and check two characters.",
+          "Check a map with no valid roster: never substitute monsters from a different subarea."
+        ],
+        "known": "MonsterVetoTests.A_replenished_group_never_draws_the_monsters_of_a_written_quest_group records Astrub quest 2064 time elementals and checks the authored group returns with criterion Qa=2064. This precedent is not evidence of the new bug’s cause."
+      },
+      "es": {
+        "title": "Monstruos inesperados, ausentes o mal ubicados",
+        "summary": "Un monstruo aparece fuera de su zona, en Astrub, en interiores o vuelve después de un combate.",
+        "keywords": [
+          "astrub",
+          "monstruo",
+          "monstruos",
+          "mob",
+          "mobs",
+          "spawn",
+          "respawn",
+          "zona incorrecta",
+          "zona equivocada",
+          "elementales del tiempo",
+          "alcantarillas",
+          "monstruo ausente"
+        ],
+        "collect": [
+          "Versión exacta del cliente y commit del servidor; mapId, subAreaId, ID de monstruo, grado y MobId si está disponible.",
+          "¿Visible para todos o solo para el dueño de la misión? ¿Tras reiniciar, al cargar el mapa por primera vez o tras combatir?",
+          "Registrar mods y eventos estacionales activos; inspeccionar una copia de world.db en modo de solo lectura."
+        ],
+        "steps": [
+          "Comprobar MapSubareas.MapId → SubAreaId y Subareas.Monsters; inspeccionar MapMobs (MembersJson). Si el monstruo ya está en las filas, leer DatabaseManager.EnsureMobsSeeded/PopulateMapMobs, MapMob.Read y MobSpawnManager.InitializeAndSpawnAll. No suponer que el perfil de red selecciona los datos del mundo.",
+          "Si las filas iniciales son correctas pero aparece al cargar o tras vencer, seguir GetMobsForMap → GenerateDynamicMobsForMap o RespawnOneGroup → GetSpawnableMonsterIds. Toma grupos conocidos de la misma subzona, excluye QuestSpawn/criterios y vuelve a filtrar QuestOnly; comparar el conjunto antes y después.",
+          "Para grupos de misión comprobar content/monsters/groups.json (colocación escrita al iniciar) y MonsterFlags.IsQuest, QuestOnly, SeenBy y Criterion; para eventos/raros/buscados revisar DressForEvents y las reglas de colocación. No prohibir globalmente un monstruo legítimo.",
+          "Si los miembros del servidor son correctos pero el cliente muestra otro monstruo, revisar MapInformationMessages, MapActorMessages.MonsterGroup y perfil de red en lugar de cambiar datos."
+        ],
+        "invariants": [
+          "Regresión: comparar IDs de miembros antes/después de cargar y de varias reapariciones en mapas afectados y legítimos; conservar criterios y comprobar dos personajes.",
+          "Comprobar un mapa sin lista válida: no sustituir nunca por monstruos de otra subzona."
+        ],
+        "known": "MonsterVetoTests.A_replenished_group_never_draws_the_monsters_of_a_written_quest_group registra los elementales de la misión 2064 de Astrub y comprueba que el grupo escrito vuelve con Qa=2064. Este precedente no demuestra la causa del nuevo fallo."
+      }
+    },
+    "sources": [
+      {
+        "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+        "line": 1163,
+        "token": "EnsureMobsSeeded"
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+        "line": 1314,
+        "token": "PopulateMapMobs"
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+        "line": 1382,
+        "token": "MapSubareas"
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+        "line": 1396,
+        "token": "INSERT INTO MapMobs"
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/MapMob.cs",
+        "line": 20,
+        "token": "FROM MapMobs"
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+        "line": 427,
+        "token": "InitializeAndSpawnAll"
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+        "line": 331,
+        "token": "SeenBy"
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+        "line": 1217,
+        "token": "QuestOnly"
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+        "line": 1242,
+        "token": "LoadSubareaRosters"
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+        "line": 1523,
+        "token": "GetMobsForMap"
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+        "line": 640,
+        "token": "AplicarLosEscritos"
+      },
+      {
+        "path": "Jondo.Unity.World/Content/MobGroupContent.cs",
+        "line": 141,
+        "token": "monsters/groups.json"
+      },
+      {
+        "path": "content/monsters/groups.json",
+        "line": 994,
+        "token": "Qa=2064"
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+        "line": 1579,
+        "token": "DressForEvents"
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+        "line": 1607,
+        "token": "GetSpawnableMonsterIds"
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+        "line": 1773,
+        "token": "GenerateDynamicMobsForMap"
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+        "line": 1835,
+        "token": "RespawnOneGroup"
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/MonsterFlags.cs",
+        "line": 50,
+        "token": "IsQuest"
+      },
+      {
+        "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+        "line": 129,
+        "token": "GetMobsForMap"
+      },
+      {
+        "path": "Jondo.Unity.Server/Network/MapActorMessages.cs",
+        "line": 81,
+        "token": "MonsterGroup"
+      },
+      {
+        "path": "docs/world.md",
+        "line": 824,
+        "token": "sub-area"
+      }
+    ],
+    "tests": [
+      {
+        "path": "Jondo.Unity.Tests/World/MonsterVetoTests.cs",
+        "line": 169,
+        "token": "A_replenished_group_never_draws"
+      },
+      {
+        "path": "Jondo.Unity.Tests/World/MonsterVetoTests.cs",
+        "line": 142,
+        "token": "Astrub_sewers_load_and_replenish"
+      },
+      {
+        "path": "Jondo.Unity.Tests/World/SubareaGroupSeedTests.cs",
+        "line": 12,
+        "token": "Only_a_subarea_without"
+      },
+      {
+        "path": "Jondo.Unity.Tests/World/WildQuestMonsterTests.cs",
+        "line": 27,
+        "token": "QuestOnly"
+      }
+    ],
+    "symbols": [
+      "GetSpawnableMonsterIds",
+      "RespawnOneGroup",
+      "QuestOnly",
+      "SeenBy",
+      "EnsureMobsSeeded",
+      "PopulateMapMobs"
+    ],
+    "tables": [
+      "MapSubareas",
+      "Subareas",
+      "MapMobs",
+      "Monsters"
+    ],
+    "related": [
+      "monde",
+      "debug-world",
+      "database-access",
+      "data-catalog",
+      "debug-protocol"
+    ],
+    "queries": [
+      "SELECT MapId, SubAreaId FROM MapSubareas WHERE MapId = :map_id;",
+      "SELECT Id, Monsters FROM Subareas WHERE Id = :subarea_id;",
+      "SELECT Id, MapId, MobId, CellId, MembersJson FROM MapMobs WHERE MapId = :map_id;"
+    ],
+    "status": "source-reviewed-runtime-unverified"
+  }
+}

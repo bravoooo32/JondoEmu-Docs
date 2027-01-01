@@ -1,0 +1,102 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Map loading and visibility</title><style>body{font:16px/1.65 system-ui;max-width:1000px;margin:32px auto;padding:0 20px;background:#101827;color:#e5edf7;overflow-wrap:anywhere}a{color:#93c5fd}nav{padding:12px 0;border-bottom:1px solid #41516a}pre{white-space:pre-wrap}table{display:block;overflow:auto}td,th{padding:8px;border-bottom:1px solid #41516a}input{font:inherit;padding:10px;width:95%;background:#202e42;color:white;border:1px solid #64748b}article{padding:12px;border-bottom:1px solid #41516a}</style></head><body><nav><a href="../../../mechanisms-v212.html">Index</a> · <a href="../fr/flow-map-information.html">FR</a> · <a href="../en/flow-map-information.html">EN</a> · <a href="../es/flow-map-information.html">ES</a> · <a href="flow-map-information.md">Markdown</a> · <a href="../flow-map-information.json">JSON</a></nav><h1>Map loading and visibility</h1>
+<p>From request to map, actors and arrival hooks.</p>
+<p>Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5
+Status: incomplet</p>
+<p>Static review of the pinned commit, not a runtime trace. References and aliases are checked in source; never mix profiles.</p>
+<h2>Execution chain</h2>
+<h3>1. Network dispatch</h3>
+<p>GameNodeProxy forwards to GameEntryService. Fight preparation has priority; a different mapId is stale, an authorized neighbour view, or closes. On the current map it ends neighbour view and requires a standing session and existing character. Backend applies UpdateMapMutationAsync before the service.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/GameNodeProxy.cs#L597">Jondo.Unity.Server/Network/GameNodeProxy.cs:597</a> — <code>or Game.MapInformationRequest or Game.FightPingsRequest</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/GameEntryService.cs#L149">Jondo.Unity.Server/Network/GameEntryService.cs:149</a> — <code>case MapInformationRequest map:</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/GameEntryBackend.cs#L200">Jondo.Unity.Server/Network/GameEntryBackend.cs:200</a> — <code>public async Task SendMapInformationAsync</code></li>
+</ul>
+<h3>2. Map snapshot</h3>
+<p>MapInformationService pushes session context, closes windows, restores dream, prepares anomaly, sends marks before actors and fight count after. Snapshot collects actors, subarea, obstacles, houses, interactives, states, fights and specific case. LiveSource includes player, same-scope players, companions and visible actors including monsters and NPCs.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationService.cs#L42">Jondo.Unity.Server/Network/MapInformationService.cs:42</a> — <code>internal async Task SendAsync(GameSession session, DbCharacter character)</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationMessages.cs#L92">Jondo.Unity.Server/Network/MapInformationMessages.cs:92</a> — <code>internal MapComplementaryInformationEvent Snapshot</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationMessages.cs#L115">Jondo.Unity.Server/Network/MapInformationMessages.cs:115</a> — <code>public IReadOnlyList&lt;ActorPositionInformation&gt; Actors</code></li>
+</ul>
+<h3>3. Client delivery</h3>
+<p>Normal mode sends the full snapshot. If DrawsNeighbours and more than one actor, sends the owner then asynchronous batches. Each batch rereads Actors and checks generation, map and presence; errors are logged and OwnActorsEnd runs in finally.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationMessages.cs#L31">Jondo.Unity.Server/Network/MapInformationMessages.cs:31</a> — <code>internal async Task SendAsync</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationMessages.cs#L59">Jondo.Unity.Server/Network/MapInformationMessages.cs:59</a> — <code>private async Task ShowTheRestAsync</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationMessages.cs#L70">Jondo.Unity.Server/Network/MapInformationMessages.cs:70</a> — <code>if (!StillSending(session, sending)</code></li>
+</ul>
+<h3>4. Arrival hooks</h3>
+<p>After optional furniture and AreaFightModifierUpdateEvent, quest progress flush, display restoration, then quest arrival; if NPC visibility changed, RefreshActorsAsync resends actors and modifier without replaying hooks. Entry fight starts after map objectives, followed by achievements/conquest and other restoration.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationService.cs#L63">Jondo.Unity.Server/Network/MapInformationService.cs:63</a> — <code>await QuestStateService.FlushProgressAsync(session)</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationService.cs#L77">Jondo.Unity.Server/Network/MapInformationService.cs:77</a> — <code>if (await backend.EnterQuestMapAsync</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationService.cs#L103">Jondo.Unity.Server/Network/MapInformationService.cs:103</a> — <code>internal async Task RefreshActorsAsync</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationService.cs#L88">Jondo.Unity.Server/Network/MapInformationService.cs:88</a> — <code>await backend.StartEntryFightAsync(session)</code></li>
+</ul>
+<h2>Data and storage</h2>
+<ul>
+<li><code>session.MapId</code>, <code>MapManager.GetMapInfo</code>, <code>MapAudienceScope</code>, <code>Npcs.Of</code></li>
+<li>No direct table writes in this main path; inspect indirect dependencies.</li>
+</ul>
+<h2>Messages and profiles</h2>
+<table>
+<thead>
+<tr>
+  <th>Message</th>
+  <th>3.6.10.10</th>
+  <th>3.8.1.2</th>
+  <th>3.8.2.5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>MapInformationRequest</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L1471">jrh</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L1520">jro</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L1475">jsq</a></td>
+</tr>
+<tr>
+  <td><code>ContextReadyRequest</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L3327">kmv</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L3376">kok</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L3331">kpx</a></td>
+</tr>
+<tr>
+  <td><code>MapComplementaryInformationEvent</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L1623">jss</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L1672">jti</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L1627">jrj</a></td>
+</tr>
+<tr>
+  <td><code>GameRolePlayShowActorsEvent</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L1603">jsn</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L1652">jst</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L1607">jsh</a></td>
+</tr>
+<tr>
+  <td><code>AreaFightModifierUpdateEvent</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L5808">lva</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L5731">lwm</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L5762">lyh</a></td>
+</tr>
+</tbody>
+</table>
+<h2>Tests to inspect (not run in V5)</h2>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server.Tests/MapInformationServiceTests.cs#L19">Jondo.Unity.Server.Tests/MapInformationServiceTests.cs:19</a> — <code>Map_reply_preserves_all_hooks_and_furniture_placement_under_the_owners_existing_turn</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server.Tests/MapInformationServiceTests.cs#L43">Jondo.Unity.Server.Tests/MapInformationServiceTests.cs:43</a> — <code>Quest_arrival_that_changes_visible_npcs_replays_actors_once_after_quest_objectives</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server.Tests/MapInformationServiceTests.cs#L124">Jondo.Unity.Server.Tests/MapInformationServiceTests.cs:124</a> — <code>Shared_service_keeps_two_owners_isolated_across_an_await</code></li>
+</ul>
+<h2>Regression risks</h2>
+<p>Do not replay arrival hooks on a refresh; retain marks/owner ordering, instance boundaries and batch cancellation.</p>
+<h2>Limits</h2>
+<p>This covers the current-map response; movement, teleport and combat are not detailed. Indirect actor-source tables are not exhaustive.</p>
+<h2>Further reading</h2>
+<ul>
+<li><a href="flow-monster-spawn.md">Monster generation and replenishment</a></li>
+<li><a href="debug-world.md">debug-world</a></li>
+<li><a href="flow-quest-progress.md">Quest progress and validation</a></li>
+<li><a href="diag-npc-visibility.md">diag-npc-visibility</a></li>
+</ul>
+<h2>Pinned sources</h2>
+</body></html>

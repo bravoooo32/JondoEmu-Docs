@@ -1,0 +1,141 @@
+{
+  "vaalsuelo": [
+    "methods-07-05.json"
+  ],
+  "validate": [
+    "methods-01-00.json",
+    "methods-07-02.json",
+    "methods-07-17.json",
+    "methods-07-18.json"
+  ],
+  "validateaccountcredentials": [
+    "methods-07-03.json"
+  ],
+  "validateasync": [
+    "methods-04-08.json",
+    "methods-06-01.json",
+    "methods-07-08.json"
+  ],
+  "validateconfirmedlines": [
+    "methods-09-05.json"
+  ],
+  "validated": [
+    "methods-07-08.json"
+  ],
+  "validatelines": [
+    "methods-07-17.json"
+  ],
+  "validatemanifestversion": [
+    "methods-08-00.json"
+  ],
+  "validatenickname": [
+    "methods-07-00.json"
+  ],
+  "validateobjectiveasync": [
+    "methods-04-07.json"
+  ],
+  "validateplateconflicts": [
+    "methods-07-10.json"
+  ],
+  "validatequotedamount": [
+    "methods-09-05.json"
+  ],
+  "validatequoteid": [
+    "methods-07-00.json"
+  ],
+  "validatesettings": [
+    "methods-08-00.json"
+  ],
+  "validcatalogueid": [
+    "methods-07-17.json"
+  ],
+  "validestimate": [
+    "methods-07-11.json"
+  ],
+  "validid": [
+    "methods-07-17.json"
+  ],
+  "validname": [
+    "methods-07-00.json"
+  ],
+  "validnumber": [
+    "methods-12-00.json"
+  ],
+  "validnumbers": [
+    "methods-12-00.json"
+  ],
+  "validpassword": [
+    "methods-07-03.json"
+  ],
+  "validstarter": [
+    "methods-07-15.json"
+  ],
+  "validtarget": [
+    "methods-07-15.json"
+  ],
+  "validtreat": [
+    "methods-07-15.json"
+  ],
+  "valor": [
+    "methods-09-00.json"
+  ],
+  "value": [
+    "methods-07-14.json"
+  ],
+  "valueat": [
+    "methods-07-02.json",
+    "methods-07-15.json"
+  ],
+  "valueof": [
+    "methods-00-00.json",
+    "methods-04-00.json",
+    "methods-04-08.json",
+    "methods-07-11.json",
+    "methods-07-16.json",
+    "methods-07-17.json",
+    "methods-07-18.json",
+    "methods-09-00.json",
+    "methods-09-06.json"
+  ],
+  "valueofcast": [
+    "methods-07-14.json"
+  ],
+  "valueofrows": [
+    "methods-07-14.json"
+  ],
+  "values": [
+    "methods-09-00.json"
+  ],
+  "vanish": [
+    "methods-04-03.json"
+  ],
+  "var": [
+    "methods-09-01.json",
+    "methods-09-05.json"
+  ],
+  "variablesof": [
+    "methods-07-08.json"
+  ],
+  "variant": [
+    "methods-07-15.json"
+  ],
+  "variante": [
+    "methods-07-14.json"
+  ],
+  "variantes": [
+    "methods-07-14.json"
+  ],
+  "variantfor": [
+    "methods-07-14.json"
+  ],
+  "variantuid": [
+    "methods-06-00.json"
+  ],
+  "varifnotzero": [
+    "methods-09-05.json"
+  ],
+  "varint": [
+    "methods-07-10.json",
+    "methods-09-00.json"
+  ]
+}

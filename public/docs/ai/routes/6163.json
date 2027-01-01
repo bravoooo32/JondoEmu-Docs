@@ -1,0 +1,236 @@
+{
+  "acadaunoasync": [
+    "methods-06-04.json"
+  ],
+  "accent": [
+    "methods-12-00.json"
+  ],
+  "accept": [
+    "methods-06-01.json",
+    "methods-07-11.json",
+    "methods-07-12.json",
+    "methods-07-15.json",
+    "methods-12-00.json"
+  ],
+  "acceptasync": [
+    "methods-04-00.json",
+    "methods-04-06.json",
+    "methods-04-08.json",
+    "methods-06-01.json",
+    "methods-06-02.json",
+    "methods-06-08.json",
+    "methods-06-09.json",
+    "methods-09-01.json"
+  ],
+  "acceptconnectionsasync": [
+    "methods-09-00.json"
+  ],
+  "acceptduelasync": [
+    "methods-00-01.json"
+  ],
+  "acceptkoliseoasync": [
+    "methods-00-00.json"
+  ],
+  "accepts": [
+    "methods-07-12.json",
+    "methods-07-15.json",
+    "methods-08-00.json"
+  ],
+  "acceptswapasync": [
+    "methods-06-05.json"
+  ],
+  "account": [
+    "methods-06-08.json",
+    "methods-09-04.json"
+  ],
+  "accountandserverof": [
+    "methods-07-03.json"
+  ],
+  "accountasync": [
+    "methods-09-06.json"
+  ],
+  "accountbids": [
+    "methods-07-01.json"
+  ],
+  "accountexists": [
+    "methods-07-03.json"
+  ],
+  "accounthouses": [
+    "methods-04-04.json"
+  ],
+  "accountidof": [
+    "methods-07-03.json"
+  ],
+  "accountidofcharacter": [
+    "methods-07-03.json"
+  ],
+  "accountidofcharactername": [
+    "methods-07-03.json"
+  ],
+  "accountidofnickname": [
+    "methods-07-03.json"
+  ],
+  "accountlist": [
+    "methods-09-06.json"
+  ],
+  "accountname": [
+    "methods-07-00.json"
+  ],
+  "accountof": [
+    "methods-00-01.json",
+    "methods-04-01.json",
+    "methods-04-07.json",
+    "methods-06-07.json"
+  ],
+  "accountofname": [
+    "methods-04-07.json"
+  ],
+  "accountownscharacter": [
+    "methods-08-00.json"
+  ],
+  "accountresponse": [
+    "methods-09-04.json"
+  ],
+  "accounts": [
+    "methods-04-01.json",
+    "methods-07-01.json",
+    "methods-09-06.json"
+  ],
+  "accountsin": [
+    "methods-06-06.json"
+  ],
+  "accountswithcharacternamed": [
+    "methods-07-03.json"
+  ],
+  "accounttagof": [
+    "methods-06-06.json"
+  ],
+  "achievement": [
+    "methods-07-11.json"
+  ],
+  "achievementdone": [
+    "methods-07-10.json"
+  ],
+  "achievementpoints": [
+    "methods-09-03.json"
+  ],
+  "acknowledge": [
+    "methods-07-07.json"
+  ],
+  "acknowledgmentsof": [
+    "methods-07-07.json"
+  ],
+  "acquaintance": [
+    "methods-04-08.json"
+  ],
+  "actasync": [
+    "methods-00-00.json",
+    "methods-04-00.json",
+    "methods-04-06.json"
+  ],
+  "actingas": [
+    "methods-09-02.json"
+  ],
+  "action": [
+    "methods-09-05.json"
+  ],
+  "actionbutton": [
+    "methods-12-00.json"
+  ],
+  "actionsof": [
+    "methods-04-06.json"
+  ],
+  "actitudesasync": [
+    "methods-06-04.json"
+  ],
+  "actitudesdelequipo": [
+    "methods-07-18.json"
+  ],
+  "actitudesquelovigilanasync": [
+    "methods-06-04.json"
+  ],
+  "activate": [
+    "methods-07-05.json"
+  ],
+  "activateasync": [
+    "methods-07-10.json"
+  ],
+  "activatedelayedhealing": [
+    "methods-07-05.json"
+  ],
+  "activateduepending": [
+    "methods-07-05.json"
+  ],
+  "activatenextduepending": [
+    "methods-07-05.json"
+  ],
+  "activateoracleasync": [
+    "methods-06-06.json"
+  ],
+  "active": [
+    "methods-04-04.json",
+    "methods-04-07.json",
+    "methods-07-00.json",
+    "methods-07-10.json",
+    "methods-07-12.json",
+    "methods-07-17.json",
+    "methods-07-19.json",
+    "methods-09-05.json"
+  ],
+  "activebombcount": [
+    "methods-06-04.json"
+  ],
+  "activecharacter": [
+    "methods-09-06.json"
+  ],
+  "activedaily": [
+    "methods-07-15.json"
+  ],
+  "activemods": [
+    "methods-08-00.json",
+    "methods-09-01.json"
+  ],
+  "activity": [
+    "methods-09-03.json"
+  ],
+  "activityfailed": [
+    "methods-00-01.json"
+  ],
+  "activos": [
+    "methods-09-01.json"
+  ],
+  "actor": [
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-04-09.json"
+  ],
+  "actoridof": [
+    "methods-04-06.json",
+    "methods-04-08.json"
+  ],
+  "actorof": [
+    "methods-04-06.json",
+    "methods-04-08.json"
+  ],
+  "actors": [
+    "methods-09-04.json"
+  ],
+  "actorsof": [
+    "methods-09-05.json"
+  ],
+  "actorson": [
+    "methods-04-01.json",
+    "methods-04-02.json",
+    "methods-04-03.json",
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-04-08.json"
+  ],
+  "actsonitsbearer": [
+    "methods-07-05.json"
+  ],
+  "acuseasync": [
+    "methods-06-05.json"
+  ]
+}

@@ -1,0 +1,385 @@
+{
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "kind": "mechanism",
+  "record": {
+    "id": "flow-equipment",
+    "title": {
+      "fr": "Équiper un objet et synchroniser l’inventaire",
+      "en": "Equipping an item and syncing inventory",
+      "es": "Equipar un objeto y sincronizar inventario"
+    },
+    "summary": {
+      "fr": "Du déplacement d’un UID jusqu’aux statistiques, au look et à la persistance.",
+      "en": "From moving a UID to stats, appearance and persistence.",
+      "es": "De mover un UID a estadísticas, aspecto y persistencia."
+    },
+    "keywords": {
+      "fr": [
+        "inventaire",
+        "équipement",
+        "stuff",
+        "objet",
+        "amulette",
+        "position",
+        "uid",
+        "objets",
+        "équipements"
+      ],
+      "en": [
+        "inventory",
+        "equipment",
+        "equip",
+        "item",
+        "amulet",
+        "slot",
+        "uid"
+      ],
+      "es": [
+        "inventario",
+        "equipo",
+        "equipar",
+        "objeto",
+        "amuleto",
+        "uid"
+      ]
+    },
+    "steps": [
+      {
+        "id": "request",
+        "evidence": [
+          {
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 656,
+            "anchor": "case Game.ObjectSetPositionRequest position:"
+          },
+          {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 93,
+            "anchor": "public static async Task MoveAsync"
+          },
+          {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 37,
+            "anchor": "public const int Bag = 63"
+          }
+        ],
+        "text": {
+          "fr": "ObjectSetPositionRequest est filtré par GameEntryDispatch.IsAllowed puis MoveAsync pousse la session. UID zéro ignoré, position 0 = amulette (pas le sac 63). Après placement de combat, déplacement refusé et position actuelle renvoyée si connue. Nourrir familier légendaire peut consommer la demande.",
+          "en": "ObjectSetPositionRequest passes GameEntryDispatch.IsAllowed then MoveAsync pushes the session. UID zero ignored, position 0 is amulet (not bag 63). After fight placement, moving refused and current position resent if known. Legendary pet feed can consume request.",
+          "es": "ObjectSetPositionRequest pasa GameEntryDispatch.IsAllowed y MoveAsync activa sesión. UID cero ignorado, posición 0 es amuleto (no bolsa 63). Tras colocación de combate se rechaza movimiento y reenvía posición si conocida. Alimentar mascota legendaria puede consumir petición."
+        }
+      },
+      {
+        "id": "validate",
+        "evidence": [
+          {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 129,
+            "anchor": "public static async Task<bool> MoveItemAsync"
+          },
+          {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 136,
+            "anchor": "Managers.BoundItems.Refuses(session, uid, position)"
+          },
+          {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 173,
+            "anchor": "!Managers.Equipment.MayGoIn(loSuyo.Template, position)"
+          },
+          {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 213,
+            "anchor": "!await ItemUseHandler.CriterionHoldsAsync"
+          }
+        ],
+        "text": {
+          "fr": "MoveItemAsync vérifie objet lié, propriété UID, type de percepteur, compatibilité slot, doublon de set/Dofus, niveau et critères. Les contrôles de port se font avant mutation; le retour au sac est distinct. En cas de refus, correction de position ou erreur de niveau.",
+          "en": "MoveItemAsync checks bound item, UID ownership, collector type, slot compatibility, set/Dofus duplication, level and criteria. Wear checks precede mutation; return to bag is distinct. Refusal resends position or level error.",
+          "es": "MoveItemAsync comprueba vínculo, propietario UID, tipo recaudador, compatibilidad de hueco, duplicado set/Dofus, nivel y criterios. Validación precede mutación; vuelta a bolsa distinta. Rechazo corrige posición o error de nivel."
+        }
+      },
+      {
+        "id": "split",
+        "evidence": [
+          {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 225,
+            "anchor": "Managers.Equipment.SplitOne(session, stack)"
+          },
+          {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 236,
+            "anchor": "Managers.Equipment.Occupants(session, position, uid)"
+          },
+          {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 42,
+            "anchor": "private static async Task ReturnToBagAsync"
+          }
+        ],
+        "text": {
+          "fr": "Si pile et destination portée, SplitOne crée un UID pour une unité, annonce quantité restante et nouvel objet, puis remplace l’UID de travail. Les anciens occupants retournent au sac, fusion possible uniquement avec pile compatible et sans fusionner avec objet entrant.",
+          "en": "If stacked and worn destination, SplitOne creates a UID for one unit, sends remaining quantity and new item, then replaces working UID. Existing occupants return to bag; compatible merge possible but never into incoming item.",
+          "es": "Si pila y destino equipado, SplitOne crea UID para una unidad, anuncia cantidad restante y objeto nuevo, cambia UID de trabajo. Ocupantes previos vuelven a bolsa, fusión compatible sin fusionar con objeto entrante."
+        }
+      },
+      {
+        "id": "persist",
+        "evidence": [
+          {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 262,
+            "anchor": "bool stored = DatabaseManager.SaveItemPosition"
+          },
+          {
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 4173,
+            "anchor": "public static bool SaveItemPosition"
+          },
+          {
+            "path": "Jondo.Unity.Server/Managers/Equipment.cs",
+            "line": 448,
+            "anchor": "public static bool Move(GameSession session"
+          },
+          {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 272,
+            "anchor": "Managers.Equipment.RememberWorn(session, uid, position, moved?.Effects)"
+          }
+        ],
+        "text": {
+          "fr": "SaveItemPosition UPDATE CharacterItems avec UID ET CharacterId, position et effets éventuels (puits de forgemagie). Equipment.Move modifie EquipmentItems; RememberWorn actualise la vue portée même si Move ne connaît pas UID. Note: le booléen SQL ne bloque pas systématiquement la mutation mémoire; vérifier ce cas lors d’un défaut de persistance.",
+          "en": "SaveItemPosition updates CharacterItems by UID AND CharacterId, position and optional effects (forgemagic pool). Equipment.Move mutates EquipmentItems; RememberWorn updates worn view even if Move does not know UID. Note: SQL boolean does not always block memory mutation; investigate on persistence failure.",
+          "es": "SaveItemPosition actualiza CharacterItems por UID Y CharacterId, posición y efectos opcionales (pozo de forjamagia). Equipment.Move modifica EquipmentItems; RememberWorn actualiza vista equipada aun si Move no conoce UID. El booleano SQL no siempre bloquea mutación en memoria; revisar fallo de persistencia."
+        }
+      },
+      {
+        "id": "refresh",
+        "evidence": [
+          {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 39,
+            "anchor": "private static Task MovedAsync"
+          },
+          {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 279,
+            "anchor": "await InventoryMessages.WeighAsync(session)"
+          },
+          {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 290,
+            "anchor": "await MapPresenceService.Live.RefreshAsync"
+          },
+          {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 317,
+            "anchor": "await session.SendAsync(new Game.SetUpdateEvent"
+          },
+          {
+            "path": "Jondo.Unity.Server/Handlers/EquipmentHandler.cs",
+            "line": 329,
+            "anchor": "await CharacteristicsMessages.Live.SendAsync(session)"
+          }
+        ],
+        "text": {
+          "fr": "ObjectMovementEvent indique position; rafraîchit wardrobe, poids, présence et apparence, attitudes, bonus de set (SetUpdateEvent). Si known et sheet, envoie caractéristiques et rafraîchit placement combat; ExperienceLimitHandler notifie changement de bonus XP. Une anomalie graphique sans état faux est à diagnostiquer dans ces sorties.",
+          "en": "ObjectMovementEvent reports position; refreshes wardrobe, weight, presence and look, emotes, set bonus (SetUpdateEvent). If known and sheet, sends characteristics and refreshes combat placement; ExperienceLimitHandler notifies XP bonus changes. Display-only issue belongs in these outputs.",
+          "es": "ObjectMovementEvent indica posición; refresca armario, peso, presencia/aspecto, actitudes y set (SetUpdateEvent). Si known y sheet, envía características y refresca colocación; ExperienceLimitHandler informa bonus XP. Solo visual: revisar salidas."
+        }
+      }
+    ],
+    "data": [
+      "SessionState.EquipmentItems",
+      "content/items/bound.json",
+      "ItemTemplates"
+    ],
+    "tables": [
+      "CharacterItems",
+      "ItemTemplates"
+    ],
+    "messages": [
+      "ObjectSetPositionRequest",
+      "ObjectMovementEvent",
+      "ObjectDeletedEvent",
+      "ObjectAddedEvent",
+      "ObjectQuantityEvent",
+      "SetUpdateEvent"
+    ],
+    "protocolMappings": {
+      "ObjectSetPositionRequest": [
+        {
+          "profile": "3.6.10.10",
+          "wire": "iuk",
+          "kind": "request",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json",
+          "line": 1068
+        },
+        {
+          "profile": "3.8.1.2",
+          "wire": "ixj",
+          "kind": "request",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json",
+          "line": 1172
+        },
+        {
+          "profile": "3.8.2.5",
+          "wire": "iws",
+          "kind": "request",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json",
+          "line": 1127
+        }
+      ],
+      "ObjectMovementEvent": [
+        {
+          "profile": "3.6.10.10",
+          "wire": "ivq",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json",
+          "line": 1274
+        },
+        {
+          "profile": "3.8.1.2",
+          "wire": "ivr",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json",
+          "line": 1323
+        },
+        {
+          "profile": "3.8.2.5",
+          "wire": "iux",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json",
+          "line": 1278
+        }
+      ],
+      "ObjectDeletedEvent": [
+        {
+          "profile": "3.6.10.10",
+          "wire": "ium",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json",
+          "line": 1093
+        },
+        {
+          "profile": "3.8.1.2",
+          "wire": "ivu",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json",
+          "line": 1197
+        },
+        {
+          "profile": "3.8.2.5",
+          "wire": "iuh",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json",
+          "line": 1152
+        }
+      ],
+      "ObjectAddedEvent": [
+        {
+          "profile": "3.6.10.10",
+          "wire": "iua",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json",
+          "line": 1056
+        },
+        {
+          "profile": "3.8.1.2",
+          "wire": "iwn",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json",
+          "line": 1160
+        },
+        {
+          "profile": "3.8.2.5",
+          "wire": "iuu",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json",
+          "line": 1115
+        }
+      ],
+      "ObjectQuantityEvent": [
+        {
+          "profile": "3.6.10.10",
+          "wire": "ivj",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json",
+          "line": 1240
+        },
+        {
+          "profile": "3.8.1.2",
+          "wire": "ivs",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json",
+          "line": 1289
+        },
+        {
+          "profile": "3.8.2.5",
+          "wire": "iuv",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json",
+          "line": 1244
+        }
+      ],
+      "SetUpdateEvent": [
+        {
+          "profile": "3.6.10.10",
+          "wire": "iwd",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json",
+          "line": 7059
+        },
+        {
+          "profile": "3.8.1.2",
+          "wire": "iul",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json",
+          "line": 6786
+        },
+        {
+          "profile": "3.8.2.5",
+          "wire": "iwk",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json",
+          "line": 6924
+        }
+      ]
+    },
+    "tests": [
+      {
+        "path": "Jondo.Unity.Tests/Economy/EquipOneOfAStackTests.cs",
+        "line": 293,
+        "anchor": "One_goes_on_and_the_other_stays_in_the_bag"
+      },
+      {
+        "path": "Jondo.Unity.Tests/Economy/EquipOneOfAStackTests.cs",
+        "line": 156,
+        "anchor": "A_failed_merge_keeps_the_destination_stack_and_caches_unchanged"
+      },
+      {
+        "path": "Jondo.Unity.Tests/World/EquipLevelTests.cs",
+        "line": 71,
+        "anchor": "Taking_something_off_is_never_refused"
+      }
+    ],
+    "risks": {
+      "fr": "Tester UID étranger, slot incompatible, pile, remplacement et reconnexion; ne pas affaiblir critères. Vérifier état mémoire, SQL, poids et statistiques séparément.",
+      "en": "Test foreign UID, invalid slot, stack, replacement and reconnect; do not weaken criteria. Verify memory, SQL, weight and stats separately.",
+      "es": "Probar UID ajeno, hueco inválido, pila, reemplazo y reconexión; no debilitar criterios. Comprobar memoria, SQL, peso y estadísticas por separado."
+    },
+    "limitations": {
+      "fr": "Ne couvre pas tous les usages, suppressions ou échanges; atomicité des changements multiples non garantie par ce parcours.",
+      "en": "Does not cover all item use, deletion or exchange; atomicity of multi-step changes not established.",
+      "es": "No cubre todos usos, borrados o intercambios; atomicidad de múltiples cambios no demostrada."
+    },
+    "related": [
+      "change-inventory",
+      "flow-fight-rewards",
+      "debug-session"
+    ],
+    "status": "source-reviewed-static",
+    "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5"
+  }
+}

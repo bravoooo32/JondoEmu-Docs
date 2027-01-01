@@ -1,0 +1,327 @@
+{
+  "tabasync": [
+    "methods-06-06.json",
+    "methods-06-08.json"
+  ],
+  "tabbutton": [
+    "methods-12-00.json"
+  ],
+  "table": [
+    "methods-07-10.json",
+    "methods-12-00.json"
+  ],
+  "tableexists": [
+    "methods-07-09.json"
+  ],
+  "tableof": [
+    "methods-04-05.json",
+    "methods-07-07.json"
+  ],
+  "tablerow": [
+    "methods-12-00.json"
+  ],
+  "tableskeyedbycharacter": [
+    "methods-07-03.json"
+  ],
+  "tabof": [
+    "methods-07-07.json",
+    "methods-09-03.json"
+  ],
+  "tabs": [
+    "methods-06-06.json",
+    "methods-07-15.json"
+  ],
+  "tabsatlevel": [
+    "methods-07-07.json"
+  ],
+  "tabsof": [
+    "methods-07-07.json"
+  ],
+  "tabsofguild": [
+    "methods-07-07.json"
+  ],
+  "tackleat": [
+    "methods-06-06.json"
+  ],
+  "tackled": [
+    "methods-07-14.json"
+  ],
+  "tackleof": [
+    "methods-06-05.json"
+  ],
+  "tacticsfor": [
+    "methods-06-05.json"
+  ],
+  "tacticsof": [
+    "methods-06-05.json"
+  ],
+  "tag": [
+    "methods-06-08.json",
+    "methods-09-03.json"
+  ],
+  "tagof": [
+    "methods-07-00.json"
+  ],
+  "tags": [
+    "methods-09-00.json"
+  ],
+  "take": [
+    "methods-04-01.json",
+    "methods-04-03.json",
+    "methods-04-04.json",
+    "methods-04-05.json",
+    "methods-07-03.json",
+    "methods-07-04.json",
+    "methods-07-07.json",
+    "methods-07-10.json",
+    "methods-07-12.json",
+    "methods-07-18.json"
+  ],
+  "takeabsences": [
+    "methods-07-18.json"
+  ],
+  "takeacknowledgments": [
+    "methods-07-07.json"
+  ],
+  "takeall": [
+    "methods-07-18.json"
+  ],
+  "takeallasync": [
+    "methods-06-08.json"
+  ],
+  "takealongasync": [
+    "methods-06-09.json"
+  ],
+  "takeandrememberuseasync": [
+    "methods-07-06.json"
+  ],
+  "takeasync": [
+    "methods-00-00.json",
+    "methods-04-01.json",
+    "methods-04-05.json",
+    "methods-04-08.json",
+    "methods-06-00.json",
+    "methods-07-06.json",
+    "methods-07-16.json"
+  ],
+  "takeback": [
+    "methods-04-05.json"
+  ],
+  "takebackasync": [
+    "methods-04-00.json",
+    "methods-04-03.json",
+    "methods-06-03.json"
+  ],
+  "takeexpired": [
+    "methods-07-12.json"
+  ],
+  "takefight": [
+    "methods-07-14.json"
+  ],
+  "takefrombag": [
+    "methods-04-01.json"
+  ],
+  "takefromreplyasync": [
+    "methods-06-08.json"
+  ],
+  "takehelditemsasync": [
+    "methods-07-16.json"
+  ],
+  "takeifheldasync": [
+    "methods-07-11.json"
+  ],
+  "takekamasasync": [
+    "methods-04-08.json"
+  ],
+  "taken": [
+    "methods-04-03.json",
+    "methods-04-08.json",
+    "methods-07-03.json"
+  ],
+  "takenews": [
+    "methods-04-01.json"
+  ],
+  "takenextincarnation": [
+    "methods-06-05.json"
+  ],
+  "takenextrules": [
+    "methods-06-05.json"
+  ],
+  "takenextwaves": [
+    "methods-06-05.json"
+  ],
+  "takenoffwithin": [
+    "methods-09-02.json"
+  ],
+  "takenow": [
+    "methods-07-16.json"
+  ],
+  "takeoff": [
+    "methods-07-13.json",
+    "methods-07-19.json"
+  ],
+  "takeoffasync": [
+    "methods-06-09.json"
+  ],
+  "takeoffatload": [
+    "methods-07-13.json"
+  ],
+  "takeoffeverywhere": [
+    "methods-06-02.json"
+  ],
+  "takeoffforfight": [
+    "methods-06-08.json"
+  ],
+  "takeoffreserved": [
+    "methods-07-06.json"
+  ],
+  "takeorderedquestasync": [
+    "methods-00-00.json"
+  ],
+  "takeothersasync": [
+    "methods-04-05.json"
+  ],
+  "takeplacement": [
+    "methods-06-03.json"
+  ],
+  "takepriority": [
+    "methods-07-03.json"
+  ],
+  "takequestchange": [
+    "methods-00-00.json"
+  ],
+  "takeretained": [
+    "methods-07-00.json"
+  ],
+  "takes": [
+    "methods-04-01.json",
+    "methods-04-08.json",
+    "methods-07-03.json"
+  ],
+  "takesatthedoor": [
+    "methods-06-03.json"
+  ],
+  "takescollector": [
+    "methods-04-08.json"
+  ],
+  "takesfragments": [
+    "methods-04-04.json"
+  ],
+  "takesinvitations": [
+    "methods-06-01.json"
+  ],
+  "takesitem": [
+    "methods-04-01.json"
+  ],
+  "takesitsownspelloff": [
+    "methods-07-05.json"
+  ],
+  "takeslotitem": [
+    "methods-06-00.json"
+  ],
+  "takesoffaninvulnerability": [
+    "methods-07-14.json"
+  ],
+  "takesout": [
+    "methods-04-09.json"
+  ],
+  "takespartinava": [
+    "methods-07-00.json"
+  ],
+  "takesprism": [
+    "methods-04-08.json"
+  ],
+  "takestacksasync": [
+    "methods-06-00.json",
+    "methods-06-09.json"
+  ],
+  "takesthespellaway": [
+    "methods-06-04.json"
+  ],
+  "takestonesasync": [
+    "methods-04-07.json"
+  ],
+  "takeswitch": [
+    "methods-07-02.json"
+  ],
+  "takethewayasync": [
+    "methods-00-00.json"
+  ],
+  "talk": [
+    "methods-07-10.json"
+  ],
+  "talkasync": [
+    "methods-04-05.json",
+    "methods-04-08.json",
+    "methods-06-02.json",
+    "methods-06-08.json",
+    "methods-06-09.json"
+  ],
+  "talkedasync": [
+    "methods-04-07.json"
+  ],
+  "talkof": [
+    "methods-07-06.json"
+  ],
+  "tall": [
+    "methods-07-09.json"
+  ],
+  "tallest": [
+    "methods-12-00.json"
+  ],
+  "tally": [
+    "methods-07-00.json"
+  ],
+  "tallyof": [
+    "methods-04-07.json"
+  ],
+  "targetevent": [
+    "methods-06-01.json"
+  ],
+  "targetinsidethecastershalo": [
+    "methods-09-02.json"
+  ],
+  "targetmeets": [
+    "methods-07-18.json"
+  ],
+  "targetof": [
+    "methods-07-07.json",
+    "methods-07-12.json"
+  ],
+  "targets": [
+    "methods-07-14.json"
+  ],
+  "targetsof": [
+    "methods-06-01.json"
+  ],
+  "targetson": [
+    "methods-07-10.json"
+  ],
+  "targetworth": [
+    "methods-07-14.json"
+  ],
+  "taughtby": [
+    "methods-07-11.json"
+  ],
+  "tax": [
+    "methods-07-12.json"
+  ],
+  "taxat": [
+    "methods-07-12.json"
+  ],
+  "taxcollector": [
+    "methods-09-04.json"
+  ],
+  "taxcollectorfighter": [
+    "methods-09-06.json"
+  ],
+  "taxcollectoridentity": [
+    "methods-09-02.json"
+  ],
+  "taxcollectorshown": [
+    "methods-09-04.json"
+  ],
+  "taxof": [
+    "methods-04-05.json"
+  ]
+}

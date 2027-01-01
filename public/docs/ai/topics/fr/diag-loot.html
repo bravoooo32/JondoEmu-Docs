@@ -1,0 +1,58 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drop absent, taux inattendu ou mauvais receveur</title><style>body{font:16px/1.65 system-ui;max-width:1000px;margin:32px auto;padding:0 20px;background:#101827;color:#e5edf7;overflow-wrap:anywhere}a{color:#93c5fd}nav{padding:12px 0;border-bottom:1px solid #41516a}pre{white-space:pre-wrap}table{display:block;overflow:auto}td,th{padding:8px;border-bottom:1px solid #41516a}input{font:inherit;padding:10px;width:95%;background:#202e42;color:white;border:1px solid #64748b}article{padding:12px;border-bottom:1px solid #41516a}</style></head><body><nav><a href="../../../mechanisms-v212.html">Index</a> · <a href="../fr/diag-loot.html">FR</a> · <a href="../en/diag-loot.html">EN</a> · <a href="../es/diag-loot.html">ES</a> · <a href="diag-loot.md">Markdown</a> · <a href="../diag-loot.json">JSON</a></nav><h1>Drop absent, taux inattendu ou mauvais receveur</h1>
+<p>Un objet ne tombe pas, son taux semble faux ou son attribution est incorrecte.</p>
+<p>Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5
+Status: incomplet</p>
+<h2>Informations à relever</h2>
+<ul>
+<li>ID du monstre et grade, itemId, quête/conditions, prospection réelle, mode de combat, personnages et paramètres de serveur ; résultat attendu et observé.</li>
+<li>Distinguer aperçu du bestiaire, résultat affiché, inventaire et attribution à un autre personnage.</li>
+</ul>
+<h2>Arbre de diagnostic — vérifier dans cet ordre</h2>
+<ol>
+<li>Si seul l’aperçu est faux, comparer GroupPreview.ChanceOf à la donnée du grade. Si le tirage manque, vérifier DatabaseManager.DropPercentForGrade et l’autre liste globalDrops (taux commun), conditions et NoProspecting dans RollLoot.</li>
+<li>Suivre PlanRewards → RollLoot ; contrôler SessionContext du bénéficiaire, ProspectingOf et DropMultiplier ; une probabilité non nulle n’implique pas que l’objet doit tomber sur un essai.</li>
+<li>Si le tirage contient l’objet mais l’inventaire/écran non, inspecter le plan de récompenses et son attribution dans FightRewards, puis le règlement dans EndFightAsync. Ne pas corriger le tirage si l’écart est après celui-ci.</li>
+</ol>
+<h2>Validation et invariants</h2>
+<ul>
+<li>Reproduire avec données de grade contrôlées, prospection connue et critère vrai/faux ; préférer tests déterministes aux séries aléatoires.</li>
+<li>Deux gagnants : vérifier que les bonus et objets liés à une quête sont attribués au bon personnage, et que le règlement n’est pas doublé.</li>
+</ul>
+<h2>Précédent documenté</h2>
+<p>MonsterDropGradeTests vérifie entre autres le sixième grade ; ProspectingLootTests vérifie que la prospection appartient au joueur qui tire le butin.</p>
+<h2>Outils de recherche pour l’IA</h2>
+<pre><code class="language-bash">python impact.py RollLoot --depth 2
+python impact.py PlanRewards --depth 2
+python impact.py DropPercentForGrade --depth 2
+python impact.py ChanceOf --depth 2
+python impact.py RouteSharedLoot --depth 2
+</code></pre>
+<h2>Tests candidats, non exécutés ici</h2>
+<ul>
+<li><code>MonsterDropGradeTests</code> — <code>Jondo.Unity.Tests/Economy/MonsterDropGradeTests.cs:42</code></li>
+<li><code>ProspectingLootTests</code> — <code>Jondo.Unity.Tests/Economy/ProspectingLootTests.cs:34</code></li>
+</ul>
+<pre><code class="language-bash">dotnet test Jondo.Unity.Tests -c Release --filter &quot;FullyQualifiedName~MonsterDropGradeTests|FullyQualifiedName~ProspectingLootTests&quot;
+</code></pre>
+<h2>Guides associés</h2>
+<ul>
+<li><a href="change-loot.md">Modifier les drops et la prospection</a></li>
+<li><a href="debug-session.md">Déboguer une fuite de contexte joueur</a></li>
+<li><a href="diag-fight-end.md">Combat bloqué à la fin, écran de résultat absent</a></li>
+</ul>
+<h2>Pinned sources</h2>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightRewards.cs#L91">Jondo.Unity.Server/Handlers/FightRewards.cs:91</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightRewards.cs#L112">Jondo.Unity.Server/Handlers/FightRewards.cs:112</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightRewards.cs#L141">Jondo.Unity.Server/Handlers/FightRewards.cs:141</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightRewards.cs#L206">Jondo.Unity.Server/Handlers/FightRewards.cs:206</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightRewards.cs#L296">Jondo.Unity.Server/Handlers/FightRewards.cs:296</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L15874">Jondo.Unity.Server/Handlers/FightHandler.cs:15874</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L5346">Jondo.Unity.Server/Managers/DatabaseManager.cs:5346</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L5357">Jondo.Unity.Server/Managers/DatabaseManager.cs:5357</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GroupPreview.cs#L51">Jondo.Unity.Server/Managers/GroupPreview.cs:51</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L14760">Jondo.Unity.Server/Handlers/FightHandler.cs:14760</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Economy/MonsterDropGradeTests.cs#L42">Jondo.Unity.Tests/Economy/MonsterDropGradeTests.cs:42</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Economy/ProspectingLootTests.cs#L34">Jondo.Unity.Tests/Economy/ProspectingLootTests.cs:34</a></li>
+</ul>
+</body></html>

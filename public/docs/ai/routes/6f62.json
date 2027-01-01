@@ -1,0 +1,69 @@
+{
+  "object": [
+    "methods-09-05.json"
+  ],
+  "objectiveasync": [
+    "methods-06-08.json"
+  ],
+  "objectivedone": [
+    "methods-04-04.json",
+    "methods-04-07.json",
+    "methods-07-00.json",
+    "methods-07-10.json"
+  ],
+  "objectivedoneasync": [
+    "methods-07-18.json"
+  ],
+  "objectiveof": [
+    "methods-04-07.json",
+    "methods-07-07.json"
+  ],
+  "objectiveofroomnpc": [
+    "methods-07-04.json"
+  ],
+  "objectivepending": [
+    "methods-04-04.json",
+    "methods-04-07.json",
+    "methods-07-00.json",
+    "methods-07-10.json"
+  ],
+  "objectivesbefore": [
+    "methods-07-11.json"
+  ],
+  "objectivesof": [
+    "methods-04-07.json"
+  ],
+  "objects": [
+    "methods-04-01.json"
+  ],
+  "objectsof": [
+    "methods-07-09.json"
+  ],
+  "objectson": [
+    "methods-04-06.json"
+  ],
+  "objetosconuidfueradelcliente": [
+    "methods-07-04.json"
+  ],
+  "obrasolvedasync": [
+    "methods-07-08.json"
+  ],
+  "observeasync": [
+    "methods-07-13.json"
+  ],
+  "observebackend": [
+    "methods-12-00.json"
+  ],
+  "obstacles": [
+    "methods-06-07.json",
+    "methods-07-11.json",
+    "methods-07-19.json",
+    "methods-09-04.json"
+  ],
+  "obstacleupdates": [
+    "methods-07-10.json"
+  ],
+  "obtaining": [
+    "methods-07-01.json"
+  ]
+}

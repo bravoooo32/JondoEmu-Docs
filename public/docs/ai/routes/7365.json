@@ -1,0 +1,1038 @@
+{
+  "seapila": [
+    "methods-07-05.json"
+  ],
+  "search": [
+    "methods-06-03.json"
+  ],
+  "searchasync": [
+    "methods-04-00.json",
+    "methods-06-03.json",
+    "methods-06-06.json"
+  ],
+  "searchdungeons": [
+    "methods-06-07.json"
+  ],
+  "searchlater": [
+    "methods-04-00.json"
+  ],
+  "searchstillneeds": [
+    "methods-00-00.json"
+  ],
+  "seasonevent": [
+    "methods-07-19.json"
+  ],
+  "seasonmark": [
+    "methods-06-08.json"
+  ],
+  "seasonof": [
+    "methods-07-01.json"
+  ],
+  "seasonofroom": [
+    "methods-07-01.json"
+  ],
+  "seasonornament": [
+    "methods-07-11.json"
+  ],
+  "seasonstart": [
+    "methods-07-15.json"
+  ],
+  "secondphaseasync": [
+    "methods-07-08.json"
+  ],
+  "seconds": [
+    "methods-06-07.json"
+  ],
+  "secondsleft": [
+    "methods-07-12.json"
+  ],
+  "secondssince": [
+    "methods-04-07.json"
+  ],
+  "see": [
+    "methods-04-00.json"
+  ],
+  "seedinventory": [
+    "methods-07-03.json"
+  ],
+  "seedservers": [
+    "methods-07-03.json"
+  ],
+  "seek": [
+    "methods-09-07.json"
+  ],
+  "seekasync": [
+    "methods-00-00.json"
+  ],
+  "seekerof": [
+    "methods-07-12.json"
+  ],
+  "seen": [
+    "methods-04-00.json",
+    "methods-04-02.json",
+    "methods-04-05.json",
+    "methods-07-10.json"
+  ],
+  "seenby": [
+    "methods-04-02.json",
+    "methods-07-12.json"
+  ],
+  "sees": [
+    "methods-07-14.json"
+  ],
+  "seespast": [
+    "methods-09-02.json"
+  ],
+  "segment": [
+    "methods-12-00.json"
+  ],
+  "seguirlaconversacionasync": [
+    "methods-06-08.json"
+  ],
+  "seguroelmapa": [
+    "methods-09-06.json"
+  ],
+  "seizerof": [
+    "methods-06-04.json"
+  ],
+  "seizewhatafoetookasync": [
+    "methods-06-04.json"
+  ],
+  "selatropportals": [
+    "methods-09-02.json"
+  ],
+  "selatroptriggers": [
+    "methods-09-02.json"
+  ],
+  "select": [
+    "methods-00-00.json",
+    "methods-07-15.json"
+  ],
+  "selectarticles": [
+    "methods-09-06.json"
+  ],
+  "selectasync": [
+    "methods-00-00.json",
+    "methods-04-03.json",
+    "methods-09-03.json"
+  ],
+  "selectcharacter": [
+    "methods-06-01.json",
+    "methods-07-02.json",
+    "methods-09-03.json"
+  ],
+  "selectcharacteronserver": [
+    "methods-06-01.json"
+  ],
+  "selected": [
+    "methods-09-00.json"
+  ],
+  "selectedfrombag": [
+    "methods-06-09.json"
+  ],
+  "selectionfor": [
+    "methods-07-02.json"
+  ],
+  "selectionkey": [
+    "methods-07-06.json"
+  ],
+  "selectionsnapshot": [
+    "methods-09-00.json"
+  ],
+  "selectlunarphaserows": [
+    "methods-07-05.json"
+  ],
+  "selectonceasync": [
+    "methods-00-00.json"
+  ],
+  "selectprefixlength": [
+    "methods-07-06.json"
+  ],
+  "selectrecipeasync": [
+    "methods-06-09.json"
+  ],
+  "selectremodeledasync": [
+    "methods-09-03.json"
+  ],
+  "selectserverasync": [
+    "methods-04-00.json"
+  ],
+  "selectserverresponse": [
+    "methods-09-04.json"
+  ],
+  "selecttabasync": [
+    "methods-06-06.json"
+  ],
+  "seleofrece": [
+    "methods-06-08.json"
+  ],
+  "selfstatus": [
+    "methods-09-04.json"
+  ],
+  "sellable": [
+    "methods-04-01.json"
+  ],
+  "sellasync": [
+    "methods-00-00.json",
+    "methods-04-00.json",
+    "methods-04-04.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-06-07.json",
+    "methods-06-08.json"
+  ],
+  "sellerwindow": [
+    "methods-06-07.json"
+  ],
+  "sells": [
+    "methods-04-07.json",
+    "methods-07-14.json"
+  ],
+  "sellsanywhere": [
+    "methods-04-07.json"
+  ],
+  "selolleva": [
+    "methods-06-05.json"
+  ],
+  "semanticlook": [
+    "methods-07-02.json"
+  ],
+  "semanticlookof": [
+    "methods-07-11.json"
+  ],
+  "semanticmaplook": [
+    "methods-07-02.json"
+  ],
+  "semanticoutfitlook": [
+    "methods-07-02.json"
+  ],
+  "semanticpresetlooks": [
+    "methods-07-02.json"
+  ],
+  "sembrarlasluminomaquinas": [
+    "methods-07-14.json"
+  ],
+  "sembrarlosdelmundo": [
+    "methods-07-14.json"
+  ],
+  "senalarasync": [
+    "methods-06-01.json"
+  ],
+  "send": [
+    "methods-12-00.json"
+  ],
+  "send_auth_getgametoken": [
+    "methods-14-00.json"
+  ],
+  "send_connect": [
+    "methods-14-00.json"
+  ],
+  "send_settings_get": [
+    "methods-14-00.json"
+  ],
+  "send_updater_isupdateavailable": [
+    "methods-14-00.json"
+  ],
+  "send_userinfo_get": [
+    "methods-14-00.json"
+  ],
+  "sendaccounthousesasync": [
+    "methods-06-07.json"
+  ],
+  "sendachievementsasync": [
+    "methods-09-03.json"
+  ],
+  "sendactorsasync": [
+    "methods-09-04.json"
+  ],
+  "sendallasync": [
+    "methods-04-06.json"
+  ],
+  "sendalmostfinishedasync": [
+    "methods-07-00.json"
+  ],
+  "sendasync": [
+    "methods-00-00.json",
+    "methods-00-01.json",
+    "methods-04-00.json",
+    "methods-04-01.json",
+    "methods-04-02.json",
+    "methods-04-08.json",
+    "methods-06-00.json",
+    "methods-06-02.json",
+    "methods-06-08.json",
+    "methods-06-09.json",
+    "methods-08-00.json",
+    "methods-09-00.json",
+    "methods-09-03.json",
+    "methods-09-04.json",
+    "methods-09-06.json"
+  ],
+  "sendawayasync": [
+    "methods-04-05.json"
+  ],
+  "sendbalanceasync": [
+    "methods-04-07.json"
+  ],
+  "sendblockedasync": [
+    "methods-06-06.json"
+  ],
+  "sendbonusasync": [
+    "methods-04-07.json"
+  ],
+  "sendbothasync": [
+    "methods-06-09.json"
+  ],
+  "sendbuffersasync": [
+    "methods-09-00.json"
+  ],
+  "sendchallengeupdateasync": [
+    "methods-06-04.json"
+  ],
+  "sendcharacterlistasync": [
+    "methods-04-03.json",
+    "methods-09-01.json",
+    "methods-09-03.json"
+  ],
+  "sendcharacterstateasync": [
+    "methods-04-09.json"
+  ],
+  "sendconquestasync": [
+    "methods-04-07.json"
+  ],
+  "sendcontactsasync": [
+    "methods-06-06.json",
+    "methods-09-03.json"
+  ],
+  "sendcountasync": [
+    "methods-06-01.json"
+  ],
+  "sendcurrentmapasync": [
+    "methods-04-09.json"
+  ],
+  "senddelayeduseasync": [
+    "methods-06-09.json"
+  ],
+  "senddiscoveredasync": [
+    "methods-09-02.json"
+  ],
+  "senddoorandplaqueasync": [
+    "methods-06-07.json"
+  ],
+  "sendeveryspellmodifiersasync": [
+    "methods-06-04.json"
+  ],
+  "sendfightcountasync": [
+    "methods-06-05.json",
+    "methods-09-04.json"
+  ],
+  "sendfightentryasync": [
+    "methods-06-03.json"
+  ],
+  "sendfightreconnectionasync": [
+    "methods-09-02.json"
+  ],
+  "sendfinallistasync": [
+    "methods-06-01.json"
+  ],
+  "sendfinishedasync": [
+    "methods-06-09.json"
+  ],
+  "sendframeasync": [
+    "methods-09-00.json"
+  ],
+  "sendfurnitureasync": [
+    "methods-06-07.json",
+    "methods-09-04.json"
+  ],
+  "sendguestsoutasync": [
+    "methods-06-02.json"
+  ],
+  "sendguildhouseremovedasync": [
+    "methods-06-07.json"
+  ],
+  "sendguildhousesasync": [
+    "methods-06-07.json"
+  ],
+  "sendguildrightsasync": [
+    "methods-06-07.json"
+  ],
+  "sendguildtonewmemberasync": [
+    "methods-06-06.json"
+  ],
+  "sendguildtoownerasync": [
+    "methods-06-06.json"
+  ],
+  "sendheaderasync": [
+    "methods-09-04.json"
+  ],
+  "sendhomeasync": [
+    "methods-07-08.json"
+  ],
+  "sendhousesasync": [
+    "methods-09-03.json"
+  ],
+  "sendifcarriedasync": [
+    "methods-09-03.json"
+  ],
+  "sendinitialstateasync": [
+    "methods-09-03.json",
+    "methods-09-06.json"
+  ],
+  "sendjoinedasync": [
+    "methods-06-00.json"
+  ],
+  "sendjournalasync": [
+    "methods-07-16.json",
+    "methods-09-03.json",
+    "methods-09-05.json"
+  ],
+  "sendknownasync": [
+    "methods-09-02.json"
+  ],
+  "sendleavecontextasync": [
+    "methods-06-05.json"
+  ],
+  "sendlevelordertargetsasync": [
+    "methods-06-01.json"
+  ],
+  "sendlevelupasync": [
+    "methods-06-09.json"
+  ],
+  "sendlistasync": [
+    "methods-04-07.json",
+    "methods-06-08.json",
+    "methods-07-00.json",
+    "methods-07-06.json",
+    "methods-09-00.json"
+  ],
+  "sendmapasync": [
+    "methods-04-09.json",
+    "methods-06-07.json",
+    "methods-09-03.json"
+  ],
+  "sendmapentrystateasync": [
+    "methods-09-06.json"
+  ],
+  "sendmapinformationasync": [
+    "methods-09-03.json"
+  ],
+  "sendmapinitializationasync": [
+    "methods-09-03.json"
+  ],
+  "sendmapinitializationonceasync": [
+    "methods-09-03.json"
+  ],
+  "sendmarksasync": [
+    "methods-07-16.json",
+    "methods-09-03.json",
+    "methods-09-04.json",
+    "methods-09-05.json"
+  ],
+  "sendmembershipatentryasync": [
+    "methods-06-06.json"
+  ],
+  "sendmemberupdateasync": [
+    "methods-06-00.json"
+  ],
+  "sendmodesasync": [
+    "methods-06-07.json"
+  ],
+  "sendmoveasync": [
+    "methods-04-02.json"
+  ],
+  "sendmutualasync": [
+    "methods-06-06.json",
+    "methods-09-03.json"
+  ],
+  "sendnoticeasync": [
+    "methods-08-00.json"
+  ],
+  "sendnoticesasync": [
+    "methods-06-00.json"
+  ],
+  "sendofferasync": [
+    "methods-06-01.json"
+  ],
+  "sendownedasync": [
+    "methods-06-09.json",
+    "methods-09-06.json"
+  ],
+  "sendpaddockasync": [
+    "methods-06-00.json"
+  ],
+  "sendpageasync": [
+    "methods-06-03.json"
+  ],
+  "sendpartyasync": [
+    "methods-06-08.json",
+    "methods-08-00.json"
+  ],
+  "sendpioneerranksasync": [
+    "methods-07-00.json"
+  ],
+  "sendplacementchoicesasync": [
+    "methods-06-01.json"
+  ],
+  "sendplacementdispositionsasync": [
+    "methods-06-05.json"
+  ],
+  "sendpodsasync": [
+    "methods-06-09.json"
+  ],
+  "sendpreparationasync": [
+    "methods-06-03.json"
+  ],
+  "sendpresetsasync": [
+    "methods-09-03.json"
+  ],
+  "sendprogressasync": [
+    "methods-09-05.json"
+  ],
+  "sendquestionasync": [
+    "methods-06-07.json"
+  ],
+  "sendquestnoticeasync": [
+    "methods-08-00.json"
+  ],
+  "sendquietlyasync": [
+    "methods-09-05.json"
+  ],
+  "sendrawasync": [
+    "methods-00-00.json"
+  ],
+  "sendresultasync": [
+    "methods-06-01.json"
+  ],
+  "sendreturntoselectionasync": [
+    "methods-09-03.json"
+  ],
+  "sendrolesasync": [
+    "methods-06-02.json"
+  ],
+  "sendroomsasync": [
+    "methods-06-07.json"
+  ],
+  "sendrosterasync": [
+    "methods-06-08.json"
+  ],
+  "sendscoreasync": [
+    "methods-06-02.json"
+  ],
+  "sendslotsasync": [
+    "methods-06-01.json"
+  ],
+  "sendsnapshotasync": [
+    "methods-09-02.json"
+  ],
+  "sendspectatorboardasync": [
+    "methods-06-05.json"
+  ],
+  "sendspectatorhomeasync": [
+    "methods-06-05.json"
+  ],
+  "sendspellasync": [
+    "methods-09-06.json"
+  ],
+  "sendspellsandbarasync": [
+    "methods-06-08.json"
+  ],
+  "sendspellsasync": [
+    "methods-04-09.json"
+  ],
+  "sendstatetoownerasync": [
+    "methods-06-02.json"
+  ],
+  "sendstepasync": [
+    "methods-04-07.json",
+    "methods-07-16.json"
+  ],
+  "sendsubscriptionsasync": [
+    "methods-09-05.json"
+  ],
+  "sendsummonlimitwarningasync": [
+    "methods-06-04.json"
+  ],
+  "sendsurrenderstateasync": [
+    "methods-06-07.json"
+  ],
+  "sendswitchedjournalasync": [
+    "methods-07-16.json",
+    "methods-09-05.json"
+  ],
+  "sendsystemmessageasync": [
+    "methods-08-00.json"
+  ],
+  "sendteamasync": [
+    "methods-04-03.json"
+  ],
+  "sendtoasync": [
+    "methods-09-05.json"
+  ],
+  "sendtobagasync": [
+    "methods-06-01.json"
+  ],
+  "sendtofightasync": [
+    "methods-06-04.json"
+  ],
+  "sendtoteamasync": [
+    "methods-06-04.json"
+  ],
+  "sendwardrobeasync": [
+    "methods-09-03.json"
+  ],
+  "sendwelcomeasync": [
+    "methods-09-01.json",
+    "methods-09-03.json"
+  ],
+  "sentinelpotionasync": [
+    "methods-06-02.json"
+  ],
+  "sequenceasync": [
+    "methods-04-02.json"
+  ],
+  "sequenceof": [
+    "methods-04-03.json"
+  ],
+  "serialise": [
+    "methods-07-12.json"
+  ],
+  "serialize": [
+    "methods-07-04.json",
+    "methods-07-07.json",
+    "methods-07-15.json"
+  ],
+  "serveasync": [
+    "methods-09-00.json"
+  ],
+  "serveclientmodasync": [
+    "methods-09-04.json"
+  ],
+  "servedclientmods": [
+    "methods-15-00.json"
+  ],
+  "servelaunchericonasync": [
+    "methods-09-04.json"
+  ],
+  "servelobbyasync": [
+    "methods-00-01.json"
+  ],
+  "serveridcolumns": [
+    "methods-07-03.json"
+  ],
+  "serverlist": [
+    "methods-04-00.json",
+    "methods-09-01.json"
+  ],
+  "serverof": [
+    "methods-04-00.json"
+  ],
+  "serverrows": [
+    "methods-07-15.json"
+  ],
+  "serversshownto": [
+    "methods-07-03.json"
+  ],
+  "servertojoin": [
+    "methods-00-01.json"
+  ],
+  "servesaroom": [
+    "methods-07-04.json"
+  ],
+  "serviceschangedasync": [
+    "methods-04-06.json"
+  ],
+  "servicesof": [
+    "methods-04-06.json"
+  ],
+  "serviciosenpie": [
+    "methods-09-01.json"
+  ],
+  "sessionof": [
+    "methods-06-09.json",
+    "methods-07-02.json"
+  ],
+  "sessionofslot": [
+    "methods-09-02.json"
+  ],
+  "sessiontopay": [
+    "methods-06-03.json"
+  ],
+  "set": [
+    "methods-04-02.json",
+    "methods-04-04.json",
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-07-00.json",
+    "methods-07-02.json",
+    "methods-07-06.json",
+    "methods-07-07.json",
+    "methods-07-08.json",
+    "methods-07-13.json",
+    "methods-07-15.json",
+    "methods-07-17.json",
+    "methods-08-00.json",
+    "methods-09-06.json"
+  ],
+  "setaccesscodeasync": [
+    "methods-07-09.json"
+  ],
+  "setaccountactive": [
+    "methods-07-03.json"
+  ],
+  "setaccountrole": [
+    "methods-07-03.json"
+  ],
+  "setalterationsasync": [
+    "methods-06-00.json"
+  ],
+  "setaside": [
+    "methods-07-13.json"
+  ],
+  "setasync": [
+    "methods-04-01.json",
+    "methods-06-01.json",
+    "methods-06-03.json",
+    "methods-06-07.json"
+  ],
+  "setautooptions": [
+    "methods-06-05.json"
+  ],
+  "setawayasync": [
+    "methods-04-07.json"
+  ],
+  "setbackgroundasync": [
+    "methods-06-08.json"
+  ],
+  "setbonus": [
+    "methods-00-00.json"
+  ],
+  "setbulletinasync": [
+    "methods-06-00.json",
+    "methods-06-06.json"
+  ],
+  "setcharacterhead": [
+    "methods-07-03.json"
+  ],
+  "setcharactersex": [
+    "methods-07-03.json"
+  ],
+  "setchestcodeasync": [
+    "methods-07-09.json"
+  ],
+  "setcolors": [
+    "methods-04-07.json"
+  ],
+  "setcompact": [
+    "methods-12-00.json"
+  ],
+  "setconnectionwarnings": [
+    "methods-06-00.json"
+  ],
+  "setcrystal": [
+    "methods-07-15.json"
+  ],
+  "setcurrentroom": [
+    "methods-07-09.json"
+  ],
+  "setdecisiontime": [
+    "methods-00-01.json"
+  ],
+  "setdownasync": [
+    "methods-06-03.json"
+  ],
+  "setemblem": [
+    "methods-07-00.json",
+    "methods-07-09.json"
+  ],
+  "setentry": [
+    "methods-07-09.json"
+  ],
+  "setequals": [
+    "methods-07-12.json"
+  ],
+  "setequippeditem": [
+    "methods-11-00.json"
+  ],
+  "setgametoken": [
+    "methods-07-03.json"
+  ],
+  "setguildshareasync": [
+    "methods-07-09.json"
+  ],
+  "sethidden": [
+    "methods-07-19.json"
+  ],
+  "sethints": [
+    "methods-07-08.json"
+  ],
+  "sethubwin": [
+    "methods-07-05.json"
+  ],
+  "setinterest": [
+    "methods-07-07.json"
+  ],
+  "setinventory": [
+    "methods-11-00.json"
+  ],
+  "setlaunchertoken": [
+    "methods-07-03.json"
+  ],
+  "setlength": [
+    "methods-09-07.json"
+  ],
+  "setlevel": [
+    "methods-04-07.json"
+  ],
+  "setlevelasync": [
+    "methods-06-02.json"
+  ],
+  "setleveloffline": [
+    "methods-07-03.json"
+  ],
+  "setlocked": [
+    "methods-07-00.json"
+  ],
+  "setmemberrankasync": [
+    "methods-06-00.json",
+    "methods-06-06.json"
+  ],
+  "setmessageasync": [
+    "methods-06-00.json"
+  ],
+  "setmessageofthedayasync": [
+    "methods-06-06.json"
+  ],
+  "setmode": [
+    "methods-12-00.json",
+    "methods-15-00.json"
+  ],
+  "setmoodasync": [
+    "methods-04-07.json"
+  ],
+  "setnote": [
+    "methods-07-09.json"
+  ],
+  "setnotice": [
+    "methods-07-00.json",
+    "methods-07-09.json"
+  ],
+  "setnoticeasync": [
+    "methods-06-00.json",
+    "methods-06-06.json"
+  ],
+  "setobjectiveasync": [
+    "methods-07-16.json"
+  ],
+  "setoff": [
+    "methods-04-02.json"
+  ],
+  "setoffasync": [
+    "methods-07-06.json"
+  ],
+  "setofffrom": [
+    "methods-07-06.json"
+  ],
+  "setonmap": [
+    "methods-07-02.json"
+  ],
+  "setorder": [
+    "methods-12-00.json"
+  ],
+  "setoutfit": [
+    "methods-07-02.json"
+  ],
+  "setpath": [
+    "methods-08-00.json"
+  ],
+  "setplace": [
+    "methods-04-07.json"
+  ],
+  "setplaceoffline": [
+    "methods-07-03.json"
+  ],
+  "setpositionasync": [
+    "methods-04-04.json"
+  ],
+  "setpreset": [
+    "methods-07-18.json"
+  ],
+  "setpresetspellasync": [
+    "methods-06-09.json"
+  ],
+  "setpriceasync": [
+    "methods-07-09.json"
+  ],
+  "setprofileasync": [
+    "methods-06-06.json"
+  ],
+  "setpublicasync": [
+    "methods-04-06.json"
+  ],
+  "setpvp": [
+    "methods-07-00.json"
+  ],
+  "setpvpasync": [
+    "methods-04-00.json"
+  ],
+  "setrank": [
+    "methods-07-00.json",
+    "methods-07-09.json"
+  ],
+  "setratioasync": [
+    "methods-04-06.json"
+  ],
+  "setrecruitmentasync": [
+    "methods-06-00.json"
+  ],
+  "setridegauges": [
+    "methods-07-18.json"
+  ],
+  "setrightsasync": [
+    "methods-06-00.json",
+    "methods-06-06.json"
+  ],
+  "setroom": [
+    "methods-07-05.json"
+  ],
+  "setroomtheme": [
+    "methods-07-09.json"
+  ],
+  "sets": [
+    "methods-09-00.json"
+  ],
+  "setsaleasync": [
+    "methods-06-07.json"
+  ],
+  "setserverandhead": [
+    "methods-07-03.json"
+  ],
+  "setsex": [
+    "methods-04-07.json"
+  ],
+  "setshared": [
+    "methods-07-09.json"
+  ],
+  "setslots": [
+    "methods-00-00.json"
+  ],
+  "setsof": [
+    "methods-07-10.json"
+  ],
+  "setsoffitsownrunes": [
+    "methods-07-05.json"
+  ],
+  "setspellasync": [
+    "methods-06-09.json"
+  ],
+  "setspells": [
+    "methods-07-18.json"
+  ],
+  "setstate": [
+    "methods-07-15.json"
+  ],
+  "setstateasync": [
+    "methods-04-03.json"
+  ],
+  "setsupwithoutmoving": [
+    "methods-07-05.json"
+  ],
+  "settacklesheet": [
+    "methods-06-05.json"
+  ],
+  "settakespartinava": [
+    "methods-07-00.json"
+  ],
+  "settally": [
+    "methods-07-00.json"
+  ],
+  "settheme": [
+    "methods-07-07.json"
+  ],
+  "setthescene": [
+    "methods-07-15.json"
+  ],
+  "settingof": [
+    "methods-06-00.json",
+    "methods-09-06.json"
+  ],
+  "settings": [
+    "methods-06-00.json",
+    "methods-06-03.json",
+    "methods-09-05.json",
+    "methods-09-06.json",
+    "methods-12-00.json"
+  ],
+  "settings_get": [
+    "methods-09-07.json",
+    "methods-14-00.json"
+  ],
+  "settings_get_processasync": [
+    "methods-14-00.json"
+  ],
+  "settingsasync": [
+    "methods-06-00.json",
+    "methods-06-01.json"
+  ],
+  "settingsof": [
+    "methods-04-05.json"
+  ],
+  "settle": [
+    "methods-04-00.json",
+    "methods-04-02.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-07-09.json",
+    "methods-07-19.json"
+  ],
+  "settleasync": [
+    "methods-04-00.json",
+    "methods-04-01.json",
+    "methods-04-02.json",
+    "methods-07-19.json"
+  ],
+  "settlecontrolledlineagesasync": [
+    "methods-06-03.json"
+  ],
+  "settlecontrolledparticipants": [
+    "methods-06-03.json"
+  ],
+  "settlehonour": [
+    "methods-04-02.json"
+  ],
+  "settleprism": [
+    "methods-04-06.json"
+  ],
+  "settlesoulcapturesasync": [
+    "methods-06-05.json"
+  ],
+  "settlesthegroup": [
+    "methods-06-05.json"
+  ],
+  "setturnasync": [
+    "methods-07-07.json"
+  ],
+  "setvisibilityasync": [
+    "methods-06-08.json"
+  ],
+  "setwarnedasync": [
+    "methods-04-03.json"
+  ],
+  "setwarns": [
+    "methods-07-03.json"
+  ],
+  "setwarnsonachievement": [
+    "methods-07-03.json"
+  ],
+  "setwarnsonconnection": [
+    "methods-07-00.json",
+    "methods-07-03.json"
+  ],
+  "setwarnsonpermanentdeath": [
+    "methods-07-03.json"
+  ],
+  "sevaalcruzarlo": [
+    "methods-06-04.json"
+  ]
+}

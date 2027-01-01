@@ -1,0 +1,653 @@
+{
+  "cocoburcell": [
+    "methods-07-04.json"
+  ],
+  "cocoburdreamof": [
+    "methods-07-04.json"
+  ],
+  "cocoburfor": [
+    "methods-06-02.json"
+  ],
+  "cocoburstillpending": [
+    "methods-06-02.json"
+  ],
+  "code": [
+    "methods-09-02.json"
+  ],
+  "codeopens": [
+    "methods-06-06.json"
+  ],
+  "coefficientof": [
+    "methods-07-01.json"
+  ],
+  "cofredelmapa": [
+    "methods-06-07.json"
+  ],
+  "coins": [
+    "methods-07-00.json",
+    "methods-07-10.json"
+  ],
+  "collect": [
+    "methods-03-00.json",
+    "methods-07-00.json",
+    "methods-07-07.json"
+  ],
+  "collectasync": [
+    "methods-04-08.json",
+    "methods-06-09.json",
+    "methods-07-14.json",
+    "methods-09-00.json"
+  ],
+  "collectfurniture": [
+    "methods-06-07.json"
+  ],
+  "collecting": [
+    "methods-07-19.json"
+  ],
+  "collectinto": [
+    "methods-03-00.json"
+  ],
+  "collection": [
+    "methods-07-02.json"
+  ],
+  "collectionformiaou": [
+    "methods-07-15.json"
+  ],
+  "collector": [
+    "methods-04-03.json"
+  ],
+  "collectorat": [
+    "methods-04-08.json"
+  ],
+  "collectorfighter": [
+    "methods-04-08.json"
+  ],
+  "collectorlife": [
+    "methods-04-03.json"
+  ],
+  "collectoron": [
+    "methods-04-03.json"
+  ],
+  "collectorrows": [
+    "methods-06-05.json"
+  ],
+  "collectorsin": [
+    "methods-04-03.json"
+  ],
+  "collectorslistof": [
+    "methods-04-08.json"
+  ],
+  "collectorsof": [
+    "methods-04-03.json"
+  ],
+  "collecttobank": [
+    "methods-07-01.json"
+  ],
+  "collectweeklyrewardsasync": [
+    "methods-06-06.json"
+  ],
+  "collisionof": [
+    "methods-07-05.json"
+  ],
+  "colores": [
+    "methods-07-14.json"
+  ],
+  "colorof": [
+    "methods-12-00.json"
+  ],
+  "colors": [
+    "methods-04-00.json",
+    "methods-07-11.json",
+    "methods-09-04.json",
+    "methods-09-06.json"
+  ],
+  "colorsasync": [
+    "methods-06-00.json"
+  ],
+  "colorsof": [
+    "methods-04-08.json"
+  ],
+  "colouredof": [
+    "methods-07-08.json"
+  ],
+  "colouredto": [
+    "methods-07-05.json"
+  ],
+  "colourof": [
+    "methods-04-01.json",
+    "methods-07-08.json"
+  ],
+  "colourroster": [
+    "methods-07-12.json"
+  ],
+  "columns": [
+    "methods-07-02.json"
+  ],
+  "columnsof": [
+    "methods-04-09.json",
+    "methods-07-09.json"
+  ],
+  "combatlevel": [
+    "methods-07-02.json"
+  ],
+  "combatnotice": [
+    "methods-06-02.json"
+  ],
+  "combatpoints": [
+    "methods-07-03.json"
+  ],
+  "comboof": [
+    "methods-04-02.json"
+  ],
+  "comebackasync": [
+    "methods-04-05.json"
+  ],
+  "comein": [
+    "methods-04-01.json"
+  ],
+  "comeinasync": [
+    "methods-06-08.json"
+  ],
+  "comes": [
+    "methods-04-09.json",
+    "methods-07-17.json"
+  ],
+  "comesinandspeaksasync": [
+    "methods-06-08.json"
+  ],
+  "comesinasync": [
+    "methods-06-08.json"
+  ],
+  "cometodoor": [
+    "methods-00-00.json"
+  ],
+  "cometodoorasync": [
+    "methods-06-03.json"
+  ],
+  "command": [
+    "methods-04-01.json",
+    "methods-04-09.json",
+    "methods-07-07.json",
+    "methods-07-09.json",
+    "methods-07-10.json",
+    "methods-07-15.json",
+    "methods-07-17.json"
+  ],
+  "commandgroups": [
+    "methods-06-02.json"
+  ],
+  "commandof": [
+    "methods-06-02.json"
+  ],
+  "commitadmissionasync": [
+    "methods-06-03.json"
+  ],
+  "commonpairof": [
+    "methods-07-18.json"
+  ],
+  "comoefecto": [
+    "methods-07-17.json"
+  ],
+  "comosepinta": [
+    "methods-07-05.json"
+  ],
+  "comosublanza": [
+    "methods-07-05.json"
+  ],
+  "compact": [
+    "methods-09-05.json"
+  ],
+  "companionaimayact": [
+    "methods-06-03.json"
+  ],
+  "companionaimovement": [
+    "methods-06-03.json"
+  ],
+  "companionaiowneriscurrent": [
+    "methods-06-03.json"
+  ],
+  "companionaispellchoices": [
+    "methods-06-03.json"
+  ],
+  "companionaispells": [
+    "methods-06-03.json"
+  ],
+  "companionbymob": [
+    "methods-07-08.json"
+  ],
+  "companioncap": [
+    "methods-06-03.json"
+  ],
+  "companionidentity": [
+    "methods-09-02.json"
+  ],
+  "companyof": [
+    "methods-07-11.json"
+  ],
+  "compare": [
+    "methods-07-15.json"
+  ],
+  "compares": [
+    "methods-07-18.json"
+  ],
+  "compass": [
+    "methods-06-08.json"
+  ],
+  "compatible": [
+    "methods-07-11.json"
+  ],
+  "complete": [
+    "methods-04-04.json",
+    "methods-07-14.json"
+  ],
+  "completebyreplyasync": [
+    "methods-07-16.json"
+  ],
+  "completemovementasync": [
+    "methods-06-10.json"
+  ],
+  "completenpcobjectiveasync": [
+    "methods-07-16.json"
+  ],
+  "completequestfromreplyasync": [
+    "methods-06-08.json"
+  ],
+  "completethroughasync": [
+    "methods-04-07.json"
+  ],
+  "componer": [
+    "methods-07-13.json"
+  ],
+  "compose": [
+    "methods-07-02.json"
+  ],
+  "composecolourroom": [
+    "methods-07-12.json"
+  ],
+  "composed": [
+    "methods-07-02.json"
+  ],
+  "composedungeonroom": [
+    "methods-07-12.json"
+  ],
+  "composedungeonrooms": [
+    "methods-07-12.json"
+  ],
+  "composemembers": [
+    "methods-07-13.json"
+  ],
+  "composeoffmap": [
+    "methods-07-13.json"
+  ],
+  "composeroom": [
+    "methods-07-12.json"
+  ],
+  "comprarasync": [
+    "methods-06-08.json"
+  ],
+  "comprueba": [
+    "methods-07-02.json"
+  ],
+  "computedistributioncost": [
+    "methods-01-00.json"
+  ],
+  "conbonos": [
+    "methods-06-03.json"
+  ],
+  "conceal": [
+    "methods-07-10.json"
+  ],
+  "concerns": [
+    "methods-04-07.json"
+  ],
+  "conditions": [
+    "methods-06-07.json"
+  ],
+  "conditionsof": [
+    "methods-07-18.json"
+  ],
+  "conectados": [
+    "methods-09-01.json"
+  ],
+  "conelextra": [
+    "methods-06-05.json"
+  ],
+  "configuration": [
+    "methods-09-04.json"
+  ],
+  "configure": [
+    "methods-00-00.json",
+    "methods-00-01.json"
+  ],
+  "confirm": [
+    "methods-07-00.json",
+    "methods-07-10.json",
+    "methods-12-00.json"
+  ],
+  "confirmasync": [
+    "methods-06-04.json"
+  ],
+  "confirmmoveasync": [
+    "methods-04-09.json"
+  ],
+  "confirmmovementasync": [
+    "methods-06-10.json"
+  ],
+  "confirmnicknameasync": [
+    "methods-09-06.json"
+  ],
+  "confirmpurchaseasync": [
+    "methods-06-07.json"
+  ],
+  "conlacaidadelazona": [
+    "methods-07-05.json"
+  ],
+  "conlosazares": [
+    "methods-07-05.json"
+  ],
+  "conlospmrestantes": [
+    "methods-07-05.json"
+  ],
+  "connect": [
+    "methods-00-01.json",
+    "methods-04-00.json",
+    "methods-04-01.json",
+    "methods-04-03.json",
+    "methods-04-04.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-07-19.json",
+    "methods-09-06.json"
+  ],
+  "connect_processasync": [
+    "methods-14-00.json"
+  ],
+  "connectasync": [
+    "methods-00-00.json"
+  ],
+  "connectionchangedasync": [
+    "methods-06-00.json"
+  ],
+  "connectionsof": [
+    "methods-09-01.json"
+  ],
+  "conquestbonusof": [
+    "methods-04-07.json"
+  ],
+  "conquestminuteasync": [
+    "methods-06-02.json"
+  ],
+  "conrol": [
+    "methods-09-01.json"
+  ],
+  "consesion": [
+    "methods-09-01.json"
+  ],
+  "constitutionblock": [
+    "methods-09-03.json"
+  ],
+  "consultasync": [
+    "methods-06-09.json"
+  ],
+  "consults": [
+    "methods-04-01.json"
+  ],
+  "consume": [
+    "methods-04-04.json",
+    "methods-04-09.json",
+    "methods-07-04.json",
+    "methods-08-00.json"
+  ],
+  "consumeasync": [
+    "methods-06-09.json"
+  ],
+  "consumepriority": [
+    "methods-07-15.json"
+  ],
+  "consumethemeitem": [
+    "methods-07-09.json"
+  ],
+  "contacts": [
+    "methods-09-03.json"
+  ],
+  "contactsof": [
+    "methods-07-03.json"
+  ],
+  "contains": [
+    "methods-06-06.json",
+    "methods-07-12.json",
+    "methods-07-15.json",
+    "methods-07-19.json",
+    "methods-09-00.json",
+    "methods-09-03.json"
+  ],
+  "containsanyneedle": [
+    "methods-09-00.json"
+  ],
+  "containsinstance": [
+    "methods-07-10.json"
+  ],
+  "content": [
+    "methods-04-07.json",
+    "methods-09-00.json"
+  ],
+  "contentof": [
+    "methods-04-06.json",
+    "methods-04-09.json"
+  ],
+  "contribute": [
+    "methods-07-09.json"
+  ],
+  "contributeasync": [
+    "methods-06-06.json"
+  ],
+  "contributed": [
+    "methods-09-04.json"
+  ],
+  "contributedby": [
+    "methods-07-09.json",
+    "methods-09-04.json"
+  ],
+  "contributionsleft": [
+    "methods-07-09.json"
+  ],
+  "controlledcharactersbornwaiting": [
+    "methods-06-04.json"
+  ],
+  "controlledturndeciseconds": [
+    "methods-06-05.json"
+  ],
+  "converthexstringtobytearray": [
+    "methods-09-05.json"
+  ],
+  "cooldowns": [
+    "methods-04-03.json"
+  ],
+  "coordenadas": [
+    "methods-09-02.json"
+  ],
+  "coordinates": [
+    "methods-09-05.json"
+  ],
+  "coordinatesof": [
+    "methods-04-01.json"
+  ],
+  "copia": [
+    "methods-07-17.json"
+  ],
+  "copiesof": [
+    "methods-07-09.json"
+  ],
+  "copieswith": [
+    "methods-06-07.json"
+  ],
+  "copy": [
+    "methods-07-01.json",
+    "methods-07-02.json",
+    "methods-09-06.json",
+    "methods-15-00.json"
+  ],
+  "copyall": [
+    "methods-04-09.json"
+  ],
+  "copymodsfrom": [
+    "methods-15-00.json"
+  ],
+  "corners": [
+    "methods-00-00.json",
+    "methods-04-00.json"
+  ],
+  "corridorstheworldlacks": [
+    "methods-07-05.json"
+  ],
+  "cosmetics": [
+    "methods-09-06.json"
+  ],
+  "costbetween": [
+    "methods-06-10.json"
+  ],
+  "costof": [
+    "methods-04-08.json",
+    "methods-07-02.json",
+    "methods-07-07.json"
+  ],
+  "costtobring": [
+    "methods-00-00.json"
+  ],
+  "couldnotstart": [
+    "methods-07-02.json"
+  ],
+  "count": [
+    "methods-04-04.json",
+    "methods-04-07.json",
+    "methods-07-00.json",
+    "methods-07-06.json",
+    "methods-07-10.json",
+    "methods-07-13.json",
+    "methods-07-18.json",
+    "methods-07-19.json"
+  ],
+  "countanomalyasync": [
+    "methods-06-06.json"
+  ],
+  "countasync": [
+    "methods-04-07.json",
+    "methods-06-06.json",
+    "methods-06-09.json",
+    "methods-07-00.json"
+  ],
+  "countcaston": [
+    "methods-06-05.json"
+  ],
+  "countdown": [
+    "methods-04-02.json",
+    "methods-07-01.json"
+  ],
+  "countdownmarks": [
+    "methods-04-02.json"
+  ],
+  "counted": [
+    "methods-06-09.json",
+    "methods-07-01.json"
+  ],
+  "countedby": [
+    "methods-07-10.json"
+  ],
+  "counter": [
+    "methods-04-00.json",
+    "methods-07-07.json"
+  ],
+  "countermoves": [
+    "methods-09-02.json"
+  ],
+  "counteron": [
+    "methods-00-00.json"
+  ],
+  "counterpart": [
+    "methods-07-09.json"
+  ],
+  "counterrow": [
+    "methods-07-05.json"
+  ],
+  "countersof": [
+    "methods-07-12.json"
+  ],
+  "countertrigger": [
+    "methods-07-18.json"
+  ],
+  "counterwentdown": [
+    "methods-07-18.json"
+  ],
+  "countfight": [
+    "methods-06-00.json",
+    "methods-07-01.json",
+    "methods-09-00.json"
+  ],
+  "countfightasync": [
+    "methods-06-06.json"
+  ],
+  "countfor": [
+    "methods-07-11.json"
+  ],
+  "countin": [
+    "methods-07-11.json"
+  ],
+  "countmaxilubohitasync": [
+    "methods-06-01.json"
+  ],
+  "countof": [
+    "methods-04-07.json",
+    "methods-07-01.json",
+    "methods-09-00.json"
+  ],
+  "counton": [
+    "methods-04-09.json"
+  ],
+  "countopen": [
+    "methods-06-07.json"
+  ],
+  "countreplies": [
+    "methods-07-10.json"
+  ],
+  "counts": [
+    "methods-07-00.json",
+    "methods-07-02.json",
+    "methods-09-06.json"
+  ],
+  "countsitsroundsoffatrigger": [
+    "methods-06-04.json"
+  ],
+  "countsitstriggerrounds": [
+    "methods-07-05.json"
+  ],
+  "countslotsdownasync": [
+    "methods-06-00.json"
+  ],
+  "countsonsheet": [
+    "methods-07-06.json"
+  ],
+  "countspecialdamagelinesasync": [
+    "methods-06-01.json"
+  ],
+  "countthedream": [
+    "methods-06-00.json"
+  ],
+  "counttowards": [
+    "methods-07-16.json"
+  ],
+  "counttrialwon": [
+    "methods-06-02.json"
+  ],
+  "covered": [
+    "methods-07-15.json"
+  ],
+  "covering": [
+    "methods-07-01.json"
+  ],
+  "covers": [
+    "methods-07-01.json",
+    "methods-07-12.json",
+    "methods-07-18.json"
+  ]
+}

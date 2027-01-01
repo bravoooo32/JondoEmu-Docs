@@ -1,0 +1,74 @@
+{
+  "guardar": [
+    "methods-09-06.json"
+  ],
+  "guardianinroom": [
+    "methods-06-01.json"
+  ],
+  "guardiansasync": [
+    "methods-06-09.json"
+  ],
+  "guardon": [
+    "methods-04-05.json"
+  ],
+  "guards": [
+    "methods-07-18.json"
+  ],
+  "guest": [
+    "methods-09-05.json"
+  ],
+  "guestmaynotfightasync": [
+    "methods-06-02.json"
+  ],
+  "guestof": [
+    "methods-04-02.json",
+    "methods-04-06.json"
+  ],
+  "guestoutasync": [
+    "methods-06-02.json"
+  ],
+  "guestsof": [
+    "methods-06-02.json"
+  ],
+  "guestwayout": [
+    "methods-06-02.json"
+  ],
+  "guild": [
+    "methods-04-03.json",
+    "methods-09-03.json",
+    "methods-09-04.json"
+  ],
+  "guildblock": [
+    "methods-09-03.json"
+  ],
+  "guildblockof": [
+    "methods-06-06.json"
+  ],
+  "guildchest": [
+    "methods-07-18.json"
+  ],
+  "guildhallasync": [
+    "methods-06-09.json"
+  ],
+  "guildidof": [
+    "methods-04-04.json",
+    "methods-06-06.json"
+  ],
+  "guildifleader": [
+    "methods-06-06.json"
+  ],
+  "guildinfoblock": [
+    "methods-09-04.json"
+  ],
+  "guildof": [
+    "methods-04-03.json",
+    "methods-07-09.json",
+    "methods-09-04.json"
+  ],
+  "guildpolicy": [
+    "methods-09-04.json"
+  ],
+  "guildrightsasync": [
+    "methods-06-07.json"
+  ]
+}

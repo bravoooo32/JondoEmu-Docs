@@ -1,0 +1,156 @@
+{
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "kind": "diagnostic",
+  "record": {
+    "slug": "diag-player-presence",
+    "texts": {
+      "fr": {
+        "title": "Personnage invisible ou fantôme après changement de carte",
+        "summary": "Un autre joueur ne voit pas le personnage, le voit encore sur l’ancienne carte ou des instances se mélangent.",
+        "keywords": [
+          "personnage invisible",
+          "joueur invisible",
+          "joueur fantôme",
+          "changement de carte",
+          "téléportation",
+          "présence",
+          "instance",
+          "invisible",
+          "map change"
+        ],
+        "collect": [
+          "Cartes/instances avant et après, IDs de personnages non sensibles, état de combat/spectateur, profils et séquence de déplacement ; deux clients minimum.",
+          "Établir quel client voit qui, avant le déplacement, à l’arrivée et après actualisation."
+        ],
+        "steps": [
+          "Contrôler l’état de session et la carte capturée avant mutation. MapPresenceService.TravelAsync enlève l’acteur de l’ancienne instance si différente, puis appelle AnnounceAsync pour la nouvelle. Vérifier destinataires, même instance et exclusion du joueur en mouvement.",
+          "Si le déplacement est correct mais le joueur manque au chargement, inspecter MapInformationService.SendAsync/RefreshActorsAsync et la liste OtherPlayers de MapInformationMessages ; comparer le snapshot avec les événements incrémentaux.",
+          "Si une autre instance ou un joueur en combat apparaît, contrôler GameMapAudience/SessionRegistry plutôt que d’élargir la diffusion globale. Si la liste serveur est correcte, vérifier le codec du client."
+        ],
+        "invariants": [
+          "Deux clients sur même carte, autre carte et autre instance ; confirmer retrait ancien, apparition nouvelle et absence de doublons.",
+          "Préserver l’isolation des combattants, spectateurs et instances privées, y compris si un destinataire échoue."
+        ],
+        "known": "TypedMapSnapshotTests couvre les propriétaires de havre-sac différents ; MapPresenceServiceTests vérifie le retrait puis l’annonce avec l’ancienne audience capturée."
+      },
+      "en": {
+        "title": "Invisible or ghost player after map change",
+        "summary": "Another player cannot see the character, sees it on the old map, or instances bleed together.",
+        "keywords": [
+          "invisible player",
+          "ghost player",
+          "map change",
+          "teleport",
+          "presence",
+          "instance",
+          "invisible character"
+        ],
+        "collect": [
+          "Old/new maps and instances, non-secret character IDs, fight/spectator state, profile and movement sequence; at least two clients.",
+          "Record who sees whom before travel, on arrival and after refresh."
+        ],
+        "steps": [
+          "Check session state and map captured before mutation. MapPresenceService.TravelAsync removes the actor from the previous different instance, then calls AnnounceAsync for the new one. Check recipients, same instance and mover exclusion.",
+          "If travel is correct but player missing on load, inspect MapInformationService.SendAsync/RefreshActorsAsync and OtherPlayers in MapInformationMessages; compare snapshot and incremental events.",
+          "If another instance or fighting player appears, inspect GameMapAudience/SessionRegistry rather than broadening broadcasts globally. If server list is correct check client codec."
+        ],
+        "invariants": [
+          "Two clients on same map, other map and other instance; verify old removal, new appearance and no duplicates.",
+          "Preserve fighter, spectator and private instance isolation even when a recipient fails."
+        ],
+        "known": "TypedMapSnapshotTests covers different haven-bag owners; MapPresenceServiceTests checks removal then announcement using captured old audience."
+      },
+      "es": {
+        "title": "Personaje invisible o fantasma tras cambiar de mapa",
+        "summary": "Otro jugador no ve al personaje, lo ve en el mapa antiguo o se mezclan instancias.",
+        "keywords": [
+          "personaje invisible",
+          "jugador invisible",
+          "jugador fantasma",
+          "cambio de mapa",
+          "teletransporte",
+          "presencia",
+          "instancia"
+        ],
+        "collect": [
+          "Mapas/instancias anterior y nueva, IDs de personajes no secretos, estado combate/espectador, perfil y secuencia; al menos dos clientes.",
+          "Registrar quién ve a quién antes, al llegar y al actualizar."
+        ],
+        "steps": [
+          "Comprobar estado de sesión y mapa capturado antes de mutar. MapPresenceService.TravelAsync retira al actor de instancia anterior si difiere y llama AnnounceAsync para la nueva. Revisar destinatarios, misma instancia y exclusión del viajero.",
+          "Si viaje correcto pero jugador falta al cargar, revisar MapInformationService.SendAsync/RefreshActorsAsync y OtherPlayers en MapInformationMessages; comparar instantánea con eventos incrementales.",
+          "Si aparece otra instancia o combatiente, revisar GameMapAudience/SessionRegistry en vez de ampliar difusión global. Si lista servidor correcta, revisar codec cliente."
+        ],
+        "invariants": [
+          "Dos clientes en mismo mapa, otro mapa y otra instancia; comprobar retirada, aparición y no duplicados.",
+          "Conservar aislamiento de combatientes, espectadores e instancias privadas aun si falla un destinatario."
+        ],
+        "known": "TypedMapSnapshotTests cubre diferentes dueños de merkasako; MapPresenceServiceTests comprueba retirada y anuncio usando la audiencia anterior capturada."
+      }
+    },
+    "sources": [
+      {
+        "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+        "line": 20,
+        "token": "AnnounceAsync"
+      },
+      {
+        "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+        "line": 39,
+        "token": "TravelAsync"
+      },
+      {
+        "path": "Jondo.Unity.Server/Network/MapPresenceService.cs",
+        "line": 45,
+        "token": "RemoveAsync"
+      },
+      {
+        "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+        "line": 42,
+        "token": "SendAsync"
+      },
+      {
+        "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+        "line": 103,
+        "token": "RefreshActorsAsync"
+      },
+      {
+        "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+        "line": 121,
+        "token": "OtherPlayers"
+      }
+    ],
+    "tests": [
+      {
+        "path": "Jondo.Unity.Server.Tests/MapPresenceServiceTests.cs",
+        "line": 14,
+        "token": "Travel_notifies"
+      },
+      {
+        "path": "Jondo.Unity.Server.Tests/MapPresenceServiceTests.cs",
+        "line": 145,
+        "token": "Map_snapshot_excludes"
+      },
+      {
+        "path": "Jondo.Unity.Tests/World/TypedMapSnapshotTests.cs",
+        "line": 14,
+        "token": "Changing_bag_owner"
+      }
+    ],
+    "symbols": [
+      "TravelAsync",
+      "AnnounceAsync",
+      "RefreshActorsAsync",
+      "GameMapAudience",
+      "SessionRegistry"
+    ],
+    "tables": [],
+    "related": [
+      "debug-world",
+      "debug-session",
+      "diag-protocol"
+    ],
+    "queries": [],
+    "status": "source-reviewed-runtime-unverified"
+  }
+}

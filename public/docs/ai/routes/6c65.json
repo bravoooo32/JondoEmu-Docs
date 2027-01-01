@@ -1,0 +1,368 @@
+{
+  "leaderchangedasync": [
+    "methods-06-08.json"
+  ],
+  "leadermovedasync": [
+    "methods-06-08.json",
+    "methods-09-05.json"
+  ],
+  "leaderof": [
+    "methods-04-06.json",
+    "methods-07-00.json",
+    "methods-07-09.json"
+  ],
+  "leaderswitchasync": [
+    "methods-06-08.json"
+  ],
+  "leadertravelledasync": [
+    "methods-06-08.json"
+  ],
+  "leadinginland": [
+    "methods-06-10.json"
+  ],
+  "leadingmonster": [
+    "methods-07-12.json"
+  ],
+  "leads": [
+    "methods-04-06.json"
+  ],
+  "leadshere": [
+    "methods-06-00.json"
+  ],
+  "leadsto": [
+    "methods-06-07.json",
+    "methods-07-04.json",
+    "methods-07-16.json"
+  ],
+  "leagueasync": [
+    "methods-07-15.json"
+  ],
+  "leaof": [
+    "methods-06-09.json"
+  ],
+  "learn": [
+    "methods-04-04.json",
+    "methods-04-07.json",
+    "methods-07-11.json"
+  ],
+  "learnasync": [
+    "methods-04-05.json",
+    "methods-06-08.json",
+    "methods-07-06.json",
+    "methods-09-02.json"
+  ],
+  "learndrawingsfromelements": [
+    "methods-07-17.json"
+  ],
+  "learned": [
+    "methods-09-06.json"
+  ],
+  "learnemoteasync": [
+    "methods-04-08.json"
+  ],
+  "learnfrom": [
+    "methods-07-06.json"
+  ],
+  "leave": [
+    "methods-04-03.json",
+    "methods-04-09.json",
+    "methods-07-00.json",
+    "methods-07-07.json",
+    "methods-07-09.json",
+    "methods-07-11.json",
+    "methods-07-12.json",
+    "methods-07-13.json",
+    "methods-07-15.json",
+    "methods-09-01.json"
+  ],
+  "leaveanchorasync": [
+    "methods-07-14.json"
+  ],
+  "leavearenaqueueasync": [
+    "methods-08-00.json"
+  ],
+  "leaveasync": [
+    "methods-04-00.json",
+    "methods-04-01.json",
+    "methods-04-02.json",
+    "methods-04-04.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-06-00.json",
+    "methods-06-02.json",
+    "methods-06-03.json",
+    "methods-06-06.json",
+    "methods-06-07.json",
+    "methods-06-08.json",
+    "methods-07-08.json",
+    "methods-09-05.json"
+  ],
+  "leaveclearedfor": [
+    "methods-07-13.json"
+  ],
+  "leavecost": [
+    "methods-07-00.json"
+  ],
+  "leavedefenceasync": [
+    "methods-04-08.json"
+  ],
+  "leavedialogasync": [
+    "methods-04-00.json",
+    "methods-04-03.json",
+    "methods-04-09.json"
+  ],
+  "leavefight": [
+    "methods-06-03.json"
+  ],
+  "leaveforfightasync": [
+    "methods-04-02.json",
+    "methods-04-03.json",
+    "methods-04-08.json",
+    "methods-04-09.json"
+  ],
+  "leavemap": [
+    "methods-11-00.json"
+  ],
+  "leavemapasync": [
+    "methods-04-01.json",
+    "methods-04-02.json",
+    "methods-04-03.json",
+    "methods-04-05.json",
+    "methods-04-07.json",
+    "methods-04-08.json"
+  ],
+  "leavemapforarena": [
+    "methods-04-09.json"
+  ],
+  "leavemapfordefenceasync": [
+    "methods-04-09.json"
+  ],
+  "leavemapforfightasync": [
+    "methods-04-09.json"
+  ],
+  "leaveonly": [
+    "methods-07-09.json"
+  ],
+  "leavepaddockasync": [
+    "methods-04-05.json"
+  ],
+  "leaveplacementasync": [
+    "methods-06-05.json"
+  ],
+  "leavequeue": [
+    "methods-09-00.json"
+  ],
+  "leavequeueasync": [
+    "methods-06-07.json"
+  ],
+  "leavesiegeasync": [
+    "methods-04-06.json"
+  ],
+  "leavesoon": [
+    "methods-00-01.json",
+    "methods-04-00.json"
+  ],
+  "leavestep": [
+    "methods-04-00.json",
+    "methods-07-00.json"
+  ],
+  "leavetheirwaystothetowerandthetemple": [
+    "methods-07-18.json"
+  ],
+  "leavethestatuestotheirways": [
+    "methods-07-18.json"
+  ],
+  "leavethetempletotoday": [
+    "methods-07-18.json"
+  ],
+  "leavetutorialasync": [
+    "methods-07-16.json"
+  ],
+  "leavewithunit": [
+    "methods-07-11.json"
+  ],
+  "leaveworld": [
+    "methods-09-03.json"
+  ],
+  "leavingmapasync": [
+    "methods-04-09.json"
+  ],
+  "leavingwith": [
+    "methods-06-05.json"
+  ],
+  "leer": [
+    "methods-07-11.json",
+    "methods-07-18.json"
+  ],
+  "leeracotadoasync": [
+    "methods-09-04.json"
+  ],
+  "leercolor": [
+    "methods-07-14.json"
+  ],
+  "leercoloresquefaltaban": [
+    "methods-07-14.json"
+  ],
+  "leerhechizodelabase": [
+    "methods-07-04.json"
+  ],
+  "leermascoturas": [
+    "methods-07-14.json"
+  ],
+  "leerpesodelabase": [
+    "methods-07-03.json"
+  ],
+  "left": [
+    "methods-04-02.json",
+    "methods-04-08.json",
+    "methods-07-10.json",
+    "methods-07-12.json",
+    "methods-07-15.json"
+  ],
+  "leftasync": [
+    "methods-06-00.json",
+    "methods-06-06.json"
+  ],
+  "leftat": [
+    "methods-04-00.json"
+  ],
+  "leftbehind": [
+    "methods-06-08.json"
+  ],
+  "leftearlyasync": [
+    "methods-04-03.json"
+  ],
+  "leftincertificate": [
+    "methods-04-05.json"
+  ],
+  "leftopen": [
+    "methods-07-16.json"
+  ],
+  "leftpasttheportal": [
+    "methods-07-05.json"
+  ],
+  "legacynameof": [
+    "methods-00-01.json"
+  ],
+  "legacytag": [
+    "methods-07-00.json"
+  ],
+  "legendaryanswer": [
+    "methods-06-09.json"
+  ],
+  "legendaryaskedasync": [
+    "methods-06-09.json"
+  ],
+  "legendaryof": [
+    "methods-07-18.json"
+  ],
+  "legendposition": [
+    "methods-07-11.json"
+  ],
+  "lenombra": [
+    "methods-07-05.json"
+  ],
+  "letgo": [
+    "methods-04-02.json"
+  ],
+  "letgoasync": [
+    "methods-04-06.json",
+    "methods-06-09.json"
+  ],
+  "letocacaer": [
+    "methods-06-04.json"
+  ],
+  "letssightthrough": [
+    "methods-04-05.json"
+  ],
+  "letsthrough": [
+    "methods-07-18.json"
+  ],
+  "letter": [
+    "methods-06-03.json",
+    "methods-07-00.json"
+  ],
+  "lettervariable": [
+    "methods-07-07.json"
+  ],
+  "level": [
+    "methods-00-01.json",
+    "methods-04-08.json",
+    "methods-07-00.json",
+    "methods-09-02.json"
+  ],
+  "levelasync": [
+    "methods-06-02.json"
+  ],
+  "levelat": [
+    "methods-07-10.json",
+    "methods-07-11.json"
+  ],
+  "levelchangedasync": [
+    "methods-07-17.json"
+  ],
+  "levelcount": [
+    "methods-04-08.json"
+  ],
+  "levelfloor": [
+    "methods-07-06.json",
+    "methods-09-00.json"
+  ],
+  "levelfor": [
+    "methods-04-03.json",
+    "methods-04-05.json",
+    "methods-04-07.json",
+    "methods-07-02.json",
+    "methods-07-07.json",
+    "methods-07-15.json"
+  ],
+  "levelforpush": [
+    "methods-07-05.json"
+  ],
+  "levelforxp": [
+    "methods-07-06.json"
+  ],
+  "levelgainedasync": [
+    "methods-04-08.json"
+  ],
+  "levelindexof": [
+    "methods-07-10.json"
+  ],
+  "levelof": [
+    "methods-04-00.json",
+    "methods-04-01.json",
+    "methods-04-04.json",
+    "methods-04-05.json",
+    "methods-07-00.json",
+    "methods-07-02.json",
+    "methods-07-04.json",
+    "methods-07-08.json",
+    "methods-07-10.json",
+    "methods-07-15.json",
+    "methods-07-17.json",
+    "methods-09-05.json",
+    "methods-09-06.json"
+  ],
+  "levelofsubarea": [
+    "methods-07-10.json"
+  ],
+  "levelonthewire": [
+    "methods-07-00.json"
+  ],
+  "levelorderinplay": [
+    "methods-06-01.json"
+  ],
+  "levelordertargets": [
+    "methods-06-01.json"
+  ],
+  "levelupline": [
+    "methods-09-03.json"
+  ],
+  "leverof": [
+    "methods-07-00.json"
+  ],
+  "leverson": [
+    "methods-07-11.json"
+  ]
+}

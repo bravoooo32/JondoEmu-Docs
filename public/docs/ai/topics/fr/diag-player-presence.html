@@ -1,0 +1,57 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Personnage invisible ou fantôme après changement de carte</title><style>body{font:16px/1.65 system-ui;max-width:1000px;margin:32px auto;padding:0 20px;background:#101827;color:#e5edf7;overflow-wrap:anywhere}a{color:#93c5fd}nav{padding:12px 0;border-bottom:1px solid #41516a}pre{white-space:pre-wrap}table{display:block;overflow:auto}td,th{padding:8px;border-bottom:1px solid #41516a}input{font:inherit;padding:10px;width:95%;background:#202e42;color:white;border:1px solid #64748b}article{padding:12px;border-bottom:1px solid #41516a}</style></head><body><nav><a href="../../../mechanisms-v212.html">Index</a> · <a href="../fr/diag-player-presence.html">FR</a> · <a href="../en/diag-player-presence.html">EN</a> · <a href="../es/diag-player-presence.html">ES</a> · <a href="diag-player-presence.md">Markdown</a> · <a href="../diag-player-presence.json">JSON</a></nav><h1>Personnage invisible ou fantôme après changement de carte</h1>
+<p>Un autre joueur ne voit pas le personnage, le voit encore sur l’ancienne carte ou des instances se mélangent.</p>
+<p>Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5
+Status: incomplet</p>
+<h2>Informations à relever</h2>
+<ul>
+<li>Cartes/instances avant et après, IDs de personnages non sensibles, état de combat/spectateur, profils et séquence de déplacement ; deux clients minimum.</li>
+<li>Établir quel client voit qui, avant le déplacement, à l’arrivée et après actualisation.</li>
+</ul>
+<h2>Arbre de diagnostic — vérifier dans cet ordre</h2>
+<ol>
+<li>Contrôler l’état de session et la carte capturée avant mutation. MapPresenceService.TravelAsync enlève l’acteur de l’ancienne instance si différente, puis appelle AnnounceAsync pour la nouvelle. Vérifier destinataires, même instance et exclusion du joueur en mouvement.</li>
+<li>Si le déplacement est correct mais le joueur manque au chargement, inspecter MapInformationService.SendAsync/RefreshActorsAsync et la liste OtherPlayers de MapInformationMessages ; comparer le snapshot avec les événements incrémentaux.</li>
+<li>Si une autre instance ou un joueur en combat apparaît, contrôler GameMapAudience/SessionRegistry plutôt que d’élargir la diffusion globale. Si la liste serveur est correcte, vérifier le codec du client.</li>
+</ol>
+<h2>Validation et invariants</h2>
+<ul>
+<li>Deux clients sur même carte, autre carte et autre instance ; confirmer retrait ancien, apparition nouvelle et absence de doublons.</li>
+<li>Préserver l’isolation des combattants, spectateurs et instances privées, y compris si un destinataire échoue.</li>
+</ul>
+<h2>Précédent documenté</h2>
+<p>TypedMapSnapshotTests couvre les propriétaires de havre-sac différents ; MapPresenceServiceTests vérifie le retrait puis l’annonce avec l’ancienne audience capturée.</p>
+<h2>Outils de recherche pour l’IA</h2>
+<pre><code class="language-bash">python impact.py TravelAsync --depth 2
+python impact.py AnnounceAsync --depth 2
+python impact.py RefreshActorsAsync --depth 2
+python impact.py GameMapAudience --depth 2
+python impact.py SessionRegistry --depth 2
+</code></pre>
+<h2>Tests candidats, non exécutés ici</h2>
+<ul>
+<li><code>MapPresenceServiceTests</code> — <code>Jondo.Unity.Server.Tests/MapPresenceServiceTests.cs:14</code></li>
+<li><code>MapPresenceServiceTests</code> — <code>Jondo.Unity.Server.Tests/MapPresenceServiceTests.cs:145</code></li>
+<li><code>TypedMapSnapshotTests</code> — <code>Jondo.Unity.Tests/World/TypedMapSnapshotTests.cs:14</code></li>
+</ul>
+<pre><code class="language-bash">dotnet test Jondo.Unity.Server.Tests -c Release --filter &quot;FullyQualifiedName~MapPresenceServiceTests&quot;
+dotnet test Jondo.Unity.Tests -c Release --filter &quot;FullyQualifiedName~TypedMapSnapshotTests&quot;
+</code></pre>
+<h2>Guides associés</h2>
+<ul>
+<li><a href="debug-world.md">Déboguer déplacement et interactions</a></li>
+<li><a href="debug-session.md">Déboguer une fuite de contexte joueur</a></li>
+<li><a href="diag-protocol.md">Action qui ne répond pas ou fonctionne uniquement sur une version</a></li>
+</ul>
+<h2>Pinned sources</h2>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapPresenceService.cs#L20">Jondo.Unity.Server/Network/MapPresenceService.cs:20</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapPresenceService.cs#L39">Jondo.Unity.Server/Network/MapPresenceService.cs:39</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapPresenceService.cs#L45">Jondo.Unity.Server/Network/MapPresenceService.cs:45</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationService.cs#L42">Jondo.Unity.Server/Network/MapInformationService.cs:42</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationService.cs#L103">Jondo.Unity.Server/Network/MapInformationService.cs:103</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationMessages.cs#L121">Jondo.Unity.Server/Network/MapInformationMessages.cs:121</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server.Tests/MapPresenceServiceTests.cs#L14">Jondo.Unity.Server.Tests/MapPresenceServiceTests.cs:14</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server.Tests/MapPresenceServiceTests.cs#L145">Jondo.Unity.Server.Tests/MapPresenceServiceTests.cs:145</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/World/TypedMapSnapshotTests.cs#L14">Jondo.Unity.Tests/World/TypedMapSnapshotTests.cs:14</a></li>
+</ul>
+</body></html>

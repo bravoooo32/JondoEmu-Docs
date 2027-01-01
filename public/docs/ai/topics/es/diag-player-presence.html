@@ -1,0 +1,57 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Personaje invisible o fantasma tras cambiar de mapa</title><style>body{font:16px/1.65 system-ui;max-width:1000px;margin:32px auto;padding:0 20px;background:#101827;color:#e5edf7;overflow-wrap:anywhere}a{color:#93c5fd}nav{padding:12px 0;border-bottom:1px solid #41516a}pre{white-space:pre-wrap}table{display:block;overflow:auto}td,th{padding:8px;border-bottom:1px solid #41516a}input{font:inherit;padding:10px;width:95%;background:#202e42;color:white;border:1px solid #64748b}article{padding:12px;border-bottom:1px solid #41516a}</style></head><body><nav><a href="../../../mechanisms-v212.html">Index</a> · <a href="../fr/diag-player-presence.html">FR</a> · <a href="../en/diag-player-presence.html">EN</a> · <a href="../es/diag-player-presence.html">ES</a> · <a href="diag-player-presence.md">Markdown</a> · <a href="../diag-player-presence.json">JSON</a></nav><h1>Personaje invisible o fantasma tras cambiar de mapa</h1>
+<p>Otro jugador no ve al personaje, lo ve en el mapa antiguo o se mezclan instancias.</p>
+<p>Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5
+Status: incomplet</p>
+<h2>Información que recopilar</h2>
+<ul>
+<li>Mapas/instancias anterior y nueva, IDs de personajes no secretos, estado combate/espectador, perfil y secuencia; al menos dos clientes.</li>
+<li>Registrar quién ve a quién antes, al llegar y al actualizar.</li>
+</ul>
+<h2>Árbol de diagnóstico — comprobar en este orden</h2>
+<ol>
+<li>Comprobar estado de sesión y mapa capturado antes de mutar. MapPresenceService.TravelAsync retira al actor de instancia anterior si difiere y llama AnnounceAsync para la nueva. Revisar destinatarios, misma instancia y exclusión del viajero.</li>
+<li>Si viaje correcto pero jugador falta al cargar, revisar MapInformationService.SendAsync/RefreshActorsAsync y OtherPlayers en MapInformationMessages; comparar instantánea con eventos incrementales.</li>
+<li>Si aparece otra instancia o combatiente, revisar GameMapAudience/SessionRegistry en vez de ampliar difusión global. Si lista servidor correcta, revisar codec cliente.</li>
+</ol>
+<h2>Validación e invariantes</h2>
+<ul>
+<li>Dos clientes en mismo mapa, otro mapa y otra instancia; comprobar retirada, aparición y no duplicados.</li>
+<li>Conservar aislamiento de combatientes, espectadores e instancias privadas aun si falla un destinatario.</li>
+</ul>
+<h2>Precedente documentado</h2>
+<p>TypedMapSnapshotTests cubre diferentes dueños de merkasako; MapPresenceServiceTests comprueba retirada y anuncio usando la audiencia anterior capturada.</p>
+<h2>Herramientas de búsqueda IA</h2>
+<pre><code class="language-bash">python impact.py TravelAsync --depth 2
+python impact.py AnnounceAsync --depth 2
+python impact.py RefreshActorsAsync --depth 2
+python impact.py GameMapAudience --depth 2
+python impact.py SessionRegistry --depth 2
+</code></pre>
+<h2>Pruebas candidatas, no ejecutadas aquí</h2>
+<ul>
+<li><code>MapPresenceServiceTests</code> — <code>Jondo.Unity.Server.Tests/MapPresenceServiceTests.cs:14</code></li>
+<li><code>MapPresenceServiceTests</code> — <code>Jondo.Unity.Server.Tests/MapPresenceServiceTests.cs:145</code></li>
+<li><code>TypedMapSnapshotTests</code> — <code>Jondo.Unity.Tests/World/TypedMapSnapshotTests.cs:14</code></li>
+</ul>
+<pre><code class="language-bash">dotnet test Jondo.Unity.Server.Tests -c Release --filter &quot;FullyQualifiedName~MapPresenceServiceTests&quot;
+dotnet test Jondo.Unity.Tests -c Release --filter &quot;FullyQualifiedName~TypedMapSnapshotTests&quot;
+</code></pre>
+<h2>Guías relacionadas</h2>
+<ul>
+<li><a href="debug-world.md">Depurar movimiento e interacciones</a></li>
+<li><a href="debug-session.md">Depurar fuga de contexto del jugador</a></li>
+<li><a href="diag-protocol.md">Acción sin respuesta o funciona solo en una versión</a></li>
+</ul>
+<h2>Pinned sources</h2>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapPresenceService.cs#L20">Jondo.Unity.Server/Network/MapPresenceService.cs:20</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapPresenceService.cs#L39">Jondo.Unity.Server/Network/MapPresenceService.cs:39</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapPresenceService.cs#L45">Jondo.Unity.Server/Network/MapPresenceService.cs:45</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationService.cs#L42">Jondo.Unity.Server/Network/MapInformationService.cs:42</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationService.cs#L103">Jondo.Unity.Server/Network/MapInformationService.cs:103</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationMessages.cs#L121">Jondo.Unity.Server/Network/MapInformationMessages.cs:121</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server.Tests/MapPresenceServiceTests.cs#L14">Jondo.Unity.Server.Tests/MapPresenceServiceTests.cs:14</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server.Tests/MapPresenceServiceTests.cs#L145">Jondo.Unity.Server.Tests/MapPresenceServiceTests.cs:145</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/World/TypedMapSnapshotTests.cs#L14">Jondo.Unity.Tests/World/TypedMapSnapshotTests.cs:14</a></li>
+</ul>
+</body></html>

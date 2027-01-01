@@ -1,0 +1,54 @@
+{
+  "soltarloscaducados": [
+    "methods-09-01.json"
+  ],
+  "solveasync": [
+    "methods-07-08.json"
+  ],
+  "solved": [
+    "methods-07-07.json",
+    "methods-07-08.json"
+  ],
+  "somebodywaitsonthestate": [
+    "methods-06-04.json"
+  ],
+  "soon": [
+    "methods-04-00.json"
+  ],
+  "sortear": [
+    "methods-07-05.json"
+  ],
+  "sortedkeys": [
+    "methods-07-09.json"
+  ],
+  "soul": [
+    "methods-04-01.json"
+  ],
+  "soulscarried": [
+    "methods-07-16.json"
+  ],
+  "soulsfor": [
+    "methods-04-07.json"
+  ],
+  "soulsin": [
+    "methods-04-01.json"
+  ],
+  "soulsof": [
+    "methods-04-04.json"
+  ],
+  "sound": [
+    "methods-04-07.json"
+  ],
+  "sourcehasplayerspell": [
+    "methods-07-18.json"
+  ],
+  "sourcesasync": [
+    "methods-06-09.json"
+  ],
+  "sourcesof": [
+    "methods-06-09.json"
+  ],
+  "souveniranswer": [
+    "methods-07-04.json"
+  ]
+}

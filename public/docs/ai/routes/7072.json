@@ -1,0 +1,271 @@
+{
+  "preferences": [
+    "methods-09-03.json"
+  ],
+  "preferencesof": [
+    "methods-07-07.json"
+  ],
+  "prefixof": [
+    "methods-07-05.json"
+  ],
+  "preguntadelcofreasync": [
+    "methods-06-07.json"
+  ],
+  "preguntarasync": [
+    "methods-06-07.json"
+  ],
+  "preload": [
+    "methods-07-13.json"
+  ],
+  "prepararbase": [
+    "methods-09-06.json"
+  ],
+  "prepare": [
+    "methods-04-00.json",
+    "methods-04-03.json",
+    "methods-04-05.json",
+    "methods-07-01.json",
+    "methods-08-00.json"
+  ],
+  "prepareanomaly": [
+    "methods-09-04.json"
+  ],
+  "prepareasync": [
+    "methods-07-19.json"
+  ],
+  "prepareosatopiaduel": [
+    "methods-06-03.json"
+  ],
+  "prepareplayeraltered": [
+    "methods-06-03.json"
+  ],
+  "preparereturntoselection": [
+    "methods-09-03.json"
+  ],
+  "prepares": [
+    "methods-07-13.json"
+  ],
+  "present": [
+    "methods-06-01.json",
+    "methods-09-04.json"
+  ],
+  "presentin": [
+    "methods-06-02.json"
+  ],
+  "presentof": [
+    "methods-04-09.json",
+    "methods-07-07.json"
+  ],
+  "presetalliance": [
+    "methods-06-09.json"
+  ],
+  "presetchangedasync": [
+    "methods-06-09.json"
+  ],
+  "presetidof": [
+    "methods-06-09.json"
+  ],
+  "presetlooks": [
+    "methods-07-02.json"
+  ],
+  "presetof": [
+    "methods-07-18.json"
+  ],
+  "presetsasync": [
+    "methods-06-09.json"
+  ],
+  "presos": [
+    "methods-09-02.json"
+  ],
+  "press": [
+    "methods-07-08.json"
+  ],
+  "pressasync": [
+    "methods-07-07.json",
+    "methods-07-08.json"
+  ],
+  "preview": [
+    "methods-07-10.json",
+    "methods-09-00.json"
+  ],
+  "previewasync": [
+    "methods-06-00.json"
+  ],
+  "previewlook": [
+    "methods-08-00.json"
+  ],
+  "previewmatingasync": [
+    "methods-06-01.json"
+  ],
+  "previewof": [
+    "methods-07-12.json"
+  ],
+  "previousconnection": [
+    "methods-09-02.json"
+  ],
+  "previousstate": [
+    "methods-07-02.json"
+  ],
+  "prey": [
+    "methods-07-15.json"
+  ],
+  "price": [
+    "methods-07-17.json",
+    "methods-09-05.json"
+  ],
+  "priceasync": [
+    "methods-06-07.json"
+  ],
+  "pricechanged": [
+    "methods-08-00.json"
+  ],
+  "pricefor": [
+    "methods-07-07.json"
+  ],
+  "pricehistoryasync": [
+    "methods-06-07.json"
+  ],
+  "priceof": [
+    "methods-04-03.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-07-02.json",
+    "methods-07-14.json",
+    "methods-07-18.json"
+  ],
+  "primeradelanillo": [
+    "methods-06-04.json"
+  ],
+  "princesaof": [
+    "methods-07-08.json"
+  ],
+  "priorityin": [
+    "methods-07-03.json"
+  ],
+  "prism": [
+    "methods-09-04.json"
+  ],
+  "prismin": [
+    "methods-04-03.json"
+  ],
+  "prisminfoasync": [
+    "methods-04-06.json"
+  ],
+  "prismjoinasync": [
+    "methods-04-06.json"
+  ],
+  "prismon": [
+    "methods-04-06.json"
+  ],
+  "prismshown": [
+    "methods-09-04.json"
+  ],
+  "prismskinofsymbol": [
+    "methods-07-00.json"
+  ],
+  "prismsof": [
+    "methods-04-07.json"
+  ],
+  "prismswapasync": [
+    "methods-04-06.json"
+  ],
+  "privilegeof": [
+    "methods-04-04.json"
+  ],
+  "prizeof": [
+    "methods-04-02.json"
+  ],
+  "probe": [
+    "methods-04-01.json"
+  ],
+  "processasync": [
+    "methods-14-00.json"
+  ],
+  "processor": [
+    "methods-09-07.json"
+  ],
+  "produceasync": [
+    "methods-06-09.json"
+  ],
+  "profile": [
+    "methods-09-03.json"
+  ],
+  "profileof": [
+    "methods-06-06.json",
+    "methods-07-00.json",
+    "methods-07-09.json",
+    "methods-07-13.json"
+  ],
+  "progressinarea": [
+    "methods-06-01.json"
+  ],
+  "progressof": [
+    "methods-07-16.json"
+  ],
+  "project": [
+    "methods-07-13.json",
+    "methods-09-04.json"
+  ],
+  "projected": [
+    "methods-07-09.json"
+  ],
+  "projection": [
+    "methods-06-05.json"
+  ],
+  "promote": [
+    "methods-07-15.json",
+    "methods-09-06.json"
+  ],
+  "promoteandnotifyasync": [
+    "methods-06-08.json"
+  ],
+  "promoteasync": [
+    "methods-06-08.json"
+  ],
+  "promotepartyleaderasync": [
+    "methods-08-00.json"
+  ],
+  "promotesummonasync": [
+    "methods-06-04.json"
+  ],
+  "properties": [
+    "methods-06-07.json"
+  ],
+  "propertiesof": [
+    "methods-04-06.json",
+    "methods-09-01.json"
+  ],
+  "proposal": [
+    "methods-06-01.json"
+  ],
+  "proposeasync": [
+    "methods-06-01.json",
+    "methods-06-09.json"
+  ],
+  "proposechoiceasync": [
+    "methods-06-05.json"
+  ],
+  "proposeruneasync": [
+    "methods-06-09.json"
+  ],
+  "prospectingfrom": [
+    "methods-06-05.json"
+  ],
+  "prospectingof": [
+    "methods-06-05.json",
+    "methods-06-09.json"
+  ],
+  "protectednickname": [
+    "methods-07-00.json"
+  ],
+  "protectorasync": [
+    "methods-04-03.json"
+  ],
+  "protectorof": [
+    "methods-07-08.json",
+    "methods-07-17.json"
+  ],
+  "protectuids": [
+    "methods-07-18.json"
+  ]
+}

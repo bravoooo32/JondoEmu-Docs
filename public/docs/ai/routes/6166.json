@@ -1,0 +1,88 @@
+{
+  "affords": [
+    "methods-04-06.json"
+  ],
+  "after": [
+    "methods-06-02.json"
+  ],
+  "afterawin": [
+    "methods-07-04.json",
+    "methods-07-05.json"
+  ],
+  "afterawinin": [
+    "methods-06-03.json"
+  ],
+  "afterboss": [
+    "methods-07-04.json"
+  ],
+  "afterbreeding": [
+    "methods-07-12.json"
+  ],
+  "aftercast": [
+    "methods-07-06.json"
+  ],
+  "aftercastasync": [
+    "methods-07-07.json"
+  ],
+  "aftercraftasync": [
+    "methods-07-00.json"
+  ],
+  "afterdream": [
+    "methods-07-00.json"
+  ],
+  "afterfight": [
+    "methods-07-00.json"
+  ],
+  "afterfightasync": [
+    "methods-04-00.json",
+    "methods-06-00.json",
+    "methods-09-00.json"
+  ],
+  "afterfightopenedasync": [
+    "methods-06-05.json"
+  ],
+  "aftergivingeachasync": [
+    "methods-07-16.json"
+  ],
+  "afterjoblevelasync": [
+    "methods-07-00.json"
+  ],
+  "afterlevelasync": [
+    "methods-07-00.json"
+  ],
+  "aftermarkasync": [
+    "methods-07-00.json",
+    "methods-07-14.json"
+  ],
+  "aftermoveasync": [
+    "methods-07-16.json"
+  ],
+  "aftermovingasync": [
+    "methods-06-00.json"
+  ],
+  "afterobjectiveasync": [
+    "methods-07-00.json"
+  ],
+  "afterobjectivesasync": [
+    "methods-07-16.json"
+  ],
+  "afterquestasync": [
+    "methods-06-00.json",
+    "methods-07-00.json"
+  ],
+  "afterquestfinishedasync": [
+    "methods-07-16.json"
+  ],
+  "afterthefight": [
+    "methods-06-02.json"
+  ],
+  "afterthefightasync": [
+    "methods-00-00.json"
+  ],
+  "afterturnasync": [
+    "methods-07-09.json"
+  ],
+  "afterwalkasync": [
+    "methods-06-05.json"
+  ]
+}

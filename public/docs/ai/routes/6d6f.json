@@ -1,0 +1,284 @@
+{
+  "mobedex": [
+    "methods-09-01.json"
+  ],
+  "mobedexof": [
+    "methods-09-01.json"
+  ],
+  "modaction": [
+    "methods-09-06.json"
+  ],
+  "mode": [
+    "methods-09-05.json"
+  ],
+  "modeasync": [
+    "methods-06-07.json"
+  ],
+  "modelof": [
+    "methods-07-18.json"
+  ],
+  "modeof": [
+    "methods-15-00.json"
+  ],
+  "modes": [
+    "methods-09-00.json"
+  ],
+  "modetext": [
+    "methods-12-00.json"
+  ],
+  "modificationtax": [
+    "methods-07-12.json"
+  ],
+  "modifiedasync": [
+    "methods-04-05.json"
+  ],
+  "modifiedone": [
+    "methods-06-09.json"
+  ],
+  "modifier": [
+    "methods-09-01.json"
+  ],
+  "modifyallasync": [
+    "methods-06-00.json"
+  ],
+  "modifyasync": [
+    "methods-04-03.json",
+    "methods-06-00.json",
+    "methods-06-06.json",
+    "methods-06-09.json"
+  ],
+  "modode": [
+    "methods-07-05.json"
+  ],
+  "modof": [
+    "methods-08-00.json"
+  ],
+  "mods": [
+    "methods-09-01.json",
+    "methods-09-06.json"
+  ],
+  "modsettings": [
+    "methods-09-06.json"
+  ],
+  "monsteraggressiveimmunity": [
+    "methods-07-04.json"
+  ],
+  "monstercastasync": [
+    "methods-06-05.json"
+  ],
+  "monstercells": [
+    "methods-07-08.json"
+  ],
+  "monstergroup": [
+    "methods-09-04.json"
+  ],
+  "monstergroupentry": [
+    "methods-09-00.json"
+  ],
+  "monsteridentity": [
+    "methods-09-02.json"
+  ],
+  "monsterlevel": [
+    "methods-07-04.json"
+  ],
+  "monsterlook": [
+    "methods-06-03.json",
+    "methods-09-01.json"
+  ],
+  "monstername": [
+    "methods-07-02.json"
+  ],
+  "monsterof": [
+    "methods-07-17.json"
+  ],
+  "monsters": [
+    "methods-07-02.json"
+  ],
+  "monstersbeaten": [
+    "methods-06-02.json"
+  ],
+  "monstersperroom": [
+    "methods-07-09.json"
+  ],
+  "monsterssofar": [
+    "methods-06-05.json"
+  ],
+  "monstertooltip": [
+    "methods-09-01.json"
+  ],
+  "monsterturnasync": [
+    "methods-06-04.json"
+  ],
+  "monsterwalkasync": [
+    "methods-06-05.json"
+  ],
+  "monsterwalklegasync": [
+    "methods-06-05.json"
+  ],
+  "monsterwithspells": [
+    "methods-07-04.json"
+  ],
+  "montarunafranja": [
+    "methods-07-04.json"
+  ],
+  "moodasync": [
+    "methods-07-06.json"
+  ],
+  "moodof": [
+    "methods-07-17.json"
+  ],
+  "mostfor": [
+    "methods-04-06.json"
+  ],
+  "mosthouses": [
+    "methods-04-04.json"
+  ],
+  "mostrecentfirst": [
+    "methods-09-01.json"
+  ],
+  "mostshared": [
+    "methods-04-04.json"
+  ],
+  "mountidof": [
+    "methods-04-05.json"
+  ],
+  "mountlookof": [
+    "methods-07-03.json"
+  ],
+  "mountofcertificate": [
+    "methods-04-01.json"
+  ],
+  "mountsin": [
+    "methods-04-09.json"
+  ],
+  "movable": [
+    "methods-08-00.json"
+  ],
+  "move": [
+    "methods-04-06.json",
+    "methods-06-07.json",
+    "methods-07-06.json",
+    "methods-07-10.json",
+    "methods-07-11.json",
+    "methods-07-18.json"
+  ],
+  "moveafterwin": [
+    "methods-04-08.json"
+  ],
+  "moveasync": [
+    "methods-00-00.json",
+    "methods-04-02.json",
+    "methods-04-05.json",
+    "methods-04-09.json",
+    "methods-06-00.json",
+    "methods-06-01.json",
+    "methods-06-02.json",
+    "methods-06-03.json",
+    "methods-06-06.json",
+    "methods-06-07.json",
+    "methods-06-08.json",
+    "methods-06-09.json",
+    "methods-07-08.json"
+  ],
+  "movebossbeforeexits": [
+    "methods-07-05.json"
+  ],
+  "movecrystalasync": [
+    "methods-06-08.json"
+  ],
+  "moved": [
+    "methods-07-13.json"
+  ],
+  "movedasync": [
+    "methods-04-00.json",
+    "methods-04-07.json",
+    "methods-06-03.json",
+    "methods-09-06.json"
+  ],
+  "movegroup": [
+    "methods-07-07.json"
+  ],
+  "movegroupasync": [
+    "methods-06-06.json"
+  ],
+  "moveinexchangeasync": [
+    "methods-09-03.json"
+  ],
+  "moveinwindowasync": [
+    "methods-06-09.json"
+  ],
+  "moveitemasync": [
+    "methods-04-08.json",
+    "methods-06-03.json",
+    "methods-06-09.json"
+  ],
+  "movekamas": [
+    "methods-04-00.json"
+  ],
+  "movekamasasync": [
+    "methods-04-01.json",
+    "methods-04-06.json",
+    "methods-04-08.json",
+    "methods-07-01.json"
+  ],
+  "movemanyasync": [
+    "methods-04-08.json"
+  ],
+  "movement": [
+    "methods-09-06.json"
+  ],
+  "movementnextturn": [
+    "methods-07-13.json"
+  ],
+  "movementpoints": [
+    "methods-07-00.json"
+  ],
+  "moveobjectasync": [
+    "methods-04-06.json"
+  ],
+  "moveof": [
+    "methods-07-07.json"
+  ],
+  "moveoffline": [
+    "methods-07-10.json"
+  ],
+  "moveoneasync": [
+    "methods-06-00.json"
+  ],
+  "moveonlater": [
+    "methods-04-01.json"
+  ],
+  "moveontableasync": [
+    "methods-06-09.json"
+  ],
+  "movepresetspellasync": [
+    "methods-06-09.json"
+  ],
+  "movequestitemsasync": [
+    "methods-08-00.json"
+  ],
+  "movers": [
+    "methods-07-05.json"
+  ],
+  "moves": [
+    "methods-07-00.json"
+  ],
+  "movesbyrows": [
+    "methods-07-13.json"
+  ],
+  "movescrollsoutofthebase": [
+    "methods-07-03.json"
+  ],
+  "movespellasync": [
+    "methods-06-09.json"
+  ],
+  "movestacksasync": [
+    "methods-09-03.json"
+  ],
+  "movetomapasync": [
+    "methods-06-09.json"
+  ],
+  "movetotheirdoors": [
+    "methods-07-09.json"
+  ]
+}

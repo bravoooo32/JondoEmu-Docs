@@ -1,0 +1,31 @@
+{
+  "emblem": [
+    "methods-09-00.json",
+    "methods-09-03.json"
+  ],
+  "emblemtaken": [
+    "methods-04-03.json"
+  ],
+  "emotesof": [
+    "methods-04-07.json",
+    "methods-04-08.json"
+  ],
+  "empieza": [
+    "methods-07-05.json"
+  ],
+  "empty": [
+    "methods-04-01.json"
+  ],
+  "emptybenchasync": [
+    "methods-06-09.json"
+  ],
+  "emptymsg": [
+    "methods-09-05.json"
+  ],
+  "empunaarma": [
+    "methods-06-04.json"
+  ],
+  "emulatorroot": [
+    "methods-12-00.json"
+  ]
+}

@@ -1,0 +1,87 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Monstruos inesperados, ausentes o mal ubicados</title><style>body{font:16px/1.65 system-ui;max-width:1000px;margin:32px auto;padding:0 20px;background:#101827;color:#e5edf7;overflow-wrap:anywhere}a{color:#93c5fd}nav{padding:12px 0;border-bottom:1px solid #41516a}pre{white-space:pre-wrap}table{display:block;overflow:auto}td,th{padding:8px;border-bottom:1px solid #41516a}input{font:inherit;padding:10px;width:95%;background:#202e42;color:white;border:1px solid #64748b}article{padding:12px;border-bottom:1px solid #41516a}</style></head><body><nav><a href="../../../mechanisms-v212.html">Index</a> · <a href="../fr/diag-monster-spawn.html">FR</a> · <a href="../en/diag-monster-spawn.html">EN</a> · <a href="../es/diag-monster-spawn.html">ES</a> · <a href="diag-monster-spawn.md">Markdown</a> · <a href="../diag-monster-spawn.json">JSON</a></nav><h1>Monstruos inesperados, ausentes o mal ubicados</h1>
+<p>Un monstruo aparece fuera de su zona, en Astrub, en interiores o vuelve después de un combate.</p>
+<p>Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5
+Status: incomplet</p>
+<h2>Información que recopilar</h2>
+<ul>
+<li>Versión exacta del cliente y commit del servidor; mapId, subAreaId, ID de monstruo, grado y MobId si está disponible.</li>
+<li>¿Visible para todos o solo para el dueño de la misión? ¿Tras reiniciar, al cargar el mapa por primera vez o tras combatir?</li>
+<li>Registrar mods y eventos estacionales activos; inspeccionar una copia de world.db en modo de solo lectura.</li>
+</ul>
+<h2>Árbol de diagnóstico — comprobar en este orden</h2>
+<ol>
+<li>Comprobar MapSubareas.MapId → SubAreaId y Subareas.Monsters; inspeccionar MapMobs (MembersJson). Si el monstruo ya está en las filas, leer DatabaseManager.EnsureMobsSeeded/PopulateMapMobs, MapMob.Read y MobSpawnManager.InitializeAndSpawnAll. No suponer que el perfil de red selecciona los datos del mundo.</li>
+<li>Si las filas iniciales son correctas pero aparece al cargar o tras vencer, seguir GetMobsForMap → GenerateDynamicMobsForMap o RespawnOneGroup → GetSpawnableMonsterIds. Toma grupos conocidos de la misma subzona, excluye QuestSpawn/criterios y vuelve a filtrar QuestOnly; comparar el conjunto antes y después.</li>
+<li>Para grupos de misión comprobar content/monsters/groups.json (colocación escrita al iniciar) y MonsterFlags.IsQuest, QuestOnly, SeenBy y Criterion; para eventos/raros/buscados revisar DressForEvents y las reglas de colocación. No prohibir globalmente un monstruo legítimo.</li>
+<li>Si los miembros del servidor son correctos pero el cliente muestra otro monstruo, revisar MapInformationMessages, MapActorMessages.MonsterGroup y perfil de red en lugar de cambiar datos.</li>
+</ol>
+<h2>Validación e invariantes</h2>
+<ul>
+<li>Regresión: comparar IDs de miembros antes/después de cargar y de varias reapariciones en mapas afectados y legítimos; conservar criterios y comprobar dos personajes.</li>
+<li>Comprobar un mapa sin lista válida: no sustituir nunca por monstruos de otra subzona.</li>
+</ul>
+<h2>Precedente documentado</h2>
+<p>MonsterVetoTests.A_replenished_group_never_draws_the_monsters_of_a_written_quest_group registra los elementales de la misión 2064 de Astrub y comprueba que el grupo escrito vuelve con Qa=2064. Este precedente no demuestra la causa del nuevo fallo.</p>
+<h2>Herramientas de búsqueda IA</h2>
+<pre><code class="language-bash">python impact.py GetSpawnableMonsterIds --depth 2
+python impact.py RespawnOneGroup --depth 2
+python impact.py QuestOnly --depth 2
+python impact.py SeenBy --depth 2
+python impact.py EnsureMobsSeeded --depth 2
+python impact.py PopulateMapMobs --depth 2
+python impact.py MapSubareas --kind table
+python impact.py Subareas --kind table
+python impact.py MapMobs --kind table
+python impact.py Monsters --kind table
+</code></pre>
+<h2>Consultas de lectura en copia de world.db</h2>
+<pre><code class="language-sql">SELECT MapId, SubAreaId FROM MapSubareas WHERE MapId = :map_id;
+SELECT Id, Monsters FROM Subareas WHERE Id = :subarea_id;
+SELECT Id, MapId, MobId, CellId, MembersJson FROM MapMobs WHERE MapId = :map_id;
+</code></pre>
+<h2>Pruebas candidatas, no ejecutadas aquí</h2>
+<ul>
+<li><code>MonsterVetoTests</code> — <code>Jondo.Unity.Tests/World/MonsterVetoTests.cs:169</code></li>
+<li><code>MonsterVetoTests</code> — <code>Jondo.Unity.Tests/World/MonsterVetoTests.cs:142</code></li>
+<li><code>SubareaGroupSeedTests</code> — <code>Jondo.Unity.Tests/World/SubareaGroupSeedTests.cs:12</code></li>
+<li><code>WildQuestMonsterTests</code> — <code>Jondo.Unity.Tests/World/WildQuestMonsterTests.cs:27</code></li>
+</ul>
+<pre><code class="language-bash">dotnet test Jondo.Unity.Tests -c Release --filter &quot;FullyQualifiedName~MonsterVetoTests|FullyQualifiedName~SubareaGroupSeedTests|FullyQualifiedName~WildQuestMonsterTests&quot;
+</code></pre>
+<h2>Guías relacionadas</h2>
+<ul>
+<li><a href="monde.md">Mundo, mapas e interacciones</a></li>
+<li><a href="debug-world.md">Depurar movimiento e interacciones</a></li>
+<li><a href="database-access.md">Accesos SQL e impacto de datos</a></li>
+<li><a href="data-catalog.md">Catálogo de datos JSON</a></li>
+<li><a href="debug-protocol.md">Depurar un mensaje de red</a></li>
+</ul>
+<h2>Pinned sources</h2>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L1163">Jondo.Unity.Server/Managers/DatabaseManager.cs:1163</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L1314">Jondo.Unity.Server/Managers/DatabaseManager.cs:1314</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L1382">Jondo.Unity.Server/Managers/DatabaseManager.cs:1382</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L1396">Jondo.Unity.Server/Managers/DatabaseManager.cs:1396</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MapMob.cs#L20">Jondo.Unity.Server/Managers/MapMob.cs:20</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L427">Jondo.Unity.Server/Managers/MobSpawnManager.cs:427</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L331">Jondo.Unity.Server/Managers/MobSpawnManager.cs:331</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L1217">Jondo.Unity.Server/Managers/MobSpawnManager.cs:1217</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L1242">Jondo.Unity.Server/Managers/MobSpawnManager.cs:1242</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L1523">Jondo.Unity.Server/Managers/MobSpawnManager.cs:1523</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L640">Jondo.Unity.Server/Managers/MobSpawnManager.cs:640</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.World/Content/MobGroupContent.cs#L141">Jondo.Unity.World/Content/MobGroupContent.cs:141</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/content/monsters/groups.json#L994">content/monsters/groups.json:994</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L1579">Jondo.Unity.Server/Managers/MobSpawnManager.cs:1579</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L1607">Jondo.Unity.Server/Managers/MobSpawnManager.cs:1607</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L1773">Jondo.Unity.Server/Managers/MobSpawnManager.cs:1773</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L1835">Jondo.Unity.Server/Managers/MobSpawnManager.cs:1835</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MonsterFlags.cs#L50">Jondo.Unity.Server/Managers/MonsterFlags.cs:50</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationMessages.cs#L129">Jondo.Unity.Server/Network/MapInformationMessages.cs:129</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapActorMessages.cs#L81">Jondo.Unity.Server/Network/MapActorMessages.cs:81</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/docs/world.md#L824">docs/world.md:824</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/World/MonsterVetoTests.cs#L169">Jondo.Unity.Tests/World/MonsterVetoTests.cs:169</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/World/MonsterVetoTests.cs#L142">Jondo.Unity.Tests/World/MonsterVetoTests.cs:142</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/World/SubareaGroupSeedTests.cs#L12">Jondo.Unity.Tests/World/SubareaGroupSeedTests.cs:12</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/World/WildQuestMonsterTests.cs#L27">Jondo.Unity.Tests/World/WildQuestMonsterTests.cs:27</a></li>
+</ul>
+</body></html>

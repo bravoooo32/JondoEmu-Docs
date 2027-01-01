@@ -1,0 +1,209 @@
+{
+  "board": [
+    "methods-07-11.json",
+    "methods-09-04.json"
+  ],
+  "boardat": [
+    "methods-07-07.json",
+    "methods-07-08.json"
+  ],
+  "boardeffect": [
+    "methods-06-05.json"
+  ],
+  "boardeffectparameters": [
+    "methods-06-05.json"
+  ],
+  "boardfighter": [
+    "methods-06-05.json"
+  ],
+  "boardidentity": [
+    "methods-06-05.json"
+  ],
+  "boardlookwithappearance": [
+    "methods-06-05.json"
+  ],
+  "boardof": [
+    "methods-06-05.json",
+    "methods-07-05.json",
+    "methods-07-08.json"
+  ],
+  "boards": [
+    "methods-07-08.json"
+  ],
+  "boardstartsasync": [
+    "methods-06-04.json"
+  ],
+  "boardstat": [
+    "methods-06-05.json"
+  ],
+  "boardvariable": [
+    "methods-07-08.json"
+  ],
+  "boatat": [
+    "methods-07-07.json"
+  ],
+  "boatgone": [
+    "methods-07-07.json"
+  ],
+  "boatof": [
+    "methods-07-07.json"
+  ],
+  "boatshown": [
+    "methods-07-07.json"
+  ],
+  "bodyasync": [
+    "methods-06-00.json"
+  ],
+  "bodycolors": [
+    "methods-07-02.json"
+  ],
+  "bodyflag": [
+    "methods-09-01.json"
+  ],
+  "bodyof": [
+    "methods-07-19.json"
+  ],
+  "bomb": [
+    "methods-04-05.json"
+  ],
+  "bombchain": [
+    "methods-07-14.json"
+  ],
+  "bomblife": [
+    "methods-04-02.json"
+  ],
+  "bombsof": [
+    "methods-04-02.json",
+    "methods-09-02.json"
+  ],
+  "bonesof": [
+    "methods-09-05.json"
+  ],
+  "bonus": [
+    "methods-04-02.json",
+    "methods-04-04.json"
+  ],
+  "bonusat": [
+    "methods-07-01.json"
+  ],
+  "bonuschangedasync": [
+    "methods-06-03.json"
+  ],
+  "bonusentry": [
+    "methods-09-02.json"
+  ],
+  "bonuses": [
+    "methods-06-02.json",
+    "methods-07-01.json",
+    "methods-07-06.json",
+    "methods-09-00.json",
+    "methods-09-05.json"
+  ],
+  "bonusesfor": [
+    "methods-07-10.json"
+  ],
+  "bonusesof": [
+    "methods-06-09.json",
+    "methods-07-06.json"
+  ],
+  "bonusfor": [
+    "methods-06-01.json"
+  ],
+  "bonusof": [
+    "methods-04-04.json",
+    "methods-04-07.json",
+    "methods-07-01.json",
+    "methods-07-04.json"
+  ],
+  "bonuspercent": [
+    "methods-07-01.json",
+    "methods-07-02.json"
+  ],
+  "bookjobson": [
+    "methods-07-19.json"
+  ],
+  "bookson": [
+    "methods-07-19.json"
+  ],
+  "bool": [
+    "methods-07-15.json"
+  ],
+  "boolean": [
+    "methods-07-04.json"
+  ],
+  "boost": [
+    "methods-07-07.json"
+  ],
+  "boostbefore": [
+    "methods-07-14.json"
+  ],
+  "boostsbeforetheblows": [
+    "methods-07-05.json"
+  ],
+  "boostsfirstasync": [
+    "methods-06-04.json"
+  ],
+  "boostsof": [
+    "methods-04-03.json"
+  ],
+  "booststatasync": [
+    "methods-04-09.json"
+  ],
+  "born": [
+    "methods-04-06.json"
+  ],
+  "borne": [
+    "methods-07-19.json"
+  ],
+  "bornwaiting": [
+    "methods-06-04.json"
+  ],
+  "bornwithinitialcooldowns": [
+    "methods-06-04.json"
+  ],
+  "bossawayfromitsdungeons": [
+    "methods-07-05.json"
+  ],
+  "bossdamageasync": [
+    "methods-06-01.json"
+  ],
+  "bossesoftheexpedition": [
+    "methods-07-05.json"
+  ],
+  "bossinwavefor": [
+    "methods-07-04.json"
+  ],
+  "bossoutsideitsdungeon": [
+    "methods-07-13.json"
+  ],
+  "bossplaceof": [
+    "methods-04-04.json"
+  ],
+  "bosspositionasync": [
+    "methods-06-01.json"
+  ],
+  "bossroomsthequestsname": [
+    "methods-07-05.json"
+  ],
+  "both": [
+    "methods-04-09.json"
+  ],
+  "botin": [
+    "methods-07-11.json"
+  ],
+  "botlogin": [
+    "methods-09-06.json"
+  ],
+  "bots": [
+    "methods-12-00.json"
+  ],
+  "bought": [
+    "methods-08-00.json"
+  ],
+  "boundtolight": [
+    "methods-07-07.json"
+  ],
+  "boxof": [
+    "methods-07-11.json"
+  ]
+}

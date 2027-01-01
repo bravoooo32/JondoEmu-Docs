@@ -1,0 +1,110 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Génération et repeuplement des monstres</title><style>body{font:16px/1.65 system-ui;max-width:1000px;margin:32px auto;padding:0 20px;background:#101827;color:#e5edf7;overflow-wrap:anywhere}a{color:#93c5fd}nav{padding:12px 0;border-bottom:1px solid #41516a}pre{white-space:pre-wrap}table{display:block;overflow:auto}td,th{padding:8px;border-bottom:1px solid #41516a}input{font:inherit;padding:10px;width:95%;background:#202e42;color:white;border:1px solid #64748b}article{padding:12px;border-bottom:1px solid #41516a}</style></head><body><nav><a href="../../../mechanisms-v212.html">Index</a> · <a href="../fr/flow-monster-spawn.html">FR</a> · <a href="../en/flow-monster-spawn.html">EN</a> · <a href="../es/flow-monster-spawn.html">ES</a> · <a href="flow-monster-spawn.md">Markdown</a> · <a href="../flow-monster-spawn.json">JSON</a></nav><h1>Génération et repeuplement des monstres</h1>
+<p>De la sous-zone aux groupes visibles, puis au remplacement après victoire.</p>
+<p>Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5
+Status: incomplet</p>
+<p>Revue statique du commit épinglé, pas une trace runtime. Les références et alias sont vérifiés dans la source; ne pas mélanger les profils.</p>
+<h2>Chaîne d’exécution</h2>
+<h3>1. Initialisation</h3>
+<p>Au démarrage, DatabaseManager.EnsureMobsSeeded contrôle MapMobs. Si des groupes existent, seules les sous-zones avec roster et aucune ligne de groupe sont complétées. Sinon, si Monsters est vide, import des trois JSON du dossier Paths.DataDir (repli dofus3_data). Les exceptions d’import annulent la transaction et sont journalisées.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Program.cs#L164">Jondo.Unity.Server/Program.cs:164</a> — <code>Managers.MobSpawnManager.InitializeAndSpawnAll(cells)</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L709">Jondo.Unity.Server/Managers/DatabaseManager.cs:709</a> — <code>EnsureMobsSeeded(worldConnection, cells)</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L1163">Jondo.Unity.Server/Managers/DatabaseManager.cs:1163</a> — <code>private static void EnsureMobsSeeded</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L1297">Jondo.Unity.Server/Managers/DatabaseManager.cs:1297</a> — <code>private static HashSet&lt;int&gt; SubareasWithoutGroups</code></li>
+</ul>
+<h3>2. Peuplement SQL</h3>
+<p>PopulateMapMobs joint MapSubareas à Subareas.Monsters en mémoire, charge les grades de Monsters, élimine les candidats non itinérants et les boss hors donjon ; tire 2–4 groupes de 1–8 membres, une cellule intérieure praticable et un grade indexé à zéro. Écrit MapMobs en transaction avec identifiants négatifs. Aucun groupe si roster absent.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L1314">Jondo.Unity.Server/Managers/DatabaseManager.cs:1314</a> — <code>private static void PopulateMapMobs</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L1410">Jondo.Unity.Server/Managers/DatabaseManager.cs:1410</a> — <code>MobSpawnManager.RoamingRoster(allowedMonsters, monsters)</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L1396">Jondo.Unity.Server/Managers/DatabaseManager.cs:1396</a> — <code>INSERT INTO MapMobs (MapId, MobId, CellId, MembersJson)</code></li>
+</ul>
+<h3>3. Chargement et filtrage</h3>
+<p>InitializeAndSpawnAll initialise les cellules avant le peuplement, charge les templates, les flags et rosters, lit MapMob.Read. Écarte cartes interdites, membres de quête, boss déplacés et groupes vides; applique les règles rares, recherchés, Incarnam et aventure. Compose les salles de donjon, applique les placements écrits, mémorise _asLoaded, vide le cache _bySubArea et réserve les IDs.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L427">Jondo.Unity.Server/Managers/MobSpawnManager.cs:427</a> — <code>internal static void InitializeAndSpawnAll</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L521">Jondo.Unity.Server/Managers/MobSpawnManager.cs:521</a> — <code>var definitions = MapMob.Read(connection)</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MapMob.cs#L16">Jondo.Unity.Server/Managers/MapMob.cs:16</a> — <code>internal static List&lt;MapMob&gt; Read</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L636">Jondo.Unity.Server/Managers/MobSpawnManager.cs:636</a> — <code>ComposeDungeonRooms();</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L640">Jondo.Unity.Server/Managers/MobSpawnManager.cs:640</a> — <code>AplicarLosEscritos(LoadWritten(WrittenFile), running: false)</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L646">Jondo.Unity.Server/Managers/MobSpawnManager.cs:646</a> — <code>_asLoaded = _mapMobs.ToDictionary</code></li>
+</ul>
+<h3>4. Génération à la demande</h3>
+<p>GetMobsForMap sert les groupes mémorisés sous verrou et préserve les cartes vidées volontairement. Sinon GenerateDynamicMobsForMap exclut les vetos et havre-sacs, compose les salles de donjon séparément, puis récupère le pool des groupes des cartes de même sous-zone. QuestSpawn et Criterion sont exclus, QuestOnly refiltre le cache ; exception habitat Osatopia/Incarnam. BuildRandomGroup refuse pool/cellules vides et cellules déjà occupées.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L1523">Jondo.Unity.Server/Managers/MobSpawnManager.cs:1523</a> — <code>public static List&lt;MobGroup&gt; GetMobsForMap</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L1773">Jondo.Unity.Server/Managers/MobSpawnManager.cs:1773</a> — <code>private static List&lt;MobGroup&gt; GenerateDynamicMobsForMap</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L1607">Jondo.Unity.Server/Managers/MobSpawnManager.cs:1607</a> — <code>private static List&lt;int&gt; GetSpawnableMonsterIds</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L1649">Jondo.Unity.Server/Managers/MobSpawnManager.cs:1649</a> — <code>private static MobGroup? BuildRandomGroup</code></li>
+</ul>
+<h3>5. Visibilité du groupe</h3>
+<p>LiveSource.Actors demande les groupes de session.MapId; seuls les groupes non vides, hors combat et SeenBy pour ce personnage sont projetés par MonsterGroup. Le premier membre est le chef; les alternatives modulaires et grades sont encodés dans l’acteur. Snapshot produit MapComplementaryInformationEvent ; en mode voisins, des lots GameRolePlayShowActorsEvent complètent la carte.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationMessages.cs#L129">Jondo.Unity.Server/Network/MapInformationMessages.cs:129</a> — <code>foreach (var group in MobSpawnManager.GetMobsForMap</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L331">Jondo.Unity.Server/Managers/MobSpawnManager.cs:331</a> — <code>public static bool SeenBy(GameSession session</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapActorMessages.cs#L84">Jondo.Unity.Server/Network/MapActorMessages.cs:84</a> — <code>internal static ActorPositionInformation MonsterGroup(MobSpawnManager.MobGroup group, bool hardcore)</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationMessages.cs#L92">Jondo.Unity.Server/Network/MapInformationMessages.cs:92</a> — <code>internal MapComplementaryInformationEvent Snapshot</code></li>
+</ul>
+<h3>6. Repeuplement</h3>
+<p>Une victoire ne retire le groupe que si FightRules et SettlesTheGroup le permettent. Les cartes à nettoyer sont laissées vides temporairement; rêve, raid, retrait et gate peuvent empêcher le retour. Priorité au RestoreWritten, puis RecomposeDungeonRoom ou RespawnOneGroup, qui utilise le même pool et les cellules libres. Le remplacement peut être null.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L15206">Jondo.Unity.Server/Handlers/FightHandler.cs:15206</a> — <code>if (won &amp;&amp; fight.Reglas.BorraElGrupoAlGanar &amp;&amp; SettlesTheGroup(fight))</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L1876">Jondo.Unity.Server/Managers/MobSpawnManager.cs:1876</a> — <code>public static MobGroup? RestoreWritten</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L1835">Jondo.Unity.Server/Managers/MobSpawnManager.cs:1835</a> — <code>public static MobGroup? RespawnOneGroup</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L15235">Jondo.Unity.Server/Handlers/FightHandler.cs:15235</a> — <code>MobSpawnManager.RecomposeDungeonRoom(fight.RoleplayMapId)</code></li>
+</ul>
+<h2>Données et stockage</h2>
+<ul>
+<li><code>Paths.DataDir/monsters.json</code>, <code>Paths.DataDir/subareas.json</code>, <code>Paths.DataDir/maps_information.json</code>, <code>content/monsters/groups.json</code></li>
+<li><code>Monsters</code>, <code>Subareas</code>, <code>MapSubareas</code>, <code>MapMobs</code></li>
+</ul>
+<h2>Messages et profils</h2>
+<table>
+<thead>
+<tr>
+  <th>Message</th>
+  <th>3.6.10.10</th>
+  <th>3.8.1.2</th>
+  <th>3.8.2.5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>MapInformationRequest</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L1471">jrh</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L1520">jro</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L1475">jsq</a></td>
+</tr>
+<tr>
+  <td><code>MapComplementaryInformationEvent</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L1623">jss</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L1672">jti</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L1627">jrj</a></td>
+</tr>
+<tr>
+  <td><code>GameRolePlayShowActorsEvent</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L1603">jsn</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L1652">jst</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L1607">jsh</a></td>
+</tr>
+</tbody>
+</table>
+<h2>Tests à lire (non exécutés en V5)</h2>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/World/SubareaGroupSeedTests.cs#L12">Jondo.Unity.Tests/World/SubareaGroupSeedTests.cs:12</a> — <code>Only_a_subarea_without_a_single_group_is_given_some</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/World/MonsterVetoTests.cs#L169">Jondo.Unity.Tests/World/MonsterVetoTests.cs:169</a> — <code>A_replenished_group_never_draws_the_monsters_of_a_written_quest_group</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/World/MonsterVetoTests.cs#L312">Jondo.Unity.Tests/World/MonsterVetoTests.cs:312</a> — <code>A_vetoed_map_stays_empty_however_many_times_it_is_asked</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/World/MonsterVetoTests.cs#L435">Jondo.Unity.Tests/World/MonsterVetoTests.cs:435</a> — <code>The_seeded_groups_stand_on_walkable_cells</code></li>
+</ul>
+<h2>Risques de régression</h2>
+<p>Ne pas élargir le pool à une autre sous-zone; tester carte légitime, carte interdite, groupe de quête et victoire à plusieurs. Une modification du seed ne corrige pas automatiquement les données déjà persistées.</p>
+<h2>Limites</h2>
+<p>Règles spécialisées (tous événements, raids, donjons) non épuisées; données client locales et trafic réel non testés.</p>
+<h2>Pour approfondir</h2>
+<ul>
+<li><a href="diag-monster-spawn.md">diag-monster-spawn</a></li>
+<li><a href="flow-map-information.md">Chargement de carte et visibilité</a></li>
+<li><a href="flow-fight-rewards.md">Butin et récompenses de combat</a></li>
+</ul>
+<h2>Pinned sources</h2>
+</body></html>

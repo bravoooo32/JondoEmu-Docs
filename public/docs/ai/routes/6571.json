@@ -1,0 +1,38 @@
+{
+  "equals": [
+    "methods-14-00.json"
+  ],
+  "equip": [
+    "methods-07-15.json"
+  ],
+  "equipasync": [
+    "methods-00-00.json",
+    "methods-06-00.json",
+    "methods-06-08.json"
+  ],
+  "equipmentbonuses": [
+    "methods-09-00.json"
+  ],
+  "equipmentof": [
+    "methods-07-18.json"
+  ],
+  "equipmentplace": [
+    "methods-07-18.json"
+  ],
+  "equipmentprefix": [
+    "methods-07-18.json"
+  ],
+  "equipmentstate": [
+    "methods-07-15.json"
+  ],
+  "equipped": [
+    "methods-04-05.json",
+    "methods-07-10.json"
+  ],
+  "equippednet": [
+    "methods-07-17.json"
+  ],
+  "equippedof": [
+    "methods-07-15.json"
+  ]
+}

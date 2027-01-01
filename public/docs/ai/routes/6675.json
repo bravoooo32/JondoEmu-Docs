@@ -1,0 +1,35 @@
+{
+  "fuelof": [
+    "methods-06-01.json"
+  ],
+  "fueradelauraasync": [
+    "methods-06-04.json"
+  ],
+  "fullsheetof": [
+    "methods-06-03.json"
+  ],
+  "fullstonefor": [
+    "methods-04-01.json"
+  ],
+  "furnish": [
+    "methods-04-02.json",
+    "methods-04-03.json",
+    "methods-04-04.json",
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-04-08.json"
+  ],
+  "furnitureof": [
+    "methods-07-09.json"
+  ],
+  "fusedraconicasync": [
+    "methods-06-09.json"
+  ],
+  "fusesasync": [
+    "methods-04-02.json"
+  ],
+  "futureturns": [
+    "methods-07-14.json"
+  ]
+}

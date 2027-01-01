@@ -1,0 +1,357 @@
+{
+  "foeat": [
+    "methods-04-00.json"
+  ],
+  "foeon": [
+    "methods-04-08.json"
+  ],
+  "foes": [
+    "methods-07-14.json"
+  ],
+  "foesof": [
+    "methods-09-02.json"
+  ],
+  "fold": [
+    "methods-07-12.json"
+  ],
+  "follow": [
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-04-09.json",
+    "methods-07-06.json",
+    "methods-07-11.json",
+    "methods-07-15.json",
+    "methods-09-05.json"
+  ],
+  "followasync": [
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-06-03.json",
+    "methods-06-05.json",
+    "methods-06-08.json",
+    "methods-09-06.json"
+  ],
+  "followed": [
+    "methods-09-05.json"
+  ],
+  "followedby": [
+    "methods-07-11.json"
+  ],
+  "followencounterasync": [
+    "methods-00-00.json"
+  ],
+  "followerarrivesin": [
+    "methods-08-00.json"
+  ],
+  "followercell": [
+    "methods-08-00.json"
+  ],
+  "followerlooks": [
+    "methods-07-17.json"
+  ],
+  "followers": [
+    "methods-04-00.json",
+    "methods-04-08.json"
+  ],
+  "followersinto": [
+    "methods-06-05.json"
+  ],
+  "followersof": [
+    "methods-07-15.json"
+  ],
+  "followitem": [
+    "methods-06-07.json"
+  ],
+  "follownewstacksasync": [
+    "methods-06-07.json"
+  ],
+  "followonemapasync": [
+    "methods-00-00.json"
+  ],
+  "follows": [
+    "methods-06-07.json"
+  ],
+  "followsqueststate": [
+    "methods-07-03.json"
+  ],
+  "followthisasync": [
+    "methods-04-06.json"
+  ],
+  "followtrailasync": [
+    "methods-07-16.json"
+  ],
+  "followtype": [
+    "methods-06-07.json"
+  ],
+  "foodfor": [
+    "methods-04-00.json"
+  ],
+  "foodof": [
+    "methods-07-11.json"
+  ],
+  "footprint": [
+    "methods-09-01.json"
+  ],
+  "for": [
+    "methods-03-00.json",
+    "methods-06-02.json",
+    "methods-07-04.json",
+    "methods-07-11.json",
+    "methods-07-13.json",
+    "methods-07-14.json",
+    "methods-07-17.json"
+  ],
+  "foraccount": [
+    "methods-04-04.json",
+    "methods-09-02.json"
+  ],
+  "foractor": [
+    "methods-06-08.json"
+  ],
+  "forbuyer": [
+    "methods-04-05.json"
+  ],
+  "forcedmoveasync": [
+    "methods-06-01.json"
+  ],
+  "forceopenasync": [
+    "methods-07-15.json"
+  ],
+  "forcewinasync": [
+    "methods-06-04.json"
+  ],
+  "forcompanionasync": [
+    "methods-07-00.json"
+  ],
+  "forcontracts": [
+    "methods-06-03.json"
+  ],
+  "foredit": [
+    "methods-07-02.json"
+  ],
+  "forelement": [
+    "methods-07-14.json"
+  ],
+  "forentry": [
+    "methods-07-14.json"
+  ],
+  "forface": [
+    "methods-07-11.json",
+    "methods-07-19.json"
+  ],
+  "forfeitasync": [
+    "methods-07-16.json"
+  ],
+  "forfight": [
+    "methods-07-01.json",
+    "methods-07-02.json",
+    "methods-07-06.json",
+    "methods-07-14.json"
+  ],
+  "forgathering": [
+    "methods-07-10.json"
+  ],
+  "forge": [
+    "methods-08-00.json"
+  ],
+  "forgegodasync": [
+    "methods-06-02.json"
+  ],
+  "forgelancelance": [
+    "methods-09-02.json"
+  ],
+  "forget": [
+    "methods-04-00.json",
+    "methods-04-01.json",
+    "methods-04-02.json",
+    "methods-04-03.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-06-01.json",
+    "methods-06-02.json",
+    "methods-06-07.json",
+    "methods-07-00.json",
+    "methods-07-01.json",
+    "methods-07-02.json",
+    "methods-07-03.json",
+    "methods-07-04.json",
+    "methods-07-05.json",
+    "methods-07-06.json",
+    "methods-07-07.json",
+    "methods-07-08.json",
+    "methods-07-09.json",
+    "methods-07-10.json",
+    "methods-07-11.json",
+    "methods-07-12.json",
+    "methods-07-13.json",
+    "methods-07-14.json",
+    "methods-07-15.json",
+    "methods-07-16.json",
+    "methods-07-17.json",
+    "methods-07-18.json",
+    "methods-07-19.json",
+    "methods-09-05.json"
+  ],
+  "forgetasync": [
+    "methods-04-01.json",
+    "methods-04-02.json",
+    "methods-04-03.json",
+    "methods-04-05.json",
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-07-16.json"
+  ],
+  "forgetclocks": [
+    "methods-04-00.json"
+  ],
+  "forgetcompany": [
+    "methods-07-11.json"
+  ],
+  "forgetcontent": [
+    "methods-07-14.json"
+  ],
+  "forgetdefencesasync": [
+    "methods-04-08.json"
+  ],
+  "forgetdefinitions": [
+    "methods-07-17.json"
+  ],
+  "forgetelements": [
+    "methods-07-03.json"
+  ],
+  "forgeteverything": [
+    "methods-07-04.json",
+    "methods-07-11.json",
+    "methods-09-01.json"
+  ],
+  "forgetfollowing": [
+    "methods-04-06.json"
+  ],
+  "forgetfortests": [
+    "methods-07-10.json"
+  ],
+  "forgetgroups": [
+    "methods-06-03.json"
+  ],
+  "forgetinvitations": [
+    "methods-06-07.json"
+  ],
+  "forgetinvitationsasync": [
+    "methods-04-03.json",
+    "methods-06-00.json"
+  ],
+  "forgetmidspecials": [
+    "methods-06-01.json"
+  ],
+  "forgetretired": [
+    "methods-09-01.json"
+  ],
+  "forgetrewards": [
+    "methods-06-05.json"
+  ],
+  "forgetsession": [
+    "methods-07-03.json"
+  ],
+  "forgetsiegesasync": [
+    "methods-04-06.json"
+  ],
+  "forgetspectator": [
+    "methods-06-05.json"
+  ],
+  "forgetsurrendervotes": [
+    "methods-06-07.json"
+  ],
+  "forgetswapsof": [
+    "methods-06-05.json"
+  ],
+  "forgetthoseof": [
+    "methods-07-04.json"
+  ],
+  "forgettokens": [
+    "methods-09-01.json"
+  ],
+  "forgetwritten": [
+    "methods-07-18.json"
+  ],
+  "forgetzerobonuses": [
+    "methods-15-00.json"
+  ],
+  "forguild": [
+    "methods-04-04.json"
+  ],
+  "forjob": [
+    "methods-07-17.json"
+  ],
+  "formadelazona": [
+    "methods-07-05.json"
+  ],
+  "formasync": [
+    "methods-06-08.json"
+  ],
+  "format": [
+    "methods-06-01.json",
+    "methods-12-00.json"
+  ],
+  "formatcommandgroup": [
+    "methods-06-02.json"
+  ],
+  "formatunknowncommandhelp": [
+    "methods-06-02.json"
+  ],
+  "formnativelobbypartyasync": [
+    "methods-06-07.json"
+  ],
+  "formof": [
+    "methods-07-08.json"
+  ],
+  "forowner": [
+    "methods-04-05.json"
+  ],
+  "forpanel": [
+    "methods-07-07.json"
+  ],
+  "forparty": [
+    "methods-07-13.json"
+  ],
+  "forplayer": [
+    "methods-07-09.json"
+  ],
+  "forsale": [
+    "methods-04-04.json",
+    "methods-04-06.json"
+  ],
+  "forsalecount": [
+    "methods-07-09.json"
+  ],
+  "forseller": [
+    "methods-04-00.json"
+  ],
+  "forskill": [
+    "methods-07-16.json"
+  ],
+  "forthebag": [
+    "methods-07-08.json"
+  ],
+  "forwalk": [
+    "methods-07-14.json"
+  ],
+  "forwardasync": [
+    "methods-09-05.json"
+  ],
+  "fought": [
+    "methods-04-00.json"
+  ],
+  "foughtalone": [
+    "methods-06-08.json"
+  ],
+  "foundasync": [
+    "methods-04-03.json",
+    "methods-04-08.json",
+    "methods-06-00.json",
+    "methods-06-06.json"
+  ],
+  "fountainof": [
+    "methods-07-04.json"
+  ]
+}

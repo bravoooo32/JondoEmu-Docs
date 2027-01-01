@@ -1,0 +1,58 @@
+{
+  "blessingrefusedasync": [
+    "methods-06-00.json"
+  ],
+  "block": [
+    "methods-09-00.json"
+  ],
+  "blockasync": [
+    "methods-06-06.json"
+  ],
+  "blockedof": [
+    "methods-07-03.json"
+  ],
+  "blocker": [
+    "methods-06-08.json"
+  ],
+  "blockquest": [
+    "methods-00-00.json"
+  ],
+  "blocksactivityasync": [
+    "methods-08-00.json"
+  ],
+  "blocksautomaticencounter": [
+    "methods-08-00.json"
+  ],
+  "blocksduelasync": [
+    "methods-08-00.json"
+  ],
+  "blockssight": [
+    "methods-06-05.json"
+  ],
+  "blockstransfer": [
+    "methods-07-10.json"
+  ],
+  "bloquede": [
+    "methods-06-03.json"
+  ],
+  "blow": [
+    "methods-07-14.json"
+  ],
+  "blowandhelpinonezone": [
+    "methods-06-05.json"
+  ],
+  "blowasync": [
+    "methods-04-02.json"
+  ],
+  "blowof": [
+    "methods-04-08.json",
+    "methods-07-13.json",
+    "methods-07-15.json"
+  ],
+  "blowsthroughitschild": [
+    "methods-06-05.json"
+  ],
+  "blowsthroughportals": [
+    "methods-07-13.json"
+  ]
+}

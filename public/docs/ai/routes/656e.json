@@ -1,0 +1,466 @@
+{
+  "enablegaugeasync": [
+    "methods-06-01.json"
+  ],
+  "enchant": [
+    "methods-04-07.json"
+  ],
+  "encode": [
+    "methods-07-02.json",
+    "methods-09-03.json"
+  ],
+  "encounter": [
+    "methods-07-17.json"
+  ],
+  "end": [
+    "methods-04-05.json",
+    "methods-04-07.json",
+    "methods-06-02.json",
+    "methods-07-03.json",
+    "methods-07-13.json",
+    "methods-07-19.json"
+  ],
+  "endasync": [
+    "methods-04-08.json",
+    "methods-06-02.json",
+    "methods-06-07.json",
+    "methods-06-09.json"
+  ],
+  "endauraasync": [
+    "methods-04-08.json"
+  ],
+  "endbonus": [
+    "methods-06-01.json"
+  ],
+  "endcollectingasync": [
+    "methods-04-08.json"
+  ],
+  "enddatefor": [
+    "methods-09-06.json"
+  ],
+  "ended": [
+    "methods-04-00.json",
+    "methods-07-06.json",
+    "methods-07-10.json",
+    "methods-09-04.json"
+  ],
+  "endedasync": [
+    "methods-04-02.json"
+  ],
+  "endfailedhuntasync": [
+    "methods-06-09.json"
+  ],
+  "endfightasync": [
+    "methods-06-05.json"
+  ],
+  "endheldasync": [
+    "methods-06-09.json"
+  ],
+  "endifempty": [
+    "methods-04-06.json"
+  ],
+  "endingasync": [
+    "methods-04-02.json"
+  ],
+  "endingisnotitstoshow": [
+    "methods-06-03.json"
+  ],
+  "endingwith": [
+    "methods-07-11.json"
+  ],
+  "endkick": [
+    "methods-07-12.json"
+  ],
+  "endlater": [
+    "methods-04-02.json"
+  ],
+  "endlaunches": [
+    "methods-09-01.json"
+  ],
+  "endmonsterturnasync": [
+    "methods-06-05.json"
+  ],
+  "endneighbourview": [
+    "methods-09-03.json"
+  ],
+  "endofitsstretch": [
+    "methods-07-05.json"
+  ],
+  "endothersasync": [
+    "methods-04-00.json"
+  ],
+  "endow": [
+    "methods-04-03.json"
+  ],
+  "endrestasync": [
+    "methods-04-08.json"
+  ],
+  "endsanywayafterawhile": [
+    "methods-06-05.json"
+  ],
+  "endsat": [
+    "methods-07-01.json"
+  ],
+  "endsatfight": [
+    "methods-04-04.json"
+  ],
+  "endscreenof": [
+    "methods-06-05.json"
+  ],
+  "endsfighting": [
+    "methods-04-08.json"
+  ],
+  "endson": [
+    "methods-07-16.json"
+  ],
+  "endsonstep": [
+    "methods-04-01.json"
+  ],
+  "endsurrender": [
+    "methods-07-12.json"
+  ],
+  "endswalking": [
+    "methods-04-08.json"
+  ],
+  "endturn": [
+    "methods-07-13.json"
+  ],
+  "endturnafter": [
+    "methods-04-03.json"
+  ],
+  "endturnasync": [
+    "methods-04-02.json"
+  ],
+  "endwatchingasync": [
+    "methods-04-03.json"
+  ],
+  "enemies": [
+    "methods-00-00.json"
+  ],
+  "enemiesof": [
+    "methods-04-08.json"
+  ],
+  "enemigoscaidos": [
+    "methods-06-03.json"
+  ],
+  "enemymasksaskingastate": [
+    "methods-06-05.json"
+  ],
+  "enemyof": [
+    "methods-04-08.json"
+  ],
+  "enemyturnstartedasync": [
+    "methods-06-01.json"
+  ],
+  "energy": [
+    "methods-09-00.json"
+  ],
+  "energyasync": [
+    "methods-06-02.json"
+  ],
+  "energycost": [
+    "methods-07-03.json"
+  ],
+  "energymax": [
+    "methods-04-05.json"
+  ],
+  "energyof": [
+    "methods-04-06.json",
+    "methods-04-08.json"
+  ],
+  "engancharlopendiente": [
+    "methods-06-04.json"
+  ],
+  "engancheasync": [
+    "methods-06-04.json"
+  ],
+  "engine": [
+    "methods-04-08.json"
+  ],
+  "enigmagoal": [
+    "methods-07-08.json"
+  ],
+  "eniripsawords": [
+    "methods-09-02.json"
+  ],
+  "enlacasilla": [
+    "methods-07-05.json"
+  ],
+  "enlazados": [
+    "methods-06-04.json"
+  ],
+  "enlazona": [
+    "methods-07-05.json"
+  ],
+  "enmascarar": [
+    "methods-09-01.json"
+  ],
+  "enoughplayers": [
+    "methods-06-03.json"
+  ],
+  "enrol": [
+    "methods-07-11.json"
+  ],
+  "enrolasync": [
+    "methods-00-00.json"
+  ],
+  "enrolforasync": [
+    "methods-00-00.json"
+  ],
+  "enrolpartyasync": [
+    "methods-06-07.json"
+  ],
+  "enrolunit": [
+    "methods-07-11.json"
+  ],
+  "ensure": [
+    "methods-07-01.json",
+    "methods-07-02.json",
+    "methods-07-03.json",
+    "methods-07-04.json",
+    "methods-07-06.json",
+    "methods-07-09.json",
+    "methods-07-10.json",
+    "methods-07-11.json",
+    "methods-07-13.json",
+    "methods-07-14.json",
+    "methods-07-16.json",
+    "methods-07-18.json",
+    "methods-07-19.json"
+  ],
+  "ensureaccount": [
+    "methods-07-09.json"
+  ],
+  "ensureactivecolumn": [
+    "methods-07-03.json"
+  ],
+  "ensureauthdatabase": [
+    "methods-07-03.json"
+  ],
+  "ensurebindingcolumns": [
+    "methods-07-07.json"
+  ],
+  "ensurebuilt": [
+    "methods-12-00.json"
+  ],
+  "ensureclock": [
+    "methods-06-00.json",
+    "methods-06-01.json"
+  ],
+  "ensuredraft": [
+    "methods-06-09.json"
+  ],
+  "ensureinteractiveteleportschema": [
+    "methods-07-03.json"
+  ],
+  "ensurelastipcolumn": [
+    "methods-07-03.json"
+  ],
+  "ensureloaded": [
+    "methods-07-05.json",
+    "methods-07-06.json",
+    "methods-07-07.json",
+    "methods-07-11.json",
+    "methods-07-12.json"
+  ],
+  "ensureloadedlocked": [
+    "methods-07-11.json"
+  ],
+  "ensuremobsseeded": [
+    "methods-07-03.json"
+  ],
+  "ensuremonsterdata": [
+    "methods-07-12.json"
+  ],
+  "ensurenootherserverdata": [
+    "methods-07-03.json"
+  ],
+  "ensurepartyfightoptionsasync": [
+    "methods-00-00.json"
+  ],
+  "ensureprofessioncatalogschema": [
+    "methods-07-03.json"
+  ],
+  "ensureprogressiontables": [
+    "methods-07-04.json"
+  ],
+  "ensurequestcompletedatcolumn": [
+    "methods-07-04.json"
+  ],
+  "ensureschema": [
+    "methods-00-00.json",
+    "methods-07-00.json",
+    "methods-07-01.json",
+    "methods-07-02.json",
+    "methods-07-09.json",
+    "methods-07-11.json",
+    "methods-07-17.json"
+  ],
+  "ensureslots": [
+    "methods-07-00.json"
+  ],
+  "ensurespellsseeded": [
+    "methods-07-04.json"
+  ],
+  "ensurestarterequipmentasync": [
+    "methods-00-00.json"
+  ],
+  "ensuresweeping": [
+    "methods-07-08.json",
+    "methods-07-13.json"
+  ],
+  "ensuresystemseller": [
+    "methods-08-00.json"
+  ],
+  "ensuretable": [
+    "methods-07-00.json",
+    "methods-07-01.json",
+    "methods-07-02.json",
+    "methods-07-03.json",
+    "methods-07-04.json",
+    "methods-07-05.json",
+    "methods-07-06.json",
+    "methods-07-07.json",
+    "methods-07-11.json",
+    "methods-07-17.json",
+    "methods-07-19.json"
+  ],
+  "ensuretables": [
+    "methods-07-00.json",
+    "methods-07-01.json",
+    "methods-07-09.json",
+    "methods-07-15.json",
+    "methods-07-18.json"
+  ],
+  "ensuretemplate": [
+    "methods-07-14.json"
+  ],
+  "ensureticking": [
+    "methods-06-07.json"
+  ],
+  "enter": [
+    "methods-07-04.json",
+    "methods-09-01.json"
+  ],
+  "enteraccess": [
+    "methods-06-06.json"
+  ],
+  "enterachievementmapasync": [
+    "methods-09-04.json"
+  ],
+  "enterasync": [
+    "methods-00-00.json",
+    "methods-00-01.json",
+    "methods-04-00.json",
+    "methods-04-01.json",
+    "methods-04-02.json",
+    "methods-04-03.json",
+    "methods-04-04.json",
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-04-09.json",
+    "methods-06-02.json",
+    "methods-06-06.json",
+    "methods-07-00.json",
+    "methods-07-08.json"
+  ],
+  "enterbagasync": [
+    "methods-06-07.json"
+  ],
+  "enterbyitemasync": [
+    "methods-06-03.json"
+  ],
+  "enterbymatchasync": [
+    "methods-06-03.json"
+  ],
+  "enterconquestmapasync": [
+    "methods-09-04.json"
+  ],
+  "entered": [
+    "methods-04-07.json",
+    "methods-07-15.json"
+  ],
+  "enterfromoutsideasync": [
+    "methods-06-07.json"
+  ],
+  "enterguildhouseasync": [
+    "methods-04-04.json"
+  ],
+  "enterguildpaddockasync": [
+    "methods-04-06.json"
+  ],
+  "enterlateasync": [
+    "methods-04-09.json"
+  ],
+  "enterlingeringroomasync": [
+    "methods-09-04.json"
+  ],
+  "enternewrunasync": [
+    "methods-06-03.json"
+  ],
+  "entero": [
+    "methods-07-18.json"
+  ],
+  "enterpartydungeonasync": [
+    "methods-00-00.json"
+  ],
+  "enterplayerbotplannerasync": [
+    "methods-00-00.json"
+  ],
+  "enterquestmapasync": [
+    "methods-09-04.json"
+  ],
+  "enterslegend": [
+    "methods-07-11.json"
+  ],
+  "enterturnasync": [
+    "methods-09-03.json"
+  ],
+  "enterworld": [
+    "methods-09-03.json"
+  ],
+  "enterworldasync": [
+    "methods-09-03.json"
+  ],
+  "entitiesof": [
+    "methods-09-05.json"
+  ],
+  "entraenelcarrusel": [
+    "methods-06-04.json"
+  ],
+  "entrar": [
+    "methods-09-01.json"
+  ],
+  "entrarensalaasync": [
+    "methods-06-02.json"
+  ],
+  "entregarbotin": [
+    "methods-06-05.json"
+  ],
+  "entry": [
+    "methods-06-00.json",
+    "methods-06-07.json",
+    "methods-09-00.json",
+    "methods-09-03.json"
+  ],
+  "entryamong": [
+    "methods-07-14.json"
+  ],
+  "entryfor": [
+    "methods-04-04.json"
+  ],
+  "entrymapof": [
+    "methods-07-08.json"
+  ],
+  "entryof": [
+    "methods-04-01.json",
+    "methods-07-04.json",
+    "methods-07-08.json",
+    "methods-07-09.json"
+  ],
+  "enumof": [
+    "methods-09-06.json"
+  ]
+}

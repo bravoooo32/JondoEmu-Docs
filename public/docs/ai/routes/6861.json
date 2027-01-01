@@ -1,0 +1,393 @@
+{
+  "habitat": [
+    "methods-07-15.json"
+  ],
+  "hallid": [
+    "methods-09-04.json"
+  ],
+  "hallof": [
+    "methods-07-01.json",
+    "methods-07-06.json",
+    "methods-07-09.json"
+  ],
+  "halo": [
+    "methods-07-08.json"
+  ],
+  "haloandcounterrows": [
+    "methods-09-02.json"
+  ],
+  "haloorcounterrow": [
+    "methods-09-02.json"
+  ],
+  "halorow": [
+    "methods-07-05.json"
+  ],
+  "halosandcountersfound": [
+    "methods-09-02.json"
+  ],
+  "handasync": [
+    "methods-04-07.json"
+  ],
+  "handcaptaincy": [
+    "methods-07-07.json"
+  ],
+  "handcaptaincyasync": [
+    "methods-07-08.json"
+  ],
+  "handedto": [
+    "methods-07-19.json"
+  ],
+  "handin": [
+    "methods-07-03.json"
+  ],
+  "handle": [
+    "methods-04-08.json",
+    "methods-09-01.json"
+  ],
+  "handleasync": [
+    "methods-00-00.json",
+    "methods-04-00.json",
+    "methods-04-01.json",
+    "methods-04-02.json",
+    "methods-04-03.json",
+    "methods-04-04.json",
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-04-09.json",
+    "methods-06-01.json",
+    "methods-06-08.json",
+    "methods-09-00.json",
+    "methods-09-03.json"
+  ],
+  "handleboundgamesessionasync": [
+    "methods-09-03.json"
+  ],
+  "handlechallengeasync": [
+    "methods-06-04.json"
+  ],
+  "handleclientasync": [
+    "methods-09-00.json"
+  ],
+  "handlecombatconfirmationasync": [
+    "methods-06-03.json"
+  ],
+  "handleconnectionserversessionasync": [
+    "methods-09-03.json"
+  ],
+  "handleextraasync": [
+    "methods-04-06.json"
+  ],
+  "handlefailure": [
+    "methods-08-00.json"
+  ],
+  "handleframeasync": [
+    "methods-09-01.json"
+  ],
+  "handlegameclient": [
+    "methods-09-03.json"
+  ],
+  "handlegamenodeconnection": [
+    "methods-09-03.json"
+  ],
+  "handlegamenodesessionasync": [
+    "methods-09-03.json"
+  ],
+  "handlehaapirequestasync": [
+    "methods-09-04.json"
+  ],
+  "handleliverequestasync": [
+    "methods-06-03.json"
+  ],
+  "handlemovementasync": [
+    "methods-06-03.json"
+  ],
+  "handleplacementpositionasync": [
+    "methods-06-04.json"
+  ],
+  "handlereadyasync": [
+    "methods-06-04.json"
+  ],
+  "handles": [
+    "methods-04-00.json",
+    "methods-04-01.json",
+    "methods-04-02.json",
+    "methods-04-03.json",
+    "methods-04-04.json",
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-09-00.json",
+    "methods-09-05.json",
+    "methods-09-06.json"
+  ],
+  "handlesbench": [
+    "methods-04-09.json"
+  ],
+  "handlesdirectory": [
+    "methods-04-01.json"
+  ],
+  "handleshortcut": [
+    "methods-12-00.json"
+  ],
+  "handlesmulticraft": [
+    "methods-04-06.json"
+  ],
+  "handlespectatorasync": [
+    "methods-04-03.json"
+  ],
+  "handletcpclient": [
+    "methods-09-07.json"
+  ],
+  "handlevariantasync": [
+    "methods-06-08.json"
+  ],
+  "handout": [
+    "methods-07-09.json"
+  ],
+  "handoutasync": [
+    "methods-06-06.json",
+    "methods-06-07.json"
+  ],
+  "handover": [
+    "methods-04-04.json"
+  ],
+  "handoverasync": [
+    "methods-06-09.json",
+    "methods-07-16.json"
+  ],
+  "handoversoulsasync": [
+    "methods-07-16.json"
+  ],
+  "handoverwhatbecamehisasync": [
+    "methods-06-04.json"
+  ],
+  "handsonfor": [
+    "methods-09-02.json"
+  ],
+  "handsoverenough": [
+    "methods-07-16.json"
+  ],
+  "handthescenescountersover": [
+    "methods-07-05.json"
+  ],
+  "hangup": [
+    "methods-00-01.json",
+    "methods-04-09.json"
+  ],
+  "harm": [
+    "methods-04-02.json"
+  ],
+  "harvest": [
+    "methods-04-04.json",
+    "methods-07-14.json"
+  ],
+  "harvestasync": [
+    "methods-08-00.json"
+  ],
+  "has": [
+    "methods-04-03.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-07-01.json",
+    "methods-07-03.json",
+    "methods-07-07.json",
+    "methods-07-09.json",
+    "methods-07-10.json",
+    "methods-07-15.json",
+    "methods-07-17.json",
+    "methods-12-00.json"
+  ],
+  "hasactionsat": [
+    "methods-07-10.json"
+  ],
+  "hasactivelobbybots": [
+    "methods-00-01.json"
+  ],
+  "hasactivespell": [
+    "methods-07-14.json"
+  ],
+  "hasadditivebonus": [
+    "methods-06-05.json"
+  ],
+  "hasautomaticselection": [
+    "methods-09-03.json"
+  ],
+  "hascapacity": [
+    "methods-09-05.json"
+  ],
+  "hascast": [
+    "methods-04-02.json"
+  ],
+  "hascatalogue": [
+    "methods-07-15.json"
+  ],
+  "hascharges": [
+    "methods-07-04.json"
+  ],
+  "hasclassicsoulobjective": [
+    "methods-07-16.json"
+  ],
+  "hasconnected": [
+    "methods-09-05.json",
+    "methods-13-00.json"
+  ],
+  "hascopy": [
+    "methods-07-09.json"
+  ],
+  "hasdied": [
+    "methods-07-06.json"
+  ],
+  "hasdocument": [
+    "methods-04-00.json"
+  ],
+  "hasdraft": [
+    "methods-07-02.json"
+  ],
+  "hasdungeonadmission": [
+    "methods-00-00.json"
+  ],
+  "hasemote": [
+    "methods-04-04.json"
+  ],
+  "hasepicscreen": [
+    "methods-07-06.json"
+  ],
+  "hasescaped": [
+    "methods-04-05.json"
+  ],
+  "hasfields": [
+    "methods-12-00.json"
+  ],
+  "hasgroups": [
+    "methods-07-13.json"
+  ],
+  "hash": [
+    "methods-07-02.json",
+    "methods-07-19.json"
+  ],
+  "hashed": [
+    "methods-07-12.json"
+  ],
+  "hashuman": [
+    "methods-00-00.json"
+  ],
+  "haskeys": [
+    "methods-04-01.json"
+  ],
+  "haslifetimestatistics": [
+    "methods-06-05.json"
+  ],
+  "haslivingsummonownedby": [
+    "methods-06-01.json"
+  ],
+  "hasmaps": [
+    "methods-04-05.json"
+  ],
+  "hasmask": [
+    "methods-06-05.json"
+  ],
+  "hasneutraldamage": [
+    "methods-04-03.json"
+  ],
+  "hasobstacle": [
+    "methods-07-10.json"
+  ],
+  "hasorder": [
+    "methods-04-00.json"
+  ],
+  "hasornament": [
+    "methods-07-18.json"
+  ],
+  "hasoutfit": [
+    "methods-09-05.json"
+  ],
+  "haspeople": [
+    "methods-04-09.json",
+    "methods-06-03.json"
+  ],
+  "hasprisoncolumn": [
+    "methods-07-18.json"
+  ],
+  "hasquests": [
+    "methods-04-06.json"
+  ],
+  "hasrealclientin": [
+    "methods-06-03.json"
+  ],
+  "hasright": [
+    "methods-07-00.json",
+    "methods-07-09.json"
+  ],
+  "hasritualrank": [
+    "methods-06-08.json"
+  ],
+  "hasroom": [
+    "methods-07-13.json",
+    "methods-07-15.json"
+  ],
+  "hassecondary": [
+    "methods-04-01.json"
+  ],
+  "hasshops": [
+    "methods-04-07.json"
+  ],
+  "hasside": [
+    "methods-07-03.json"
+  ],
+  "hassight": [
+    "methods-06-01.json"
+  ],
+  "hasskin": [
+    "methods-04-04.json"
+  ],
+  "hasslotfor": [
+    "methods-04-03.json"
+  ],
+  "hasspecial": [
+    "methods-06-01.json"
+  ],
+  "hasspell": [
+    "methods-07-13.json"
+  ],
+  "hastable": [
+    "methods-07-00.json",
+    "methods-07-02.json"
+  ],
+  "hasteleporter": [
+    "methods-04-04.json"
+  ],
+  "hastestpassword": [
+    "methods-07-03.json"
+  ],
+  "hastitle": [
+    "methods-07-18.json"
+  ],
+  "hastool": [
+    "methods-04-04.json"
+  ],
+  "hastradecurrency": [
+    "methods-06-08.json"
+  ],
+  "hastravelzaap": [
+    "methods-07-19.json"
+  ],
+  "haswings": [
+    "methods-04-07.json"
+  ],
+  "hasworlds": [
+    "methods-13-00.json"
+  ],
+  "hatchof": [
+    "methods-07-08.json"
+  ],
+  "hauntof": [
+    "methods-04-05.json"
+  ],
+  "havenbag": [
+    "methods-07-18.json"
+  ]
+}

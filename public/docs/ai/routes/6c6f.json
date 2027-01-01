@@ -1,0 +1,456 @@
+{
+  "load": [
+    "methods-04-00.json",
+    "methods-04-01.json",
+    "methods-04-03.json",
+    "methods-04-04.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-04-09.json",
+    "methods-06-07.json",
+    "methods-07-00.json",
+    "methods-07-01.json",
+    "methods-07-02.json",
+    "methods-07-04.json",
+    "methods-07-06.json",
+    "methods-07-07.json",
+    "methods-07-09.json",
+    "methods-07-10.json",
+    "methods-07-11.json",
+    "methods-07-12.json",
+    "methods-07-13.json",
+    "methods-07-14.json",
+    "methods-07-15.json",
+    "methods-07-16.json",
+    "methods-07-17.json",
+    "methods-07-18.json",
+    "methods-07-19.json",
+    "methods-08-00.json",
+    "methods-15-00.json"
+  ],
+  "loadaccountachievements": [
+    "methods-07-04.json"
+  ],
+  "loadachievementcounters": [
+    "methods-07-04.json"
+  ],
+  "loadachievements": [
+    "methods-07-04.json"
+  ],
+  "loadadoptions": [
+    "methods-07-15.json"
+  ],
+  "loadall": [
+    "methods-07-07.json"
+  ],
+  "loadallachievements": [
+    "methods-07-04.json"
+  ],
+  "loadassembly": [
+    "methods-08-00.json"
+  ],
+  "loadatstartup": [
+    "methods-15-00.json"
+  ],
+  "loadbuffer": [
+    "methods-07-01.json"
+  ],
+  "loadcatalogue": [
+    "methods-07-03.json"
+  ],
+  "loadchallengesdone": [
+    "methods-07-04.json"
+  ],
+  "loadcharacter": [
+    "methods-07-03.json"
+  ],
+  "loadcharacterstate": [
+    "methods-09-03.json"
+  ],
+  "loadchildren": [
+    "methods-07-17.json"
+  ],
+  "loadcompany": [
+    "methods-07-11.json"
+  ],
+  "loadconfigured": [
+    "methods-08-00.json"
+  ],
+  "loadcraftersettings": [
+    "methods-07-04.json"
+  ],
+  "loaddialogs": [
+    "methods-04-06.json"
+  ],
+  "loaddream": [
+    "methods-07-04.json"
+  ],
+  "loadedgroups": [
+    "methods-07-13.json"
+  ],
+  "loadedof": [
+    "methods-07-13.json"
+  ],
+  "loadeffectcatalogue": [
+    "methods-07-04.json"
+  ],
+  "loadeffects": [
+    "methods-07-14.json"
+  ],
+  "loadelements": [
+    "methods-07-10.json"
+  ],
+  "loadelementsused": [
+    "methods-07-03.json"
+  ],
+  "loademotes": [
+    "methods-07-04.json"
+  ],
+  "loadfightappearances": [
+    "methods-07-03.json"
+  ],
+  "loadfollower": [
+    "methods-08-00.json"
+  ],
+  "loadforcompanion": [
+    "methods-06-01.json"
+  ],
+  "loadfrom": [
+    "methods-07-00.json",
+    "methods-07-06.json",
+    "methods-07-16.json",
+    "methods-07-17.json",
+    "methods-07-19.json",
+    "methods-15-00.json"
+  ],
+  "loadfromdatabase": [
+    "methods-07-10.json",
+    "methods-07-16.json",
+    "methods-07-17.json",
+    "methods-07-18.json"
+  ],
+  "loadgrades": [
+    "methods-07-18.json"
+  ],
+  "loadhints": [
+    "methods-07-14.json"
+  ],
+  "loadhouses": [
+    "methods-04-01.json"
+  ],
+  "loadincarnam": [
+    "methods-07-12.json"
+  ],
+  "loadinventory": [
+    "methods-07-03.json"
+  ],
+  "loaditemtypes": [
+    "methods-07-18.json"
+  ],
+  "loadjobexperience": [
+    "methods-07-04.json"
+  ],
+  "loadlooks": [
+    "methods-07-03.json"
+  ],
+  "loadlostappearances": [
+    "methods-07-03.json"
+  ],
+  "loadmaps": [
+    "methods-07-12.json"
+  ],
+  "loadmeasuredtypes": [
+    "methods-07-10.json"
+  ],
+  "loadmonsterdata": [
+    "methods-07-12.json"
+  ],
+  "loadmonsters": [
+    "methods-07-04.json"
+  ],
+  "loadmounts": [
+    "methods-04-01.json"
+  ],
+  "loadout": [
+    "methods-08-00.json"
+  ],
+  "loadoverlays": [
+    "methods-04-06.json"
+  ],
+  "loadoverrides": [
+    "methods-07-10.json"
+  ],
+  "loadpackage": [
+    "methods-08-00.json"
+  ],
+  "loadpackageassembly": [
+    "methods-08-00.json"
+  ],
+  "loadpaddocks": [
+    "methods-04-01.json"
+  ],
+  "loadpairs": [
+    "methods-07-18.json"
+  ],
+  "loadquestprogress": [
+    "methods-07-04.json"
+  ],
+  "loadreallooks": [
+    "methods-07-03.json"
+  ],
+  "loadsavepoints": [
+    "methods-04-04.json"
+  ],
+  "loadselected": [
+    "methods-06-01.json"
+  ],
+  "loadseventh": [
+    "methods-07-15.json"
+  ],
+  "loadskins": [
+    "methods-07-15.json"
+  ],
+  "loadsubarealevels": [
+    "methods-07-10.json"
+  ],
+  "loadsubarearosters": [
+    "methods-07-13.json"
+  ],
+  "loadteleporters": [
+    "methods-04-04.json"
+  ],
+  "loadthemes": [
+    "methods-07-12.json"
+  ],
+  "loadwarps": [
+    "methods-04-04.json"
+  ],
+  "loadwaypoints": [
+    "methods-07-10.json"
+  ],
+  "loadwritten": [
+    "methods-07-13.json"
+  ],
+  "lobbyat": [
+    "methods-07-05.json"
+  ],
+  "lobbyownerpresent": [
+    "methods-00-01.json"
+  ],
+  "lobbypreference": [
+    "methods-00-00.json"
+  ],
+  "lobbyrunended": [
+    "methods-00-01.json"
+  ],
+  "localize": [
+    "methods-12-00.json"
+  ],
+  "localized": [
+    "methods-07-17.json",
+    "methods-09-05.json"
+  ],
+  "locate": [
+    "methods-04-01.json",
+    "methods-08-00.json"
+  ],
+  "locatefissureasync": [
+    "methods-06-09.json"
+  ],
+  "lock": [
+    "methods-07-13.json"
+  ],
+  "locked": [
+    "methods-07-15.json"
+  ],
+  "lockedby": [
+    "methods-07-00.json"
+  ],
+  "lockof": [
+    "methods-07-18.json"
+  ],
+  "lockupasync": [
+    "methods-07-10.json"
+  ],
+  "lodelguardianparalosjugadoresasync": [
+    "methods-06-04.json"
+  ],
+  "log": [
+    "methods-07-09.json",
+    "methods-08-00.json",
+    "methods-13-00.json"
+  ],
+  "logasync": [
+    "methods-06-06.json"
+  ],
+  "logboardwithoutplacementonce": [
+    "methods-06-04.json"
+  ],
+  "logdebug": [
+    "methods-15-00.json"
+  ],
+  "loginof": [
+    "methods-04-01.json"
+  ],
+  "logmove": [
+    "methods-06-06.json"
+  ],
+  "logof": [
+    "methods-07-09.json"
+  ],
+  "logrank": [
+    "methods-06-06.json"
+  ],
+  "logrow": [
+    "methods-12-00.json"
+  ],
+  "logtraffic": [
+    "methods-09-03.json"
+  ],
+  "logtrafficenriched": [
+    "methods-10-00.json"
+  ],
+  "logweekchoice": [
+    "methods-06-06.json"
+  ],
+  "long": [
+    "methods-07-01.json",
+    "methods-07-05.json",
+    "methods-07-14.json"
+  ],
+  "longs": [
+    "methods-04-07.json",
+    "methods-09-05.json"
+  ],
+  "look": [
+    "methods-06-08.json",
+    "methods-07-01.json",
+    "methods-07-04.json",
+    "methods-07-11.json",
+    "methods-09-01.json",
+    "methods-09-02.json",
+    "methods-09-04.json",
+    "methods-09-05.json",
+    "methods-09-06.json"
+  ],
+  "lookchanged": [
+    "methods-09-06.json"
+  ],
+  "lookchangedasync": [
+    "methods-06-07.json",
+    "methods-06-08.json"
+  ],
+  "lookde": [
+    "methods-07-18.json"
+  ],
+  "lookof": [
+    "methods-04-00.json",
+    "methods-04-01.json",
+    "methods-04-06.json",
+    "methods-04-08.json",
+    "methods-04-09.json",
+    "methods-07-11.json",
+    "methods-07-15.json",
+    "methods-08-00.json"
+  ],
+  "lookofappearance": [
+    "methods-07-03.json",
+    "methods-07-17.json"
+  ],
+  "lookoffollower": [
+    "methods-07-17.json"
+  ],
+  "lookofthespells": [
+    "methods-06-05.json"
+  ],
+  "looks": [
+    "methods-09-05.json"
+  ],
+  "lookslikebossname": [
+    "methods-07-05.json"
+  ],
+  "lookslikecommand": [
+    "methods-06-02.json"
+  ],
+  "lookstring": [
+    "methods-09-05.json",
+    "methods-09-06.json"
+  ],
+  "lookuntilreadasync": [
+    "methods-09-01.json"
+  ],
+  "loosely": [
+    "methods-07-06.json"
+  ],
+  "looseof": [
+    "methods-07-00.json"
+  ],
+  "loot": [
+    "methods-04-00.json",
+    "methods-09-02.json"
+  ],
+  "lootbonusof": [
+    "methods-07-04.json"
+  ],
+  "lootof": [
+    "methods-07-04.json"
+  ],
+  "loottableat": [
+    "methods-07-04.json"
+  ],
+  "lose": [
+    "methods-04-02.json",
+    "methods-07-01.json",
+    "methods-07-07.json"
+  ],
+  "loseasync": [
+    "methods-06-00.json"
+  ],
+  "loseatonceasync": [
+    "methods-06-04.json"
+  ],
+  "loseforasync": [
+    "methods-06-00.json"
+  ],
+  "losehealthasync": [
+    "methods-07-08.json"
+  ],
+  "lost": [
+    "methods-07-06.json",
+    "methods-07-10.json"
+  ],
+  "lostasync": [
+    "methods-04-04.json",
+    "methods-07-06.json"
+  ],
+  "lostentering": [
+    "methods-07-06.json"
+  ],
+  "lostfromthestart": [
+    "methods-07-08.json"
+  ],
+  "losttotackles": [
+    "methods-07-14.json"
+  ],
+  "lotasync": [
+    "methods-06-09.json"
+  ],
+  "lotindex": [
+    "methods-07-12.json"
+  ],
+  "lots": [
+    "methods-07-19.json"
+  ],
+  "lotteryday": [
+    "methods-07-07.json"
+  ],
+  "lovealgunenemigo": [
+    "methods-06-01.json"
+  ],
+  "lowestprices": [
+    "methods-07-12.json"
+  ],
+  "lowestseen": [
+    "methods-07-02.json"
+  ]
+}

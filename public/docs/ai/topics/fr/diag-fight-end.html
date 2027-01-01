@@ -1,0 +1,57 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Combat bloqué à la fin, écran de résultat absent</title><style>body{font:16px/1.65 system-ui;max-width:1000px;margin:32px auto;padding:0 20px;background:#101827;color:#e5edf7;overflow-wrap:anywhere}a{color:#93c5fd}nav{padding:12px 0;border-bottom:1px solid #41516a}pre{white-space:pre-wrap}table{display:block;overflow:auto}td,th{padding:8px;border-bottom:1px solid #41516a}input{font:inherit;padding:10px;width:95%;background:#202e42;color:white;border:1px solid #64748b}article{padding:12px;border-bottom:1px solid #41516a}</style></head><body><nav><a href="../../../mechanisms-v212.html">Index</a> · <a href="../fr/diag-fight-end.html">FR</a> · <a href="../en/diag-fight-end.html">EN</a> · <a href="../es/diag-fight-end.html">ES</a> · <a href="diag-fight-end.md">Markdown</a> · <a href="../diag-fight-end.json">JSON</a></nav><h1>Combat bloqué à la fin, écran de résultat absent</h1>
+<p>Le dernier adversaire est mort ou une défaite est déclarée, mais le joueur reste en combat, ne reçoit pas les résultats ou ne revient pas sur la carte.</p>
+<p>Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5
+Status: incomplet</p>
+<h2>Informations à relever</h2>
+<ul>
+<li>fightId, type et règles de combat, tour, équipes vivantes, vagues, état de combat, résultat attendu, dernier événement et éventuel ACK ; client et commit.</li>
+<li>Distinguer combat réellement non terminé, règlement réclamé, résultat absent, retour carte incomplet et groupe non replacé.</li>
+</ul>
+<h2>Arbre de diagnostic — vérifier dans cet ordre</h2>
+<ol>
+<li>Vérifier la règle de victoire et les combattants encore vivants ; les combats spéciaux (survie, allié protégé, vagues) ne se terminent pas tous au dernier ennemi visible. Examiner les chemins entrants de EndFightAsync avec impact.py.</li>
+<li>Si EndFightAsync a été appelé, vérifier TryClaimSettlement ; ne jamais contourner la protection. Suivre PlanRewards puis TerminarParaUnoAsync pour chaque participant et SpectatorsSeeTheEndAsync. Comparer les résultats aux gagnants/perdants.</li>
+<li>Si résultats présents mais joueur coincé, inspecter BackOnTheMapAsync, FightOffTheMapAsync et FightOverForTheWorldAsync. Pour un abandon, contrôler l’attente de confirmation de la séquence de mort avant les résultats.</li>
+</ol>
+<h2>Validation et invariants</h2>
+<ul>
+<li>Tester victoire, défaite et abandon, avec deux participants, puis règle spéciale si pertinente. Vérifier résultat unique par joueur, récompense unique et audience/retour carte.</li>
+<li>Ne pas forcer une deuxième liquidation pour réparer un écran absent.</li>
+</ul>
+<h2>Précédent documenté</h2>
+<p>FightEndTests couvre le combat de survie et la défaite pendant le tour des bots ; FightAbandonmentTests vérifie que les résultats attendent la confirmation de la séquence de décès.</p>
+<h2>Outils de recherche pour l’IA</h2>
+<pre><code class="language-bash">python impact.py EndFightAsync --depth 2
+python impact.py TryClaimSettlement --depth 2
+python impact.py TerminarParaUnoAsync --depth 2
+python impact.py BackOnTheMapAsync --depth 2
+python impact.py FightOverForTheWorldAsync --depth 2
+</code></pre>
+<h2>Tests candidats, non exécutés ici</h2>
+<ul>
+<li><code>FightEndTests</code> — <code>Jondo.Unity.Tests/Combat/FightEndTests.cs:25</code></li>
+<li><code>FightEndTests</code> — <code>Jondo.Unity.Tests/Combat/FightEndTests.cs:92</code></li>
+<li><code>FightAbandonmentTests</code> — <code>Jondo.Unity.Tests/Combat/FightAbandonmentTests.cs:34</code></li>
+</ul>
+<pre><code class="language-bash">dotnet test Jondo.Unity.Tests -c Release --filter &quot;FullyQualifiedName~FightAbandonmentTests|FullyQualifiedName~FightEndTests&quot;
+</code></pre>
+<h2>Guides associés</h2>
+<ul>
+<li><a href="combat.md">Combats, sorts et effets</a></li>
+<li><a href="diag-loot.md">Drop absent, taux inattendu ou mauvais receveur</a></li>
+<li><a href="diag-player-presence.md">Personnage invisible ou fantôme après changement de carte</a></li>
+</ul>
+<h2>Pinned sources</h2>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L14760">Jondo.Unity.Server/Handlers/FightHandler.cs:14760</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L14762">Jondo.Unity.Server/Handlers/FightHandler.cs:14762</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L14773">Jondo.Unity.Server/Handlers/FightHandler.cs:14773</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L14785">Jondo.Unity.Server/Handlers/FightHandler.cs:14785</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L14796">Jondo.Unity.Server/Handlers/FightHandler.cs:14796</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L14799">Jondo.Unity.Server/Handlers/FightHandler.cs:14799</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L14809">Jondo.Unity.Server/Handlers/FightHandler.cs:14809</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Combat/FightEndTests.cs#L25">Jondo.Unity.Tests/Combat/FightEndTests.cs:25</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Combat/FightEndTests.cs#L92">Jondo.Unity.Tests/Combat/FightEndTests.cs:92</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Combat/FightAbandonmentTests.cs#L34">Jondo.Unity.Tests/Combat/FightAbandonmentTests.cs:34</a></li>
+</ul>
+</body></html>

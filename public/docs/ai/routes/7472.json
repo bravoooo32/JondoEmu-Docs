@@ -1,0 +1,443 @@
+{
+  "track": [
+    "methods-07-15.json",
+    "methods-09-05.json"
+  ],
+  "trackasync": [
+    "methods-06-08.json"
+  ],
+  "trackquestnpcs": [
+    "methods-07-03.json"
+  ],
+  "tracks": [
+    "methods-09-06.json"
+  ],
+  "tradable": [
+    "methods-08-00.json"
+  ],
+  "tradeable": [
+    "methods-07-01.json"
+  ],
+  "tradeasync": [
+    "methods-07-11.json"
+  ],
+  "tradeof": [
+    "methods-04-08.json"
+  ],
+  "trainasync": [
+    "methods-06-03.json"
+  ],
+  "transcend": [
+    "methods-07-07.json"
+  ],
+  "transcendenceof": [
+    "methods-07-07.json"
+  ],
+  "transcendencerefusal": [
+    "methods-07-07.json"
+  ],
+  "transferasync": [
+    "methods-06-00.json",
+    "methods-06-06.json",
+    "methods-06-09.json",
+    "methods-09-00.json"
+  ],
+  "transferfrombagasync": [
+    "methods-06-01.json"
+  ],
+  "transferkamas": [
+    "methods-07-01.json"
+  ],
+  "translated": [
+    "methods-12-00.json"
+  ],
+  "translation": [
+    "methods-07-12.json"
+  ],
+  "trap": [
+    "methods-09-01.json"
+  ],
+  "trapblow": [
+    "methods-07-14.json"
+  ],
+  "trapcells": [
+    "methods-06-04.json",
+    "methods-09-02.json"
+  ],
+  "trapodds": [
+    "methods-07-14.json"
+  ],
+  "trapped": [
+    "methods-04-02.json"
+  ],
+  "travel": [
+    "methods-04-04.json"
+  ],
+  "travelasync": [
+    "methods-04-00.json",
+    "methods-04-06.json",
+    "methods-06-10.json",
+    "methods-09-05.json"
+  ],
+  "travelcost": [
+    "methods-04-04.json"
+  ],
+  "travelof": [
+    "methods-06-09.json"
+  ],
+  "travelswhole": [
+    "methods-07-06.json"
+  ],
+  "treasureblowasync": [
+    "methods-06-04.json"
+  ],
+  "treasurefoughtasync": [
+    "methods-06-09.json"
+  ],
+  "treasuregrade": [
+    "methods-07-19.json"
+  ],
+  "treasureof": [
+    "methods-07-18.json"
+  ],
+  "treatspell": [
+    "methods-07-15.json"
+  ],
+  "trialasync": [
+    "methods-04-01.json"
+  ],
+  "trialworth": [
+    "methods-06-06.json"
+  ],
+  "triesasync": [
+    "methods-07-15.json"
+  ],
+  "trigger": [
+    "methods-04-02.json"
+  ],
+  "triggerson": [
+    "methods-07-10.json"
+  ],
+  "triggerstaging": [
+    "methods-09-01.json"
+  ],
+  "triggerswithin": [
+    "methods-09-02.json"
+  ],
+  "trimmed": [
+    "methods-06-06.json"
+  ],
+  "trusts": [
+    "methods-09-06.json"
+  ],
+  "truth": [
+    "methods-07-15.json"
+  ],
+  "tryacquire": [
+    "methods-00-00.json"
+  ],
+  "tryacquiredungeonkeyasync": [
+    "methods-00-00.json"
+  ],
+  "tryaddkamas": [
+    "methods-07-01.json"
+  ],
+  "tryasync": [
+    "methods-06-09.json"
+  ],
+  "trybegin": [
+    "methods-07-11.json"
+  ],
+  "trybuy": [
+    "methods-07-02.json"
+  ],
+  "trycallpartyasync": [
+    "methods-06-03.json"
+  ],
+  "trychooseaction": [
+    "methods-07-10.json"
+  ],
+  "tryclaimfightturnasync": [
+    "methods-00-00.json"
+  ],
+  "tryconnect": [
+    "methods-09-01.json"
+  ],
+  "trycoordinates": [
+    "methods-07-12.json"
+  ],
+  "trydoorasync": [
+    "methods-06-02.json"
+  ],
+  "tryelementasync": [
+    "methods-06-08.json"
+  ],
+  "tryendsourcesistersasync": [
+    "methods-06-03.json"
+  ],
+  "tryenterturnasync": [
+    "methods-09-03.json"
+  ],
+  "tryfield": [
+    "methods-07-12.json"
+  ],
+  "tryfill": [
+    "methods-07-11.json"
+  ],
+  "tryfind": [
+    "methods-07-01.json"
+  ],
+  "tryformat": [
+    "methods-03-00.json"
+  ],
+  "trygatherasync": [
+    "methods-07-19.json"
+  ],
+  "tryget": [
+    "methods-07-01.json",
+    "methods-07-06.json",
+    "methods-07-10.json",
+    "methods-07-12.json",
+    "methods-07-17.json",
+    "methods-07-18.json",
+    "methods-07-19.json",
+    "methods-08-00.json",
+    "methods-09-05.json"
+  ],
+  "trygetaccountrole": [
+    "methods-07-03.json"
+  ],
+  "trygetbyaccount": [
+    "methods-09-01.json"
+  ],
+  "trygetbyelement": [
+    "methods-07-12.json"
+  ],
+  "trygetbygamesession": [
+    "methods-09-01.json"
+  ],
+  "trygetbyhouseid": [
+    "methods-07-09.json"
+  ],
+  "trygetbyresult": [
+    "methods-07-16.json"
+  ],
+  "trygetcelltrigger": [
+    "methods-07-18.json"
+  ],
+  "trygetdoor": [
+    "methods-07-09.json"
+  ],
+  "trygetexit": [
+    "methods-07-09.json"
+  ],
+  "trygetitems": [
+    "methods-07-10.json"
+  ],
+  "trygetitemtemplateeffects": [
+    "methods-07-03.json"
+  ],
+  "trygetnpcpassage": [
+    "methods-07-18.json"
+  ],
+  "trygetwayback": [
+    "methods-07-09.json"
+  ],
+  "tryhandleasync": [
+    "methods-06-02.json",
+    "methods-06-07.json",
+    "methods-06-08.json",
+    "methods-09-00.json",
+    "methods-09-03.json",
+    "methods-09-05.json",
+    "methods-09-06.json"
+  ],
+  "tryhold": [
+    "methods-07-17.json"
+  ],
+  "tryinsertcharacteritem": [
+    "methods-07-03.json"
+  ],
+  "tryinvokeenergyasync": [
+    "methods-07-06.json"
+  ],
+  "tryleasenumber": [
+    "methods-00-01.json"
+  ],
+  "trymanagedwork": [
+    "methods-00-01.json"
+  ],
+  "trymapreference": [
+    "methods-07-18.json"
+  ],
+  "trymatch": [
+    "methods-07-11.json",
+    "methods-07-12.json"
+  ],
+  "trymatchasync": [
+    "methods-06-07.json"
+  ],
+  "tryneighbourviewasync": [
+    "methods-09-03.json"
+  ],
+  "tryopenasync": [
+    "methods-06-07.json",
+    "methods-07-19.json"
+  ],
+  "tryosatopiawild": [
+    "methods-07-13.json"
+  ],
+  "tryparse": [
+    "methods-09-04.json"
+  ],
+  "tryparsedreamrow": [
+    "methods-06-02.json"
+  ],
+  "tryparseduration": [
+    "methods-07-17.json"
+  ],
+  "tryparsemonsters": [
+    "methods-06-02.json"
+  ],
+  "tryparsequest": [
+    "methods-06-02.json"
+  ],
+  "tryparserecipe": [
+    "methods-06-02.json"
+  ],
+  "tryparsestat": [
+    "methods-06-02.json"
+  ],
+  "tryparsestatmode": [
+    "methods-06-02.json"
+  ],
+  "trypartyasync": [
+    "methods-00-00.json"
+  ],
+  "trypaycastcostasync": [
+    "methods-06-04.json"
+  ],
+  "tryphoenixasync": [
+    "methods-06-08.json"
+  ],
+  "tryplaceasync": [
+    "methods-06-08.json",
+    "methods-06-09.json"
+  ],
+  "tryproject": [
+    "methods-09-03.json"
+  ],
+  "tryquestasync": [
+    "methods-00-00.json"
+  ],
+  "tryread": [
+    "methods-04-08.json",
+    "methods-06-01.json",
+    "methods-07-18.json"
+  ],
+  "tryreadany": [
+    "methods-07-10.json"
+  ],
+  "tryreadasync": [
+    "methods-06-08.json"
+  ],
+  "tryreadvarint": [
+    "methods-09-00.json"
+  ],
+  "tryrecordasync": [
+    "methods-06-08.json"
+  ],
+  "tryrecover": [
+    "methods-07-12.json"
+  ],
+  "tryreleaseasync": [
+    "methods-06-08.json"
+  ],
+  "tryreserve": [
+    "methods-07-14.json"
+  ],
+  "tryreserveautonomousfight": [
+    "methods-00-01.json"
+  ],
+  "tryreservefight": [
+    "methods-00-01.json"
+  ],
+  "tryreservefollowers": [
+    "methods-06-03.json"
+  ],
+  "tryresolve": [
+    "methods-06-02.json"
+  ],
+  "tryresolverecipe": [
+    "methods-06-02.json"
+  ],
+  "tryresolveuse": [
+    "methods-07-10.json"
+  ],
+  "tryresume": [
+    "methods-09-01.json"
+  ],
+  "tryresumeasync": [
+    "methods-06-03.json"
+  ],
+  "trysendfightmapasync": [
+    "methods-09-03.json"
+  ],
+  "trysocialasync": [
+    "methods-00-00.json"
+  ],
+  "tryspendfreeentry": [
+    "methods-07-04.json"
+  ],
+  "tryspendsharedcast36": [
+    "methods-06-05.json"
+  ],
+  "trystartquestasync": [
+    "methods-06-07.json"
+  ],
+  "trystate": [
+    "methods-07-11.json",
+    "methods-07-19.json"
+  ],
+  "trytake": [
+    "methods-00-00.json",
+    "methods-07-00.json",
+    "methods-07-18.json"
+  ],
+  "trytakecompletedmovement": [
+    "methods-06-10.json"
+  ],
+  "trytakethekey": [
+    "methods-06-03.json"
+  ],
+  "trythekeyring": [
+    "methods-06-03.json"
+  ],
+  "trytoggleringasync": [
+    "methods-07-06.json"
+  ],
+  "tryunlocknextslotdirect": [
+    "methods-07-02.json"
+  ],
+  "tryuseasync": [
+    "methods-06-00.json",
+    "methods-06-02.json",
+    "methods-06-03.json",
+    "methods-06-06.json",
+    "methods-06-08.json",
+    "methods-06-09.json",
+    "methods-07-00.json",
+    "methods-07-11.json",
+    "methods-07-17.json"
+  ],
+  "tryusepotionasync": [
+    "methods-06-00.json",
+    "methods-06-06.json"
+  ],
+  "trywakeasync": [
+    "methods-07-18.json"
+  ],
+  "trywork": [
+    "methods-00-01.json"
+  ]
+}

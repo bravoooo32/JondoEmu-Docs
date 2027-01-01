@@ -1,0 +1,26 @@
+{
+  "npc": [
+    "methods-09-04.json"
+  ],
+  "npcdelmapa": [
+    "methods-07-00.json"
+  ],
+  "npclook": [
+    "methods-09-04.json"
+  ],
+  "npclooksof": [
+    "methods-07-11.json"
+  ],
+  "npcplace": [
+    "methods-07-07.json"
+  ],
+  "npcpresent": [
+    "methods-08-00.json"
+  ],
+  "npcshown": [
+    "methods-09-04.json"
+  ],
+  "npctemplateids": [
+    "methods-07-18.json"
+  ]
+}

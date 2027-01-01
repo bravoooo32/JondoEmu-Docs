@@ -1,0 +1,73 @@
+{
+  "tuesdayonorbefore": [
+    "methods-07-17.json"
+  ],
+  "turn": [
+    "methods-04-03.json",
+    "methods-06-02.json",
+    "methods-07-07.json"
+  ],
+  "turnasync": [
+    "methods-00-00.json",
+    "methods-04-00.json",
+    "methods-04-08.json",
+    "methods-06-10.json"
+  ],
+  "turndamageof": [
+    "methods-07-14.json"
+  ],
+  "turndeciseconds": [
+    "methods-06-05.json"
+  ],
+  "turnedinto": [
+    "methods-07-07.json"
+  ],
+  "turnedintopower": [
+    "methods-07-07.json"
+  ],
+  "turnendedasync": [
+    "methods-06-01.json"
+  ],
+  "turnendglyphsasync": [
+    "methods-06-04.json"
+  ],
+  "turnendhooksasync": [
+    "methods-06-04.json"
+  ],
+  "turnlist": [
+    "methods-04-03.json"
+  ],
+  "turnofthedeadpassesasync": [
+    "methods-06-04.json"
+  ],
+  "turnover": [
+    "methods-04-02.json",
+    "methods-04-06.json"
+  ],
+  "turnselements": [
+    "methods-07-07.json"
+  ],
+  "turnsintoanotherforanobjectiveasync": [
+    "methods-06-07.json"
+  ],
+  "turnsof": [
+    "methods-04-08.json",
+    "methods-07-07.json"
+  ],
+  "turnstarted": [
+    "methods-04-02.json",
+    "methods-06-01.json"
+  ],
+  "turnstarthooksasync": [
+    "methods-06-04.json"
+  ],
+  "turnstartof": [
+    "methods-07-13.json"
+  ],
+  "turnstartsweep": [
+    "methods-06-04.json"
+  ],
+  "turnto": [
+    "methods-09-02.json"
+  ]
+}

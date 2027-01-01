@@ -1,0 +1,94 @@
+{
+  "doasync": [
+    "methods-04-06.json"
+  ],
+  "doblede": [
+    "methods-07-05.json"
+  ],
+  "documentfor": [
+    "methods-07-16.json"
+  ],
+  "documentof": [
+    "methods-06-08.json"
+  ],
+  "does": [
+    "methods-04-04.json",
+    "methods-06-02.json"
+  ],
+  "doforquestasync": [
+    "methods-04-06.json"
+  ],
+  "dofus2maskbit": [
+    "methods-07-05.json"
+  ],
+  "dofus3configresponse": [
+    "methods-09-04.json"
+  ],
+  "domain": [
+    "methods-07-14.json"
+  ],
+  "dominioalinvocarasync": [
+    "methods-06-04.json"
+  ],
+  "done": [
+    "methods-04-01.json",
+    "methods-04-04.json",
+    "methods-06-00.json",
+    "methods-07-14.json"
+  ],
+  "doorat": [
+    "methods-07-04.json"
+  ],
+  "doorcellof": [
+    "methods-07-01.json"
+  ],
+  "doorchanged": [
+    "methods-06-07.json"
+  ],
+  "doorelement": [
+    "methods-04-03.json"
+  ],
+  "doorfor": [
+    "methods-04-04.json"
+  ],
+  "doorof": [
+    "methods-07-00.json"
+  ],
+  "doorofpassage": [
+    "methods-07-00.json"
+  ],
+  "doorreplies": [
+    "methods-06-03.json"
+  ],
+  "doors": [
+    "methods-04-04.json",
+    "methods-07-07.json"
+  ],
+  "doorskillinstance": [
+    "methods-06-07.json"
+  ],
+  "doorskills": [
+    "methods-04-03.json"
+  ],
+  "doorskillsfor": [
+    "methods-06-06.json"
+  ],
+  "doorsof": [
+    "methods-07-04.json"
+  ],
+  "doorson": [
+    "methods-04-01.json"
+  ],
+  "doorupdate": [
+    "methods-06-07.json"
+  ],
+  "doubleblock": [
+    "methods-06-03.json"
+  ],
+  "doubleeggs": [
+    "methods-07-15.json"
+  ],
+  "doubleidentity": [
+    "methods-09-02.json"
+  ]
+}

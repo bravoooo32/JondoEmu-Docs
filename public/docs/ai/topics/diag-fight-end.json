@@ -1,0 +1,162 @@
+{
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "kind": "diagnostic",
+  "record": {
+    "slug": "diag-fight-end",
+    "texts": {
+      "fr": {
+        "title": "Combat bloqué à la fin, écran de résultat absent",
+        "summary": "Le dernier adversaire est mort ou une défaite est déclarée, mais le joueur reste en combat, ne reçoit pas les résultats ou ne revient pas sur la carte.",
+        "keywords": [
+          "combat bloqué",
+          "combat ne se termine pas",
+          "fin combat",
+          "écran de résultat",
+          "défaite",
+          "victoire",
+          "combat infinie",
+          "dernier monstre",
+          "fin du combat"
+        ],
+        "collect": [
+          "fightId, type et règles de combat, tour, équipes vivantes, vagues, état de combat, résultat attendu, dernier événement et éventuel ACK ; client et commit.",
+          "Distinguer combat réellement non terminé, règlement réclamé, résultat absent, retour carte incomplet et groupe non replacé."
+        ],
+        "steps": [
+          "Vérifier la règle de victoire et les combattants encore vivants ; les combats spéciaux (survie, allié protégé, vagues) ne se terminent pas tous au dernier ennemi visible. Examiner les chemins entrants de EndFightAsync avec impact.py.",
+          "Si EndFightAsync a été appelé, vérifier TryClaimSettlement ; ne jamais contourner la protection. Suivre PlanRewards puis TerminarParaUnoAsync pour chaque participant et SpectatorsSeeTheEndAsync. Comparer les résultats aux gagnants/perdants.",
+          "Si résultats présents mais joueur coincé, inspecter BackOnTheMapAsync, FightOffTheMapAsync et FightOverForTheWorldAsync. Pour un abandon, contrôler l’attente de confirmation de la séquence de mort avant les résultats."
+        ],
+        "invariants": [
+          "Tester victoire, défaite et abandon, avec deux participants, puis règle spéciale si pertinente. Vérifier résultat unique par joueur, récompense unique et audience/retour carte.",
+          "Ne pas forcer une deuxième liquidation pour réparer un écran absent."
+        ],
+        "known": "FightEndTests couvre le combat de survie et la défaite pendant le tour des bots ; FightAbandonmentTests vérifie que les résultats attendent la confirmation de la séquence de décès."
+      },
+      "en": {
+        "title": "Fight stuck at the end or missing result screen",
+        "summary": "Last enemy is dead or defeat declared, but a player remains in the fight, gets no results or cannot return to map.",
+        "keywords": [
+          "fight stuck",
+          "fight end",
+          "combat stuck",
+          "result screen",
+          "defeat",
+          "victory",
+          "last monster",
+          "fight never ends"
+        ],
+        "collect": [
+          "fightId, fight type and rules, turn, living sides, waves, fight state, expected result, last event and possible ACK; client and commit.",
+          "Distinguish truly ongoing fight, claimed settlement, missing result, incomplete map return and missing replacement group."
+        ],
+        "steps": [
+          "Check victory rule and living fighters; special fights (survival, protected ally, waves) do not all finish at the last visible enemy. Inspect incoming paths of EndFightAsync with impact.py.",
+          "If EndFightAsync was called, check TryClaimSettlement; never bypass the guard. Trace PlanRewards then TerminarParaUnoAsync for each participant and SpectatorsSeeTheEndAsync. Check winner/loser results.",
+          "If results exist but player is stuck inspect BackOnTheMapAsync, FightOffTheMapAsync and FightOverForTheWorldAsync. On surrender check the death sequence acknowledgement before results."
+        ],
+        "invariants": [
+          "Test victory, defeat and surrender with two participants, plus special rule when relevant. Verify single result and reward per player, audience and map return.",
+          "Do not force a second settlement to repair a missing screen."
+        ],
+        "known": "FightEndTests covers survival and defeat in bot turn; FightAbandonmentTests checks results wait for death sequence acknowledgment."
+      },
+      "es": {
+        "title": "Combate bloqueado al final o sin pantalla de resultados",
+        "summary": "El último enemigo muere o se declara derrota, pero el jugador sigue en combate, no recibe resultados o no vuelve al mapa.",
+        "keywords": [
+          "combate bloqueado",
+          "fin combate",
+          "pantalla de resultados",
+          "derrota",
+          "victoria",
+          "último monstruo",
+          "combate no termina"
+        ],
+        "collect": [
+          "fightId, tipo y reglas, turno, equipos vivos, oleadas, estado, resultado esperado, último evento y posible ACK; cliente y commit.",
+          "Distinguir combate aún activo, liquidación reclamada, resultado ausente, retorno incompleto y grupo sin reponer."
+        ],
+        "steps": [
+          "Comprobar reglas de victoria y combatientes vivos; combates especiales (supervivencia, aliado protegido, oleadas) no siempre terminan al último enemigo visible. Inspeccionar entradas EndFightAsync con impact.py.",
+          "Si se llamó EndFightAsync comprobar TryClaimSettlement sin eludir protección. Seguir PlanRewards y TerminarParaUnoAsync por participante y SpectatorsSeeTheEndAsync. Comparar ganadores/perdedores.",
+          "Si hay resultados pero jugador bloqueado, inspeccionar BackOnTheMapAsync, FightOffTheMapAsync y FightOverForTheWorldAsync. En rendición comprobar confirmación de secuencia de muerte antes de resultados."
+        ],
+        "invariants": [
+          "Probar victoria, derrota y rendición con dos participantes, además de reglas especiales si procede. Verificar resultado y premio únicos, audiencia y retorno.",
+          "No forzar segunda liquidación para arreglar pantalla ausente."
+        ],
+        "known": "FightEndTests cubre supervivencia y derrota en turno de bots; FightAbandonmentTests verifica que resultados esperan confirmación de secuencia de muerte."
+      }
+    },
+    "sources": [
+      {
+        "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+        "line": 14760,
+        "token": "EndFightAsync"
+      },
+      {
+        "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+        "line": 14762,
+        "token": "TryClaimSettlement"
+      },
+      {
+        "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+        "line": 14773,
+        "token": "PlanRewards"
+      },
+      {
+        "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+        "line": 14785,
+        "token": "TerminarParaUnoAsync"
+      },
+      {
+        "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+        "line": 14796,
+        "token": "BackOnTheMapAsync"
+      },
+      {
+        "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+        "line": 14799,
+        "token": "FightOffTheMapAsync"
+      },
+      {
+        "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+        "line": 14809,
+        "token": "FightOverForTheWorldAsync"
+      }
+    ],
+    "tests": [
+      {
+        "path": "Jondo.Unity.Tests/Combat/FightEndTests.cs",
+        "line": 25,
+        "token": "A_survival_fight"
+      },
+      {
+        "path": "Jondo.Unity.Tests/Combat/FightEndTests.cs",
+        "line": 92,
+        "token": "A_fight_lost"
+      },
+      {
+        "path": "Jondo.Unity.Tests/Combat/FightAbandonmentTests.cs",
+        "line": 34,
+        "token": "Surrender_results_stay_pending"
+      }
+    ],
+    "symbols": [
+      "EndFightAsync",
+      "TryClaimSettlement",
+      "TerminarParaUnoAsync",
+      "BackOnTheMapAsync",
+      "FightOverForTheWorldAsync"
+    ],
+    "tables": [],
+    "related": [
+      "combat",
+      "diag-loot",
+      "diag-player-presence"
+    ],
+    "queries": [],
+    "status": "source-reviewed-runtime-unverified"
+  }
+}

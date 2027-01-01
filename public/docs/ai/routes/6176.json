@@ -1,0 +1,48 @@
+{
+  "available": [
+    "methods-06-03.json",
+    "methods-07-07.json",
+    "methods-07-10.json",
+    "methods-07-14.json",
+    "methods-07-17.json",
+    "methods-07-19.json",
+    "methods-09-06.json"
+  ],
+  "availablecurrencies": [
+    "methods-09-06.json"
+  ],
+  "availablegarments": [
+    "methods-00-00.json"
+  ],
+  "availablekeys": [
+    "methods-09-04.json"
+  ],
+  "availablelocked": [
+    "methods-07-14.json"
+  ],
+  "availablemounts": [
+    "methods-00-00.json"
+  ],
+  "avastatus": [
+    "methods-09-04.json"
+  ],
+  "avaswitchasync": [
+    "methods-06-00.json"
+  ],
+  "average": [
+    "methods-07-14.json"
+  ],
+  "averageprice": [
+    "methods-04-00.json",
+    "methods-07-12.json"
+  ],
+  "averageprices": [
+    "methods-07-12.json"
+  ],
+  "averagepricesasync": [
+    "methods-06-07.json"
+  ],
+  "averages": [
+    "methods-04-02.json"
+  ]
+}

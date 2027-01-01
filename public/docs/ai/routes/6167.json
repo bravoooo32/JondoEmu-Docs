@@ -1,0 +1,28 @@
+{
+  "again": [
+    "methods-12-00.json"
+  ],
+  "age": [
+    "methods-04-00.json"
+  ],
+  "agebonusof": [
+    "methods-07-17.json"
+  ],
+  "ages": [
+    "methods-07-17.json"
+  ],
+  "aggressablestatus": [
+    "methods-09-00.json"
+  ],
+  "aggressasync": [
+    "methods-00-00.json",
+    "methods-06-02.json"
+  ],
+  "aggressionendedasync": [
+    "methods-06-02.json",
+    "methods-08-00.json"
+  ],
+  "aguantasuturno": [
+    "methods-06-04.json"
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "roamasync": [
+    "methods-07-13.json"
+  ],
+  "roamingfloor": [
+    "methods-07-13.json"
+  ],
+  "roamingroster": [
+    "methods-07-13.json"
+  ],
+  "roams": [
+    "methods-07-13.json"
+  ],
+  "robar": [
+    "methods-07-05.json"
+  ],
+  "rolechangedasync": [
+    "methods-06-00.json"
+  ],
+  "roleholder": [
+    "methods-06-02.json"
+  ],
+  "rolein": [
+    "methods-06-02.json"
+  ],
+  "roleof": [
+    "methods-04-07.json",
+    "methods-07-11.json"
+  ],
+  "roleofcertificate": [
+    "methods-07-11.json"
+  ],
+  "roleofcurrent": [
+    "methods-07-11.json"
+  ],
+  "roleplay": [
+    "methods-09-04.json"
+  ],
+  "roll": [
+    "methods-04-01.json",
+    "methods-04-04.json",
+    "methods-06-06.json",
+    "methods-06-07.json",
+    "methods-06-08.json",
+    "methods-07-06.json",
+    "methods-07-08.json",
+    "methods-07-16.json",
+    "methods-08-00.json"
+  ],
+  "rollcapture": [
+    "methods-07-15.json"
+  ],
+  "rolldaily": [
+    "methods-07-15.json"
+  ],
+  "rolledfor": [
+    "methods-07-18.json"
+  ],
+  "rollfightloot": [
+    "methods-06-05.json"
+  ],
+  "rollitem": [
+    "methods-07-15.json"
+  ],
+  "rollloot": [
+    "methods-06-05.json"
+  ],
+  "rollosatopiawild": [
+    "methods-07-13.json"
+  ],
+  "rollreward": [
+    "methods-07-14.json"
+  ],
+  "roombody": [
+    "methods-09-02.json"
+  ],
+  "roomchosen": [
+    "methods-06-02.json"
+  ],
+  "roomdistance": [
+    "methods-07-00.json"
+  ],
+  "roomfor": [
+    "methods-04-05.json"
+  ],
+  "roomgrade": [
+    "methods-07-13.json"
+  ],
+  "roomof": [
+    "methods-04-01.json",
+    "methods-06-03.json",
+    "methods-07-01.json",
+    "methods-07-04.json",
+    "methods-07-18.json"
+  ],
+  "roomon": [
+    "methods-04-01.json"
+  ],
+  "roomroster": [
+    "methods-07-12.json"
+  ],
+  "rooms": [
+    "methods-04-01.json"
+  ],
+  "roomsbase": [
+    "methods-07-01.json"
+  ],
+  "roomsfor": [
+    "methods-07-09.json"
+  ],
+  "roomsinband": [
+    "methods-09-02.json"
+  ],
+  "roomsof": [
+    "methods-07-09.json"
+  ],
+  "roomwith": [
+    "methods-04-04.json"
+  ],
+  "rosterof": [
+    "methods-07-13.json"
+  ],
+  "rosterofmap": [
+    "methods-07-13.json"
+  ],
+  "rotate": [
+    "methods-07-03.json"
+  ],
+  "rotation": [
+    "methods-12-00.json"
+  ],
+  "round": [
+    "methods-07-02.json"
+  ],
+  "roundstartedasync": [
+    "methods-06-01.json"
+  ],
+  "roundtosignificantfigures": [
+    "methods-07-00.json"
+  ],
+  "route": [
+    "methods-07-08.json",
+    "methods-07-19.json"
+  ],
+  "routehaapi": [
+    "methods-09-04.json"
+  ],
+  "routes": [
+    "methods-07-14.json"
+  ],
+  "routesharedloot": [
+    "methods-06-05.json"
+  ],
+  "routeto": [
+    "methods-00-00.json"
+  ],
+  "routingtextof": [
+    "methods-09-03.json"
+  ],
+  "row": [
+    "methods-04-01.json",
+    "methods-07-02.json",
+    "methods-09-02.json",
+    "methods-12-00.json"
+  ],
+  "rowbehind": [
+    "methods-07-05.json"
+  ],
+  "rowfrom": [
+    "methods-09-02.json"
+  ],
+  "rowgrid": [
+    "methods-12-00.json"
+  ],
+  "rowof": [
+    "methods-06-00.json",
+    "methods-07-04.json"
+  ],
+  "rows": [
+    "methods-04-02.json",
+    "methods-04-08.json",
+    "methods-04-09.json",
+    "methods-07-04.json",
+    "methods-07-13.json",
+    "methods-07-14.json",
+    "methods-07-16.json"
+  ],
+  "rowsascast": [
+    "methods-07-13.json"
+  ],
+  "rowsatthecast": [
+    "methods-06-05.json"
+  ],
+  "rowsof": [
+    "methods-04-01.json"
+  ],
+  "royaltombreleased": [
+    "methods-06-03.json"
+  ]
+}

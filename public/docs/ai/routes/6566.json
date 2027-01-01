@@ -1,0 +1,68 @@
+{
+  "efectosdelatirada": [
+    "methods-07-05.json"
+  ],
+  "efectossorteados": [
+    "methods-07-05.json"
+  ],
+  "effect": [
+    "methods-09-00.json",
+    "methods-09-03.json",
+    "methods-09-04.json"
+  ],
+  "effectelement": [
+    "methods-07-04.json"
+  ],
+  "effectendedthefightasync": [
+    "methods-06-04.json"
+  ],
+  "effectfamily": [
+    "methods-07-04.json"
+  ],
+  "effective": [
+    "methods-08-00.json"
+  ],
+  "effectivebalance": [
+    "methods-07-01.json"
+  ],
+  "effectivepetgarments": [
+    "methods-07-02.json"
+  ],
+  "effectmeta": [
+    "methods-07-04.json"
+  ],
+  "effectof": [
+    "methods-07-02.json"
+  ],
+  "effectofaction": [
+    "methods-07-04.json"
+  ],
+  "effects": [
+    "methods-06-07.json",
+    "methods-07-12.json",
+    "methods-08-00.json",
+    "methods-09-04.json"
+  ],
+  "effectsasync": [
+    "methods-04-02.json"
+  ],
+  "effectsduration": [
+    "methods-09-01.json"
+  ],
+  "effectsforstorage": [
+    "methods-07-03.json"
+  ],
+  "effectsof": [
+    "methods-04-00.json",
+    "methods-04-06.json",
+    "methods-04-09.json",
+    "methods-07-14.json",
+    "methods-07-16.json"
+  ],
+  "effectsoftemplate": [
+    "methods-07-03.json"
+  ],
+  "effectstext": [
+    "methods-04-04.json"
+  ]
+}

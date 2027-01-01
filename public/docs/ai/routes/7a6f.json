@@ -1,0 +1,20 @@
+{
+  "zobalmasks": [
+    "methods-09-02.json"
+  ],
+  "zone": [
+    "methods-04-08.json"
+  ],
+  "zonebonusasync": [
+    "methods-06-00.json"
+  ],
+  "zonebonusat": [
+    "methods-06-00.json"
+  ],
+  "zoneids": [
+    "methods-07-16.json"
+  ],
+  "zonewithinthewalls": [
+    "methods-07-06.json"
+  ]
+}

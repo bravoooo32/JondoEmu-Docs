@@ -1,0 +1,162 @@
+{
+  "label": [
+    "methods-08-00.json"
+  ],
+  "labelcell": [
+    "methods-12-00.json"
+  ],
+  "lacks": [
+    "methods-07-14.json"
+  ],
+  "lacksonlyachievements": [
+    "methods-07-10.json"
+  ],
+  "ladder": [
+    "methods-07-02.json",
+    "methods-07-09.json"
+  ],
+  "ladderasync": [
+    "methods-06-06.json"
+  ],
+  "ladderblock": [
+    "methods-09-04.json"
+  ],
+  "laddercount": [
+    "methods-07-09.json"
+  ],
+  "ladderlineblock": [
+    "methods-09-04.json"
+  ],
+  "ladderrewardsof": [
+    "methods-07-07.json"
+  ],
+  "ladderrowof": [
+    "methods-07-09.json"
+  ],
+  "laddersof": [
+    "methods-07-08.json"
+  ],
+  "laid": [
+    "methods-04-05.json",
+    "methods-06-09.json"
+  ],
+  "lamascaraesdellanzador": [
+    "methods-06-04.json"
+  ],
+  "landing": [
+    "methods-06-10.json"
+  ],
+  "landingon": [
+    "methods-07-08.json"
+  ],
+  "landmarkstep": [
+    "methods-07-19.json"
+  ],
+  "languageof": [
+    "methods-04-01.json",
+    "methods-08-00.json"
+  ],
+  "lanzamiento": [
+    "methods-09-01.json"
+  ],
+  "lanzarlaconductaasync": [
+    "methods-06-04.json"
+  ],
+  "lanzarporordenasync": [
+    "methods-06-04.json"
+  ],
+  "lasdelmismomuro": [
+    "methods-07-01.json"
+  ],
+  "lasquetocan": [
+    "methods-06-08.json"
+  ],
+  "lastaltar": [
+    "methods-07-15.json"
+  ],
+  "lastbeforetheexit": [
+    "methods-07-05.json"
+  ],
+  "lasteffectsasync": [
+    "methods-04-02.json"
+  ],
+  "lastfallen": [
+    "methods-04-03.json",
+    "methods-07-15.json"
+  ],
+  "lasthire": [
+    "methods-04-03.json"
+  ],
+  "lastingasync": [
+    "methods-04-02.json"
+  ],
+  "lastingeffects": [
+    "methods-04-03.json"
+  ],
+  "lastseasonnumber": [
+    "methods-07-11.json"
+  ],
+  "lastwordof": [
+    "methods-06-02.json"
+  ],
+  "late": [
+    "methods-04-00.json"
+  ],
+  "latemporadadeosavoraasync": [
+    "methods-06-04.json"
+  ],
+  "latemporadaparaelquellegaasync": [
+    "methods-06-04.json"
+  ],
+  "later": [
+    "methods-04-02.json",
+    "methods-04-04.json"
+  ],
+  "latespecialenemyresurrectedasync": [
+    "methods-06-01.json"
+  ],
+  "latespecialenemyturnended": [
+    "methods-06-01.json"
+  ],
+  "latespecialenemyturnstartedasync": [
+    "methods-06-01.json"
+  ],
+  "latespecialinplay": [
+    "methods-06-01.json"
+  ],
+  "latespecialpositionsswapped": [
+    "methods-06-01.json"
+  ],
+  "latespecialstateaddedasync": [
+    "methods-06-01.json"
+  ],
+  "latestate": [
+    "methods-06-01.json"
+  ],
+  "launchasync": [
+    "methods-06-06.json",
+    "methods-07-08.json"
+  ],
+  "lay": [
+    "methods-04-02.json",
+    "methods-07-07.json"
+  ],
+  "layasync": [
+    "methods-06-09.json"
+  ],
+  "layout": [
+    "methods-07-15.json"
+  ],
+  "layoutof": [
+    "methods-07-10.json"
+  ],
+  "layportal": [
+    "methods-07-13.json"
+  ],
+  "layportalasync": [
+    "methods-06-05.json"
+  ],
+  "laysatrap": [
+    "methods-06-04.json"
+  ]
+}

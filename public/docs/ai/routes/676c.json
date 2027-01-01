@@ -1,0 +1,21 @@
+{
+  "glyph": [
+    "methods-09-01.json",
+    "methods-12-00.json"
+  ],
+  "glyphcatches": [
+    "methods-06-04.json"
+  ],
+  "glyphcells": [
+    "methods-07-08.json"
+  ],
+  "glyphgone": [
+    "methods-09-01.json"
+  ],
+  "glyphsasync": [
+    "methods-04-02.json"
+  ],
+  "glyphtriggered": [
+    "methods-09-01.json"
+  ]
+}

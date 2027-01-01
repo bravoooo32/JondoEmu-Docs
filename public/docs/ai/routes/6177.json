@@ -1,0 +1,31 @@
+{
+  "awaitedconfirmations": [
+    "methods-06-04.json"
+  ],
+  "awaits": [
+    "methods-04-03.json",
+    "methods-04-07.json"
+  ],
+  "awaitskey": [
+    "methods-07-16.json"
+  ],
+  "awaittheothers": [
+    "methods-06-04.json"
+  ],
+  "award": [
+    "methods-06-02.json"
+  ],
+  "awardasync": [
+    "methods-07-17.json"
+  ],
+  "awardfragmentsasync": [
+    "methods-07-08.json"
+  ],
+  "away": [
+    "methods-04-05.json",
+    "methods-07-14.json"
+  ],
+  "awayturnasync": [
+    "methods-04-03.json"
+  ]
+}

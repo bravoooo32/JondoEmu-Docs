@@ -1,0 +1,86 @@
+{
+  "scalar": [
+    "methods-04-04.json",
+    "methods-04-07.json",
+    "methods-07-00.json",
+    "methods-07-01.json",
+    "methods-07-02.json",
+    "methods-07-04.json",
+    "methods-07-07.json",
+    "methods-07-09.json",
+    "methods-07-10.json"
+  ],
+  "scalefighter": [
+    "methods-07-00.json"
+  ],
+  "scalegrade": [
+    "methods-07-00.json"
+  ],
+  "scalein": [
+    "methods-07-18.json"
+  ],
+  "scalemonsters": [
+    "methods-07-00.json"
+  ],
+  "scaleto": [
+    "methods-07-04.json"
+  ],
+  "scheduledreward": [
+    "methods-07-15.json"
+  ],
+  "scheduleshutdownasync": [
+    "methods-06-02.json"
+  ],
+  "schemaof": [
+    "methods-09-06.json"
+  ],
+  "score": [
+    "methods-00-00.json",
+    "methods-06-02.json",
+    "methods-07-07.json"
+  ],
+  "scoreof": [
+    "methods-04-00.json",
+    "methods-07-16.json"
+  ],
+  "scoutpotionasync": [
+    "methods-06-02.json"
+  ],
+  "screendistance": [
+    "methods-06-10.json"
+  ],
+  "script": [
+    "methods-09-01.json",
+    "methods-09-02.json"
+  ],
+  "scroll": [
+    "methods-12-00.json"
+  ],
+  "scrolled": [
+    "methods-04-04.json"
+  ],
+  "scrolledby": [
+    "methods-07-10.json"
+  ],
+  "scrollfor": [
+    "methods-04-05.json"
+  ],
+  "scrolllogtolatest": [
+    "methods-12-00.json"
+  ],
+  "scrollsfor": [
+    "methods-04-05.json"
+  ],
+  "scrollsof": [
+    "methods-06-03.json"
+  ],
+  "scrolltolatest": [
+    "methods-12-00.json"
+  ],
+  "scrub": [
+    "methods-03-00.json"
+  ],
+  "scrubkeyenvelopes": [
+    "methods-03-00.json"
+  ]
+}

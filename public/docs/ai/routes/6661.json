@@ -1,0 +1,75 @@
+{
+  "faceasync": [
+    "methods-06-00.json"
+  ],
+  "faceson": [
+    "methods-07-11.json",
+    "methods-07-19.json"
+  ],
+  "facing": [
+    "methods-00-00.json",
+    "methods-09-04.json"
+  ],
+  "facingfor": [
+    "methods-06-10.json"
+  ],
+  "facingfrom": [
+    "methods-06-03.json"
+  ],
+  "facingof": [
+    "methods-06-03.json"
+  ],
+  "factorof": [
+    "methods-04-02.json"
+  ],
+  "factsof": [
+    "methods-04-04.json"
+  ],
+  "faded": [
+    "methods-04-02.json"
+  ],
+  "fail": [
+    "methods-04-02.json"
+  ],
+  "failasync": [
+    "methods-04-00.json",
+    "methods-06-01.json"
+  ],
+  "fallasync": [
+    "methods-06-02.json"
+  ],
+  "falloffcells": [
+    "methods-07-05.json"
+  ],
+  "falloffon": [
+    "methods-07-05.json"
+  ],
+  "fallsasync": [
+    "methods-06-03.json"
+  ],
+  "falltogetherasync": [
+    "methods-06-04.json"
+  ],
+  "familiadelembrujo": [
+    "methods-09-02.json"
+  ],
+  "familyof": [
+    "methods-07-12.json",
+    "methods-07-16.json"
+  ],
+  "fareof": [
+    "methods-06-10.json"
+  ],
+  "farmcells": [
+    "methods-04-01.json"
+  ],
+  "farzaapoffer": [
+    "methods-06-10.json"
+  ],
+  "fatness": [
+    "methods-04-04.json"
+  ],
+  "favorpending": [
+    "methods-06-02.json"
+  ]
+}

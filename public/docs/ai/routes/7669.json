@@ -1,0 +1,95 @@
+{
+  "victimat": [
+    "methods-06-04.json"
+  ],
+  "vidadelaquesale": [
+    "methods-07-05.json"
+  ],
+  "vidadelinvocado": [
+    "methods-07-18.json"
+  ],
+  "view": [
+    "methods-07-00.json",
+    "methods-07-12.json"
+  ],
+  "viewablecopies": [
+    "methods-09-04.json"
+  ],
+  "viewerschangedasync": [
+    "methods-06-06.json"
+  ],
+  "viewersof": [
+    "methods-06-06.json"
+  ],
+  "viewfor": [
+    "methods-07-16.json"
+  ],
+  "viewinstance": [
+    "methods-07-16.json"
+  ],
+  "vigilaelturnodesusenemigos": [
+    "methods-06-04.json"
+  ],
+  "vigilantesasync": [
+    "methods-06-04.json"
+  ],
+  "villageinvasion": [
+    "methods-07-13.json"
+  ],
+  "visibility": [
+    "methods-09-01.json"
+  ],
+  "visible": [
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-07-06.json",
+    "methods-07-11.json",
+    "methods-07-14.json",
+    "methods-09-00.json",
+    "methods-12-00.json"
+  ],
+  "visibleactions": [
+    "methods-06-06.json",
+    "methods-06-07.json",
+    "methods-06-09.json",
+    "methods-07-03.json"
+  ],
+  "visibleasthingsstand": [
+    "methods-07-14.json"
+  ],
+  "visiblenow": [
+    "methods-07-14.json"
+  ],
+  "visibleotravezasync": [
+    "methods-06-04.json"
+  ],
+  "visiblequestnpcs": [
+    "methods-07-03.json"
+  ],
+  "visibleto": [
+    "methods-07-07.json"
+  ],
+  "visit": [
+    "methods-07-04.json",
+    "methods-07-07.json"
+  ],
+  "visitarcarcel": [
+    "methods-09-02.json"
+  ],
+  "visitasync": [
+    "methods-04-05.json",
+    "methods-07-10.json"
+  ],
+  "visitof": [
+    "methods-04-03.json"
+  ],
+  "vital": [
+    "methods-04-02.json"
+  ],
+  "vitalityof": [
+    "methods-07-06.json"
+  ],
+  "vivo": [
+    "methods-06-01.json"
+  ]
+}

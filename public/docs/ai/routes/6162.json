@@ -1,0 +1,42 @@
+{
+  "abandon": [
+    "methods-06-08.json"
+  ],
+  "abandonasync": [
+    "methods-04-02.json",
+    "methods-06-02.json",
+    "methods-06-05.json",
+    "methods-06-09.json",
+    "methods-07-11.json"
+  ],
+  "abandonattemptasync": [
+    "methods-07-16.json"
+  ],
+  "abandonfightasync": [
+    "methods-09-03.json"
+  ],
+  "abandonfromoutsideasync": [
+    "methods-06-04.json"
+  ],
+  "abandoningfighter": [
+    "methods-06-05.json"
+  ],
+  "abdicateasync": [
+    "methods-04-06.json"
+  ],
+  "about": [
+    "methods-06-02.json"
+  ],
+  "abrir": [
+    "methods-03-00.json"
+  ],
+  "abrirlodebidoasync": [
+    "methods-06-04.json"
+  ],
+  "absorberelgolpeasync": [
+    "methods-06-04.json"
+  ],
+  "abyssbossarenaof": [
+    "methods-07-08.json"
+  ]
+}

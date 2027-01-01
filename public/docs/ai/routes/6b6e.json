@@ -1,0 +1,29 @@
+{
+  "knockasync": [
+    "methods-04-04.json"
+  ],
+  "known": [
+    "methods-04-01.json",
+    "methods-04-08.json",
+    "methods-07-15.json",
+    "methods-09-06.json"
+  ],
+  "knownfor": [
+    "methods-07-18.json"
+  ],
+  "knownitems": [
+    "methods-07-14.json"
+  ],
+  "knownmaps": [
+    "methods-07-19.json"
+  ],
+  "knows": [
+    "methods-07-18.json"
+  ],
+  "knowsspell": [
+    "methods-07-10.json"
+  ],
+  "knowswhogoesthroughprisons": [
+    "methods-07-18.json"
+  ]
+}

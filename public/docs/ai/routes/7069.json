@@ -1,0 +1,59 @@
+{
+  "pick": [
+    "methods-06-08.json",
+    "methods-07-01.json",
+    "methods-07-04.json",
+    "methods-07-10.json",
+    "methods-07-11.json",
+    "methods-07-13.json",
+    "methods-07-15.json",
+    "methods-07-16.json"
+  ],
+  "pickbossroom": [
+    "methods-07-05.json"
+  ],
+  "pickcounts": [
+    "methods-07-16.json"
+  ],
+  "pickfor": [
+    "methods-07-11.json"
+  ],
+  "pickin": [
+    "methods-07-16.json"
+  ],
+  "pickupasync": [
+    "methods-04-03.json",
+    "methods-06-06.json"
+  ],
+  "pieceof": [
+    "methods-00-00.json",
+    "methods-07-07.json"
+  ],
+  "pieces": [
+    "methods-07-10.json"
+  ],
+  "piecesof": [
+    "methods-07-07.json"
+  ],
+  "pingasync": [
+    "methods-06-03.json"
+  ],
+  "pinned": [
+    "methods-07-13.json"
+  ],
+  "pinsavalue": [
+    "methods-07-18.json"
+  ],
+  "pinsinplace": [
+    "methods-07-18.json"
+  ],
+  "pinstartcells": [
+    "methods-06-04.json"
+  ],
+  "pirateexperience": [
+    "methods-06-09.json"
+  ],
+  "pisableencombate": [
+    "methods-06-05.json"
+  ]
+}

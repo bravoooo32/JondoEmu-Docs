@@ -1,0 +1,94 @@
+{
+  "header": [
+    "methods-09-04.json"
+  ],
+  "heading": [
+    "methods-12-00.json"
+  ],
+  "headless": [
+    "methods-12-00.json"
+  ],
+  "heal": [
+    "methods-04-02.json",
+    "methods-07-13.json",
+    "methods-09-01.json"
+  ],
+  "healasync": [
+    "methods-06-02.json"
+  ],
+  "healed": [
+    "methods-04-02.json"
+  ],
+  "healedasync": [
+    "methods-06-01.json"
+  ],
+  "healerrank": [
+    "methods-00-00.json"
+  ],
+  "healfullyasync": [
+    "methods-06-04.json"
+  ],
+  "heals": [
+    "methods-04-01.json"
+  ],
+  "healswithmorethanitsheal": [
+    "methods-06-05.json"
+  ],
+  "healworth": [
+    "methods-07-14.json"
+  ],
+  "hearasync": [
+    "methods-04-00.json"
+  ],
+  "heardin": [
+    "methods-04-00.json"
+  ],
+  "hears": [
+    "methods-09-05.json"
+  ],
+  "hearswhisperfrom": [
+    "methods-06-01.json"
+  ],
+  "heartbeatasync": [
+    "methods-00-00.json",
+    "methods-00-01.json"
+  ],
+  "heartopensto": [
+    "methods-04-08.json"
+  ],
+  "hechizode": [
+    "methods-07-18.json"
+  ],
+  "held": [
+    "methods-04-00.json",
+    "methods-04-03.json",
+    "methods-04-07.json",
+    "methods-07-02.json",
+    "methods-07-04.json",
+    "methods-09-05.json"
+  ],
+  "heldby": [
+    "methods-07-09.json"
+  ],
+  "heldbyeverymonster": [
+    "methods-07-06.json"
+  ],
+  "heldcrate": [
+    "methods-07-11.json"
+  ],
+  "heldopen": [
+    "methods-09-01.json"
+  ],
+  "heldroleof": [
+    "methods-07-11.json"
+  ],
+  "helptext": [
+    "methods-06-08.json"
+  ],
+  "here": [
+    "methods-07-14.json"
+  ],
+  "heroweaponswap": [
+    "methods-06-05.json"
+  ]
+}

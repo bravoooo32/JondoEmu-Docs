@@ -1,0 +1,357 @@
+{
+  "wait": [
+    "methods-04-02.json",
+    "methods-07-11.json"
+  ],
+  "waitedenough": [
+    "methods-07-16.json"
+  ],
+  "waitedfor": [
+    "methods-07-08.json"
+  ],
+  "waitforexitasync": [
+    "methods-12-00.json"
+  ],
+  "waitforhelpasync": [
+    "methods-04-02.json"
+  ],
+  "waitforhero": [
+    "methods-06-05.json"
+  ],
+  "waitforthepreviousrun": [
+    "methods-15-00.json"
+  ],
+  "waiting": [
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-07-12.json"
+  ],
+  "waitingfor": [
+    "methods-04-07.json",
+    "methods-07-13.json"
+  ],
+  "waitingforwithdrawal": [
+    "methods-06-09.json"
+  ],
+  "waitingseekers": [
+    "methods-07-12.json"
+  ],
+  "waitingsince": [
+    "methods-04-08.json"
+  ],
+  "waitingwith": [
+    "methods-07-11.json"
+  ],
+  "waitleft": [
+    "methods-06-01.json"
+  ],
+  "waitmanagedthinkasync": [
+    "methods-00-00.json"
+  ],
+  "waits": [
+    "methods-06-08.json",
+    "methods-07-11.json"
+  ],
+  "waitsforchoice": [
+    "methods-06-05.json"
+  ],
+  "waitsforeverondeath": [
+    "methods-07-05.json"
+  ],
+  "waitsinthisround": [
+    "methods-06-04.json"
+  ],
+  "waitsonaturn": [
+    "methods-07-05.json"
+  ],
+  "waitsonbeingdrawnin": [
+    "methods-07-05.json"
+  ],
+  "waitsonbeinghit": [
+    "methods-07-05.json"
+  ],
+  "waitsonbeingmoved": [
+    "methods-07-05.json"
+  ],
+  "waitswithnolimit": [
+    "methods-07-05.json"
+  ],
+  "waittillitbegins": [
+    "methods-09-02.json"
+  ],
+  "wakeasync": [
+    "methods-07-08.json"
+  ],
+  "wakeplayerbot": [
+    "methods-00-00.json"
+  ],
+  "walk": [
+    "methods-04-05.json",
+    "methods-07-09.json"
+  ],
+  "walkablecells": [
+    "methods-04-05.json",
+    "methods-08-00.json"
+  ],
+  "walkableof": [
+    "methods-00-00.json"
+  ],
+  "walkafoein": [
+    "methods-09-02.json"
+  ],
+  "walkasync": [
+    "methods-04-00.json",
+    "methods-04-02.json",
+    "methods-06-00.json",
+    "methods-06-04.json"
+  ],
+  "walked": [
+    "methods-04-02.json"
+  ],
+  "walkedasync": [
+    "methods-04-08.json",
+    "methods-07-17.json"
+  ],
+  "walkedoutasync": [
+    "methods-06-03.json"
+  ],
+  "walkfollowerasync": [
+    "methods-08-00.json"
+  ],
+  "walkgroups": [
+    "methods-07-13.json"
+  ],
+  "walkinfightasync": [
+    "methods-00-00.json"
+  ],
+  "walkingdistances": [
+    "methods-07-14.json"
+  ],
+  "walknexttoasync": [
+    "methods-00-00.json"
+  ],
+  "walkof": [
+    "methods-04-03.json",
+    "methods-04-05.json"
+  ],
+  "walkpathasync": [
+    "methods-06-06.json"
+  ],
+  "walksoffasync": [
+    "methods-06-08.json"
+  ],
+  "walkthroughthehalosasync": [
+    "methods-06-03.json"
+  ],
+  "walkthroughthewallsasync": [
+    "methods-06-04.json"
+  ],
+  "walktoasync": [
+    "methods-00-00.json"
+  ],
+  "wall": [
+    "methods-09-01.json"
+  ],
+  "wallcatches": [
+    "methods-07-13.json"
+  ],
+  "wallcells": [
+    "methods-07-13.json"
+  ],
+  "wallcellsof": [
+    "methods-09-02.json"
+  ],
+  "wallcellsover": [
+    "methods-07-14.json"
+  ],
+  "walletasync": [
+    "methods-09-06.json"
+  ],
+  "wallhits": [
+    "methods-07-13.json"
+  ],
+  "wallhitsasync": [
+    "methods-04-02.json"
+  ],
+  "walls": [
+    "methods-04-02.json"
+  ],
+  "wallsasync": [
+    "methods-04-02.json"
+  ],
+  "wallsattheirturnstart": [
+    "methods-07-13.json"
+  ],
+  "wallscatch": [
+    "methods-07-13.json"
+  ],
+  "wallsstale": [
+    "methods-04-02.json"
+  ],
+  "wallstops": [
+    "methods-07-13.json"
+  ],
+  "wanderasync": [
+    "methods-00-00.json"
+  ],
+  "wanted": [
+    "methods-04-05.json",
+    "methods-06-03.json",
+    "methods-06-09.json"
+  ],
+  "wants": [
+    "methods-06-09.json"
+  ],
+  "warm": [
+    "methods-08-00.json"
+  ],
+  "warmportraits": [
+    "methods-08-00.json"
+  ],
+  "warn": [
+    "methods-04-01.json"
+  ],
+  "warnasync": [
+    "methods-04-08.json",
+    "methods-06-00.json",
+    "methods-06-02.json",
+    "methods-06-03.json"
+  ],
+  "warningasync": [
+    "methods-06-07.json"
+  ],
+  "warnoffpaddockasync": [
+    "methods-06-00.json"
+  ],
+  "warnonconnectionasync": [
+    "methods-04-08.json"
+  ],
+  "warnonlevelgainasync": [
+    "methods-04-08.json"
+  ],
+  "warns": [
+    "methods-07-03.json"
+  ],
+  "warnsonachievement": [
+    "methods-07-03.json"
+  ],
+  "warnsonconnection": [
+    "methods-07-00.json",
+    "methods-07-03.json"
+  ],
+  "warnsonlevelgain": [
+    "methods-04-08.json"
+  ],
+  "warnsonpermanentdeath": [
+    "methods-07-03.json"
+  ],
+  "warweapondisplacedasync": [
+    "methods-06-01.json"
+  ],
+  "wascast": [
+    "methods-04-02.json"
+  ],
+  "waslastencounter": [
+    "methods-07-08.json"
+  ],
+  "watch": [
+    "methods-07-13.json"
+  ],
+  "watchamong": [
+    "methods-07-14.json"
+  ],
+  "watchasync": [
+    "methods-04-03.json",
+    "methods-06-05.json"
+  ],
+  "watchcharacterasync": [
+    "methods-06-05.json"
+  ],
+  "watchdeadline": [
+    "methods-06-06.json"
+  ],
+  "watched": [
+    "methods-09-05.json"
+  ],
+  "watchedby": [
+    "methods-04-06.json"
+  ],
+  "watchedmonstercastasync": [
+    "methods-06-05.json"
+  ],
+  "watchers": [
+    "methods-06-06.json"
+  ],
+  "watches": [
+    "methods-09-05.json"
+  ],
+  "watchingnow": [
+    "methods-06-05.json"
+  ],
+  "watchparent": [
+    "methods-15-00.json"
+  ],
+  "wave": [
+    "methods-07-18.json"
+  ],
+  "wavearrivedasync": [
+    "methods-06-01.json"
+  ],
+  "wavecount": [
+    "methods-07-14.json"
+  ],
+  "waveof": [
+    "methods-07-14.json"
+  ],
+  "waves": [
+    "methods-07-14.json"
+  ],
+  "wavesfor": [
+    "methods-07-04.json"
+  ],
+  "wavesinnextfight": [
+    "methods-06-05.json"
+  ],
+  "wavesizefor": [
+    "methods-07-04.json"
+  ],
+  "wayback": [
+    "methods-06-10.json"
+  ],
+  "waybackafteradefeat": [
+    "methods-06-03.json"
+  ],
+  "wayname": [
+    "methods-06-10.json"
+  ],
+  "wayof": [
+    "methods-07-10.json"
+  ],
+  "wayout": [
+    "methods-06-10.json",
+    "methods-07-05.json",
+    "methods-07-06.json",
+    "methods-07-14.json",
+    "methods-08-00.json"
+  ],
+  "waypointof": [
+    "methods-07-10.json"
+  ],
+  "ways": [
+    "methods-06-06.json",
+    "methods-07-01.json"
+  ],
+  "waysback": [
+    "methods-07-08.json"
+  ],
+  "waysof": [
+    "methods-07-07.json"
+  ],
+  "waysout": [
+    "methods-00-00.json",
+    "methods-04-00.json"
+  ],
+  "wayto": [
+    "methods-04-02.json"
+  ]
+}

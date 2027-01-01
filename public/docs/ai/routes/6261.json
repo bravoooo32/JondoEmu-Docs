@@ -1,0 +1,154 @@
+{
+  "backonthemapasync": [
+    "methods-06-05.json"
+  ],
+  "backtomap": [
+    "methods-04-03.json"
+  ],
+  "backtoroleplaymap": [
+    "methods-06-03.json"
+  ],
+  "backtothefrontasync": [
+    "methods-00-00.json"
+  ],
+  "backupone": [
+    "methods-07-03.json"
+  ],
+  "bag": [
+    "methods-00-00.json"
+  ],
+  "bagcount": [
+    "methods-06-09.json"
+  ],
+  "bagownerof": [
+    "methods-06-07.json"
+  ],
+  "bagsessionof": [
+    "methods-06-03.json"
+  ],
+  "bagstacksof": [
+    "methods-06-09.json"
+  ],
+  "balance": [
+    "methods-07-10.json"
+  ],
+  "balancearound": [
+    "methods-04-07.json"
+  ],
+  "balanceof": [
+    "methods-04-08.json"
+  ],
+  "balances": [
+    "methods-07-10.json"
+  ],
+  "ball": [
+    "methods-07-07.json"
+  ],
+  "ban": [
+    "methods-07-11.json",
+    "methods-07-12.json"
+  ],
+  "banasync": [
+    "methods-04-08.json",
+    "methods-06-02.json"
+  ],
+  "banditsoul": [
+    "methods-06-08.json"
+  ],
+  "bandlevel": [
+    "methods-07-04.json"
+  ],
+  "bands": [
+    "methods-07-02.json"
+  ],
+  "bankof": [
+    "methods-04-01.json"
+  ],
+  "banleft": [
+    "methods-07-12.json"
+  ],
+  "banneduntil": [
+    "methods-07-11.json",
+    "methods-09-00.json"
+  ],
+  "banof": [
+    "methods-04-00.json"
+  ],
+  "bans": [
+    "methods-07-17.json"
+  ],
+  "bansasync": [
+    "methods-04-08.json",
+    "methods-06-02.json"
+  ],
+  "bar": [
+    "methods-07-15.json"
+  ],
+  "barefighter": [
+    "methods-06-09.json"
+  ],
+  "barelook": [
+    "methods-07-02.json"
+  ],
+  "barrerelcodigo": [
+    "methods-05-00.json"
+  ],
+  "barters": [
+    "methods-06-07.json"
+  ],
+  "base": [
+    "methods-07-07.json"
+  ],
+  "base36": [
+    "methods-04-08.json",
+    "methods-09-06.json"
+  ],
+  "basebonus": [
+    "methods-07-14.json"
+  ],
+  "basedelmodo": [
+    "methods-07-05.json"
+  ],
+  "baseenpie": [
+    "methods-09-01.json"
+  ],
+  "baseheal": [
+    "methods-07-18.json"
+  ],
+  "baseinformations": [
+    "methods-04-03.json"
+  ],
+  "baselifeforlevel": [
+    "methods-01-00.json"
+  ],
+  "basenamekey": [
+    "methods-07-05.json"
+  ],
+  "baseof": [
+    "methods-07-01.json"
+  ],
+  "baseprice": [
+    "methods-00-00.json"
+  ],
+  "baseresourcesof": [
+    "methods-07-16.json"
+  ],
+  "baseruneof": [
+    "methods-07-02.json"
+  ],
+  "baserunes": [
+    "methods-07-02.json"
+  ],
+  "basevalue": [
+    "methods-09-05.json"
+  ],
+  "basevalueof": [
+    "methods-09-00.json"
+  ],
+  "basicof": [
+    "methods-04-08.json"
+  ],
+  "batch": [
+    "methods-09-05.json"
+  ]
+}

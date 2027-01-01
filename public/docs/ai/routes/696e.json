@@ -1,0 +1,454 @@
+{
+  "in": [
+    "methods-04-01.json",
+    "methods-04-08.json",
+    "methods-07-03.json",
+    "methods-07-18.json"
+  ],
+  "inasequenceasync": [
+    "methods-06-04.json"
+  ],
+  "inbag": [
+    "methods-00-00.json",
+    "methods-04-01.json"
+  ],
+  "inband": [
+    "methods-07-11.json"
+  ],
+  "incarnam": [
+    "methods-04-05.json"
+  ],
+  "incarnamgroupsize": [
+    "methods-07-12.json"
+  ],
+  "incarnate": [
+    "methods-06-05.json"
+  ],
+  "incarnateinnextfight": [
+    "methods-06-05.json"
+  ],
+  "incarnationcasts": [
+    "methods-06-05.json"
+  ],
+  "incarnationlevel": [
+    "methods-06-05.json"
+  ],
+  "incarry": [
+    "methods-04-02.json"
+  ],
+  "incategory": [
+    "methods-07-00.json"
+  ],
+  "incave": [
+    "methods-04-05.json"
+  ],
+  "incircle": [
+    "methods-07-10.json"
+  ],
+  "incomingperturn": [
+    "methods-07-14.json"
+  ],
+  "incorridor": [
+    "methods-07-09.json"
+  ],
+  "indefiniteaccountlink": [
+    "methods-07-10.json"
+  ],
+  "index": [
+    "methods-07-00.json",
+    "methods-07-12.json"
+  ],
+  "indexcolors": [
+    "methods-07-02.json"
+  ],
+  "indexedcolors": [
+    "methods-07-02.json"
+  ],
+  "indexof": [
+    "methods-07-12.json"
+  ],
+  "indoors": [
+    "methods-04-04.json"
+  ],
+  "infight": [
+    "methods-04-06.json",
+    "methods-04-08.json"
+  ],
+  "info": [
+    "methods-04-01.json",
+    "methods-04-03.json",
+    "methods-04-04.json"
+  ],
+  "infoasync": [
+    "methods-06-06.json"
+  ],
+  "infoof": [
+    "methods-07-06.json"
+  ],
+  "informasync": [
+    "methods-04-03.json",
+    "methods-04-07.json"
+  ],
+  "information": [
+    "methods-06-00.json",
+    "methods-06-01.json",
+    "methods-09-04.json",
+    "methods-09-05.json",
+    "methods-09-06.json"
+  ],
+  "informations": [
+    "methods-04-02.json"
+  ],
+  "informationsfor": [
+    "methods-04-02.json"
+  ],
+  "informationsof": [
+    "methods-04-08.json"
+  ],
+  "infosof": [
+    "methods-04-00.json"
+  ],
+  "ingredientsof": [
+    "methods-06-02.json"
+  ],
+  "inhand": [
+    "methods-04-00.json",
+    "methods-07-16.json"
+  ],
+  "inhandasync": [
+    "methods-06-09.json"
+  ],
+  "inheritfromosamodas": [
+    "methods-07-18.json"
+  ],
+  "inhouse": [
+    "methods-07-12.json"
+  ],
+  "iniciativadelequipo": [
+    "methods-01-00.json"
+  ],
+  "iniciativainvertida": [
+    "methods-01-00.json"
+  ],
+  "initial": [
+    "methods-09-04.json"
+  ],
+  "initialelementalalreadyplaced": [
+    "methods-07-19.json"
+  ],
+  "initialize": [
+    "methods-03-00.json",
+    "methods-07-01.json",
+    "methods-07-02.json",
+    "methods-07-03.json",
+    "methods-07-04.json",
+    "methods-07-05.json",
+    "methods-07-06.json",
+    "methods-07-07.json",
+    "methods-07-09.json",
+    "methods-07-10.json",
+    "methods-07-11.json",
+    "methods-07-12.json",
+    "methods-07-14.json",
+    "methods-07-15.json",
+    "methods-07-16.json",
+    "methods-07-17.json",
+    "methods-07-18.json",
+    "methods-07-19.json",
+    "methods-08-00.json",
+    "methods-09-06.json",
+    "methods-12-00.json"
+  ],
+  "initializeandspawnall": [
+    "methods-07-12.json"
+  ],
+  "initializefromfiles": [
+    "methods-07-04.json"
+  ],
+  "initializeownership": [
+    "methods-07-18.json"
+  ],
+  "initialwarning": [
+    "methods-09-02.json"
+  ],
+  "initiateduelasync": [
+    "methods-06-03.json"
+  ],
+  "initiatefightfrommobcollision": [
+    "methods-06-03.json"
+  ],
+  "initiatepvpasync": [
+    "methods-06-03.json"
+  ],
+  "initiativeof": [
+    "methods-04-09.json"
+  ],
+  "injailphase": [
+    "methods-07-08.json"
+  ],
+  "injectedfields": [
+    "methods-09-02.json"
+  ],
+  "inlair": [
+    "methods-04-05.json"
+  ],
+  "inline": [
+    "methods-04-05.json",
+    "methods-06-01.json",
+    "methods-07-14.json"
+  ],
+  "inlivefight": [
+    "methods-09-05.json"
+  ],
+  "inmenuorder": [
+    "methods-07-12.json"
+  ],
+  "innateap": [
+    "methods-01-00.json"
+  ],
+  "innerwalkablecells": [
+    "methods-07-13.json"
+  ],
+  "inorder": [
+    "methods-12-00.json"
+  ],
+  "inownguildhall": [
+    "methods-07-00.json"
+  ],
+  "inpaddock": [
+    "methods-04-05.json"
+  ],
+  "inparis": [
+    "methods-07-15.json"
+  ],
+  "inparticipantturnasync": [
+    "methods-06-04.json"
+  ],
+  "inplacementturnasync": [
+    "methods-06-04.json"
+  ],
+  "inprogresswith": [
+    "methods-07-16.json"
+  ],
+  "inreach": [
+    "methods-06-06.json",
+    "methods-08-00.json"
+  ],
+  "inretreat": [
+    "methods-07-13.json"
+  ],
+  "insecondphase": [
+    "methods-07-08.json"
+  ],
+  "insert": [
+    "methods-04-03.json",
+    "methods-04-04.json",
+    "methods-04-09.json",
+    "methods-07-07.json",
+    "methods-07-15.json"
+  ],
+  "insertcharacter": [
+    "methods-07-03.json"
+  ],
+  "insertcharacteritem": [
+    "methods-07-03.json"
+  ],
+  "insertchildren": [
+    "methods-07-17.json"
+  ],
+  "insertnewcharacteritem": [
+    "methods-07-03.json"
+  ],
+  "inshed": [
+    "methods-04-05.json"
+  ],
+  "inshop": [
+    "methods-04-07.json"
+  ],
+  "inside": [
+    "methods-04-04.json",
+    "methods-09-04.json"
+  ],
+  "inslot": [
+    "methods-07-06.json"
+  ],
+  "install": [
+    "methods-08-00.json"
+  ],
+  "installedmods": [
+    "methods-09-06.json"
+  ],
+  "instance": [
+    "methods-09-04.json"
+  ],
+  "instanceof": [
+    "methods-07-18.json"
+  ],
+  "insubarea": [
+    "methods-07-15.json"
+  ],
+  "insubareas": [
+    "methods-04-05.json"
+  ],
+  "int": [
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-07-04.json",
+    "methods-07-13.json",
+    "methods-07-15.json",
+    "methods-07-19.json",
+    "methods-09-03.json"
+  ],
+  "int32": [
+    "methods-07-04.json"
+  ],
+  "int64": [
+    "methods-07-04.json"
+  ],
+  "intarray": [
+    "methods-07-04.json"
+  ],
+  "integer": [
+    "methods-09-05.json"
+  ],
+  "integers": [
+    "methods-07-02.json"
+  ],
+  "intended": [
+    "methods-04-05.json"
+  ],
+  "intensityof": [
+    "methods-07-04.json"
+  ],
+  "interactasync": [
+    "methods-06-07.json"
+  ],
+  "interactivecells": [
+    "methods-07-13.json"
+  ],
+  "interactives": [
+    "methods-09-04.json"
+  ],
+  "interactivesof": [
+    "methods-04-04.json"
+  ],
+  "interceptor": [
+    "methods-06-04.json"
+  ],
+  "interestasync": [
+    "methods-06-06.json"
+  ],
+  "interestof": [
+    "methods-07-07.json"
+  ],
+  "interview": [
+    "methods-07-19.json"
+  ],
+  "inthebag": [
+    "methods-07-16.json"
+  ],
+  "intheguild": [
+    "methods-06-06.json"
+  ],
+  "inthepartentered": [
+    "methods-06-10.json"
+  ],
+  "inthetutorial": [
+    "methods-07-16.json"
+  ],
+  "intheway": [
+    "methods-04-04.json"
+  ],
+  "intheworld": [
+    "methods-09-01.json"
+  ],
+  "inthisworld": [
+    "methods-07-01.json"
+  ],
+  "intothehaloasync": [
+    "methods-06-03.json"
+  ],
+  "intothepool": [
+    "methods-07-09.json"
+  ],
+  "intower": [
+    "methods-07-09.json"
+  ],
+  "ints": [
+    "methods-04-01.json",
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-07-02.json",
+    "methods-07-11.json",
+    "methods-07-12.json",
+    "methods-07-15.json",
+    "methods-07-16.json",
+    "methods-07-19.json"
+  ],
+  "inturnasync": [
+    "methods-06-03.json",
+    "methods-07-10.json"
+  ],
+  "invalidsize": [
+    "methods-09-01.json"
+  ],
+  "inventory": [
+    "methods-07-15.json"
+  ],
+  "inventoryasync": [
+    "methods-06-07.json",
+    "methods-06-09.json"
+  ],
+  "inventoryitem": [
+    "methods-09-04.json"
+  ],
+  "invisibledetected": [
+    "methods-09-01.json"
+  ],
+  "invitationanswerasync": [
+    "methods-06-06.json"
+  ],
+  "invitationmemberof": [
+    "methods-04-06.json"
+  ],
+  "invite": [
+    "methods-07-01.json",
+    "methods-07-07.json",
+    "methods-07-15.json",
+    "methods-09-01.json"
+  ],
+  "inviteasync": [
+    "methods-04-03.json",
+    "methods-04-06.json",
+    "methods-06-00.json",
+    "methods-06-02.json",
+    "methods-06-06.json",
+    "methods-06-07.json",
+    "methods-06-08.json",
+    "methods-09-01.json"
+  ],
+  "invitefromclientasync": [
+    "methods-06-06.json"
+  ],
+  "invitegroupasync": [
+    "methods-06-02.json"
+  ],
+  "invitesof": [
+    "methods-07-01.json"
+  ],
+  "invocar": [
+    "methods-09-02.json"
+  ],
+  "invocarasync": [
+    "methods-06-04.json"
+  ],
+  "invulnerabilityms": [
+    "methods-07-03.json"
+  ],
+  "inwarzone": [
+    "methods-06-02.json"
+  ],
+  "inworld": [
+    "methods-09-05.json"
+  ]
+}

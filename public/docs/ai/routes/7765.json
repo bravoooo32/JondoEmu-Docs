@@ -1,0 +1,101 @@
+{
+  "weakenasync": [
+    "methods-06-02.json"
+  ],
+  "weaponcriticalbonus": [
+    "methods-07-05.json"
+  ],
+  "weaponeffectasync": [
+    "methods-06-01.json"
+  ],
+  "weaponfromtemplate": [
+    "methods-07-04.json"
+  ],
+  "weaponlimits": [
+    "methods-06-03.json"
+  ],
+  "weaponname": [
+    "methods-06-02.json"
+  ],
+  "weaponsidelinesasync": [
+    "methods-06-04.json"
+  ],
+  "wear": [
+    "methods-07-19.json"
+  ],
+  "wearasync": [
+    "methods-06-00.json"
+  ],
+  "wearpetasync": [
+    "methods-04-06.json"
+  ],
+  "wearsthelegs": [
+    "methods-07-19.json"
+  ],
+  "week": [
+    "methods-07-12.json",
+    "methods-09-03.json"
+  ],
+  "weekasync": [
+    "methods-06-06.json"
+  ],
+  "weekkey": [
+    "methods-07-04.json",
+    "methods-07-07.json"
+  ],
+  "weeklyresetasync": [
+    "methods-06-06.json"
+  ],
+  "weeklyrewardsasync": [
+    "methods-06-06.json"
+  ],
+  "weeklystepline": [
+    "methods-09-03.json"
+  ],
+  "weekof": [
+    "methods-07-04.json",
+    "methods-07-08.json",
+    "methods-07-09.json",
+    "methods-07-15.json"
+  ],
+  "weeks": [
+    "methods-07-17.json"
+  ],
+  "weekstart": [
+    "methods-07-15.json"
+  ],
+  "weigh": [
+    "methods-06-06.json"
+  ],
+  "weighasync": [
+    "methods-06-07.json",
+    "methods-09-04.json"
+  ],
+  "weighowedasync": [
+    "methods-09-04.json"
+  ],
+  "weight": [
+    "methods-04-01.json",
+    "methods-04-04.json",
+    "methods-09-00.json"
+  ],
+  "weightasync": [
+    "methods-06-07.json"
+  ],
+  "weightof": [
+    "methods-00-00.json",
+    "methods-04-01.json",
+    "methods-04-08.json",
+    "methods-04-09.json",
+    "methods-07-06.json"
+  ],
+  "weightofitem": [
+    "methods-07-06.json"
+  ],
+  "welcome": [
+    "methods-12-00.json"
+  ],
+  "welcomeasync": [
+    "methods-06-00.json"
+  ]
+}

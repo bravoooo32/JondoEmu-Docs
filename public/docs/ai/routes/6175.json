@@ -1,0 +1,57 @@
+{
+  "audience": [
+    "methods-06-01.json"
+  ],
+  "audienceof": [
+    "methods-06-01.json"
+  ],
+  "aura": [
+    "methods-09-01.json",
+    "methods-09-02.json",
+    "methods-09-04.json"
+  ],
+  "auraasync": [
+    "methods-06-00.json"
+  ],
+  "aurabones": [
+    "methods-04-08.json",
+    "methods-07-03.json"
+  ],
+  "auraof": [
+    "methods-07-19.json"
+  ],
+  "auraonthosealreadyinitasync": [
+    "methods-06-04.json"
+  ],
+  "aurasquecaenasync": [
+    "methods-06-04.json"
+  ],
+  "auth_getgametoken": [
+    "methods-09-07.json",
+    "methods-14-00.json"
+  ],
+  "auth_getgametoken_processasync": [
+    "methods-14-00.json"
+  ],
+  "authenticateasync": [
+    "methods-09-01.json"
+  ],
+  "authoredpricingof": [
+    "methods-07-14.json"
+  ],
+  "autojoinon": [
+    "methods-06-05.json"
+  ],
+  "autooptionasync": [
+    "methods-06-05.json"
+  ],
+  "autoreadyon": [
+    "methods-06-05.json"
+  ],
+  "autostart": [
+    "methods-07-07.json"
+  ],
+  "autostartasync": [
+    "methods-06-06.json"
+  ]
+}

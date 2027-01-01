@@ -1,0 +1,160 @@
+{
+  "subareacells": [
+    "methods-07-12.json"
+  ],
+  "subareaname": [
+    "methods-06-02.json"
+  ],
+  "subareaof": [
+    "methods-04-05.json",
+    "methods-06-02.json",
+    "methods-06-08.json",
+    "methods-07-08.json",
+    "methods-09-04.json"
+  ],
+  "subareaofmap": [
+    "methods-07-04.json"
+  ],
+  "subareas": [
+    "methods-07-12.json"
+  ],
+  "subareaswithoutgroups": [
+    "methods-07-03.json"
+  ],
+  "subcastof": [
+    "methods-07-05.json"
+  ],
+  "subcasts": [
+    "methods-07-14.json"
+  ],
+  "subscribeasync": [
+    "methods-09-00.json"
+  ],
+  "subscribeddays": [
+    "methods-07-19.json"
+  ],
+  "subscribersof": [
+    "methods-06-06.json"
+  ],
+  "subscriptionend": [
+    "methods-07-17.json"
+  ],
+  "subscriptions": [
+    "methods-09-05.json"
+  ],
+  "succeeded": [
+    "methods-07-11.json"
+  ],
+  "success": [
+    "methods-09-00.json"
+  ],
+  "suggestasync": [
+    "methods-06-00.json"
+  ],
+  "suggested": [
+    "methods-12-00.json"
+  ],
+  "suggestname": [
+    "methods-06-01.json",
+    "methods-08-00.json"
+  ],
+  "suggestnameasync": [
+    "methods-04-03.json",
+    "methods-06-01.json"
+  ],
+  "suits": [
+    "methods-04-01.json"
+  ],
+  "sulking": [
+    "methods-07-14.json"
+  ],
+  "sum": [
+    "methods-04-08.json"
+  ],
+  "summary": [
+    "methods-07-13.json",
+    "methods-07-16.json",
+    "methods-09-03.json",
+    "methods-12-00.json"
+  ],
+  "summon": [
+    "methods-04-05.json",
+    "methods-07-13.json"
+  ],
+  "summonasync": [
+    "methods-06-02.json",
+    "methods-06-04.json"
+  ],
+  "summonat": [
+    "methods-04-03.json"
+  ],
+  "summoncellsfor": [
+    "methods-07-13.json"
+  ],
+  "summoncharacteristicfor": [
+    "methods-06-04.json"
+  ],
+  "summoncontext": [
+    "methods-06-04.json"
+  ],
+  "summonerof": [
+    "methods-06-03.json"
+  ],
+  "summonevent": [
+    "methods-06-05.json"
+  ],
+  "summonlimitfor": [
+    "methods-06-04.json"
+  ],
+  "summonplan": [
+    "methods-04-02.json"
+  ],
+  "summons": [
+    "methods-04-03.json"
+  ],
+  "summonsbegintheirturns": [
+    "methods-07-13.json"
+  ],
+  "summonsbyrows": [
+    "methods-07-13.json"
+  ],
+  "summonsfall": [
+    "methods-04-03.json"
+  ],
+  "summonsnextturn": [
+    "methods-07-13.json"
+  ],
+  "summonsof": [
+    "methods-04-03.json"
+  ],
+  "summonson": [
+    "methods-07-13.json"
+  ],
+  "summonstanding": [
+    "methods-07-14.json"
+  ],
+  "summonsthekind": [
+    "methods-07-05.json"
+  ],
+  "sunk": [
+    "methods-07-07.json"
+  ],
+  "supporteddirectoryjobs": [
+    "methods-09-05.json"
+  ],
+  "supports": [
+    "methods-07-13.json"
+  ],
+  "surrenderballotasync": [
+    "methods-06-07.json"
+  ],
+  "surrenderoptionsasync": [
+    "methods-06-07.json"
+  ],
+  "surrenderrules": [
+    "methods-06-07.json"
+  ],
+  "susinvocadoscaenasync": [
+    "methods-06-04.json"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "out": [
+    "methods-04-01.json"
+  ],
+  "outdoornextto": [
+    "methods-04-05.json"
+  ],
+  "outfit": [
+    "methods-09-06.json"
+  ],
+  "outfitasync": [
+    "methods-06-08.json"
+  ],
+  "outfitcosmeticsasync": [
+    "methods-00-00.json"
+  ],
+  "outfitlobbyasync": [
+    "methods-00-00.json"
+  ],
+  "outfitlook": [
+    "methods-07-02.json"
+  ],
+  "outfitmanageddungeonstyleasync": [
+    "methods-00-00.json"
+  ],
+  "outfitmountasync": [
+    "methods-00-00.json"
+  ],
+  "outfits": [
+    "methods-09-06.json"
+  ],
+  "outofreach": [
+    "methods-06-01.json"
+  ],
+  "outofthehaloasync": [
+    "methods-06-03.json"
+  ],
+  "outranksasync": [
+    "methods-06-01.json"
+  ],
+  "outside": [
+    "methods-04-04.json",
+    "methods-04-06.json"
+  ],
+  "outsidefor": [
+    "methods-04-04.json"
+  ],
+  "outsideof": [
+    "methods-07-05.json"
+  ],
+  "outsidethehole": [
+    "methods-06-04.json"
+  ]
+}

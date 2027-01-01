@@ -1,0 +1,121 @@
+{
+  "owedby": [
+    "methods-07-16.json"
+  ],
+  "own": [
+    "methods-04-03.json",
+    "methods-04-04.json"
+  ],
+  "ownactorsend": [
+    "methods-09-05.json"
+  ],
+  "ownactorsstart": [
+    "methods-09-05.json"
+  ],
+  "ownapplication": [
+    "methods-06-00.json"
+  ],
+  "ownapplicationasync": [
+    "methods-06-06.json"
+  ],
+  "ownapplicationof": [
+    "methods-06-06.json"
+  ],
+  "ownbehaviourhooksasync": [
+    "methods-06-04.json"
+  ],
+  "ownbonus": [
+    "methods-06-00.json"
+  ],
+  "owncharacter": [
+    "methods-09-02.json"
+  ],
+  "owncolors": [
+    "methods-07-02.json"
+  ],
+  "owndatabases": [
+    "methods-15-00.json"
+  ],
+  "owned": [
+    "methods-07-02.json",
+    "methods-07-15.json",
+    "methods-09-02.json",
+    "methods-09-06.json"
+  ],
+  "ownedby": [
+    "methods-07-09.json",
+    "methods-07-11.json",
+    "methods-07-18.json"
+  ],
+  "ownedcharactername": [
+    "methods-07-00.json"
+  ],
+  "ownedcount": [
+    "methods-07-09.json"
+  ],
+  "ownedfor": [
+    "methods-09-06.json"
+  ],
+  "ownedlist": [
+    "methods-07-15.json"
+  ],
+  "ownedof": [
+    "methods-06-07.json",
+    "methods-07-09.json"
+  ],
+  "ownedtables": [
+    "methods-07-03.json"
+  ],
+  "owner": [
+    "methods-04-02.json"
+  ],
+  "ownerof": [
+    "methods-04-07.json",
+    "methods-04-09.json",
+    "methods-06-01.json"
+  ],
+  "ownlance": [
+    "methods-07-06.json"
+  ],
+  "ownlines": [
+    "methods-07-12.json"
+  ],
+  "ownnetwork": [
+    "methods-07-13.json"
+  ],
+  "ownof": [
+    "methods-07-04.json"
+  ],
+  "ownportals": [
+    "methods-07-13.json"
+  ],
+  "owns": [
+    "methods-04-04.json",
+    "methods-06-00.json",
+    "methods-06-03.json",
+    "methods-06-06.json",
+    "methods-07-07.json",
+    "methods-07-10.json",
+    "methods-07-11.json",
+    "methods-07-17.json",
+    "methods-07-19.json"
+  ],
+  "ownscharacter": [
+    "methods-08-00.json"
+  ],
+  "ownsidebite": [
+    "methods-07-14.json"
+  ],
+  "ownsspent": [
+    "methods-07-17.json"
+  ],
+  "ownstheme": [
+    "methods-07-09.json"
+  ],
+  "owntraps": [
+    "methods-06-05.json"
+  ],
+  "ownzoneutility": [
+    "methods-07-14.json"
+  ]
+}

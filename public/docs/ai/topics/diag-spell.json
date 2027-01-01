@@ -1,0 +1,163 @@
+{
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "kind": "diagnostic",
+  "record": {
+    "slug": "diag-spell",
+    "texts": {
+      "fr": {
+        "title": "Sort refusé, dégâts ou effet incorrect",
+        "summary": "Un sort ne se lance pas, coûte le mauvais nombre de PA ou applique un effet différent de celui attendu.",
+        "keywords": [
+          "sort",
+          "sorts",
+          "effet",
+          "dégâts",
+          "pa",
+          "portée",
+          "sort refusé",
+          "sort bug",
+          "spell",
+          "critique"
+        ],
+        "collect": [
+          "spellId, grade, classe, lanceur, cible/cellule, PA/états/portée, normal ou critique, combat et profil.",
+          "Relever si la requête est refusée, si l’état serveur est incorrect ou si seul l’événement affiché diffère."
+        ],
+        "steps": [
+          "Suivre GameNodeProxy → FightHandler.HandleLiveRequestAsync → CastAsync : vérifier combat courant, phase/tour, règles de lancement et coût. Ne pas désactiver les validations pour faire passer un sort.",
+          "Si le lancement est correct, inspecter SpellEffects.De/Criticos (grade et lignes), SpellModifiers puis EffectEngine. Distinguer une donnée de sort fautive d’une règle générale qui affecte plusieurs sorts.",
+          "Si les PV, états ou PA serveur sont corrects mais l’écran diffère, inspecter CombatActions et le message réseau plutôt que la formule."
+        ],
+        "invariants": [
+          "Cas valide/invalide, normal/critique, cible/cellule, PA et portée ; vérifier état du serveur et événement.",
+          "Pour une formule partagée, ajouter un cas de non-régression sur un autre sort utilisant le même effet."
+        ],
+        "known": "SpellDamageOrderTests vérifie l’ordre des réductions et des bonus ; SpellModifierTests couvre notamment les modificateurs de PA et les critiques."
+      },
+      "en": {
+        "title": "Spell refused, wrong damage or effect",
+        "summary": "A spell cannot be cast, costs wrong AP or produces an unexpected effect.",
+        "keywords": [
+          "spell",
+          "cast",
+          "damage",
+          "effect",
+          "ap cost",
+          "range",
+          "critical",
+          "wrong damage"
+        ],
+        "collect": [
+          "spellId, grade, class, caster, target/cell, AP/states/range, normal or critical, fight and profile.",
+          "Determine whether request is refused, server state is wrong, or only displayed event differs."
+        ],
+        "steps": [
+          "Trace GameNodeProxy → FightHandler.HandleLiveRequestAsync → CastAsync: check current fight, phase/turn, cast rules and cost. Do not disable guards to permit a spell.",
+          "If cast succeeds inspect SpellEffects.De/Criticos (grade and rows), SpellModifiers then EffectEngine. Distinguish erroneous spell data from a general rule affecting multiple spells.",
+          "If server HP, states or AP are correct but display differs, inspect CombatActions and wire message instead of the formula."
+        ],
+        "invariants": [
+          "Valid/invalid casts, normal/critical, target/cell, AP and range; verify state and event.",
+          "For a shared formula add a regression case for another spell using the effect."
+        ],
+        "known": "SpellDamageOrderTests checks reduction and bonus ordering; SpellModifierTests covers AP modifiers and criticals."
+      },
+      "es": {
+        "title": "Hechizo rechazado, daño o efecto incorrecto",
+        "summary": "Un hechizo no se lanza, cuesta PA incorrectos o aplica otro efecto.",
+        "keywords": [
+          "hechizo",
+          "hechizos",
+          "efecto",
+          "daño",
+          "pa",
+          "alcance",
+          "crítico",
+          "lanzamiento"
+        ],
+        "collect": [
+          "spellId, grado, clase, lanzador, objetivo/celda, PA/estados/alcance, normal o crítico, combate y perfil.",
+          "Determinar si se rechaza la petición, es incorrecto el estado servidor o solo el evento visible."
+        ],
+        "steps": [
+          "Seguir GameNodeProxy → FightHandler.HandleLiveRequestAsync → CastAsync: comprobar combate actual, fase/turno, reglas y coste. No desactivar validaciones.",
+          "Si el lanzamiento funciona leer SpellEffects.De/Criticos (grado y filas), SpellModifiers y EffectEngine. Distinguir datos erróneos de una regla general que afecta varios hechizos.",
+          "Si PV, estados o PA del servidor son correctos pero no la pantalla, inspeccionar CombatActions y mensaje de red en lugar de la fórmula."
+        ],
+        "invariants": [
+          "Lanzamiento válido/inválido, normal/crítico, objetivo/celda, PA y alcance; verificar estado y evento.",
+          "Para fórmula compartida añadir regresión con otro hechizo que usa ese efecto."
+        ],
+        "known": "SpellDamageOrderTests comprueba orden de reducciones y bonificaciones; SpellModifierTests cubre modificadores de PA y críticos."
+      }
+    },
+    "sources": [
+      {
+        "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+        "line": 1040,
+        "token": "GameActionFightCastRequest"
+      },
+      {
+        "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+        "line": 2159,
+        "token": "HandleLiveRequestAsync"
+      },
+      {
+        "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+        "line": 5817,
+        "token": "CastAsync"
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/SpellEffects.cs",
+        "line": 520,
+        "token": "De("
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/SpellEffects.cs",
+        "line": 523,
+        "token": "Criticos"
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+        "line": 3284,
+        "token": "Resolver("
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/SpellModifiers.cs",
+        "line": 40,
+        "token": "SpellModifiers"
+      },
+      {
+        "path": "Jondo.Unity.Server/Network/CombatActions.cs",
+        "line": 7,
+        "token": "CombatActions"
+      }
+    ],
+    "tests": [
+      {
+        "path": "Jondo.Unity.Tests/Combat/SpellDamageOrderTests.cs",
+        "line": 32,
+        "token": "The_flat_reduction"
+      },
+      {
+        "path": "Jondo.Unity.Tests/Combat/SpellModifierTests.cs",
+        "line": 111,
+        "token": "The_AP_cost"
+      }
+    ],
+    "symbols": [
+      "CastAsync",
+      "HandleLiveRequestAsync",
+      "SpellEffects",
+      "EffectEngine",
+      "SpellModifiers"
+    ],
+    "tables": [],
+    "related": [
+      "change-spell",
+      "diag-protocol"
+    ],
+    "queries": [],
+    "status": "source-reviewed-runtime-unverified"
+  }
+}

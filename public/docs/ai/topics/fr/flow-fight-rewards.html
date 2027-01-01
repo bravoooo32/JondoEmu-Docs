@@ -1,0 +1,118 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Butin et récompenses de combat</title><style>body{font:16px/1.65 system-ui;max-width:1000px;margin:32px auto;padding:0 20px;background:#101827;color:#e5edf7;overflow-wrap:anywhere}a{color:#93c5fd}nav{padding:12px 0;border-bottom:1px solid #41516a}pre{white-space:pre-wrap}table{display:block;overflow:auto}td,th{padding:8px;border-bottom:1px solid #41516a}input{font:inherit;padding:10px;width:95%;background:#202e42;color:white;border:1px solid #64748b}article{padding:12px;border-bottom:1px solid #41516a}</style></head><body><nav><a href="../../../mechanisms-v212.html">Index</a> · <a href="../fr/flow-fight-rewards.html">FR</a> · <a href="../en/flow-fight-rewards.html">EN</a> · <a href="../es/flow-fight-rewards.html">ES</a> · <a href="flow-fight-rewards.md">Markdown</a> · <a href="../flow-fight-rewards.json">JSON</a></nav><h1>Butin et récompenses de combat</h1>
+<p>De la victoire et du grade au tirage, à l’attribution et à l’inventaire.</p>
+<p>Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5
+Status: incomplet</p>
+<p>Revue statique du commit épinglé, pas une trace runtime. Les références et alias sont vérifiés dans la source; ne pas mélanger les profils.</p>
+<h2>Chaîne d’exécution</h2>
+<h3>1. Règlement du combat</h3>
+<p>EndFightAsync réclame le règlement une fois (TryClaimSettlement), puis PlanRewards construit un plan par FightId. Cas distincts collecteur/prisme, Kolizéum, règle ReparteBotin et rêve souvenir. Élimine invocations, illusions, abandons, non-vainqueurs sauf rêve terminé; PayingMonsters sélectionne membres de groupe admissibles.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L14760">Jondo.Unity.Server/Handlers/FightHandler.cs:14760</a> — <code>private static async Task EndFightAsync(FightInstance fight)</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightRewards.cs#L141">Jondo.Unity.Server/Handlers/FightRewards.cs:141</a> — <code>internal static void PlanRewards</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightRewards.cs#L122">Jondo.Unity.Server/Handlers/FightRewards.cs:122</a> — <code>internal static IEnumerable&lt;Fighter&gt; PayingMonsters</code></li>
+</ul>
+<h3>2. Taux et prospection</h3>
+<p>PlanRewards pousse le SessionContext du bénéficiaire avant RollLoot. ProspectingOf combine chance, équipement, altérations; DropMultiplier borne entre 1 et 2,5. GetMonsterDrops lit le catalogue et le grade de base 0 (3.6 clés individuelles; 3.8 tableau ou anciennes clés; indice au-delà réutilise dernier). Le taux aperçu GroupPreview est distinct. MonsterCatalogue lit MonsterTemplates.Data; le chemin réel utilise row.Percent et MonsterTemplate.Chances (DropPercentForGrade est un helper de la même règle).</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightRewards.cs#L91">Jondo.Unity.Server/Handlers/FightRewards.cs:91</a> — <code>internal static int ProspectingOf</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightRewards.cs#L112">Jondo.Unity.Server/Handlers/FightRewards.cs:112</a> — <code>internal static double DropMultiplier</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L15874">Jondo.Unity.Server/Handlers/FightHandler.cs:15874</a> — <code>private static Dictionary&lt;int, int&gt; RollLoot</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L5318">Jondo.Unity.Server/Managers/DatabaseManager.cs:5318</a> — <code>public static List&lt;MonsterDrop&gt; GetMonsterDrops</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L5346">Jondo.Unity.Server/Managers/DatabaseManager.cs:5346</a> — <code>internal static double DropPercentForGrade</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MonsterCatalogue.cs#L63">Jondo.Unity.Server/Managers/MonsterCatalogue.cs:63</a> — <code>SELECT Id, NameId, Look, Data FROM MonsterTemplates</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MonsterCatalogue.cs#L231">Jondo.Unity.Server/Managers/MonsterCatalogue.cs:231</a> — <code>internal double Percent(int grade)</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MonsterCatalogue.cs#L255">Jondo.Unity.Server/Managers/MonsterCatalogue.cs:255</a> — <code>internal static ImmutableArray&lt;double&gt; Chances</code></li>
+</ul>
+<h3>3. Calcul du tirage</h3>
+<p>Pour chaque ligne admissible, critère SeLoLleva évalué avec inventaire + butin déjà tiré. Sur le drop standard, prospection et anomalie sauf NoProspecting, mercenaire si applicable, défi, Almanax, DropBonusPercent; un tirage réussi ajoute une unité. GlobalDrops suit un chemin distinct sans ce multiplicateur de prospection; monnaies Jondo, fragments, quêtes et loot aléatoire ont leurs propres règles. Le rêve a DreamLootOf.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L15965">Jondo.Unity.Server/Handlers/FightHandler.cs:15965</a> — <code>if (!SeLoLleva(fight, drop.ReceiverCriterion, Held, monster.MonsterId)) continue;</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L15969">Jondo.Unity.Server/Handlers/FightHandler.cs:15969</a> — <code>double chance = drop.NoProspecting ? drop.PercentDrop</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L15990">Jondo.Unity.Server/Handlers/FightHandler.cs:15990</a> — <code>DatabaseManager.GetMonsterGlobalDrops</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L16019">Jondo.Unity.Server/Handlers/FightHandler.cs:16019</a> — <code>Managers.QuestFightDrops.All</code></li>
+</ul>
+<h3>4. Attribution et XP</h3>
+<p>Le plan calcule séparément XP (niveaux, sagesse, bonus, limite) et kamas (part de prospection). RouteSharedLoot permet à la politique participants de désigner un receveur mais conserve les objets liés au gagnant ou comptés Own. Même plan pour écran et livraison.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightRewards.cs#L182">Jondo.Unity.Server/Handlers/FightRewards.cs:182</a> — <code>int extra = ChallengeWatcher.EndBonus</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightRewards.cs#L257">Jondo.Unity.Server/Handlers/FightRewards.cs:257</a> — <code>xp = ExperienceLimit.ApplyFor</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightRewards.cs#L296">Jondo.Unity.Server/Handlers/FightRewards.cs:296</a> — <code>internal static void RouteSharedLoot</code></li>
+</ul>
+<h3>5. Persistance</h3>
+<p>TerminarParaUnoAsync récupère RewardOf; EntregarBotin sépare bonus à placer au retour, pièces avec effets et ressources empilables. Écriture AddPieceToInventory / AddItemsToInventory dans CharacterItems, puis réhydratation depuis LoadInventory. Fallback RollFightLoot si pas de plan et règles le permettent. Les hooks quête de victoire viennent après le butin pour préserver ses critères.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L14891">Jondo.Unity.Server/Handlers/FightHandler.cs:14891</a> — <code>private static async Task TerminarParaUnoAsync</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L15001">Jondo.Unity.Server/Handlers/FightHandler.cs:15001</a> — <code>EntregarBotin(Managers.GuildRaidManager.ForTheBag(GameState.CharacterId, loot), out caidos, suyo.Perfect)</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L16156">Jondo.Unity.Server/Handlers/FightHandler.cs:16156</a> — <code>private static void EntregarBotin</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L6426">Jondo.Unity.Server/Managers/DatabaseManager.cs:6426</a> — <code>public static List&lt;PlayerItem&gt; AddItemsToInventory</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L6479">Jondo.Unity.Server/Managers/DatabaseManager.cs:6479</a> — <code>public static PlayerItem AddPieceToInventory</code></li>
+</ul>
+<h3>6. Événements sortants</h3>
+<p>Sauvegarde personnage si gain. FightEndEvent porte les résultats; les UID déjà présents reçoivent ObjectQuantityEvent avec total, les nouveaux ObjectAddedEvent. Ne pas traiter écran de victoire comme preuve que les écritures ont réussi.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L15082">Jondo.Unity.Server/Handlers/FightHandler.cs:15082</a> — <code>if (xpGained &gt; 0 || kamas &gt; 0 || loot.Count &gt; 0) DatabaseManager.SaveCurrentCharacter()</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L15116">Jondo.Unity.Server/Handlers/FightHandler.cs:15116</a> — <code>await session.SendAsync(new Game.FightEndEvent</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L15140">Jondo.Unity.Server/Handlers/FightHandler.cs:15140</a> — <code>if (yaLasTenia.Contains(pieza.Uid))</code></li>
+</ul>
+<h2>Données et stockage</h2>
+<ul>
+<li><code>MonsterCatalogue</code>, <code>content/quests/fight_drops.json</code>, <code>content/fights/level_drops.json</code>, <code>ServerSettings.Current.DropBonusPercent</code></li>
+<li><code>MonsterTemplates</code>, <code>CharacterItems</code>, <code>Characters</code></li>
+</ul>
+<h2>Messages et profils</h2>
+<table>
+<thead>
+<tr>
+  <th>Message</th>
+  <th>3.6.10.10</th>
+  <th>3.8.1.2</th>
+  <th>3.8.2.5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>FightEndEvent</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L2616">jyg</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L2665">jxa</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L2620">jyd</a></td>
+</tr>
+<tr>
+  <td><code>ObjectQuantityEvent</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L1240">ivj</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L1289">ivs</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L1244">iuv</a></td>
+</tr>
+<tr>
+  <td><code>ObjectAddedEvent</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L1056">iua</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L1160">iwn</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L1115">iuu</a></td>
+</tr>
+<tr>
+  <td><code>CharacterExperienceGainEvent</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L7550">kuf</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L7226">kuz</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L7364">kwh</a></td>
+</tr>
+</tbody>
+</table>
+<h2>Tests à lire (non exécutés en V5)</h2>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Economy/MonsterDropGradeTests.cs#L42">Jondo.Unity.Tests/Economy/MonsterDropGradeTests.cs:42</a> — <code>The_array_gives_each_grade_its_own_value_the_sixth_included</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Economy/ProspectingLootTests.cs#L34">Jondo.Unity.Tests/Economy/ProspectingLootTests.cs:34</a> — <code>Prospecting_belongs_to_the_player_who_rolls_the_loot</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Economy/ProspectingLootTests.cs#L59">Jondo.Unity.Tests/Economy/ProspectingLootTests.cs:59</a> — <code>It_only_grows_and_never_passes_the_cap</code></li>
+</ul>
+<h2>Risques de régression</h2>
+<p>Vérifier taux réel vs aperçu, critères, attribution multi-personnages et persistance. Ne pas convertir un bonus de chance en quantité; éviter les doubles règlements.</p>
+<h2>Limites</h2>
+<p>Branches spécialisées non épuisées (raid, Kolizéum, rêves, saisons) ; la différence de format de taux est documentée par le code et tests, pas un test client exécuté.</p>
+<h2>Pour approfondir</h2>
+<ul>
+<li><a href="diag-loot.md">diag-loot</a></li>
+<li><a href="change-loot.md">change-loot</a></li>
+<li><a href="change-xp.md">change-xp</a></li>
+<li><a href="flow-equipment.md">Équiper un objet et synchroniser l’inventaire</a></li>
+<li><a href="flow-quest-progress.md">Progression et validation des quêtes</a></li>
+</ul>
+<h2>Pinned sources</h2>
+</body></html>

@@ -1,0 +1,31 @@
+{
+  "bid": [
+    "methods-09-00.json"
+  ],
+  "bien": [
+    "methods-09-01.json"
+  ],
+  "bin": [
+    "methods-07-18.json"
+  ],
+  "bind": [
+    "methods-02-00.json",
+    "methods-07-14.json"
+  ],
+  "bindaccount": [
+    "methods-09-03.json"
+  ],
+  "bindfight": [
+    "methods-07-14.json"
+  ],
+  "bindticket": [
+    "methods-09-03.json"
+  ],
+  "birthof": [
+    "methods-06-02.json"
+  ],
+  "bit": [
+    "methods-07-08.json",
+    "methods-07-15.json"
+  ]
+}

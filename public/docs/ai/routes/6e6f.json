@@ -1,0 +1,144 @@
+{
+  "nobodyreadyasync": [
+    "methods-06-09.json"
+  ],
+  "nonplayingsummonsanswerasync": [
+    "methods-06-04.json"
+  ],
+  "nopoints": [
+    "methods-06-01.json"
+  ],
+  "normalfightlook": [
+    "methods-06-03.json"
+  ],
+  "normalised": [
+    "methods-07-07.json"
+  ],
+  "normalize": [
+    "methods-07-00.json",
+    "methods-07-09.json"
+  ],
+  "normalizeany": [
+    "methods-09-03.json"
+  ],
+  "normalized": [
+    "methods-07-17.json"
+  ],
+  "normalizelanguage": [
+    "methods-09-05.json"
+  ],
+  "normalizemapname": [
+    "methods-07-15.json"
+  ],
+  "normalplayerturndeciseconds": [
+    "methods-06-05.json"
+  ],
+  "normalrowsof": [
+    "methods-04-01.json"
+  ],
+  "noroom": [
+    "methods-04-05.json"
+  ],
+  "nosedejallevar": [
+    "methods-07-05.json"
+  ],
+  "nosedejamover": [
+    "methods-07-05.json"
+  ],
+  "notaccepted": [
+    "methods-07-07.json"
+  ],
+  "notanadministrator": [
+    "methods-09-06.json"
+  ],
+  "note": [
+    "methods-04-02.json",
+    "methods-07-00.json",
+    "methods-09-01.json",
+    "methods-12-00.json"
+  ],
+  "noteasync": [
+    "methods-06-06.json"
+  ],
+  "notebehaviourhook": [
+    "methods-07-05.json"
+  ],
+  "notebesthit": [
+    "methods-06-05.json"
+  ],
+  "noteblock": [
+    "methods-09-03.json"
+  ],
+  "notedriven": [
+    "methods-09-02.json"
+  ],
+  "noteknockout": [
+    "methods-06-05.json"
+  ],
+  "notes": [
+    "methods-06-01.json"
+  ],
+  "notice": [
+    "methods-04-05.json",
+    "methods-04-07.json",
+    "methods-06-01.json",
+    "methods-06-02.json",
+    "methods-06-06.json",
+    "methods-06-08.json",
+    "methods-07-08.json",
+    "methods-07-09.json",
+    "methods-09-00.json"
+  ],
+  "noticeasync": [
+    "methods-06-06.json"
+  ],
+  "noticeof": [
+    "methods-07-00.json",
+    "methods-07-09.json"
+  ],
+  "notifyasync": [
+    "methods-06-07.json"
+  ],
+  "notifycharacterconnectionasync": [
+    "methods-06-00.json"
+  ],
+  "notifyfriendsasync": [
+    "methods-09-03.json"
+  ],
+  "notifyguildconnectionasync": [
+    "methods-09-03.json"
+  ],
+  "notifymapasync": [
+    "methods-09-00.json"
+  ],
+  "notifypresence": [
+    "methods-08-00.json"
+  ],
+  "notifysellerpaidasync": [
+    "methods-06-07.json"
+  ],
+  "notifytakenasync": [
+    "methods-07-06.json"
+  ],
+  "notinafightasync": [
+    "methods-06-02.json"
+  ],
+  "notitsturnyet": [
+    "methods-06-08.json"
+  ],
+  "notreadyasync": [
+    "methods-06-02.json"
+  ],
+  "notyetrevealed": [
+    "methods-07-16.json"
+  ],
+  "noviceof": [
+    "methods-04-00.json"
+  ],
+  "now": [
+    "methods-04-04.json",
+    "methods-04-07.json",
+    "methods-07-02.json",
+    "methods-07-18.json"
+  ]
+}

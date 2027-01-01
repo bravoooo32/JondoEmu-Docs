@@ -1,0 +1,67 @@
+{
+  "thelegsmoveasync": [
+    "methods-06-04.json"
+  ],
+  "themeof": [
+    "methods-07-09.json"
+  ],
+  "themeofmap": [
+    "methods-07-12.json"
+  ],
+  "themeofroom": [
+    "methods-07-09.json"
+  ],
+  "themesatlevel": [
+    "methods-07-07.json"
+  ],
+  "themesfor": [
+    "methods-07-09.json"
+  ],
+  "theopeningspellsasync": [
+    "methods-06-04.json"
+  ],
+  "therowisthecasters": [
+    "methods-07-05.json"
+  ],
+  "thescene": [
+    "methods-07-05.json"
+  ],
+  "thesummonerhimself": [
+    "methods-07-05.json"
+  ],
+  "thin": [
+    "methods-07-01.json",
+    "methods-07-19.json"
+  ],
+  "thirdof": [
+    "methods-07-01.json"
+  ],
+  "threat": [
+    "methods-07-13.json"
+  ],
+  "threatof": [
+    "methods-07-13.json"
+  ],
+  "threats": [
+    "methods-07-14.json"
+  ],
+  "throughportals": [
+    "methods-07-14.json"
+  ],
+  "throughtheportalsasync": [
+    "methods-06-05.json"
+  ],
+  "throw": [
+    "methods-04-02.json",
+    "methods-09-01.json"
+  ],
+  "throwasync": [
+    "methods-06-07.json"
+  ],
+  "throwifautonomouspartypriority": [
+    "methods-00-00.json"
+  ],
+  "throwoutasync": [
+    "methods-04-08.json"
+  ]
+}

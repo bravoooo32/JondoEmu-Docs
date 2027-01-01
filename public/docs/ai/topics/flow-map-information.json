@@ -1,0 +1,317 @@
+{
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "kind": "mechanism",
+  "record": {
+    "id": "flow-map-information",
+    "title": {
+      "fr": "Chargement de carte et visibilité",
+      "en": "Map loading and visibility",
+      "es": "Carga y visibilidad del mapa"
+    },
+    "summary": {
+      "fr": "De la demande réseau à la carte, aux acteurs et aux hooks d’arrivée.",
+      "en": "From request to map, actors and arrival hooks.",
+      "es": "De la petición al mapa, actores y hooks de llegada."
+    },
+    "keywords": {
+      "fr": [
+        "carte",
+        "map",
+        "acteur",
+        "visibilité",
+        "chargement",
+        "pnj",
+        "map information",
+        "cartes",
+        "acteurs"
+      ],
+      "en": [
+        "map",
+        "actor",
+        "visibility",
+        "loading",
+        "npc"
+      ],
+      "es": [
+        "mapa",
+        "actor",
+        "visibilidad",
+        "carga",
+        "pnj"
+      ]
+    },
+    "steps": [
+      {
+        "id": "dispatch",
+        "evidence": [
+          {
+            "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+            "line": 597,
+            "anchor": "or Game.MapInformationRequest or Game.FightPingsRequest"
+          },
+          {
+            "path": "Jondo.Unity.Server/Network/GameEntryService.cs",
+            "line": 149,
+            "anchor": "case MapInformationRequest map:"
+          },
+          {
+            "path": "Jondo.Unity.Server/Network/GameEntryBackend.cs",
+            "line": 200,
+            "anchor": "public async Task SendMapInformationAsync"
+          }
+        ],
+        "text": {
+          "fr": "GameNodeProxy transmet au GameEntryService. Celui-ci privilégie la préparation de combat; une autre mapId est soit obsolète, soit une vue voisine autorisée, sinon fermeture. Pour la carte courante il termine la vue voisine et exige que la session soit debout sur la carte et que le personnage existe. Le backend applique UpdateMapMutationAsync avant le service.",
+          "en": "GameNodeProxy forwards to GameEntryService. Fight preparation has priority; a different mapId is stale, an authorized neighbour view, or closes. On the current map it ends neighbour view and requires a standing session and existing character. Backend applies UpdateMapMutationAsync before the service.",
+          "es": "GameNodeProxy reenvía a GameEntryService. Prioridad preparación de combate; otro mapId es obsoleto, vecino autorizado o cierre. En mapa actual termina vista vecina y requiere sesión en mapa y personaje existente. Backend aplica UpdateMapMutationAsync antes del servicio."
+        }
+      },
+      {
+        "id": "snapshot",
+        "evidence": [
+          {
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 42,
+            "anchor": "internal async Task SendAsync(GameSession session, DbCharacter character)"
+          },
+          {
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 92,
+            "anchor": "internal MapComplementaryInformationEvent Snapshot"
+          },
+          {
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 115,
+            "anchor": "public IReadOnlyList<ActorPositionInformation> Actors"
+          }
+        ],
+        "text": {
+          "fr": "MapInformationService pousse le contexte de session, ferme les fenêtres, restaure le rêve, prépare anomalie, envoie les marqueurs avant les acteurs et le nombre de combats après. Snapshot collecte acteurs, sous-zone, obstacles, maisons, interactifs, états, combats et cas spécifique. LiveSource inclut le joueur, les autres joueurs du même scope, compagnons et acteurs visibles (dont monstres et PNJ).",
+          "en": "MapInformationService pushes session context, closes windows, restores dream, prepares anomaly, sends marks before actors and fight count after. Snapshot collects actors, subarea, obstacles, houses, interactives, states, fights and specific case. LiveSource includes player, same-scope players, companions and visible actors including monsters and NPCs.",
+          "es": "MapInformationService activa contexto de sesión, cierra ventanas, restaura sueño, prepara anomalía, envía marcas antes de actores y número de combates después. Snapshot reúne actores, subzona, obstáculos, casas, interactivos, estados, combates y caso específico. LiveSource incluye jugador, otros del ámbito, compañeros y actores visibles incluidos monstruos y PNJ."
+        }
+      },
+      {
+        "id": "transport",
+        "evidence": [
+          {
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 31,
+            "anchor": "internal async Task SendAsync"
+          },
+          {
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 59,
+            "anchor": "private async Task ShowTheRestAsync"
+          },
+          {
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 70,
+            "anchor": "if (!StillSending(session, sending)"
+          }
+        ],
+        "text": {
+          "fr": "En mode normal, envoi du snapshot entier. Si DrawsNeighbours et plus d’un acteur, envoi du personnage puis lots asynchrones. Chaque lot relit Actors, vérifie génération, carte et présence; une erreur est journalisée et OwnActorsEnd est appelé en finally.",
+          "en": "Normal mode sends the full snapshot. If DrawsNeighbours and more than one actor, sends the owner then asynchronous batches. Each batch rereads Actors and checks generation, map and presence; errors are logged and OwnActorsEnd runs in finally.",
+          "es": "Modo normal envía snapshot completo. Si DrawsNeighbours y más de un actor, envía dueño y lotes asíncronos. Cada lote relee Actors y comprueba generación, mapa y presencia; errores registrados y OwnActorsEnd en finally."
+        }
+      },
+      {
+        "id": "hooks",
+        "evidence": [
+          {
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 63,
+            "anchor": "await QuestStateService.FlushProgressAsync(session)"
+          },
+          {
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 77,
+            "anchor": "if (await backend.EnterQuestMapAsync"
+          },
+          {
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 103,
+            "anchor": "internal async Task RefreshActorsAsync"
+          },
+          {
+            "path": "Jondo.Unity.Server/Network/MapInformationService.cs",
+            "line": 88,
+            "anchor": "await backend.StartEntryFightAsync(session)"
+          }
+        ],
+        "text": {
+          "fr": "Après mobilier éventuel et AreaFightModifierUpdateEvent, flush de progression de quête, restauration des affichages, puis entrée de quête; si visibilité PNJ modifiée, RefreshActorsAsync renvoie acteurs et modificateur sans rejouer les hooks. Le combat d’entrée démarre après objectifs de carte, puis succès/conquête et autres restaurations.",
+          "en": "After optional furniture and AreaFightModifierUpdateEvent, quest progress flush, display restoration, then quest arrival; if NPC visibility changed, RefreshActorsAsync resends actors and modifier without replaying hooks. Entry fight starts after map objectives, followed by achievements/conquest and other restoration.",
+          "es": "Tras mobiliario eventual y AreaFightModifierUpdateEvent, vacía progreso de misión, restaura pantallas y registra llegada; si cambia visibilidad PNJ, RefreshActorsAsync reenvía actores y modificador sin repetir hooks. Combate de entrada después de objetivos del mapa, luego logros/conquista y otras restauraciones."
+        }
+      }
+    ],
+    "data": [
+      "session.MapId",
+      "MapManager.GetMapInfo",
+      "MapAudienceScope",
+      "Npcs.Of"
+    ],
+    "tables": [],
+    "messages": [
+      "MapInformationRequest",
+      "ContextReadyRequest",
+      "MapComplementaryInformationEvent",
+      "GameRolePlayShowActorsEvent",
+      "AreaFightModifierUpdateEvent"
+    ],
+    "protocolMappings": {
+      "MapInformationRequest": [
+        {
+          "profile": "3.6.10.10",
+          "wire": "jrh",
+          "kind": "request",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json",
+          "line": 1471
+        },
+        {
+          "profile": "3.8.1.2",
+          "wire": "jro",
+          "kind": "request",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json",
+          "line": 1520
+        },
+        {
+          "profile": "3.8.2.5",
+          "wire": "jsq",
+          "kind": "request",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json",
+          "line": 1475
+        }
+      ],
+      "ContextReadyRequest": [
+        {
+          "profile": "3.6.10.10",
+          "wire": "kmv",
+          "kind": "request",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json",
+          "line": 3327
+        },
+        {
+          "profile": "3.8.1.2",
+          "wire": "kok",
+          "kind": "request",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json",
+          "line": 3376
+        },
+        {
+          "profile": "3.8.2.5",
+          "wire": "kpx",
+          "kind": "request",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json",
+          "line": 3331
+        }
+      ],
+      "MapComplementaryInformationEvent": [
+        {
+          "profile": "3.6.10.10",
+          "wire": "jss",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json",
+          "line": 1623
+        },
+        {
+          "profile": "3.8.1.2",
+          "wire": "jti",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json",
+          "line": 1672
+        },
+        {
+          "profile": "3.8.2.5",
+          "wire": "jrj",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json",
+          "line": 1627
+        }
+      ],
+      "GameRolePlayShowActorsEvent": [
+        {
+          "profile": "3.6.10.10",
+          "wire": "jsn",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json",
+          "line": 1603
+        },
+        {
+          "profile": "3.8.1.2",
+          "wire": "jst",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json",
+          "line": 1652
+        },
+        {
+          "profile": "3.8.2.5",
+          "wire": "jsh",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json",
+          "line": 1607
+        }
+      ],
+      "AreaFightModifierUpdateEvent": [
+        {
+          "profile": "3.6.10.10",
+          "wire": "lva",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json",
+          "line": 5808
+        },
+        {
+          "profile": "3.8.1.2",
+          "wire": "lwm",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json",
+          "line": 5731
+        },
+        {
+          "profile": "3.8.2.5",
+          "wire": "lyh",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json",
+          "line": 5762
+        }
+      ]
+    },
+    "tests": [
+      {
+        "path": "Jondo.Unity.Server.Tests/MapInformationServiceTests.cs",
+        "line": 19,
+        "anchor": "Map_reply_preserves_all_hooks_and_furniture_placement_under_the_owners_existing_turn"
+      },
+      {
+        "path": "Jondo.Unity.Server.Tests/MapInformationServiceTests.cs",
+        "line": 43,
+        "anchor": "Quest_arrival_that_changes_visible_npcs_replays_actors_once_after_quest_objectives"
+      },
+      {
+        "path": "Jondo.Unity.Server.Tests/MapInformationServiceTests.cs",
+        "line": 124,
+        "anchor": "Shared_service_keeps_two_owners_isolated_across_an_await"
+      }
+    ],
+    "risks": {
+      "fr": "Ne pas rejouer les hooks lors d’un simple refresh; respecter ordre des marqueurs et acteur propriétaire, frontières d’instances et annulation des lots.",
+      "en": "Do not replay arrival hooks on a refresh; retain marks/owner ordering, instance boundaries and batch cancellation.",
+      "es": "No repetir hooks de llegada en un refresco; conservar orden de marcas/dueño, ámbito de instancia y cancelación de lotes."
+    },
+    "limitations": {
+      "fr": "Ce parcours traite la réponse de carte courante; déplacement, téléportation et combat ne sont pas détaillés. Tables indirectes des sources d’acteurs non exhaustives.",
+      "en": "This covers the current-map response; movement, teleport and combat are not detailed. Indirect actor-source tables are not exhaustive.",
+      "es": "Cubre respuesta del mapa actual; movimiento, teletransporte y combate no detallados. Tablas indirectas de actores no exhaustivas."
+    },
+    "related": [
+      "flow-monster-spawn",
+      "debug-world",
+      "flow-quest-progress",
+      "diag-npc-visibility"
+    ],
+    "status": "source-reviewed-static",
+    "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5"
+  }
+}

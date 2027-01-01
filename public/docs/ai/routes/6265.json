@@ -1,0 +1,142 @@
+{
+  "beaten": [
+    "methods-04-01.json"
+  ],
+  "beatenasync": [
+    "methods-07-07.json",
+    "methods-07-08.json"
+  ],
+  "beats": [
+    "methods-07-02.json"
+  ],
+  "become": [
+    "methods-04-00.json",
+    "methods-06-08.json",
+    "methods-07-15.json"
+  ],
+  "becomeasync": [
+    "methods-07-11.json"
+  ],
+  "becomevulnerableasync": [
+    "methods-06-02.json"
+  ],
+  "beforemaploaded": [
+    "methods-06-00.json"
+  ],
+  "beforetalkingto": [
+    "methods-06-09.json"
+  ],
+  "befriend": [
+    "methods-07-01.json"
+  ],
+  "began": [
+    "methods-04-07.json"
+  ],
+  "begin": [
+    "methods-03-00.json",
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-07-06.json",
+    "methods-07-13.json",
+    "methods-07-19.json",
+    "methods-15-00.json"
+  ],
+  "beginafterplacement": [
+    "methods-04-02.json"
+  ],
+  "beginasync": [
+    "methods-00-00.json",
+    "methods-04-02.json",
+    "methods-04-05.json"
+  ],
+  "beginat": [
+    "methods-04-08.json"
+  ],
+  "beginerdnasylending": [
+    "methods-06-03.json"
+  ],
+  "beginmarketvisit": [
+    "methods-00-00.json"
+  ],
+  "beginplayerbotactivity": [
+    "methods-00-00.json"
+  ],
+  "behind": [
+    "methods-04-07.json"
+  ],
+  "behindinitsmelee": [
+    "methods-07-05.json"
+  ],
+  "behindotherwork": [
+    "methods-06-08.json"
+  ],
+  "belongsto": [
+    "methods-07-16.json"
+  ],
+  "belongstothefight": [
+    "methods-09-03.json"
+  ],
+  "belowminimumlevel": [
+    "methods-09-00.json"
+  ],
+  "benchasync": [
+    "methods-04-09.json"
+  ],
+  "benchof": [
+    "methods-04-09.json"
+  ],
+  "benchon": [
+    "methods-00-00.json"
+  ],
+  "beside": [
+    "methods-04-04.json",
+    "methods-04-05.json"
+  ],
+  "besidecells": [
+    "methods-07-08.json"
+  ],
+  "besidetheboss": [
+    "methods-07-04.json"
+  ],
+  "best": [
+    "methods-00-00.json",
+    "methods-06-02.json"
+  ],
+  "bestcast": [
+    "methods-04-02.json"
+  ],
+  "bestdreamof": [
+    "methods-07-11.json"
+  ],
+  "bestiaryof": [
+    "methods-06-02.json"
+  ],
+  "bestleague": [
+    "methods-07-00.json"
+  ],
+  "bestperspell": [
+    "methods-07-13.json"
+  ],
+  "bestraidscore": [
+    "methods-07-09.json"
+  ],
+  "bestscores": [
+    "methods-07-08.json"
+  ],
+  "better": [
+    "methods-04-06.json",
+    "methods-06-10.json",
+    "methods-07-14.json"
+  ],
+  "betterstand": [
+    "methods-04-02.json"
+  ],
+  "between": [
+    "methods-04-01.json",
+    "methods-04-02.json",
+    "methods-07-01.json"
+  ],
+  "beyondscenery": [
+    "methods-04-05.json"
+  ]
+}

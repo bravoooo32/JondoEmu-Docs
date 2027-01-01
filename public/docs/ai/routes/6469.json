@@ -1,0 +1,228 @@
+{
+  "diagnosticscenario": [
+    "methods-09-01.json"
+  ],
+  "dialasync": [
+    "methods-00-00.json",
+    "methods-00-01.json",
+    "methods-04-00.json"
+  ],
+  "dialoguedebugasync": [
+    "methods-06-02.json"
+  ],
+  "dialoguedebugblocker": [
+    "methods-06-08.json"
+  ],
+  "dialoguefor": [
+    "methods-07-07.json"
+  ],
+  "dialoguenow": [
+    "methods-09-01.json"
+  ],
+  "dialoguepayment": [
+    "methods-06-08.json"
+  ],
+  "diamond": [
+    "methods-06-03.json"
+  ],
+  "dice": [
+    "methods-04-02.json"
+  ],
+  "diceof": [
+    "methods-07-04.json"
+  ],
+  "die": [
+    "methods-07-06.json"
+  ],
+  "dieasync": [
+    "methods-06-08.json"
+  ],
+  "died": [
+    "methods-04-02.json"
+  ],
+  "diedasync": [
+    "methods-06-01.json"
+  ],
+  "difference": [
+    "methods-08-00.json"
+  ],
+  "differsfrom": [
+    "methods-15-00.json"
+  ],
+  "dig": [
+    "methods-07-19.json"
+  ],
+  "digasync": [
+    "methods-06-09.json"
+  ],
+  "digest": [
+    "methods-07-17.json"
+  ],
+  "dimensionof": [
+    "methods-07-18.json"
+  ],
+  "diplomashop": [
+    "methods-07-15.json"
+  ],
+  "direction": [
+    "methods-04-05.json"
+  ],
+  "directoryasync": [
+    "methods-04-01.json",
+    "methods-06-00.json"
+  ],
+  "directoryentryof": [
+    "methods-06-06.json"
+  ],
+  "directoryopenedasync": [
+    "methods-06-00.json"
+  ],
+  "disablegaugeasync": [
+    "methods-06-01.json"
+  ],
+  "disband": [
+    "methods-07-12.json"
+  ],
+  "disbandcompanionpartyasync": [
+    "methods-06-08.json"
+  ],
+  "discard": [
+    "methods-07-02.json"
+  ],
+  "discardall": [
+    "methods-07-02.json"
+  ],
+  "discardasync": [
+    "methods-06-08.json"
+  ],
+  "disconnect": [
+    "methods-00-00.json",
+    "methods-00-01.json",
+    "methods-13-00.json"
+  ],
+  "disconnectedasync": [
+    "methods-06-00.json",
+    "methods-06-07.json",
+    "methods-06-08.json"
+  ],
+  "discover": [
+    "methods-07-19.json",
+    "methods-08-00.json"
+  ],
+  "discoverzaap": [
+    "methods-08-00.json"
+  ],
+  "disguiselook": [
+    "methods-07-17.json"
+  ],
+  "disipalainvisibilidadasync": [
+    "methods-06-04.json"
+  ],
+  "dismiss": [
+    "methods-00-01.json"
+  ],
+  "dismissasync": [
+    "methods-04-00.json"
+  ],
+  "dismisssummonsasync": [
+    "methods-06-04.json"
+  ],
+  "dismountasync": [
+    "methods-04-06.json"
+  ],
+  "disparadores": [
+    "methods-07-18.json"
+  ],
+  "disparadoresqueespera": [
+    "methods-06-04.json"
+  ],
+  "dispararasync": [
+    "methods-06-04.json"
+  ],
+  "dispararlosdelgolpeasync": [
+    "methods-06-04.json"
+  ],
+  "dispararlosdeunamuerteasync": [
+    "methods-06-04.json"
+  ],
+  "dispararlosglifosasync": [
+    "methods-06-04.json"
+  ],
+  "dispatchasync": [
+    "methods-04-03.json",
+    "methods-06-02.json"
+  ],
+  "dispatchpacketasync": [
+    "methods-09-03.json"
+  ],
+  "dispatchtypedasync": [
+    "methods-09-03.json"
+  ],
+  "dispel": [
+    "methods-04-02.json"
+  ],
+  "dispellableof": [
+    "methods-07-18.json"
+  ],
+  "displacedasync": [
+    "methods-06-01.json"
+  ],
+  "displacement": [
+    "methods-09-01.json"
+  ],
+  "displacementcrossesportals": [
+    "methods-06-05.json"
+  ],
+  "displacementof": [
+    "methods-09-01.json"
+  ],
+  "dispose": [
+    "methods-00-00.json",
+    "methods-00-01.json",
+    "methods-03-00.json",
+    "methods-04-00.json",
+    "methods-04-05.json",
+    "methods-07-13.json",
+    "methods-08-00.json",
+    "methods-09-00.json",
+    "methods-09-01.json",
+    "methods-09-03.json",
+    "methods-12-00.json"
+  ],
+  "disposeasync": [
+    "methods-07-03.json",
+    "methods-15-00.json"
+  ],
+  "dissociateasync": [
+    "methods-04-05.json"
+  ],
+  "dissolve": [
+    "methods-04-03.json",
+    "methods-07-00.json",
+    "methods-07-09.json",
+    "methods-07-15.json"
+  ],
+  "dissolveempty": [
+    "methods-07-09.json"
+  ],
+  "dissolveifaloneasync": [
+    "methods-06-08.json"
+  ],
+  "distance": [
+    "methods-04-05.json",
+    "methods-07-08.json"
+  ],
+  "distributeasync": [
+    "methods-06-08.json"
+  ],
+  "diverse": [
+    "methods-00-00.json"
+  ],
+  "divorce": [
+    "methods-07-12.json"
+  ],
+  "divorceasync": [
+    "methods-04-05.json",
+    "methods-06-01.json"
+  ]
+}

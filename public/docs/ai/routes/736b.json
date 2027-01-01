@@ -1,0 +1,50 @@
+{
+  "skillinstanceof": [
+    "methods-07-10.json"
+  ],
+  "skillof": [
+    "methods-07-08.json",
+    "methods-07-10.json",
+    "methods-07-17.json"
+  ],
+  "skillsin": [
+    "methods-04-04.json"
+  ],
+  "skillsof": [
+    "methods-04-04.json"
+  ],
+  "skilluid": [
+    "methods-04-03.json",
+    "methods-04-04.json"
+  ],
+  "skinasync": [
+    "methods-06-02.json"
+  ],
+  "skinfor": [
+    "methods-07-01.json",
+    "methods-07-09.json"
+  ],
+  "skinof": [
+    "methods-04-04.json",
+    "methods-04-05.json",
+    "methods-07-06.json"
+  ],
+  "skinofsymbol": [
+    "methods-07-00.json"
+  ],
+  "skinsof": [
+    "methods-07-03.json"
+  ],
+  "skipdependency": [
+    "methods-08-00.json"
+  ],
+  "skipfield": [
+    "methods-09-05.json"
+  ],
+  "skipto": [
+    "methods-07-04.json"
+  ],
+  "skiptoasync": [
+    "methods-06-03.json"
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "craft": [
+    "methods-04-01.json",
+    "methods-07-10.json"
+  ],
+  "craftallowed": [
+    "methods-06-09.json"
+  ],
+  "craftasync": [
+    "methods-04-01.json",
+    "methods-06-09.json"
+  ],
+  "craftbatch": [
+    "methods-07-10.json"
+  ],
+  "craftcoefficient": [
+    "methods-07-10.json"
+  ],
+  "crafteachasync": [
+    "methods-00-00.json"
+  ],
+  "crafted": [
+    "methods-09-06.json"
+  ],
+  "craftedasync": [
+    "methods-04-07.json"
+  ],
+  "crafterby": [
+    "methods-04-01.json"
+  ],
+  "craftexperience": [
+    "methods-04-04.json"
+  ],
+  "craftoneasync": [
+    "methods-04-01.json"
+  ],
+  "crate": [
+    "methods-07-11.json"
+  ],
+  "crear": [
+    "methods-07-04.json"
+  ],
+  "crearcuenta": [
+    "methods-09-01.json"
+  ],
+  "create": [
+    "methods-04-03.json",
+    "methods-04-05.json",
+    "methods-04-07.json",
+    "methods-04-09.json",
+    "methods-07-00.json",
+    "methods-07-01.json",
+    "methods-07-02.json",
+    "methods-07-03.json",
+    "methods-07-06.json",
+    "methods-07-09.json",
+    "methods-07-10.json",
+    "methods-07-11.json",
+    "methods-07-15.json"
+  ],
+  "createasync": [
+    "methods-04-00.json",
+    "methods-04-03.json",
+    "methods-06-00.json",
+    "methods-06-01.json",
+    "methods-06-06.json",
+    "methods-06-07.json",
+    "methods-06-08.json"
+  ],
+  "createbeforemigration": [
+    "methods-07-03.json"
+  ],
+  "createbid": [
+    "methods-07-01.json"
+  ],
+  "createcart": [
+    "methods-07-17.json"
+  ],
+  "createcartasync": [
+    "methods-09-06.json"
+  ],
+  "createcharacter": [
+    "methods-07-03.json",
+    "methods-08-00.json"
+  ],
+  "created": [
+    "methods-09-04.json"
+  ],
+  "createfor": [
+    "methods-04-05.json"
+  ],
+  "createfromcommandasync": [
+    "methods-06-06.json"
+  ],
+  "createhitbox": [
+    "methods-09-01.json"
+  ],
+  "createmanifest": [
+    "methods-09-01.json"
+  ],
+  "createmod": [
+    "methods-08-00.json"
+  ],
+  "createoutfitasync": [
+    "methods-06-00.json"
+  ],
+  "createrank": [
+    "methods-07-00.json",
+    "methods-07-09.json"
+  ],
+  "createrankasync": [
+    "methods-06-00.json",
+    "methods-06-06.json"
+  ],
+  "creation": [
+    "methods-00-01.json",
+    "methods-04-00.json"
+  ],
+  "creationcolors": [
+    "methods-07-02.json"
+  ],
+  "creatornamesfor": [
+    "methods-07-18.json"
+  ],
+  "creatureappearance": [
+    "methods-06-05.json"
+  ],
+  "credit": [
+    "methods-04-00.json",
+    "methods-07-01.json",
+    "methods-07-07.json",
+    "methods-07-10.json"
+  ],
+  "creditandsave": [
+    "methods-09-00.json"
+  ],
+  "creditdefeatasync": [
+    "methods-06-08.json"
+  ],
+  "creditkamas": [
+    "methods-07-01.json"
+  ],
+  "creditkillsasync": [
+    "methods-06-08.json"
+  ],
+  "creditmember": [
+    "methods-07-07.json"
+  ],
+  "credits": [
+    "methods-07-18.json"
+  ],
+  "creditsaltasync": [
+    "methods-07-08.json"
+  ],
+  "criterionbindstowinner": [
+    "methods-06-05.json"
+  ],
+  "criterionholds": [
+    "methods-06-08.json",
+    "methods-06-09.json"
+  ],
+  "criterionholdsasync": [
+    "methods-06-07.json"
+  ],
+  "criterionside": [
+    "methods-07-00.json"
+  ],
+  "critical": [
+    "methods-07-18.json"
+  ],
+  "criticalhitasync": [
+    "methods-06-04.json"
+  ],
+  "criticalrowsof": [
+    "methods-04-01.json"
+  ],
+  "criticos": [
+    "methods-07-18.json"
+  ],
+  "cropchangedasync": [
+    "methods-07-03.json"
+  ],
+  "cross": [
+    "methods-07-07.json"
+  ],
+  "crossasync": [
+    "methods-04-08.json",
+    "methods-06-02.json"
+  ],
+  "crossed": [
+    "methods-04-07.json"
+  ],
+  "crossesclosedgate": [
+    "methods-06-10.json"
+  ],
+  "crossportal": [
+    "methods-07-13.json"
+  ],
+  "crossportalasync": [
+    "methods-06-05.json"
+  ],
+  "crossstacking": [
+    "methods-09-01.json"
+  ],
+  "crossthethresholdasync": [
+    "methods-06-04.json"
+  ],
+  "crossunmovable": [
+    "methods-09-01.json"
+  ],
+  "crush": [
+    "methods-04-01.json"
+  ],
+  "crushasync": [
+    "methods-04-07.json"
+  ],
+  "crushed": [
+    "methods-04-07.json"
+  ],
+  "crystal": [
+    "methods-09-05.json"
+  ],
+  "crystalhours": [
+    "methods-06-08.json"
+  ],
+  "crystaluid": [
+    "methods-09-05.json"
+  ],
+  "crystalwindowasync": [
+    "methods-06-08.json"
+  ]
+}

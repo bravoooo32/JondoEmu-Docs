@@ -1,0 +1,184 @@
+{
+  "poblar": [
+    "methods-07-04.json"
+  ],
+  "podium": [
+    "methods-07-11.json"
+  ],
+  "pods": [
+    "methods-04-04.json"
+  ],
+  "podsbeforestrength": [
+    "methods-09-01.json"
+  ],
+  "podsof": [
+    "methods-04-06.json",
+    "methods-06-09.json"
+  ],
+  "point": [
+    "methods-04-05.json"
+  ],
+  "pointasync": [
+    "methods-07-14.json",
+    "methods-09-06.json"
+  ],
+  "pointat": [
+    "methods-06-02.json"
+  ],
+  "points": [
+    "methods-04-06.json",
+    "methods-07-00.json",
+    "methods-09-01.json",
+    "methods-09-04.json"
+  ],
+  "pointsasync": [
+    "methods-06-08.json"
+  ],
+  "pointsdodged": [
+    "methods-09-01.json"
+  ],
+  "pointsof": [
+    "methods-07-00.json"
+  ],
+  "pointsofelement": [
+    "methods-07-05.json"
+  ],
+  "policyfor": [
+    "methods-07-02.json"
+  ],
+  "poner": [
+    "methods-07-14.json"
+  ],
+  "ponerdelsueno": [
+    "methods-07-14.json"
+  ],
+  "pool": [
+    "methods-06-06.json",
+    "methods-07-11.json",
+    "methods-09-03.json"
+  ],
+  "poolat": [
+    "methods-07-10.json"
+  ],
+  "poolof": [
+    "methods-07-07.json",
+    "methods-07-12.json"
+  ],
+  "poolquestitemsasync": [
+    "methods-07-02.json"
+  ],
+  "pools": [
+    "methods-04-07.json"
+  ],
+  "populate": [
+    "methods-07-08.json",
+    "methods-07-09.json"
+  ],
+  "populateasync": [
+    "methods-04-01.json"
+  ],
+  "populatemapmobs": [
+    "methods-07-03.json"
+  ],
+  "populatemonstersfromjson": [
+    "methods-07-04.json"
+  ],
+  "populationloopasync": [
+    "methods-00-01.json"
+  ],
+  "popupasync": [
+    "methods-06-08.json"
+  ],
+  "porprioridadhoraria": [
+    "methods-06-04.json"
+  ],
+  "portal": [
+    "methods-09-01.json",
+    "methods-09-04.json"
+  ],
+  "portalcatches": [
+    "methods-06-05.json"
+  ],
+  "portalof": [
+    "methods-09-02.json"
+  ],
+  "portalpromise": [
+    "methods-07-13.json"
+  ],
+  "portalsatturnstartasync": [
+    "methods-06-05.json"
+  ],
+  "portalsof": [
+    "methods-07-08.json"
+  ],
+  "portalsofthedeadasync": [
+    "methods-06-05.json"
+  ],
+  "portalstate": [
+    "methods-09-01.json"
+  ],
+  "portalstops": [
+    "methods-07-05.json"
+  ],
+  "portraitlook": [
+    "methods-08-00.json"
+  ],
+  "portsforclient": [
+    "methods-15-00.json"
+  ],
+  "portsof": [
+    "methods-09-01.json"
+  ],
+  "pose": [
+    "methods-07-06.json"
+  ],
+  "position": [
+    "methods-06-08.json",
+    "methods-09-01.json",
+    "methods-09-06.json"
+  ],
+  "positionof": [
+    "methods-04-04.json",
+    "methods-07-08.json",
+    "methods-07-19.json"
+  ],
+  "positionsasync": [
+    "methods-06-02.json"
+  ],
+  "positive": [
+    "methods-09-00.json",
+    "methods-09-05.json"
+  ],
+  "positiveids": [
+    "methods-07-14.json"
+  ],
+  "postasync": [
+    "methods-06-07.json"
+  ],
+  "postnews": [
+    "methods-04-01.json"
+  ],
+  "potenciadelinvocado": [
+    "methods-07-18.json"
+  ],
+  "potionodds": [
+    "methods-04-07.json"
+  ],
+  "potionof": [
+    "methods-04-07.json"
+  ],
+  "potof": [
+    "methods-07-00.json"
+  ],
+  "pour": [
+    "methods-06-01.json"
+  ],
+  "powerof": [
+    "methods-04-01.json",
+    "methods-07-11.json",
+    "methods-07-17.json"
+  ],
+  "powerofwornpet": [
+    "methods-07-11.json"
+  ]
+}

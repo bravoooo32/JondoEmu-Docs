@@ -1,0 +1,361 @@
+{
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "kind": "mechanism",
+  "record": {
+    "id": "flow-monster-spawn",
+    "title": {
+      "fr": "Génération et repeuplement des monstres",
+      "en": "Monster generation and replenishment",
+      "es": "Generación y reposición de monstruos"
+    },
+    "summary": {
+      "fr": "De la sous-zone aux groupes visibles, puis au remplacement après victoire.",
+      "en": "From subarea data to visible groups and replacement after victory.",
+      "es": "De la subzona a los grupos visibles y su reposición tras la victoria."
+    },
+    "keywords": {
+      "fr": [
+        "monstre",
+        "astrub",
+        "spawn",
+        "groupe",
+        "sous-zone",
+        "respawn",
+        "apparition",
+        "mapmob",
+        "monstres",
+        "groupes"
+      ],
+      "en": [
+        "monster",
+        "spawn",
+        "subarea",
+        "respawn",
+        "group",
+        "astrub"
+      ],
+      "es": [
+        "monstruo",
+        "subzona",
+        "grupo",
+        "aparición",
+        "reaparición",
+        "astrub"
+      ]
+    },
+    "steps": [
+      {
+        "id": "startup",
+        "evidence": [
+          {
+            "path": "Jondo.Unity.Server/Program.cs",
+            "line": 164,
+            "anchor": "Managers.MobSpawnManager.InitializeAndSpawnAll(cells)"
+          },
+          {
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 709,
+            "anchor": "EnsureMobsSeeded(worldConnection, cells)"
+          },
+          {
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1163,
+            "anchor": "private static void EnsureMobsSeeded"
+          },
+          {
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1297,
+            "anchor": "private static HashSet<int> SubareasWithoutGroups"
+          }
+        ],
+        "text": {
+          "fr": "Au démarrage, DatabaseManager.EnsureMobsSeeded contrôle MapMobs. Si des groupes existent, seules les sous-zones avec roster et aucune ligne de groupe sont complétées. Sinon, si Monsters est vide, import des trois JSON du dossier Paths.DataDir (repli dofus3_data). Les exceptions d’import annulent la transaction et sont journalisées.",
+          "en": "At startup DatabaseManager.EnsureMobsSeeded checks MapMobs. Existing groups trigger filling only roster-bearing subareas with no group row. Otherwise, when Monsters is empty, the three JSON files are imported from Paths.DataDir (dofus3_data fallback). Import exceptions roll back and are logged.",
+          "es": "Al iniciar, DatabaseManager.EnsureMobsSeeded comprueba MapMobs. Si hay grupos, solo completa subzonas con lista propia y ninguna fila de grupo. Si no, cuando Monsters está vacía, importa los tres JSON de Paths.DataDir (alternativa dofus3_data). Los errores de importación revierten la transacción y se registran."
+        }
+      },
+      {
+        "id": "seed",
+        "evidence": [
+          {
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1314,
+            "anchor": "private static void PopulateMapMobs"
+          },
+          {
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1410,
+            "anchor": "MobSpawnManager.RoamingRoster(allowedMonsters, monsters)"
+          },
+          {
+            "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+            "line": 1396,
+            "anchor": "INSERT INTO MapMobs (MapId, MobId, CellId, MembersJson)"
+          }
+        ],
+        "text": {
+          "fr": "PopulateMapMobs joint MapSubareas à Subareas.Monsters en mémoire, charge les grades de Monsters, élimine les candidats non itinérants et les boss hors donjon ; tire 2–4 groupes de 1–8 membres, une cellule intérieure praticable et un grade indexé à zéro. Écrit MapMobs en transaction avec identifiants négatifs. Aucun groupe si roster absent.",
+          "en": "PopulateMapMobs joins MapSubareas to Subareas.Monsters in memory, loads Monsters grades, excludes non-roaming candidates and bosses outside their dungeon; draws 2–4 groups of 1–8 members, an inner walkable cell and a zero-based grade. Inserts MapMobs transactionally with negative IDs. An empty roster yields no group.",
+          "es": "PopulateMapMobs vincula MapSubareas con Subareas.Monsters en memoria, carga grados de Monsters, excluye candidatos no errantes y jefes fuera de su mazmorra; sortea 2–4 grupos de 1–8 miembros, celda interior transitable y grado indexado desde cero. Inserta MapMobs en transacción con IDs negativos. Sin lista no hay grupo."
+        }
+      },
+      {
+        "id": "load",
+        "evidence": [
+          {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 427,
+            "anchor": "internal static void InitializeAndSpawnAll"
+          },
+          {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 521,
+            "anchor": "var definitions = MapMob.Read(connection)"
+          },
+          {
+            "path": "Jondo.Unity.Server/Managers/MapMob.cs",
+            "line": 16,
+            "anchor": "internal static List<MapMob> Read"
+          },
+          {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 636,
+            "anchor": "ComposeDungeonRooms();"
+          },
+          {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 640,
+            "anchor": "AplicarLosEscritos(LoadWritten(WrittenFile), running: false)"
+          },
+          {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 646,
+            "anchor": "_asLoaded = _mapMobs.ToDictionary"
+          }
+        ],
+        "text": {
+          "fr": "InitializeAndSpawnAll initialise les cellules avant le peuplement, charge les templates, les flags et rosters, lit MapMob.Read. Écarte cartes interdites, membres de quête, boss déplacés et groupes vides; applique les règles rares, recherchés, Incarnam et aventure. Compose les salles de donjon, applique les placements écrits, mémorise _asLoaded, vide le cache _bySubArea et réserve les IDs.",
+          "en": "InitializeAndSpawnAll initializes cells before seeding, loads templates, flags and rosters, reads MapMob.Read. Excludes vetoed maps, quest-only members, stray bosses and empty groups; applies rare, wanted, Incarnam and adventure rules. Composes dungeon rooms, applies authored groups, saves _asLoaded, clears _bySubArea and reserves IDs.",
+          "es": "InitializeAndSpawnAll inicializa celdas antes de poblar, carga plantillas, flags y listas, lee MapMob.Read. Excluye mapas vetados, miembros de misión, jefes desplazados y grupos vacíos; aplica reglas raras, buscados, Incarnam y aventura. Compone salas, aplica grupos escritos, guarda _asLoaded, limpia _bySubArea y reserva IDs."
+        }
+      },
+      {
+        "id": "lazy",
+        "evidence": [
+          {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1523,
+            "anchor": "public static List<MobGroup> GetMobsForMap"
+          },
+          {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1773,
+            "anchor": "private static List<MobGroup> GenerateDynamicMobsForMap"
+          },
+          {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1607,
+            "anchor": "private static List<int> GetSpawnableMonsterIds"
+          },
+          {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1649,
+            "anchor": "private static MobGroup? BuildRandomGroup"
+          }
+        ],
+        "text": {
+          "fr": "GetMobsForMap sert les groupes mémorisés sous verrou et préserve les cartes vidées volontairement. Sinon GenerateDynamicMobsForMap exclut les vetos et havre-sacs, compose les salles de donjon séparément, puis récupère le pool des groupes des cartes de même sous-zone. QuestSpawn et Criterion sont exclus, QuestOnly refiltre le cache ; exception habitat Osatopia/Incarnam. BuildRandomGroup refuse pool/cellules vides et cellules déjà occupées.",
+          "en": "GetMobsForMap serves cached groups under lock and preserves intentionally cleared maps. Otherwise GenerateDynamicMobsForMap excludes vetoes and haven bags, composes dungeon rooms separately, then obtains the pool from groups on maps in the same subarea. QuestSpawn and Criterion are excluded and QuestOnly re-filters the cache; Osatopia/Incarnam habitat exception. BuildRandomGroup rejects empty pools/cells and occupied cells.",
+          "es": "GetMobsForMap sirve grupos en memoria bajo bloqueo y conserva mapas vaciados a propósito. Si no, GenerateDynamicMobsForMap excluye vetos y merkasakos, compone salas aparte y obtiene la lista de grupos de mapas de la misma subzona. Excluye QuestSpawn y Criterion y filtra la caché con QuestOnly; excepción hábitat Osatopia/Incarnam. BuildRandomGroup rechaza listas/celdas vacías y celdas ocupadas."
+        }
+      },
+      {
+        "id": "view",
+        "evidence": [
+          {
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 129,
+            "anchor": "foreach (var group in MobSpawnManager.GetMobsForMap"
+          },
+          {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 331,
+            "anchor": "public static bool SeenBy(GameSession session"
+          },
+          {
+            "path": "Jondo.Unity.Server/Network/MapActorMessages.cs",
+            "line": 84,
+            "anchor": "internal static ActorPositionInformation MonsterGroup(MobSpawnManager.MobGroup group, bool hardcore)"
+          },
+          {
+            "path": "Jondo.Unity.Server/Network/MapInformationMessages.cs",
+            "line": 92,
+            "anchor": "internal MapComplementaryInformationEvent Snapshot"
+          }
+        ],
+        "text": {
+          "fr": "LiveSource.Actors demande les groupes de session.MapId; seuls les groupes non vides, hors combat et SeenBy pour ce personnage sont projetés par MonsterGroup. Le premier membre est le chef; les alternatives modulaires et grades sont encodés dans l’acteur. Snapshot produit MapComplementaryInformationEvent ; en mode voisins, des lots GameRolePlayShowActorsEvent complètent la carte.",
+          "en": "LiveSource.Actors requests groups on session.MapId; only non-empty, non-fighting, viewer-visible (SeenBy) groups become MonsterGroup actors. First member is leader; modular alternatives and grades are encoded. Snapshot builds MapComplementaryInformationEvent; neighbour mode completes with GameRolePlayShowActorsEvent batches.",
+          "es": "LiveSource.Actors solicita grupos de session.MapId; solo grupos no vacíos, fuera de combate y visibles (SeenBy) se proyectan con MonsterGroup. El primer miembro es líder, se codifican alternativas modulares y grados. Snapshot crea MapComplementaryInformationEvent; el modo vecinos completa con lotes GameRolePlayShowActorsEvent."
+        }
+      },
+      {
+        "id": "respawn",
+        "evidence": [
+          {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 15206,
+            "anchor": "if (won && fight.Reglas.BorraElGrupoAlGanar && SettlesTheGroup(fight))"
+          },
+          {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1876,
+            "anchor": "public static MobGroup? RestoreWritten"
+          },
+          {
+            "path": "Jondo.Unity.Server/Managers/MobSpawnManager.cs",
+            "line": 1835,
+            "anchor": "public static MobGroup? RespawnOneGroup"
+          },
+          {
+            "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+            "line": 15235,
+            "anchor": "MobSpawnManager.RecomposeDungeonRoom(fight.RoleplayMapId)"
+          }
+        ],
+        "text": {
+          "fr": "Une victoire ne retire le groupe que si FightRules et SettlesTheGroup le permettent. Les cartes à nettoyer sont laissées vides temporairement; rêve, raid, retrait et gate peuvent empêcher le retour. Priorité au RestoreWritten, puis RecomposeDungeonRoom ou RespawnOneGroup, qui utilise le même pool et les cellules libres. Le remplacement peut être null.",
+          "en": "A victory removes its group only if FightRules and SettlesTheGroup allow it. Clear-map quests temporarily leave the map empty; dream, raid, retreat and gates can prevent respawn. Prefer RestoreWritten, then RecomposeDungeonRoom or RespawnOneGroup using the same pool and free cells. Replacement may be null.",
+          "es": "Una victoria elimina el grupo solo si FightRules y SettlesTheGroup lo permiten. Misiones de limpiar mapa lo dejan vacío temporalmente; sueño, raid, retirada y puertas pueden impedir volver. Prioridad RestoreWritten, después RecomposeDungeonRoom o RespawnOneGroup con lista y celdas libres. El reemplazo puede ser null."
+        }
+      }
+    ],
+    "data": [
+      "Paths.DataDir/monsters.json",
+      "Paths.DataDir/subareas.json",
+      "Paths.DataDir/maps_information.json",
+      "content/monsters/groups.json"
+    ],
+    "tables": [
+      "Monsters",
+      "Subareas",
+      "MapSubareas",
+      "MapMobs"
+    ],
+    "messages": [
+      "MapInformationRequest",
+      "MapComplementaryInformationEvent",
+      "GameRolePlayShowActorsEvent"
+    ],
+    "protocolMappings": {
+      "MapInformationRequest": [
+        {
+          "profile": "3.6.10.10",
+          "wire": "jrh",
+          "kind": "request",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json",
+          "line": 1471
+        },
+        {
+          "profile": "3.8.1.2",
+          "wire": "jro",
+          "kind": "request",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json",
+          "line": 1520
+        },
+        {
+          "profile": "3.8.2.5",
+          "wire": "jsq",
+          "kind": "request",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json",
+          "line": 1475
+        }
+      ],
+      "MapComplementaryInformationEvent": [
+        {
+          "profile": "3.6.10.10",
+          "wire": "jss",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json",
+          "line": 1623
+        },
+        {
+          "profile": "3.8.1.2",
+          "wire": "jti",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json",
+          "line": 1672
+        },
+        {
+          "profile": "3.8.2.5",
+          "wire": "jrj",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json",
+          "line": 1627
+        }
+      ],
+      "GameRolePlayShowActorsEvent": [
+        {
+          "profile": "3.6.10.10",
+          "wire": "jsn",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json",
+          "line": 1603
+        },
+        {
+          "profile": "3.8.1.2",
+          "wire": "jst",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json",
+          "line": 1652
+        },
+        {
+          "profile": "3.8.2.5",
+          "wire": "jsh",
+          "kind": "event",
+          "path": "Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json",
+          "line": 1607
+        }
+      ]
+    },
+    "tests": [
+      {
+        "path": "Jondo.Unity.Tests/World/SubareaGroupSeedTests.cs",
+        "line": 12,
+        "anchor": "Only_a_subarea_without_a_single_group_is_given_some"
+      },
+      {
+        "path": "Jondo.Unity.Tests/World/MonsterVetoTests.cs",
+        "line": 169,
+        "anchor": "A_replenished_group_never_draws_the_monsters_of_a_written_quest_group"
+      },
+      {
+        "path": "Jondo.Unity.Tests/World/MonsterVetoTests.cs",
+        "line": 312,
+        "anchor": "A_vetoed_map_stays_empty_however_many_times_it_is_asked"
+      },
+      {
+        "path": "Jondo.Unity.Tests/World/MonsterVetoTests.cs",
+        "line": 435,
+        "anchor": "The_seeded_groups_stand_on_walkable_cells"
+      }
+    ],
+    "risks": {
+      "fr": "Ne pas élargir le pool à une autre sous-zone; tester carte légitime, carte interdite, groupe de quête et victoire à plusieurs. Une modification du seed ne corrige pas automatiquement les données déjà persistées.",
+      "en": "Never widen pool to another subarea; test valid/vetoed maps, quest group and multi-player victory. A seed change does not automatically repair persisted data.",
+      "es": "No ampliar la lista a otra subzona; probar mapa válido/vetado, grupo de misión y victoria multijugador. Cambiar semilla no repara datos persistidos automáticamente."
+    },
+    "limitations": {
+      "fr": "Règles spécialisées (tous événements, raids, donjons) non épuisées; données client locales et trafic réel non testés.",
+      "en": "Specialized rules (all events, raids, dungeons) not exhaustively traced; local client data and live traffic untested.",
+      "es": "Reglas especializadas (eventos, raids, mazmorras) no agotadas; datos de cliente y tráfico real no probados."
+    },
+    "related": [
+      "diag-monster-spawn",
+      "flow-map-information",
+      "flow-fight-rewards"
+    ],
+    "status": "source-reviewed-static",
+    "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5"
+  }
+}

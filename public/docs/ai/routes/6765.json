@@ -1,0 +1,251 @@
+{
+  "gear": [
+    "methods-09-05.json"
+  ],
+  "gearupasync": [
+    "methods-00-00.json"
+  ],
+  "gender": [
+    "methods-09-01.json",
+    "methods-09-06.json"
+  ],
+  "general": [
+    "methods-09-05.json"
+  ],
+  "generalbar": [
+    "methods-09-06.json"
+  ],
+  "generalof": [
+    "methods-04-03.json"
+  ],
+  "generatedraidboss": [
+    "methods-07-08.json"
+  ],
+  "generatedynamicmobsformap": [
+    "methods-07-13.json"
+  ],
+  "generateselfsignedcertificate": [
+    "methods-09-01.json"
+  ],
+  "generationof": [
+    "methods-04-05.json"
+  ],
+  "gestationof": [
+    "methods-04-05.json"
+  ],
+  "gestureasync": [
+    "methods-04-00.json"
+  ],
+  "get": [
+    "methods-04-00.json",
+    "methods-04-01.json",
+    "methods-04-03.json",
+    "methods-04-04.json",
+    "methods-04-05.json",
+    "methods-04-07.json",
+    "methods-06-02.json",
+    "methods-07-02.json",
+    "methods-07-05.json",
+    "methods-07-15.json",
+    "methods-07-18.json",
+    "methods-07-19.json",
+    "methods-08-00.json",
+    "methods-12-00.json"
+  ],
+  "getaccountbyid": [
+    "methods-07-03.json"
+  ],
+  "getaccountidbylaunchertoken": [
+    "methods-07-03.json"
+  ],
+  "getaccountidbytoken": [
+    "methods-07-03.json"
+  ],
+  "getaccountrole": [
+    "methods-07-03.json"
+  ],
+  "getattempt": [
+    "methods-07-06.json"
+  ],
+  "getbid": [
+    "methods-07-01.json"
+  ],
+  "getbreedspellids": [
+    "methods-07-04.json"
+  ],
+  "getcart": [
+    "methods-07-17.json"
+  ],
+  "getcharacterbyid": [
+    "methods-07-03.json"
+  ],
+  "getcharacters": [
+    "methods-09-03.json"
+  ],
+  "getcharactersbyaccountid": [
+    "methods-07-03.json"
+  ],
+  "getcurrentfight": [
+    "methods-06-03.json"
+  ],
+  "geteffectcharacteristic": [
+    "methods-07-04.json"
+  ],
+  "getenumerator": [
+    "methods-04-00.json",
+    "methods-07-12.json"
+  ],
+  "getequipbonus": [
+    "methods-01-00.json"
+  ],
+  "getequippeditemscopy": [
+    "methods-11-00.json"
+  ],
+  "getequippedweaponasspell": [
+    "methods-07-04.json"
+  ],
+  "getfightwalkable": [
+    "methods-07-12.json"
+  ],
+  "getgroupcells": [
+    "methods-07-13.json"
+  ],
+  "gethashcode": [
+    "methods-14-00.json"
+  ],
+  "getinnerwalkablecells": [
+    "methods-07-13.json"
+  ],
+  "getinventorycopy": [
+    "methods-11-00.json"
+  ],
+  "getinventoryitem": [
+    "methods-11-00.json"
+  ],
+  "getitemeffectsdata": [
+    "methods-07-04.json"
+  ],
+  "getitemrealweight": [
+    "methods-07-03.json"
+  ],
+  "getitemtemplatecriterion": [
+    "methods-07-04.json"
+  ],
+  "getitemtemplatepossibleeffects": [
+    "methods-07-03.json"
+  ],
+  "getitemtemplatetype": [
+    "methods-07-04.json"
+  ],
+  "getlogsjson": [
+    "methods-03-00.json"
+  ],
+  "getlosblockers": [
+    "methods-07-12.json"
+  ],
+  "getmapinfo": [
+    "methods-07-12.json"
+  ],
+  "getmapwithmostnpcspawns": [
+    "methods-07-04.json"
+  ],
+  "getmessagetypeurl": [
+    "methods-09-05.json"
+  ],
+  "getmobatcell": [
+    "methods-07-13.json"
+  ],
+  "getmobgroupbyid": [
+    "methods-07-13.json"
+  ],
+  "getmobsformap": [
+    "methods-07-13.json"
+  ],
+  "getmonsterdata": [
+    "methods-07-13.json"
+  ],
+  "getmonsterdrops": [
+    "methods-07-04.json"
+  ],
+  "getmonsterglobaldrops": [
+    "methods-07-04.json"
+  ],
+  "getmonstergradestats": [
+    "methods-07-04.json"
+  ],
+  "getmonstersouls": [
+    "methods-07-04.json"
+  ],
+  "getnearestwalkablecell": [
+    "methods-07-12.json"
+  ],
+  "getoffasync": [
+    "methods-06-00.json"
+  ],
+  "getorder": [
+    "methods-07-17.json"
+  ],
+  "getpacketmetadata": [
+    "methods-10-00.json"
+  ],
+  "getpalettesdirect": [
+    "methods-07-02.json"
+  ],
+  "getpath": [
+    "methods-08-00.json"
+  ],
+  "getplayeravailablespells": [
+    "methods-07-04.json"
+  ],
+  "getplayerinitiative": [
+    "methods-01-00.json"
+  ],
+  "getplayermaxap": [
+    "methods-01-00.json"
+  ],
+  "getplayermaxhp": [
+    "methods-01-00.json"
+  ],
+  "getplayermaxmp": [
+    "methods-01-00.json"
+  ],
+  "getrawsubscriptionend": [
+    "methods-07-03.json"
+  ],
+  "getscrollaction": [
+    "methods-07-12.json"
+  ],
+  "getservers": [
+    "methods-07-03.json"
+  ],
+  "getservice": [
+    "methods-08-00.json"
+  ],
+  "getslotsunlocked": [
+    "methods-07-02.json"
+  ],
+  "getslotsunlockeddirect": [
+    "methods-07-02.json"
+  ],
+  "getspawnablemonsterids": [
+    "methods-07-13.json"
+  ],
+  "getspellcombatdata": [
+    "methods-07-04.json"
+  ],
+  "getspellminplayerlevel": [
+    "methods-07-04.json"
+  ],
+  "getstandable": [
+    "methods-07-12.json"
+  ],
+  "getsubareaname": [
+    "methods-07-04.json"
+  ],
+  "getsubscriptionend": [
+    "methods-07-03.json"
+  ],
+  "getwallet": [
+    "methods-07-17.json"
+  ]
+}

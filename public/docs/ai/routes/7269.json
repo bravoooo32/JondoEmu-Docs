@@ -1,0 +1,68 @@
+{
+  "ridden": [
+    "methods-07-14.json"
+  ],
+  "riddenby": [
+    "methods-07-14.json"
+  ],
+  "ride": [
+    "methods-09-00.json"
+  ],
+  "rideasync": [
+    "methods-04-06.json",
+    "methods-06-09.json"
+  ],
+  "ridebyitem": [
+    "methods-07-02.json"
+  ],
+  "ridegaugeof": [
+    "methods-07-02.json"
+  ],
+  "ridemap": [
+    "methods-09-00.json"
+  ],
+  "rideof": [
+    "methods-07-02.json",
+    "methods-07-12.json"
+  ],
+  "rideofwild": [
+    "methods-07-02.json"
+  ],
+  "riderof": [
+    "methods-04-06.json"
+  ],
+  "ridesbyid": [
+    "methods-09-00.json"
+  ],
+  "ridesof": [
+    "methods-07-17.json"
+  ],
+  "riding": [
+    "methods-04-06.json"
+  ],
+  "right": [
+    "methods-07-06.json"
+  ],
+  "rightprotector": [
+    "methods-07-08.json"
+  ],
+  "rightsin": [
+    "methods-04-06.json"
+  ],
+  "rightsof": [
+    "methods-07-07.json"
+  ],
+  "rise": [
+    "methods-07-15.json"
+  ],
+  "riseasync": [
+    "methods-04-00.json",
+    "methods-04-08.json"
+  ],
+  "ritualgrade": [
+    "methods-06-04.json"
+  ],
+  "ritualturn": [
+    "methods-07-13.json"
+  ]
+}

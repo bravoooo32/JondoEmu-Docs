@@ -1,0 +1,164 @@
+{
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "kind": "diagnostic",
+  "record": {
+    "slug": "diag-protocol",
+    "texts": {
+      "fr": {
+        "title": "Action qui ne répond pas ou fonctionne uniquement sur une version",
+        "summary": "Une interaction échoue ou ne donne pas de réponse sur un client 3.6 ou 3.8, alors qu’elle fonctionne sur un autre profil.",
+        "keywords": [
+          "protocole",
+          "protocol",
+          "3.6",
+          "3.8",
+          "message réseau",
+          "paquet",
+          "packet",
+          "missing_mapping",
+          "missing_handler",
+          "action ne répond pas",
+          "incompatibilité",
+          "version"
+        ],
+        "collect": [
+          "Version complète du client et GameCodec.JondoVersion compilé, commit, message stable si connu, alias, UID, phase, raison de rejet et action reproductible. Retirer secrets et contenu utilisateur.",
+          "Déterminer si la requête est décodée, dispatchée, modifie correctement l’état et renvoie un message lisible."
+        ],
+        "steps": [
+          "Vérifier docs/protocol-targets.md et GameCodec.JondoVersion : profil game par défaut 3.6.10.10, connexion par défaut 3.6.10.11 ; les profils 3.8 sélectionnent leurs propres schémas au build. Ne pas mélanger alias de versions.",
+          "Si rejet avant dispatch, suivre GameNodeProxy et RequestDiagnostics.Describe/Record : chercher packet.rejected, profile, alias, UID, reason. missing_mapping et missing_handler ne désignent pas la même couche ; consulter le catalogue des correspondances par version.",
+          "Si le message est mappé et le handler appelé, inspecter GameEntryDispatch.IsAllowed, la logique de jeu, l’état après traitement puis le writer/codec du message retour. Ne pas désactiver une interaction ou les autorisations uniquement pour éviter un échec d’un profil."
+        ],
+        "invariants": [
+          "Comparer la même action dans chaque profil ciblé, vérifier le type stable, champs et UID/événement ; exécuter des tests de codec adaptés et une reproduction client.",
+          "Ne pas déclarer la version 3.8 validée sur la seule base des 311 tests V3, qui portaient sur le profil par défaut."
+        ],
+        "known": "RequestDiagnosticsTests couvre les requêtes inconnues, l’alias, le profil et l’UID signé, et vérifie que le contenu utilisateur n’est pas journalisé."
+      },
+      "en": {
+        "title": "Action unresponsive or works only on one version",
+        "summary": "An interaction fails or gets no response on 3.6 or 3.8 while working on another profile.",
+        "keywords": [
+          "protocol",
+          "3.6",
+          "3.8",
+          "network message",
+          "packet",
+          "missing_mapping",
+          "missing_handler",
+          "unresponsive action",
+          "incompatible",
+          "version"
+        ],
+        "collect": [
+          "Full client version and compiled GameCodec.JondoVersion, commit, stable message if known, alias, UID, phase, rejection reason and reproducible action. Strip secrets and user content.",
+          "Determine whether request decodes, dispatches, mutates state appropriately and returns a readable message."
+        ],
+        "steps": [
+          "Check docs/protocol-targets.md and GameCodec.JondoVersion: default game 3.6.10.10, default connection 3.6.10.11; 3.8 profiles select their own schemas at build time. Do not mix aliases.",
+          "If rejected before dispatch, trace GameNodeProxy and RequestDiagnostics.Describe/Record: search packet.rejected, profile, alias, UID, reason. missing_mapping and missing_handler are different layers; consult version-specific mappings.",
+          "If mapped and handler called, inspect GameEntryDispatch.IsAllowed, gameplay behavior, post-action state and outbound writer/codec. Do not disable an interaction or authorization just to avoid a failing profile."
+        ],
+        "invariants": [
+          "Repeat equivalent action for each target, verify stable type, fields and UID/event; run target-specific codec tests and client reproduction.",
+          "Do not claim 3.8 validation based on the 311 V3 tests, which ran on the default profile."
+        ],
+        "known": "RequestDiagnosticsTests covers unknown requests, alias, profile and signed UID, and checks that user content is not logged."
+      },
+      "es": {
+        "title": "Acción sin respuesta o funciona solo en una versión",
+        "summary": "Una interacción falla o no responde en 3.6 o 3.8 mientras funciona en otro perfil.",
+        "keywords": [
+          "protocolo",
+          "3.6",
+          "3.8",
+          "mensaje de red",
+          "paquete",
+          "missing_mapping",
+          "missing_handler",
+          "acción no responde",
+          "incompatibilidad",
+          "versión"
+        ],
+        "collect": [
+          "Versión completa cliente y GameCodec.JondoVersion compilado, commit, mensaje estable si se conoce, alias, UID, fase, razón de rechazo y acción reproducible. Quitar secretos y contenido del usuario.",
+          "Determinar si la petición se decodifica, despacha, muta el estado y devuelve mensaje legible."
+        ],
+        "steps": [
+          "Revisar docs/protocol-targets.md y GameCodec.JondoVersion: juego predeterminado 3.6.10.10, conexión 3.6.10.11; perfiles 3.8 seleccionan sus esquemas al compilar. No mezclar alias.",
+          "Si rechazo antes de despacho, seguir GameNodeProxy y RequestDiagnostics.Describe/Record: buscar packet.rejected, profile, alias, UID, reason. missing_mapping y missing_handler son capas distintas; consultar correspondencias por versión.",
+          "Si hay correspondencia y handler, comprobar GameEntryDispatch.IsAllowed, lógica, estado posterior y writer/codec de retorno. No desactivar interacción ni permisos para evitar fallo del perfil."
+        ],
+        "invariants": [
+          "Repetir acción equivalente por perfil, verificar tipo estable, campos y UID/evento; ejecutar pruebas codec del perfil y reproducción cliente.",
+          "No declarar validación 3.8 a partir de las 311 pruebas V3 del perfil predeterminado."
+        ],
+        "known": "RequestDiagnosticsTests cubre peticiones desconocidas, alias, perfil y UID con signo, y verifica que no se registra contenido del usuario."
+      }
+    },
+    "sources": [
+      {
+        "path": "docs/protocol-targets.md",
+        "line": 24,
+        "token": "3.6.10.10"
+      },
+      {
+        "path": "Jondo.Unity.Protocol.Game.Wire/GameCodec.cs",
+        "line": 19,
+        "token": "3.6.10.10"
+      },
+      {
+        "path": "Jondo.Unity.Server/Network/GameNodeProxy.cs",
+        "line": 444,
+        "token": "RequestDiagnostics.Describe"
+      },
+      {
+        "path": "Jondo.Unity.Server/Network/RequestDiagnostics.cs",
+        "line": 13,
+        "token": "Describe"
+      },
+      {
+        "path": "Jondo.Unity.Server/Network/RequestDiagnostics.cs",
+        "line": 32,
+        "token": "Record"
+      },
+      {
+        "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+        "line": 2161,
+        "token": "GameEntryDispatch.IsAllowed"
+      }
+    ],
+    "tests": [
+      {
+        "path": "Jondo.Unity.Server.Tests/RequestDiagnosticsTests.cs",
+        "line": 30,
+        "token": "Unmapped_requests"
+      },
+      {
+        "path": "Jondo.Unity.Server.Tests/RequestDiagnosticsTests.cs",
+        "line": 87,
+        "token": "Typed_request_metadata"
+      },
+      {
+        "path": "Jondo.Unity.Protocol.Game.Tests/CodecTests.cs",
+        "line": 79,
+        "token": "Bad_frames_unknown"
+      }
+    ],
+    "symbols": [
+      "RequestDiagnostics",
+      "GameNodeProxy",
+      "GameCodec",
+      "GameEntryDispatch"
+    ],
+    "tables": [],
+    "related": [
+      "debug-protocol",
+      "protocol-maps",
+      "validation-v3"
+    ],
+    "queries": [],
+    "status": "source-reviewed-runtime-unverified"
+  }
+}

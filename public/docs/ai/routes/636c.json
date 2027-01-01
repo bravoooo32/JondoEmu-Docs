@@ -1,0 +1,254 @@
+{
+  "claim": [
+    "methods-07-07.json"
+  ],
+  "claimallasync": [
+    "methods-06-06.json"
+  ],
+  "claimasync": [
+    "methods-06-06.json",
+    "methods-07-00.json",
+    "methods-07-08.json"
+  ],
+  "claimed": [
+    "methods-07-08.json"
+  ],
+  "claimmiaou": [
+    "methods-07-15.json"
+  ],
+  "claimreply": [
+    "methods-07-19.json"
+  ],
+  "claimrewardsasync": [
+    "methods-06-06.json"
+  ],
+  "claimroom": [
+    "methods-07-06.json"
+  ],
+  "clasesdelgolpe": [
+    "methods-06-04.json"
+  ],
+  "clash": [
+    "methods-04-01.json"
+  ],
+  "clasheswithfixed": [
+    "methods-07-02.json"
+  ],
+  "clavedefila": [
+    "methods-06-04.json"
+  ],
+  "clean": [
+    "methods-07-15.json"
+  ],
+  "clear": [
+    "methods-04-00.json",
+    "methods-04-07.json",
+    "methods-06-08.json",
+    "methods-06-10.json",
+    "methods-07-02.json",
+    "methods-07-03.json",
+    "methods-07-10.json",
+    "methods-07-11.json",
+    "methods-07-12.json",
+    "methods-07-15.json",
+    "methods-07-16.json",
+    "methods-07-17.json",
+    "methods-12-00.json"
+  ],
+  "clearasync": [
+    "methods-06-07.json",
+    "methods-07-11.json",
+    "methods-07-19.json",
+    "methods-09-06.json"
+  ],
+  "cleared": [
+    "methods-07-01.json",
+    "methods-09-04.json"
+  ],
+  "clearequippeditems": [
+    "methods-11-00.json"
+  ],
+  "clearmap": [
+    "methods-07-13.json"
+  ],
+  "clearprogress": [
+    "methods-09-05.json"
+  ],
+  "clearroom": [
+    "methods-07-04.json"
+  ],
+  "clearspawncellsasync": [
+    "methods-06-03.json"
+  ],
+  "cleartableasync": [
+    "methods-04-01.json"
+  ],
+  "clickedbyreading": [
+    "methods-07-16.json"
+  ],
+  "clickwaits": [
+    "methods-07-16.json"
+  ],
+  "client": [
+    "methods-04-08.json"
+  ],
+  "clientfolder": [
+    "methods-13-00.json"
+  ],
+  "clientframe": [
+    "methods-09-02.json"
+  ],
+  "clientof": [
+    "methods-09-06.json"
+  ],
+  "clientplaying": [
+    "methods-06-03.json"
+  ],
+  "clock": [
+    "methods-04-00.json"
+  ],
+  "clockasync": [
+    "methods-06-00.json"
+  ],
+  "clockreading": [
+    "methods-06-00.json"
+  ],
+  "clocksof": [
+    "methods-04-00.json"
+  ],
+  "cloneasync": [
+    "methods-06-01.json"
+  ],
+  "cloneof": [
+    "methods-07-12.json",
+    "methods-07-13.json"
+  ],
+  "close": [
+    "methods-00-00.json",
+    "methods-04-01.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-07-11.json",
+    "methods-07-19.json"
+  ],
+  "closeall": [
+    "methods-07-19.json"
+  ],
+  "closeallasync": [
+    "methods-06-08.json"
+  ],
+  "closeasync": [
+    "methods-04-01.json",
+    "methods-04-03.json",
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-06-00.json",
+    "methods-06-01.json",
+    "methods-06-02.json",
+    "methods-06-03.json",
+    "methods-06-07.json",
+    "methods-06-08.json",
+    "methods-06-09.json",
+    "methods-06-10.json",
+    "methods-07-08.json",
+    "methods-07-16.json"
+  ],
+  "closebenchasync": [
+    "methods-04-09.json"
+  ],
+  "closeclicked": [
+    "methods-12-00.json"
+  ],
+  "closecreator": [
+    "methods-04-03.json"
+  ],
+  "closecrystalwindowasync": [
+    "methods-06-08.json"
+  ],
+  "closedby": [
+    "methods-07-09.json"
+  ],
+  "closedfloornotice": [
+    "methods-07-08.json"
+  ],
+  "closedialogasync": [
+    "methods-06-07.json",
+    "methods-09-03.json"
+  ],
+  "closedirectory": [
+    "methods-04-01.json"
+  ],
+  "closedocument": [
+    "methods-11-00.json"
+  ],
+  "closedtolevel": [
+    "methods-06-10.json"
+  ],
+  "closeeditorasync": [
+    "methods-06-07.json"
+  ],
+  "closeexchangeasync": [
+    "methods-06-09.json"
+  ],
+  "closeforgottenasync": [
+    "methods-07-11.json",
+    "methods-07-19.json"
+  ],
+  "closefrontasync": [
+    "methods-06-08.json"
+  ],
+  "closeinvitationasync": [
+    "methods-06-08.json"
+  ],
+  "closelaterasync": [
+    "methods-07-11.json"
+  ],
+  "closeleftbehindasync": [
+    "methods-06-08.json"
+  ],
+  "closelistasync": [
+    "methods-04-02.json",
+    "methods-04-06.json",
+    "methods-04-08.json"
+  ],
+  "closeoffersasync": [
+    "methods-04-06.json"
+  ],
+  "closeothersessionsasync": [
+    "methods-09-03.json"
+  ],
+  "closeothersofasync": [
+    "methods-09-05.json"
+  ],
+  "closes": [
+    "methods-07-04.json"
+  ],
+  "closesharedasync": [
+    "methods-07-16.json"
+  ],
+  "closeshopasync": [
+    "methods-06-08.json"
+  ],
+  "closest": [
+    "methods-04-02.json"
+  ],
+  "closesurrendervoteasync": [
+    "methods-06-07.json"
+  ],
+  "closetalkasync": [
+    "methods-06-09.json"
+  ],
+  "closeunless": [
+    "methods-09-01.json"
+  ],
+  "closewindowasync": [
+    "methods-06-02.json"
+  ],
+  "closewindowsleftbehindasync": [
+    "methods-09-04.json"
+  ],
+  "closingasync": [
+    "methods-06-08.json"
+  ]
+}

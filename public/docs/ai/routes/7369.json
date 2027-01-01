@@ -1,0 +1,102 @@
+{
+  "side": [
+    "methods-04-08.json",
+    "methods-09-04.json"
+  ],
+  "sideelixir": [
+    "methods-07-01.json"
+  ],
+  "sidefallsasync": [
+    "methods-06-04.json"
+  ],
+  "sideof": [
+    "methods-00-00.json",
+    "methods-04-00.json",
+    "methods-04-08.json",
+    "methods-06-03.json",
+    "methods-07-00.json",
+    "methods-07-02.json"
+  ],
+  "sides": [
+    "methods-06-01.json"
+  ],
+  "sidesof": [
+    "methods-04-07.json"
+  ],
+  "sidestepped": [
+    "methods-04-02.json"
+  ],
+  "sidethatknows": [
+    "methods-06-04.json"
+  ],
+  "siegearound": [
+    "methods-04-06.json"
+  ],
+  "sign": [
+    "methods-07-03.json"
+  ],
+  "signature": [
+    "methods-09-06.json"
+  ],
+  "signatureof": [
+    "methods-04-04.json",
+    "methods-04-09.json"
+  ],
+  "signed": [
+    "methods-07-07.json",
+    "methods-08-00.json"
+  ],
+  "signofholder": [
+    "methods-07-02.json"
+  ],
+  "siguevivo": [
+    "methods-06-01.json"
+  ],
+  "siguienteazar": [
+    "methods-07-05.json"
+  ],
+  "silencedasync": [
+    "methods-04-07.json"
+  ],
+  "simulatefuelasync": [
+    "methods-06-01.json"
+  ],
+  "sinarbolescrito": [
+    "methods-06-08.json"
+  ],
+  "since": [
+    "methods-07-06.json"
+  ],
+  "sincereceived": [
+    "methods-07-06.json"
+  ],
+  "sincondiciones": [
+    "methods-07-05.json"
+  ],
+  "single": [
+    "methods-00-00.json",
+    "methods-04-04.json",
+    "methods-07-00.json"
+  ],
+  "sinsocket": [
+    "methods-09-03.json"
+  ],
+  "site": [
+    "methods-07-07.json"
+  ],
+  "sites": [
+    "methods-07-17.json"
+  ],
+  "sizeasync": [
+    "methods-06-02.json"
+  ],
+  "sizefor": [
+    "methods-07-13.json"
+  ],
+  "sizeof": [
+    "methods-07-02.json"
+  ],
+  "sizesof": [
+    "methods-04-01.json"
+  ]
+}

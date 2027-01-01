@@ -1,0 +1,105 @@
+{
+  "branchasync": [
+    "methods-04-01.json"
+  ],
+  "breadcrumb": [
+    "methods-09-06.json"
+  ],
+  "breakable": [
+    "methods-07-02.json"
+  ],
+  "breakasync": [
+    "methods-06-01.json",
+    "methods-06-09.json"
+  ],
+  "breakoneasync": [
+    "methods-06-01.json"
+  ],
+  "breakruleasync": [
+    "methods-06-01.json"
+  ],
+  "breaksout": [
+    "methods-07-14.json"
+  ],
+  "breakupasync": [
+    "methods-06-08.json"
+  ],
+  "breed": [
+    "methods-09-01.json"
+  ],
+  "breedasync": [
+    "methods-06-01.json"
+  ],
+  "breedlook": [
+    "methods-04-08.json"
+  ],
+  "bribes": [
+    "methods-06-09.json"
+  ],
+  "bring": [
+    "methods-04-09.json"
+  ],
+  "bringaccounts": [
+    "methods-04-09.json"
+  ],
+  "bringasync": [
+    "methods-00-00.json",
+    "methods-06-09.json"
+  ],
+  "bringbackasync": [
+    "methods-04-03.json"
+  ],
+  "bringcharacters": [
+    "methods-04-09.json"
+  ],
+  "bringguestsasync": [
+    "methods-06-02.json"
+  ],
+  "bringhouses": [
+    "methods-04-09.json"
+  ],
+  "bringinasync": [
+    "methods-04-02.json"
+  ],
+  "bringitem": [
+    "methods-04-09.json"
+  ],
+  "bringmount": [
+    "methods-04-09.json"
+  ],
+  "bringoutasync": [
+    "methods-07-16.json"
+  ],
+  "bringplayers": [
+    "methods-04-03.json",
+    "methods-13-00.json"
+  ],
+  "bringwaveasync": [
+    "methods-06-05.json"
+  ],
+  "broadcastasync": [
+    "methods-04-09.json",
+    "methods-06-08.json",
+    "methods-09-00.json",
+    "methods-09-03.json",
+    "methods-09-05.json"
+  ],
+  "broadcastchangedasync": [
+    "methods-06-08.json"
+  ],
+  "broadcasttomapasync": [
+    "methods-09-05.json"
+  ],
+  "broke": [
+    "methods-07-01.json"
+  ],
+  "broughtfor": [
+    "methods-04-07.json"
+  ],
+  "browse": [
+    "methods-09-05.json"
+  ],
+  "brush": [
+    "methods-12-00.json"
+  ]
+}

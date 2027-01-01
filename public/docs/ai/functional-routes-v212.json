@@ -1,0 +1,619 @@
+{
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "status": "Imported static documentation from V5, not newly verified against source",
+  "routes": [
+    {
+      "id": "flow-monster-spawn",
+      "kind": "mechanism",
+      "title": {
+        "fr": "Génération et repeuplement des monstres",
+        "en": "Monster generation and replenishment",
+        "es": "Generación y reposición de monstruos"
+      },
+      "keywords": {
+        "fr": [
+          "monstre",
+          "astrub",
+          "spawn",
+          "groupe",
+          "sous-zone",
+          "respawn",
+          "apparition",
+          "mapmob",
+          "monstres",
+          "groupes"
+        ],
+        "en": [
+          "monster",
+          "spawn",
+          "subarea",
+          "respawn",
+          "group",
+          "astrub"
+        ],
+        "es": [
+          "monstruo",
+          "subzona",
+          "grupo",
+          "aparición",
+          "reaparición",
+          "astrub"
+        ]
+      },
+      "json": "topics/flow-monster-spawn.json",
+      "markdown": {
+        "fr": "topics/fr/flow-monster-spawn.md",
+        "en": "topics/en/flow-monster-spawn.md",
+        "es": "topics/es/flow-monster-spawn.md"
+      }
+    },
+    {
+      "id": "flow-map-information",
+      "kind": "mechanism",
+      "title": {
+        "fr": "Chargement de carte et visibilité",
+        "en": "Map loading and visibility",
+        "es": "Carga y visibilidad del mapa"
+      },
+      "keywords": {
+        "fr": [
+          "carte",
+          "map",
+          "acteur",
+          "visibilité",
+          "chargement",
+          "pnj",
+          "map information",
+          "cartes",
+          "acteurs"
+        ],
+        "en": [
+          "map",
+          "actor",
+          "visibility",
+          "loading",
+          "npc"
+        ],
+        "es": [
+          "mapa",
+          "actor",
+          "visibilidad",
+          "carga",
+          "pnj"
+        ]
+      },
+      "json": "topics/flow-map-information.json",
+      "markdown": {
+        "fr": "topics/fr/flow-map-information.md",
+        "en": "topics/en/flow-map-information.md",
+        "es": "topics/es/flow-map-information.md"
+      }
+    },
+    {
+      "id": "flow-fight-rewards",
+      "kind": "mechanism",
+      "title": {
+        "fr": "Butin et récompenses de combat",
+        "en": "Combat loot and rewards",
+        "es": "Botín y recompensas de combate"
+      },
+      "keywords": {
+        "fr": [
+          "drop",
+          "butin",
+          "prospection",
+          "xp",
+          "kamas",
+          "récompense",
+          "grade",
+          "loot",
+          "drops",
+          "récompenses"
+        ],
+        "en": [
+          "drop",
+          "loot",
+          "prospecting",
+          "xp",
+          "kamas",
+          "reward",
+          "grade"
+        ],
+        "es": [
+          "botín",
+          "drop",
+          "prospección",
+          "xp",
+          "kamas",
+          "recompensa",
+          "grado"
+        ]
+      },
+      "json": "topics/flow-fight-rewards.json",
+      "markdown": {
+        "fr": "topics/fr/flow-fight-rewards.md",
+        "en": "topics/en/flow-fight-rewards.md",
+        "es": "topics/es/flow-fight-rewards.md"
+      }
+    },
+    {
+      "id": "flow-equipment",
+      "kind": "mechanism",
+      "title": {
+        "fr": "Équiper un objet et synchroniser l’inventaire",
+        "en": "Equipping an item and syncing inventory",
+        "es": "Equipar un objeto y sincronizar inventario"
+      },
+      "keywords": {
+        "fr": [
+          "inventaire",
+          "équipement",
+          "stuff",
+          "objet",
+          "amulette",
+          "position",
+          "uid",
+          "objets",
+          "équipements"
+        ],
+        "en": [
+          "inventory",
+          "equipment",
+          "equip",
+          "item",
+          "amulet",
+          "slot",
+          "uid"
+        ],
+        "es": [
+          "inventario",
+          "equipo",
+          "equipar",
+          "objeto",
+          "amuleto",
+          "uid"
+        ]
+      },
+      "json": "topics/flow-equipment.json",
+      "markdown": {
+        "fr": "topics/fr/flow-equipment.md",
+        "en": "topics/en/flow-equipment.md",
+        "es": "topics/es/flow-equipment.md"
+      }
+    },
+    {
+      "id": "flow-quest-progress",
+      "kind": "mechanism",
+      "title": {
+        "fr": "Progression et validation des quêtes",
+        "en": "Quest progress and validation",
+        "es": "Progreso y validación de misiones"
+      },
+      "keywords": {
+        "fr": [
+          "quête",
+          "objectif",
+          "journal",
+          "étape",
+          "validation",
+          "pnj",
+          "quêtes",
+          "objectifs"
+        ],
+        "en": [
+          "quest",
+          "objective",
+          "journal",
+          "step",
+          "validation",
+          "npc"
+        ],
+        "es": [
+          "misión",
+          "objetivo",
+          "diario",
+          "etapa",
+          "validación",
+          "pnj"
+        ]
+      },
+      "json": "topics/flow-quest-progress.json",
+      "markdown": {
+        "fr": "topics/fr/flow-quest-progress.md",
+        "en": "topics/en/flow-quest-progress.md",
+        "es": "topics/es/flow-quest-progress.md"
+      }
+    },
+    {
+      "id": "diag-monster-spawn",
+      "kind": "diagnostic",
+      "title": {
+        "fr": "Monstres inattendus, absents ou mal placés",
+        "en": "Unexpected, missing or misplaced monsters",
+        "es": "Monstruos inesperados, ausentes o mal ubicados"
+      },
+      "keywords": {
+        "fr": [
+          "astrub",
+          "monstre",
+          "monstres",
+          "mob",
+          "mobs",
+          "spawn",
+          "respawn",
+          "mauvaise zone",
+          "apparition",
+          "élémentaire du temps",
+          "égouts",
+          "monstre absent",
+          "monstres qui ne sont pas censés être là"
+        ],
+        "en": [
+          "astrub",
+          "monster",
+          "monsters",
+          "mob",
+          "mobs",
+          "spawn",
+          "respawn",
+          "wrong area",
+          "wrong zone",
+          "time elemental",
+          "sewers",
+          "missing monsters"
+        ],
+        "es": [
+          "astrub",
+          "monstruo",
+          "monstruos",
+          "mob",
+          "mobs",
+          "spawn",
+          "respawn",
+          "zona incorrecta",
+          "zona equivocada",
+          "elementales del tiempo",
+          "alcantarillas",
+          "monstruo ausente"
+        ]
+      },
+      "json": "topics/diag-monster-spawn.json",
+      "markdown": {
+        "fr": "topics/fr/diag-monster-spawn.md",
+        "en": "topics/en/diag-monster-spawn.md",
+        "es": "topics/es/diag-monster-spawn.md"
+      }
+    },
+    {
+      "id": "diag-npc-visibility",
+      "kind": "diagnostic",
+      "title": {
+        "fr": "PNJ absent, invisible ou inaccessible",
+        "en": "Missing, invisible or inaccessible NPC",
+        "es": "PNJ ausente, invisible o inaccesible"
+      },
+      "keywords": {
+        "fr": [
+          "pnj",
+          "npc",
+          "pnj absent",
+          "pnj invisible",
+          "dialogue",
+          "gardien",
+          "quête invisible"
+        ],
+        "en": [
+          "npc",
+          "missing npc",
+          "invisible npc",
+          "dialogue",
+          "guardian",
+          "quest npc"
+        ],
+        "es": [
+          "pnj",
+          "npc",
+          "pnj ausente",
+          "pnj invisible",
+          "diálogo",
+          "guardián"
+        ]
+      },
+      "json": "topics/diag-npc-visibility.json",
+      "markdown": {
+        "fr": "topics/fr/diag-npc-visibility.md",
+        "en": "topics/en/diag-npc-visibility.md",
+        "es": "topics/es/diag-npc-visibility.md"
+      }
+    },
+    {
+      "id": "diag-quest-stuck",
+      "kind": "diagnostic",
+      "title": {
+        "fr": "Quête bloquée ou objectif non validé",
+        "en": "Stuck quest or objective not credited",
+        "es": "Misión bloqueada u objetivo no validado"
+      },
+      "keywords": {
+        "fr": [
+          "quête",
+          "quetes",
+          "quête bloquée",
+          "objectif",
+          "validation",
+          "journal",
+          "étape",
+          "quest objective"
+        ],
+        "en": [
+          "quest",
+          "stuck quest",
+          "objective",
+          "quest objective",
+          "journal",
+          "step",
+          "not credited"
+        ],
+        "es": [
+          "misión",
+          "misiones",
+          "misión bloqueada",
+          "objetivo",
+          "validación",
+          "diario",
+          "etapa"
+        ]
+      },
+      "json": "topics/diag-quest-stuck.json",
+      "markdown": {
+        "fr": "topics/fr/diag-quest-stuck.md",
+        "en": "topics/en/diag-quest-stuck.md",
+        "es": "topics/es/diag-quest-stuck.md"
+      }
+    },
+    {
+      "id": "diag-loot",
+      "kind": "diagnostic",
+      "title": {
+        "fr": "Drop absent, taux inattendu ou mauvais receveur",
+        "en": "Missing loot, unexpected rate or wrong recipient",
+        "es": "Botín ausente, tasa inesperada o receptor incorrecto"
+      },
+      "keywords": {
+        "fr": [
+          "drop",
+          "drops",
+          "butin",
+          "loot",
+          "prospection",
+          "taux de drop",
+          "objet ne tombe pas",
+          "récompense",
+          "bestiaire"
+        ],
+        "en": [
+          "loot",
+          "drop",
+          "drops",
+          "prospecting",
+          "drop rate",
+          "missing loot",
+          "reward",
+          "bestiary"
+        ],
+        "es": [
+          "botín",
+          "drop",
+          "drops",
+          "prospección",
+          "tasa de drop",
+          "recompensa",
+          "bestiario"
+        ]
+      },
+      "json": "topics/diag-loot.json",
+      "markdown": {
+        "fr": "topics/fr/diag-loot.md",
+        "en": "topics/en/diag-loot.md",
+        "es": "topics/es/diag-loot.md"
+      }
+    },
+    {
+      "id": "diag-spell",
+      "kind": "diagnostic",
+      "title": {
+        "fr": "Sort refusé, dégâts ou effet incorrect",
+        "en": "Spell refused, wrong damage or effect",
+        "es": "Hechizo rechazado, daño o efecto incorrecto"
+      },
+      "keywords": {
+        "fr": [
+          "sort",
+          "sorts",
+          "effet",
+          "dégâts",
+          "pa",
+          "portée",
+          "sort refusé",
+          "sort bug",
+          "spell",
+          "critique"
+        ],
+        "en": [
+          "spell",
+          "cast",
+          "damage",
+          "effect",
+          "ap cost",
+          "range",
+          "critical",
+          "wrong damage"
+        ],
+        "es": [
+          "hechizo",
+          "hechizos",
+          "efecto",
+          "daño",
+          "pa",
+          "alcance",
+          "crítico",
+          "lanzamiento"
+        ]
+      },
+      "json": "topics/diag-spell.json",
+      "markdown": {
+        "fr": "topics/fr/diag-spell.md",
+        "en": "topics/en/diag-spell.md",
+        "es": "topics/es/diag-spell.md"
+      }
+    },
+    {
+      "id": "diag-player-presence",
+      "kind": "diagnostic",
+      "title": {
+        "fr": "Personnage invisible ou fantôme après changement de carte",
+        "en": "Invisible or ghost player after map change",
+        "es": "Personaje invisible o fantasma tras cambiar de mapa"
+      },
+      "keywords": {
+        "fr": [
+          "personnage invisible",
+          "joueur invisible",
+          "joueur fantôme",
+          "changement de carte",
+          "téléportation",
+          "présence",
+          "instance",
+          "invisible",
+          "map change"
+        ],
+        "en": [
+          "invisible player",
+          "ghost player",
+          "map change",
+          "teleport",
+          "presence",
+          "instance",
+          "invisible character"
+        ],
+        "es": [
+          "personaje invisible",
+          "jugador invisible",
+          "jugador fantasma",
+          "cambio de mapa",
+          "teletransporte",
+          "presencia",
+          "instancia"
+        ]
+      },
+      "json": "topics/diag-player-presence.json",
+      "markdown": {
+        "fr": "topics/fr/diag-player-presence.md",
+        "en": "topics/en/diag-player-presence.md",
+        "es": "topics/es/diag-player-presence.md"
+      }
+    },
+    {
+      "id": "diag-fight-end",
+      "kind": "diagnostic",
+      "title": {
+        "fr": "Combat bloqué à la fin, écran de résultat absent",
+        "en": "Fight stuck at the end or missing result screen",
+        "es": "Combate bloqueado al final o sin pantalla de resultados"
+      },
+      "keywords": {
+        "fr": [
+          "combat bloqué",
+          "combat ne se termine pas",
+          "fin combat",
+          "écran de résultat",
+          "défaite",
+          "victoire",
+          "combat infinie",
+          "dernier monstre",
+          "fin du combat"
+        ],
+        "en": [
+          "fight stuck",
+          "fight end",
+          "combat stuck",
+          "result screen",
+          "defeat",
+          "victory",
+          "last monster",
+          "fight never ends"
+        ],
+        "es": [
+          "combate bloqueado",
+          "fin combate",
+          "pantalla de resultados",
+          "derrota",
+          "victoria",
+          "último monstruo",
+          "combate no termina"
+        ]
+      },
+      "json": "topics/diag-fight-end.json",
+      "markdown": {
+        "fr": "topics/fr/diag-fight-end.md",
+        "en": "topics/en/diag-fight-end.md",
+        "es": "topics/es/diag-fight-end.md"
+      }
+    },
+    {
+      "id": "diag-protocol",
+      "kind": "diagnostic",
+      "title": {
+        "fr": "Action qui ne répond pas ou fonctionne uniquement sur une version",
+        "en": "Action unresponsive or works only on one version",
+        "es": "Acción sin respuesta o funciona solo en una versión"
+      },
+      "keywords": {
+        "fr": [
+          "protocole",
+          "protocol",
+          "3.6",
+          "3.8",
+          "message réseau",
+          "paquet",
+          "packet",
+          "missing_mapping",
+          "missing_handler",
+          "action ne répond pas",
+          "incompatibilité",
+          "version"
+        ],
+        "en": [
+          "protocol",
+          "3.6",
+          "3.8",
+          "network message",
+          "packet",
+          "missing_mapping",
+          "missing_handler",
+          "unresponsive action",
+          "incompatible",
+          "version"
+        ],
+        "es": [
+          "protocolo",
+          "3.6",
+          "3.8",
+          "mensaje de red",
+          "paquete",
+          "missing_mapping",
+          "missing_handler",
+          "acción no responde",
+          "incompatibilidad",
+          "versión"
+        ]
+      },
+      "json": "topics/diag-protocol.json",
+      "markdown": {
+        "fr": "topics/fr/diag-protocol.md",
+        "en": "topics/en/diag-protocol.md",
+        "es": "topics/es/diag-protocol.md"
+      }
+    }
+  ]
+}

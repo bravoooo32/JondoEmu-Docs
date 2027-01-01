@@ -1,0 +1,24 @@
+{
+  "zaaparrivalcell": [
+    "methods-06-03.json"
+  ],
+  "zaapbygfx": [
+    "methods-07-10.json"
+  ],
+  "zaapcost": [
+    "methods-04-04.json"
+  ],
+  "zaapelements": [
+    "methods-07-10.json"
+  ],
+  "zaapmemorized": [
+    "methods-09-02.json"
+  ],
+  "zaapof": [
+    "methods-07-10.json",
+    "methods-07-12.json"
+  ],
+  "zaaps": [
+    "methods-09-02.json"
+  ]
+}

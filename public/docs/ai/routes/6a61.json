@@ -1,0 +1,23 @@
+{
+  "jailasync": [
+    "methods-06-02.json"
+  ],
+  "jailat": [
+    "methods-07-08.json"
+  ],
+  "jailed": [
+    "methods-07-08.json"
+  ],
+  "jailedasync": [
+    "methods-06-02.json"
+  ],
+  "jailerof": [
+    "methods-07-19.json"
+  ],
+  "jailreason": [
+    "methods-06-02.json"
+  ],
+  "jails": [
+    "methods-07-08.json"
+  ]
+}

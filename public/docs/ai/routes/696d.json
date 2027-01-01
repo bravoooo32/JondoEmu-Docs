@@ -1,0 +1,45 @@
+{
+  "image": [
+    "methods-09-05.json"
+  ],
+  "imagecells": [
+    "methods-04-03.json"
+  ],
+  "imagesof": [
+    "methods-04-03.json"
+  ],
+  "imagesplan": [
+    "methods-04-02.json"
+  ],
+  "imbue": [
+    "methods-04-07.json"
+  ],
+  "immunetothespell": [
+    "methods-07-05.json"
+  ],
+  "import": [
+    "methods-07-16.json",
+    "methods-07-17.json"
+  ],
+  "importifavailable": [
+    "methods-07-10.json",
+    "methods-07-16.json",
+    "methods-07-17.json",
+    "methods-07-18.json"
+  ],
+  "imposeasync": [
+    "methods-06-01.json"
+  ],
+  "imposed": [
+    "methods-07-02.json"
+  ],
+  "impossible": [
+    "methods-09-06.json"
+  ],
+  "impossibleasync": [
+    "methods-04-07.json"
+  ],
+  "improve": [
+    "methods-04-06.json"
+  ]
+}

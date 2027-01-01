@@ -1,0 +1,14 @@
+{
+  "sql": [
+    "methods-07-17.json"
+  ],
+  "square": [
+    "methods-07-07.json"
+  ],
+  "squareoff": [
+    "methods-07-08.json"
+  ],
+  "squareon": [
+    "methods-07-08.json"
+  ]
+}

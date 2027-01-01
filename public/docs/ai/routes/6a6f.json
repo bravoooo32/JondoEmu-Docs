@@ -1,0 +1,103 @@
+{
+  "job": [
+    "methods-07-15.json"
+  ],
+  "jobasync": [
+    "methods-06-02.json"
+  ],
+  "jobexperienceof": [
+    "methods-11-00.json"
+  ],
+  "joblevel": [
+    "methods-11-00.json"
+  ],
+  "jobof": [
+    "methods-04-01.json"
+  ],
+  "jobownerof": [
+    "methods-06-09.json"
+  ],
+  "jobpercent": [
+    "methods-07-15.json"
+  ],
+  "jobs": [
+    "methods-06-00.json"
+  ],
+  "jobscrollof": [
+    "methods-06-03.json"
+  ],
+  "join": [
+    "methods-04-01.json",
+    "methods-04-03.json",
+    "methods-07-00.json",
+    "methods-07-07.json",
+    "methods-07-09.json",
+    "methods-07-12.json"
+  ],
+  "joinasync": [
+    "methods-04-02.json",
+    "methods-04-05.json",
+    "methods-04-08.json",
+    "methods-06-00.json",
+    "methods-06-06.json",
+    "methods-09-06.json"
+  ],
+  "joinbuddyasync": [
+    "methods-04-06.json"
+  ],
+  "joincheckedasync": [
+    "methods-06-05.json"
+  ],
+  "joindefenceasync": [
+    "methods-04-08.json"
+  ],
+  "joindirectlyasync": [
+    "methods-06-06.json"
+  ],
+  "joined": [
+    "methods-07-12.json",
+    "methods-09-05.json"
+  ],
+  "joinedby": [
+    "methods-07-11.json"
+  ],
+  "joinedparty": [
+    "methods-08-00.json"
+  ],
+  "joinfightasync": [
+    "methods-06-05.json"
+  ],
+  "joinfrommapasync": [
+    "methods-04-03.json"
+  ],
+  "joinids": [
+    "methods-07-00.json"
+  ],
+  "joinof": [
+    "methods-04-06.json"
+  ],
+  "joinorderedfightasync": [
+    "methods-00-00.json"
+  ],
+  "joinrequestasync": [
+    "methods-06-05.json"
+  ],
+  "joinroomasync": [
+    "methods-06-02.json"
+  ],
+  "jointhewar": [
+    "methods-00-00.json"
+  ],
+  "journal": [
+    "methods-00-01.json",
+    "methods-04-01.json",
+    "methods-04-08.json",
+    "methods-09-05.json"
+  ],
+  "journalfailure": [
+    "methods-00-01.json"
+  ],
+  "journalsnapshot": [
+    "methods-07-16.json"
+  ]
+}

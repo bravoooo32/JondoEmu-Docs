@@ -1,0 +1,249 @@
+{
+  "liberar": [
+    "methods-09-02.json"
+  ],
+  "libreypisable": [
+    "methods-07-05.json"
+  ],
+  "life": [
+    "methods-07-00.json"
+  ],
+  "lifeat": [
+    "methods-07-17.json"
+  ],
+  "lifefactor": [
+    "methods-07-04.json"
+  ],
+  "lifelost": [
+    "methods-09-01.json"
+  ],
+  "lifelostasync": [
+    "methods-07-09.json"
+  ],
+  "lifeof": [
+    "methods-08-00.json"
+  ],
+  "lifepercentfor": [
+    "methods-07-04.json"
+  ],
+  "lifetoldagainstthetop": [
+    "methods-06-04.json"
+  ],
+  "lifeunder": [
+    "methods-07-05.json"
+  ],
+  "lifeworth": [
+    "methods-07-14.json"
+  ],
+  "lift": [
+    "methods-04-02.json",
+    "methods-07-17.json"
+  ],
+  "light": [
+    "methods-04-05.json"
+  ],
+  "lightasync": [
+    "methods-07-08.json"
+  ],
+  "lightname": [
+    "methods-07-08.json"
+  ],
+  "lighton": [
+    "methods-07-12.json"
+  ],
+  "lights": [
+    "methods-07-10.json"
+  ],
+  "lightteamof": [
+    "methods-04-03.json"
+  ],
+  "lightthearenaasync": [
+    "methods-06-04.json"
+  ],
+  "like": [
+    "methods-04-08.json"
+  ],
+  "limit": [
+    "methods-09-05.json"
+  ],
+  "limitesde": [
+    "methods-06-05.json"
+  ],
+  "limitesdegrado": [
+    "methods-06-05.json"
+  ],
+  "limitesdelquelanza": [
+    "methods-06-03.json"
+  ],
+  "limitfor": [
+    "methods-07-02.json"
+  ],
+  "limitof": [
+    "methods-04-08.json"
+  ],
+  "limits": [
+    "methods-07-17.json"
+  ],
+  "line": [
+    "methods-04-00.json",
+    "methods-04-02.json",
+    "methods-04-03.json",
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-09-04.json",
+    "methods-12-00.json"
+  ],
+  "lineagespells": [
+    "methods-09-06.json"
+  ],
+  "linefor": [
+    "methods-06-08.json"
+  ],
+  "linefromwherehestood": [
+    "methods-07-05.json"
+  ],
+  "lineodds": [
+    "methods-07-07.json"
+  ],
+  "lineof": [
+    "methods-04-04.json",
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-04-07.json"
+  ],
+  "lines": [
+    "methods-07-12.json"
+  ],
+  "linesof": [
+    "methods-04-00.json",
+    "methods-04-04.json"
+  ],
+  "linked": [
+    "methods-07-01.json"
+  ],
+  "links": [
+    "methods-06-07.json"
+  ],
+  "list": [
+    "methods-04-01.json",
+    "methods-04-03.json",
+    "methods-04-07.json",
+    "methods-09-03.json",
+    "methods-09-04.json",
+    "methods-09-05.json"
+  ],
+  "lista": [
+    "methods-06-07.json"
+  ],
+  "listasync": [
+    "methods-00-00.json",
+    "methods-06-00.json",
+    "methods-09-00.json"
+  ],
+  "listavailable": [
+    "methods-09-01.json"
+  ],
+  "listed": [
+    "methods-06-06.json",
+    "methods-09-04.json"
+  ],
+  "listedaccount": [
+    "methods-04-07.json"
+  ],
+  "listedasync": [
+    "methods-04-01.json"
+  ],
+  "listedbehind": [
+    "methods-07-16.json"
+  ],
+  "listedby": [
+    "methods-07-03.json"
+  ],
+  "listedeffects": [
+    "methods-07-07.json"
+  ],
+  "listedfight": [
+    "methods-06-05.json"
+  ],
+  "listedfighters": [
+    "methods-06-05.json"
+  ],
+  "listeditem": [
+    "methods-06-07.json",
+    "methods-09-05.json"
+  ],
+  "listenasync": [
+    "methods-04-06.json",
+    "methods-06-00.json"
+  ],
+  "listenersasync": [
+    "methods-04-02.json"
+  ],
+  "listing": [
+    "methods-04-00.json"
+  ],
+  "listings": [
+    "methods-08-00.json"
+  ],
+  "listingsof": [
+    "methods-08-00.json"
+  ],
+  "listinput": [
+    "methods-12-00.json"
+  ],
+  "listinstalled": [
+    "methods-08-00.json"
+  ],
+  "listitemasync": [
+    "methods-04-00.json"
+  ],
+  "listmetadata": [
+    "methods-07-02.json"
+  ],
+  "listof": [
+    "methods-04-00.json",
+    "methods-04-03.json",
+    "methods-04-05.json",
+    "methods-07-00.json",
+    "methods-07-01.json"
+  ],
+  "listteam": [
+    "methods-06-05.json"
+  ],
+  "listtypeasync": [
+    "methods-04-00.json"
+  ],
+  "lit": [
+    "methods-07-08.json",
+    "methods-07-10.json"
+  ],
+  "live": [
+    "methods-06-08.json",
+    "methods-09-04.json",
+    "methods-12-00.json"
+  ],
+  "liveappearance": [
+    "methods-06-05.json"
+  ],
+  "liveasync": [
+    "methods-00-00.json",
+    "methods-00-01.json",
+    "methods-04-00.json",
+    "methods-04-01.json"
+  ],
+  "liveboard": [
+    "methods-06-03.json"
+  ],
+  "livebuffs": [
+    "methods-06-04.json"
+  ],
+  "livegroup": [
+    "methods-07-12.json"
+  ],
+  "lives": [
+    "methods-04-05.json"
+  ],
+  "livingon": [
+    "methods-04-05.json"
+  ]
+}

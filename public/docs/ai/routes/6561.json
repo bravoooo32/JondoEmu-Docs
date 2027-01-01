@@ -1,0 +1,59 @@
+{
+  "each": [
+    "methods-08-00.json"
+  ],
+  "eachasync": [
+    "methods-04-08.json"
+  ],
+  "eachturnasync": [
+    "methods-04-02.json"
+  ],
+  "earlyspecialbossdamagedasync": [
+    "methods-06-01.json"
+  ],
+  "earlyspecialdiedasync": [
+    "methods-06-01.json"
+  ],
+  "earlyspecialdisplaced": [
+    "methods-06-01.json"
+  ],
+  "earlyspecialenemydamaged": [
+    "methods-06-01.json"
+  ],
+  "earlyspecialenemyturnstartedasync": [
+    "methods-06-01.json"
+  ],
+  "earlyspecialmonsterdiedasync": [
+    "methods-06-01.json"
+  ],
+  "earlyspecialroundstartedasync": [
+    "methods-06-01.json"
+  ],
+  "earlyspecialturnendedasync": [
+    "methods-06-01.json"
+  ],
+  "earn": [
+    "methods-07-11.json"
+  ],
+  "earnasync": [
+    "methods-06-07.json"
+  ],
+  "earned": [
+    "methods-09-00.json"
+  ],
+  "earnjobexperience": [
+    "methods-06-09.json"
+  ],
+  "eatasync": [
+    "methods-04-00.json"
+  ],
+  "eats": [
+    "methods-04-06.json"
+  ],
+  "eatsitsownsummon": [
+    "methods-06-05.json"
+  ],
+  "eatssummons": [
+    "methods-06-05.json"
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "pacedasync": [
+    "methods-09-05.json"
+  ],
+  "pacerof": [
+    "methods-09-05.json"
+  ],
+  "pack": [
+    "methods-04-00.json"
+  ],
+  "packed": [
+    "methods-07-07.json",
+    "methods-07-14.json",
+    "methods-09-00.json",
+    "methods-09-05.json"
+  ],
+  "packedcolors": [
+    "methods-07-02.json"
+  ],
+  "packedifany": [
+    "methods-09-00.json"
+  ],
+  "packedints": [
+    "methods-06-00.json"
+  ],
+  "packedorsingle": [
+    "methods-06-00.json"
+  ],
+  "packetsasync": [
+    "methods-06-02.json"
+  ],
+  "pactat": [
+    "methods-07-14.json"
+  ],
+  "paddockbyskill": [
+    "methods-07-02.json"
+  ],
+  "paddockcontent": [
+    "methods-09-00.json"
+  ],
+  "paddockof": [
+    "methods-07-02.json"
+  ],
+  "paddockonmap": [
+    "methods-07-02.json"
+  ],
+  "paddockpickedasync": [
+    "methods-06-00.json"
+  ],
+  "paddocks": [
+    "methods-04-01.json",
+    "methods-04-05.json"
+  ],
+  "paddockstatsasync": [
+    "methods-06-02.json"
+  ],
+  "paddocktabhidden": [
+    "methods-06-00.json"
+  ],
+  "paddocktabshownasync": [
+    "methods-06-00.json"
+  ],
+  "page": [
+    "methods-04-01.json",
+    "methods-07-00.json",
+    "methods-09-05.json"
+  ],
+  "pageasync": [
+    "methods-06-03.json"
+  ],
+  "pagemark": [
+    "methods-07-09.json"
+  ],
+  "pageof": [
+    "methods-06-03.json"
+  ],
+  "paidreceipt": [
+    "methods-07-00.json"
+  ],
+  "paint": [
+    "methods-12-00.json"
+  ],
+  "pair": [
+    "methods-07-02.json"
+  ],
+  "paired": [
+    "methods-07-17.json"
+  ],
+  "pairof": [
+    "methods-07-18.json"
+  ],
+  "pairs": [
+    "methods-04-00.json",
+    "methods-04-07.json",
+    "methods-06-07.json",
+    "methods-07-14.json",
+    "methods-07-15.json"
+  ],
+  "pairsof": [
+    "methods-07-18.json"
+  ],
+  "palette": [
+    "methods-06-00.json",
+    "methods-09-04.json"
+  ],
+  "palierof": [
+    "methods-07-04.json"
+  ],
+  "pandawadrunkandcarry": [
+    "methods-09-02.json"
+  ],
+  "para": [
+    "methods-07-00.json"
+  ],
+  "pararelreloj": [
+    "methods-06-04.json"
+  ],
+  "parse": [
+    "methods-04-05.json",
+    "methods-07-01.json",
+    "methods-07-03.json",
+    "methods-07-06.json",
+    "methods-07-09.json",
+    "methods-07-10.json",
+    "methods-07-11.json",
+    "methods-07-12.json",
+    "methods-07-13.json",
+    "methods-07-14.json",
+    "methods-07-15.json",
+    "methods-07-16.json",
+    "methods-07-17.json",
+    "methods-07-18.json",
+    "methods-07-19.json",
+    "methods-09-05.json"
+  ],
+  "parsear": [
+    "methods-07-18.json"
+  ],
+  "parsebody": [
+    "methods-09-05.json"
+  ],
+  "parsecoordinates": [
+    "methods-06-02.json"
+  ],
+  "parseeffects": [
+    "methods-04-04.json",
+    "methods-07-06.json"
+  ],
+  "parseids": [
+    "methods-07-00.json"
+  ],
+  "parselines": [
+    "methods-09-05.json"
+  ],
+  "parselong": [
+    "methods-07-02.json"
+  ],
+  "parsepayment": [
+    "methods-09-05.json"
+  ],
+  "parserenewals": [
+    "methods-07-10.json"
+  ],
+  "parseroute": [
+    "methods-09-05.json"
+  ],
+  "parsespellcombatdata": [
+    "methods-07-04.json"
+  ],
+  "partenteredfrom": [
+    "methods-07-12.json"
+  ],
+  "participantblock": [
+    "methods-09-03.json"
+  ],
+  "participantof": [
+    "methods-07-07.json"
+  ],
+  "partwith": [
+    "methods-04-02.json"
+  ],
+  "partyafterentryasync": [
+    "methods-06-05.json"
+  ],
+  "partycallreply": [
+    "methods-06-03.json"
+  ],
+  "partygraded": [
+    "methods-07-13.json"
+  ],
+  "partygrades": [
+    "methods-07-00.json"
+  ],
+  "partymemberinfight": [
+    "methods-06-05.json"
+  ],
+  "partyof": [
+    "methods-04-00.json",
+    "methods-08-00.json",
+    "methods-09-05.json"
+  ],
+  "passawayturn": [
+    "methods-04-03.json"
+  ],
+  "passes": [
+    "methods-07-08.json"
+  ],
+  "passesasync": [
+    "methods-04-02.json"
+  ],
+  "passesitselfon": [
+    "methods-07-05.json"
+  ],
+  "passive": [
+    "methods-07-15.json"
+  ],
+  "passivegrade": [
+    "methods-07-18.json"
+  ],
+  "passiveof": [
+    "methods-07-02.json"
+  ],
+  "passthescene": [
+    "methods-07-05.json"
+  ],
+  "passthewave": [
+    "methods-00-00.json"
+  ],
+  "passturn": [
+    "methods-09-02.json"
+  ],
+  "passturnasync": [
+    "methods-06-05.json"
+  ],
+  "passturnofasync": [
+    "methods-06-05.json"
+  ],
+  "pasttheportal": [
+    "methods-07-05.json"
+  ],
+  "pathto": [
+    "methods-04-02.json"
+  ],
+  "patiostatue": [
+    "methods-07-08.json"
+  ],
+  "pattern": [
+    "methods-07-09.json"
+  ],
+  "pause": [
+    "methods-09-02.json"
+  ],
+  "pauseasync": [
+    "methods-04-00.json"
+  ],
+  "pay": [
+    "methods-04-00.json",
+    "methods-04-01.json",
+    "methods-04-09.json",
+    "methods-07-04.json",
+    "methods-07-07.json",
+    "methods-07-10.json",
+    "methods-07-15.json"
+  ],
+  "payasync": [
+    "methods-04-03.json",
+    "methods-04-06.json",
+    "methods-07-16.json"
+  ],
+  "payforanswerasync": [
+    "methods-07-03.json"
+  ],
+  "payingmonsters": [
+    "methods-06-05.json"
+  ],
+  "payitemasync": [
+    "methods-04-06.json"
+  ],
+  "paykamasasync": [
+    "methods-04-06.json"
+  ],
+  "payleague": [
+    "methods-07-15.json"
+  ],
+  "payload": [
+    "methods-09-01.json"
+  ],
+  "paymentasync": [
+    "methods-06-02.json"
+  ],
+  "paymentmodes": [
+    "methods-09-06.json"
+  ],
+  "payof": [
+    "methods-06-02.json"
+  ],
+  "paytackleasync": [
+    "methods-06-06.json"
+  ]
+}

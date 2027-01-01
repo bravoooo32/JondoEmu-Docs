@@ -1,0 +1,330 @@
+{
+  "place": [
+    "methods-04-03.json",
+    "methods-04-05.json",
+    "methods-07-08.json",
+    "methods-07-11.json",
+    "methods-07-12.json",
+    "methods-07-15.json",
+    "methods-07-16.json",
+    "methods-07-18.json",
+    "methods-09-01.json"
+  ],
+  "placeabyssencounters": [
+    "methods-07-08.json"
+  ],
+  "placeallyasync": [
+    "methods-06-05.json"
+  ],
+  "placeasync": [
+    "methods-04-02.json",
+    "methods-06-00.json"
+  ],
+  "placeat": [
+    "methods-07-18.json"
+  ],
+  "placeatruntime": [
+    "methods-07-14.json"
+  ],
+  "placecriminals": [
+    "methods-07-13.json"
+  ],
+  "placecriminalsnow": [
+    "methods-07-13.json"
+  ],
+  "placed": [
+    "methods-07-19.json",
+    "methods-09-05.json"
+  ],
+  "placedfacing": [
+    "methods-06-05.json"
+  ],
+  "placedin": [
+    "methods-07-11.json"
+  ],
+  "placedstateof": [
+    "methods-07-07.json"
+  ],
+  "placefor": [
+    "methods-04-00.json"
+  ],
+  "placeholders": [
+    "methods-06-02.json"
+  ],
+  "placeitemasync": [
+    "methods-06-08.json"
+  ],
+  "placelearned": [
+    "methods-07-17.json"
+  ],
+  "placement": [
+    "methods-06-03.json",
+    "methods-09-04.json",
+    "methods-09-05.json"
+  ],
+  "placementappearance": [
+    "methods-06-05.json"
+  ],
+  "placementcells": [
+    "methods-04-02.json",
+    "methods-04-05.json"
+  ],
+  "placementfightsonmap": [
+    "methods-06-05.json"
+  ],
+  "placementground": [
+    "methods-06-03.json"
+  ],
+  "placementlook": [
+    "methods-07-11.json"
+  ],
+  "placementof": [
+    "methods-07-09.json",
+    "methods-07-19.json"
+  ],
+  "placementsheetof": [
+    "methods-06-03.json"
+  ],
+  "placementspot": [
+    "methods-06-05.json"
+  ],
+  "placementturnlist": [
+    "methods-06-05.json"
+  ],
+  "placename": [
+    "methods-04-02.json"
+  ],
+  "placenewlyunlocked": [
+    "methods-07-17.json"
+  ],
+  "placeobjectasync": [
+    "methods-04-06.json"
+  ],
+  "placeof": [
+    "methods-04-04.json",
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-06-00.json",
+    "methods-06-02.json",
+    "methods-07-05.json",
+    "methods-07-09.json",
+    "methods-08-00.json"
+  ],
+  "placeofoffline": [
+    "methods-07-03.json"
+  ],
+  "placeonafreeslot": [
+    "methods-07-17.json"
+  ],
+  "placeonwalkablecells": [
+    "methods-07-13.json"
+  ],
+  "placependingasync": [
+    "methods-06-00.json"
+  ],
+  "placependingbonusitemsasync": [
+    "methods-09-04.json"
+  ],
+  "placeprismasync": [
+    "methods-04-07.json"
+  ],
+  "placesfor": [
+    "methods-07-10.json"
+  ],
+  "placesof": [
+    "methods-04-00.json"
+  ],
+  "placetosave": [
+    "methods-07-03.json"
+  ],
+  "placeuniques": [
+    "methods-07-13.json"
+  ],
+  "plain": [
+    "methods-09-06.json"
+  ],
+  "plaincolors": [
+    "methods-07-02.json"
+  ],
+  "plaingreeting": [
+    "methods-04-06.json"
+  ],
+  "plan": [
+    "methods-06-00.json",
+    "methods-06-09.json",
+    "methods-07-04.json",
+    "methods-07-13.json"
+  ],
+  "plandimensionwaves": [
+    "methods-06-05.json"
+  ],
+  "planfollow": [
+    "methods-06-08.json"
+  ],
+  "planfor": [
+    "methods-00-00.json"
+  ],
+  "planhandover": [
+    "methods-07-17.json"
+  ],
+  "plankoliseo": [
+    "methods-06-05.json"
+  ],
+  "planleadermoved": [
+    "methods-06-08.json"
+  ],
+  "planleaderswitch": [
+    "methods-06-08.json"
+  ],
+  "planleadertravelled": [
+    "methods-06-08.json"
+  ],
+  "planningtablehunts": [
+    "methods-06-09.json"
+  ],
+  "planquestobjective": [
+    "methods-00-00.json"
+  ],
+  "planrewards": [
+    "methods-06-05.json"
+  ],
+  "plantarelgrupo": [
+    "methods-06-02.json"
+  ],
+  "plantcocobur": [
+    "methods-06-02.json"
+  ],
+  "plantfavornpc": [
+    "methods-06-02.json"
+  ],
+  "plantgoblin": [
+    "methods-06-02.json"
+  ],
+  "planturn": [
+    "methods-07-13.json"
+  ],
+  "planunfollow": [
+    "methods-06-08.json"
+  ],
+  "plaqueof": [
+    "methods-06-06.json"
+  ],
+  "plaqueskillsof": [
+    "methods-07-09.json"
+  ],
+  "play": [
+    "methods-04-02.json",
+    "methods-07-13.json"
+  ],
+  "playasync": [
+    "methods-00-00.json",
+    "methods-04-00.json",
+    "methods-06-08.json",
+    "methods-07-06.json",
+    "methods-07-09.json",
+    "methods-07-12.json"
+  ],
+  "playclickoutcomeasync": [
+    "methods-07-16.json"
+  ],
+  "playcompanionaiturnasync": [
+    "methods-06-03.json"
+  ],
+  "playedallybar": [
+    "methods-06-03.json"
+  ],
+  "playedallycontext": [
+    "methods-06-04.json"
+  ],
+  "playedalone": [
+    "methods-06-03.json"
+  ],
+  "playedasync": [
+    "methods-04-05.json"
+  ],
+  "playedcharacterlayout": [
+    "methods-06-03.json"
+  ],
+  "playedwithoutthemode": [
+    "methods-07-06.json"
+  ],
+  "playemoteasync": [
+    "methods-04-08.json"
+  ],
+  "player": [
+    "methods-06-03.json",
+    "methods-06-07.json",
+    "methods-09-04.json"
+  ],
+  "playerbotbirthplace": [
+    "methods-00-00.json"
+  ],
+  "playercard": [
+    "methods-09-03.json"
+  ],
+  "playerflowline": [
+    "methods-09-03.json"
+  ],
+  "playeridentity": [
+    "methods-09-02.json"
+  ],
+  "playerinnateap": [
+    "methods-01-00.json"
+  ],
+  "playerisat": [
+    "methods-07-06.json"
+  ],
+  "playerof": [
+    "methods-04-01.json",
+    "methods-06-03.json"
+  ],
+  "playerorcompanion": [
+    "methods-09-05.json"
+  ],
+  "playerraidblock": [
+    "methods-09-04.json"
+  ],
+  "playerraidsasync": [
+    "methods-06-06.json"
+  ],
+  "playerraidsof": [
+    "methods-06-06.json"
+  ],
+  "playerrankline": [
+    "methods-09-03.json"
+  ],
+  "players": [
+    "methods-12-00.json"
+  ],
+  "playersetsoff": [
+    "methods-07-06.json"
+  ],
+  "playersof": [
+    "methods-06-02.json"
+  ],
+  "playevent": [
+    "methods-07-09.json"
+  ],
+  "playing": [
+    "methods-04-07.json",
+    "methods-04-09.json",
+    "methods-06-08.json",
+    "methods-09-03.json"
+  ],
+  "playstagingasync": [
+    "methods-06-04.json"
+  ],
+  "pledgeasync": [
+    "methods-04-06.json"
+  ],
+  "pledgeloyaltyasync": [
+    "methods-06-08.json"
+  ],
+  "plusgrade": [
+    "methods-04-06.json"
+  ],
+  "pluslook": [
+    "methods-04-08.json"
+  ]
+}

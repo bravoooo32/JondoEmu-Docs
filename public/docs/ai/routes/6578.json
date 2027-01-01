@@ -1,0 +1,181 @@
+{
+  "excessweight": [
+    "methods-07-07.json"
+  ],
+  "exchange": [
+    "methods-06-08.json"
+  ],
+  "excuseasync": [
+    "methods-04-00.json"
+  ],
+  "execrabewater": [
+    "methods-07-08.json"
+  ],
+  "execute": [
+    "methods-04-09.json",
+    "methods-07-01.json",
+    "methods-07-06.json",
+    "methods-07-09.json",
+    "methods-07-11.json",
+    "methods-07-15.json"
+  ],
+  "executeasync": [
+    "methods-06-02.json",
+    "methods-06-09.json"
+  ],
+  "executeheldasync": [
+    "methods-06-09.json"
+  ],
+  "exempt": [
+    "methods-09-01.json"
+  ],
+  "existingspellgrade": [
+    "methods-07-04.json"
+  ],
+  "exists": [
+    "methods-04-04.json",
+    "methods-04-05.json",
+    "methods-04-09.json",
+    "methods-07-02.json",
+    "methods-07-06.json",
+    "methods-07-09.json",
+    "methods-09-02.json"
+  ],
+  "exitasync": [
+    "methods-04-01.json",
+    "methods-06-00.json",
+    "methods-06-07.json"
+  ],
+  "exitforreply": [
+    "methods-06-03.json"
+  ],
+  "exitof": [
+    "methods-15-00.json"
+  ],
+  "exitreplies": [
+    "methods-06-03.json"
+  ],
+  "exitworth": [
+    "methods-07-13.json"
+  ],
+  "exitworths": [
+    "methods-07-13.json"
+  ],
+  "expandroleplaypath": [
+    "methods-06-10.json"
+  ],
+  "expect": [
+    "methods-04-01.json"
+  ],
+  "expectasync": [
+    "methods-04-00.json"
+  ],
+  "expected": [
+    "methods-04-02.json",
+    "methods-07-11.json"
+  ],
+  "expectnewlist": [
+    "methods-00-00.json"
+  ],
+  "expelasync": [
+    "methods-06-00.json"
+  ],
+  "experience": [
+    "methods-07-00.json",
+    "methods-07-11.json",
+    "methods-07-17.json"
+  ],
+  "experienceat": [
+    "methods-07-02.json",
+    "methods-07-15.json"
+  ],
+  "experiencefor": [
+    "methods-06-06.json"
+  ],
+  "experienceof": [
+    "methods-04-02.json",
+    "methods-04-05.json",
+    "methods-04-07.json",
+    "methods-07-11.json",
+    "methods-07-15.json",
+    "methods-07-17.json"
+  ],
+  "experienceoffood": [
+    "methods-07-15.json"
+  ],
+  "experiencepercent": [
+    "methods-07-15.json"
+  ],
+  "experiences": [
+    "methods-09-05.json"
+  ],
+  "experiencia": [
+    "methods-07-11.json"
+  ],
+  "expire": [
+    "methods-06-00.json",
+    "methods-06-09.json",
+    "methods-07-01.json",
+    "methods-07-10.json",
+    "methods-07-11.json",
+    "methods-07-12.json",
+    "methods-07-17.json",
+    "methods-09-00.json"
+  ],
+  "expireasync": [
+    "methods-04-00.json",
+    "methods-06-07.json",
+    "methods-07-19.json"
+  ],
+  "expirelaterasync": [
+    "methods-07-10.json"
+  ],
+  "expirestart": [
+    "methods-07-07.json"
+  ],
+  "expiresurrendervote": [
+    "methods-06-07.json"
+  ],
+  "expirevotes": [
+    "methods-07-12.json"
+  ],
+  "expirewithdrawalasync": [
+    "methods-06-09.json"
+  ],
+  "explain": [
+    "methods-06-03.json"
+  ],
+  "explore": [
+    "methods-04-06.json"
+  ],
+  "exploreworldasync": [
+    "methods-00-00.json"
+  ],
+  "explosion": [
+    "methods-07-01.json"
+  ],
+  "exposed": [
+    "methods-07-10.json"
+  ],
+  "extendedof": [
+    "methods-04-00.json"
+  ],
+  "extendsubscription": [
+    "methods-07-17.json"
+  ],
+  "extractasync": [
+    "methods-06-01.json"
+  ],
+  "extractgamenodepayload": [
+    "methods-09-05.json"
+  ],
+  "extractionof": [
+    "methods-07-12.json"
+  ],
+  "extractmessagepayload": [
+    "methods-09-05.json"
+  ],
+  "extrahandles": [
+    "methods-04-06.json"
+  ]
+}

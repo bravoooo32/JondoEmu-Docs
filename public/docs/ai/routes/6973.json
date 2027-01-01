@@ -1,0 +1,983 @@
+{
+  "is": [
+    "methods-04-08.json",
+    "methods-07-01.json",
+    "methods-07-06.json",
+    "methods-07-13.json",
+    "methods-07-15.json",
+    "methods-07-17.json",
+    "methods-07-19.json"
+  ],
+  "isablow": [
+    "methods-06-04.json"
+  ],
+  "isabout": [
+    "methods-07-19.json"
+  ],
+  "isabsorbed": [
+    "methods-07-19.json"
+  ],
+  "isaccountactive": [
+    "methods-07-03.json"
+  ],
+  "isactive": [
+    "methods-04-07.json",
+    "methods-07-19.json",
+    "methods-08-00.json"
+  ],
+  "isactor": [
+    "methods-07-06.json"
+  ],
+  "isadequatelygeared": [
+    "methods-00-00.json"
+  ],
+  "isadministrative": [
+    "methods-07-00.json"
+  ],
+  "isadministrator": [
+    "methods-07-10.json",
+    "methods-08-00.json",
+    "methods-09-06.json"
+  ],
+  "isadult": [
+    "methods-04-05.json"
+  ],
+  "isadventuremap": [
+    "methods-07-00.json"
+  ],
+  "isalias": [
+    "methods-09-05.json"
+  ],
+  "isaloneweapondamage": [
+    "methods-07-04.json"
+  ],
+  "isanalternatinghook": [
+    "methods-07-05.json"
+  ],
+  "isanchor": [
+    "methods-07-14.json"
+  ],
+  "isannounced": [
+    "methods-04-01.json"
+  ],
+  "isapmprange": [
+    "methods-07-06.json"
+  ],
+  "isarena": [
+    "methods-07-08.json",
+    "methods-07-12.json"
+  ],
+  "isaura": [
+    "methods-07-06.json"
+  ],
+  "isback": [
+    "methods-07-10.json"
+  ],
+  "isbackupset": [
+    "methods-07-03.json"
+  ],
+  "isbadge": [
+    "methods-07-18.json"
+  ],
+  "isbanned": [
+    "methods-07-17.json"
+  ],
+  "isbarehub": [
+    "methods-07-05.json"
+  ],
+  "isblocked": [
+    "methods-07-03.json",
+    "methods-07-10.json"
+  ],
+  "isbontaorbrakmararena": [
+    "methods-07-15.json"
+  ],
+  "isbonusslot": [
+    "methods-07-01.json"
+  ],
+  "isboost": [
+    "methods-04-04.json"
+  ],
+  "isboss": [
+    "methods-07-04.json",
+    "methods-07-05.json"
+  ],
+  "isbossroom": [
+    "methods-06-03.json"
+  ],
+  "isbot": [
+    "methods-07-11.json"
+  ],
+  "isbotsocket": [
+    "methods-00-01.json"
+  ],
+  "isbusy": [
+    "methods-04-03.json",
+    "methods-04-05.json",
+    "methods-07-03.json"
+  ],
+  "iscandy": [
+    "methods-07-01.json"
+  ],
+  "iscapturable": [
+    "methods-07-10.json"
+  ],
+  "iscarried": [
+    "methods-07-02.json"
+  ],
+  "iscellwalkable": [
+    "methods-07-12.json"
+  ],
+  "ischaracteristic": [
+    "methods-04-04.json"
+  ],
+  "ischest": [
+    "methods-07-12.json",
+    "methods-07-18.json"
+  ],
+  "ischronomorph": [
+    "methods-07-01.json"
+  ],
+  "iscitieswar": [
+    "methods-06-00.json"
+  ],
+  "isclean": [
+    "methods-04-00.json"
+  ],
+  "isclientonline": [
+    "methods-08-00.json"
+  ],
+  "iscocabuliashell": [
+    "methods-06-01.json"
+  ],
+  "iscollected": [
+    "methods-04-08.json"
+  ],
+  "iscollecting": [
+    "methods-04-08.json"
+  ],
+  "iscollector": [
+    "methods-04-08.json"
+  ],
+  "iscommand": [
+    "methods-04-01.json"
+  ],
+  "iscompaniononlyparty": [
+    "methods-06-08.json"
+  ],
+  "iscompound": [
+    "methods-07-06.json"
+  ],
+  "isconnected": [
+    "methods-09-01.json"
+  ],
+  "iscontact": [
+    "methods-07-03.json",
+    "methods-09-03.json"
+  ],
+  "iscorridorfight": [
+    "methods-07-09.json"
+  ],
+  "iscount": [
+    "methods-07-01.json"
+  ],
+  "iscraftskill": [
+    "methods-07-18.json"
+  ],
+  "iscurrent": [
+    "methods-09-01.json",
+    "methods-09-06.json"
+  ],
+  "isdamage": [
+    "methods-04-03.json",
+    "methods-07-14.json"
+  ],
+  "isdead": [
+    "methods-04-08.json",
+    "methods-07-06.json"
+  ],
+  "isdefender": [
+    "methods-06-00.json"
+  ],
+  "isdelayedblow": [
+    "methods-07-05.json"
+  ],
+  "isdeposit": [
+    "methods-07-08.json"
+  ],
+  "isdestination": [
+    "methods-06-08.json"
+  ],
+  "isdirty": [
+    "methods-12-00.json"
+  ],
+  "isdofus": [
+    "methods-07-06.json"
+  ],
+  "isdojo": [
+    "methods-07-10.json"
+  ],
+  "isdoll": [
+    "methods-06-01.json"
+  ],
+  "isdomestication": [
+    "methods-07-17.json"
+  ],
+  "isdominable": [
+    "methods-07-18.json"
+  ],
+  "isdoororfountain": [
+    "methods-07-04.json"
+  ],
+  "isdoororlight": [
+    "methods-07-00.json"
+  ],
+  "isdreammap": [
+    "methods-07-04.json"
+  ],
+  "isdreamspell": [
+    "methods-07-04.json"
+  ],
+  "isdremoanseed": [
+    "methods-07-14.json"
+  ],
+  "isdungeonfight": [
+    "methods-00-00.json"
+  ],
+  "iseconomicactor": [
+    "methods-00-00.json"
+  ],
+  "iseditable": [
+    "methods-12-00.json"
+  ],
+  "iselement": [
+    "methods-04-03.json"
+  ],
+  "iselementaloffence": [
+    "methods-07-07.json"
+  ],
+  "isemblem": [
+    "methods-04-03.json"
+  ],
+  "isenemy": [
+    "methods-04-01.json"
+  ],
+  "isenemytomb": [
+    "methods-04-04.json"
+  ],
+  "isescorttrip": [
+    "methods-07-03.json"
+  ],
+  "isevent": [
+    "methods-07-17.json"
+  ],
+  "isevolutive": [
+    "methods-07-00.json"
+  ],
+  "isexitname": [
+    "methods-07-05.json"
+  ],
+  "isexpected": [
+    "methods-04-01.json"
+  ],
+  "isexpedition": [
+    "methods-07-06.json"
+  ],
+  "isexpeditionroom": [
+    "methods-07-06.json"
+  ],
+  "isfecund": [
+    "methods-04-05.json",
+    "methods-07-17.json"
+  ],
+  "isfertile": [
+    "methods-07-17.json"
+  ],
+  "isfilename": [
+    "methods-15-00.json"
+  ],
+  "isfind": [
+    "methods-04-04.json"
+  ],
+  "isfinished": [
+    "methods-04-07.json"
+  ],
+  "isfire": [
+    "methods-07-17.json"
+  ],
+  "isfixedheal": [
+    "methods-07-05.json"
+  ],
+  "isfollower": [
+    "methods-07-16.json"
+  ],
+  "isfood": [
+    "methods-04-06.json"
+  ],
+  "isforcedmoveof": [
+    "methods-07-05.json"
+  ],
+  "isforgetpotion": [
+    "methods-04-03.json"
+  ],
+  "isfree": [
+    "methods-04-06.json"
+  ],
+  "isfrontliner": [
+    "methods-00-00.json"
+  ],
+  "isfull": [
+    "methods-04-03.json",
+    "methods-04-05.json",
+    "methods-07-00.json",
+    "methods-07-09.json"
+  ],
+  "isfurniture": [
+    "methods-07-12.json"
+  ],
+  "isgame": [
+    "methods-07-07.json"
+  ],
+  "isgateelement": [
+    "methods-07-11.json",
+    "methods-07-15.json",
+    "methods-07-19.json"
+  ],
+  "isgathering": [
+    "methods-04-03.json"
+  ],
+  "isghost": [
+    "methods-04-08.json"
+  ],
+  "isgigalodonfight": [
+    "methods-07-08.json"
+  ],
+  "isgone": [
+    "methods-04-09.json"
+  ],
+  "isgreeting": [
+    "methods-00-00.json"
+  ],
+  "isgroupfighting": [
+    "methods-06-05.json"
+  ],
+  "isguaranteed": [
+    "methods-07-01.json"
+  ],
+  "isguardianfight": [
+    "methods-07-08.json"
+  ],
+  "isguest": [
+    "methods-06-02.json",
+    "methods-07-06.json"
+  ],
+  "ishall": [
+    "methods-07-01.json"
+  ],
+  "isharvest": [
+    "methods-04-03.json"
+  ],
+  "ishavenbag": [
+    "methods-07-12.json",
+    "methods-09-04.json"
+  ],
+  "ishealer": [
+    "methods-00-00.json"
+  ],
+  "ishers": [
+    "methods-07-08.json"
+  ],
+  "ishex": [
+    "methods-03-00.json"
+  ],
+  "ishidden": [
+    "methods-07-10.json"
+  ],
+  "ishistoplace": [
+    "methods-06-05.json"
+  ],
+  "ishit": [
+    "methods-04-04.json"
+  ],
+  "ishouse": [
+    "methods-07-18.json"
+  ],
+  "ishuman": [
+    "methods-00-00.json"
+  ],
+  "isignored": [
+    "methods-07-03.json"
+  ],
+  "isimmediate": [
+    "methods-07-05.json"
+  ],
+  "isincurable": [
+    "methods-07-18.json"
+  ],
+  "isinincarnam": [
+    "methods-06-03.json"
+  ],
+  "isinparty": [
+    "methods-07-15.json",
+    "methods-08-00.json"
+  ],
+  "isinterior": [
+    "methods-07-09.json"
+  ],
+  "isinvisible": [
+    "methods-07-06.json",
+    "methods-07-14.json"
+  ],
+  "isinvisibletype": [
+    "methods-07-06.json"
+  ],
+  "isinvited": [
+    "methods-07-01.json"
+  ],
+  "isinvulnerable": [
+    "methods-07-18.json"
+  ],
+  "isjailed": [
+    "methods-07-10.json"
+  ],
+  "iskang": [
+    "methods-06-01.json"
+  ],
+  "iskin": [
+    "methods-06-01.json"
+  ],
+  "isknown": [
+    "methods-07-17.json"
+  ],
+  "iskoliseohall": [
+    "methods-06-05.json"
+  ],
+  "iskwapa": [
+    "methods-06-01.json"
+  ],
+  "islair": [
+    "methods-04-05.json"
+  ],
+  "isleagueornament": [
+    "methods-07-11.json"
+  ],
+  "isleaguetitle": [
+    "methods-07-11.json"
+  ],
+  "islegendary": [
+    "methods-07-11.json"
+  ],
+  "islethal": [
+    "methods-07-06.json"
+  ],
+  "islever": [
+    "methods-07-15.json"
+  ],
+  "islifechangedbyaheal": [
+    "methods-07-18.json"
+  ],
+  "islink": [
+    "methods-09-01.json"
+  ],
+  "islinked": [
+    "methods-04-04.json"
+  ],
+  "islit": [
+    "methods-07-00.json"
+  ],
+  "islivingdoll": [
+    "methods-06-01.json"
+  ],
+  "isloyal": [
+    "methods-04-06.json"
+  ],
+  "islunarcycle": [
+    "methods-07-05.json"
+  ],
+  "islunarphaserow": [
+    "methods-07-05.json"
+  ],
+  "ismale": [
+    "methods-07-17.json"
+  ],
+  "ismanagedbotsocket": [
+    "methods-00-01.json"
+  ],
+  "ismanagedsocket": [
+    "methods-09-05.json"
+  ],
+  "ismapchange": [
+    "methods-04-05.json"
+  ],
+  "ismark": [
+    "methods-04-03.json",
+    "methods-04-07.json"
+  ],
+  "ismarried": [
+    "methods-04-05.json"
+  ],
+  "ismatch": [
+    "methods-04-00.json"
+  ],
+  "ismissed": [
+    "methods-06-03.json"
+  ],
+  "ismonsteraliveinsubarea": [
+    "methods-07-12.json"
+  ],
+  "ismount": [
+    "methods-04-06.json"
+  ],
+  "ismuted": [
+    "methods-07-17.json"
+  ],
+  "isname": [
+    "methods-04-03.json",
+    "methods-04-06.json",
+    "methods-07-10.json"
+  ],
+  "isnamedcityarena": [
+    "methods-07-15.json"
+  ],
+  "isnear": [
+    "methods-07-06.json"
+  ],
+  "isneighbour": [
+    "methods-07-12.json"
+  ],
+  "isnew": [
+    "methods-04-07.json"
+  ],
+  "isnextdoor": [
+    "methods-06-10.json"
+  ],
+  "isnobodys": [
+    "methods-06-05.json"
+  ],
+  "isobjectivedone": [
+    "methods-04-07.json"
+  ],
+  "isodate": [
+    "methods-09-00.json",
+    "methods-09-03.json"
+  ],
+  "isoffered": [
+    "methods-06-10.json"
+  ],
+  "isoffering": [
+    "methods-07-01.json"
+  ],
+  "ison": [
+    "methods-04-02.json",
+    "methods-04-07.json",
+    "methods-07-17.json"
+  ],
+  "isonline": [
+    "methods-09-05.json"
+  ],
+  "isonwreckblastcross": [
+    "methods-07-14.json"
+  ],
+  "isopen": [
+    "methods-04-02.json",
+    "methods-07-00.json",
+    "methods-07-07.json",
+    "methods-07-11.json",
+    "methods-07-15.json"
+  ],
+  "isopened": [
+    "methods-07-10.json"
+  ],
+  "isopenedobstacle": [
+    "methods-07-10.json"
+  ],
+  "isopenfor": [
+    "methods-06-00.json"
+  ],
+  "isopenworld": [
+    "methods-09-06.json",
+    "methods-12-00.json"
+  ],
+  "isorder": [
+    "methods-07-11.json"
+  ],
+  "isouginakragechain": [
+    "methods-07-05.json"
+  ],
+  "isours": [
+    "methods-04-03.json",
+    "methods-04-05.json"
+  ],
+  "isoutdoor": [
+    "methods-04-04.json"
+  ],
+  "isoverloaded": [
+    "methods-06-08.json"
+  ],
+  "isowner": [
+    "methods-06-06.json"
+  ],
+  "isowngeneratedname": [
+    "methods-00-00.json"
+  ],
+  "isownoldlabel": [
+    "methods-00-00.json"
+  ],
+  "ispalette": [
+    "methods-07-02.json"
+  ],
+  "isparticipant": [
+    "methods-06-04.json"
+  ],
+  "ispartofacondition": [
+    "methods-07-18.json"
+  ],
+  "ispartyfighter": [
+    "methods-00-00.json"
+  ],
+  "ispet": [
+    "methods-04-06.json",
+    "methods-07-11.json",
+    "methods-07-15.json"
+  ],
+  "ispetof": [
+    "methods-04-04.json"
+  ],
+  "ispicked": [
+    "methods-07-16.json"
+  ],
+  "isplacemap": [
+    "methods-07-01.json"
+  ],
+  "isplayerspell": [
+    "methods-04-08.json",
+    "methods-07-18.json"
+  ],
+  "ispotion": [
+    "methods-06-09.json",
+    "methods-07-04.json"
+  ],
+  "ispractised": [
+    "methods-06-00.json"
+  ],
+  "isprimary": [
+    "methods-06-08.json"
+  ],
+  "isprism": [
+    "methods-06-08.json"
+  ],
+  "isprojection": [
+    "methods-07-09.json"
+  ],
+  "ispropersubsetof": [
+    "methods-07-12.json"
+  ],
+  "ispropersupersetof": [
+    "methods-07-12.json"
+  ],
+  "isprotector": [
+    "methods-07-08.json"
+  ],
+  "ispublic": [
+    "methods-04-06.json"
+  ],
+  "ispuch": [
+    "methods-07-10.json"
+  ],
+  "ispuzzle": [
+    "methods-06-03.json"
+  ],
+  "isquest": [
+    "methods-07-13.json"
+  ],
+  "israidmap": [
+    "methods-07-08.json"
+  ],
+  "isranged": [
+    "methods-00-00.json"
+  ],
+  "isrank": [
+    "methods-04-03.json"
+  ],
+  "isready": [
+    "methods-04-05.json",
+    "methods-06-09.json"
+  ],
+  "isrecruit": [
+    "methods-07-17.json"
+  ],
+  "isrepeatable": [
+    "methods-04-07.json"
+  ],
+  "isreplay": [
+    "methods-09-03.json"
+  ],
+  "isreserved": [
+    "methods-07-10.json",
+    "methods-07-12.json"
+  ],
+  "isreservedinteractive": [
+    "methods-07-18.json"
+  ],
+  "isrestricted": [
+    "methods-06-01.json"
+  ],
+  "isride": [
+    "methods-07-17.json"
+  ],
+  "isrideable": [
+    "methods-07-14.json"
+  ],
+  "isrideeffect": [
+    "methods-07-17.json"
+  ],
+  "isriding": [
+    "methods-04-06.json"
+  ],
+  "isritualadept": [
+    "methods-06-08.json"
+  ],
+  "isrolled": [
+    "methods-04-01.json"
+  ],
+  "isroom": [
+    "methods-04-01.json",
+    "methods-07-01.json",
+    "methods-07-05.json"
+  ],
+  "isrunning": [
+    "methods-08-00.json"
+  ],
+  "issabineguard": [
+    "methods-06-08.json"
+  ],
+  "issaint": [
+    "methods-07-01.json"
+  ],
+  "isscenery": [
+    "methods-04-05.json"
+  ],
+  "isscroll": [
+    "methods-06-08.json"
+  ],
+  "issea": [
+    "methods-04-04.json"
+  ],
+  "isseason": [
+    "methods-07-15.json"
+  ],
+  "isseasonal": [
+    "methods-07-15.json"
+  ],
+  "isseasonbox": [
+    "methods-07-11.json"
+  ],
+  "isseed": [
+    "methods-07-04.json"
+  ],
+  "isselfbuff": [
+    "methods-07-13.json"
+  ],
+  "issenile": [
+    "methods-07-17.json"
+  ],
+  "isserverjoinable": [
+    "methods-07-03.json",
+    "methods-09-01.json"
+  ],
+  "isshareofalife": [
+    "methods-09-02.json"
+  ],
+  "isshownonly": [
+    "methods-09-01.json"
+  ],
+  "isshutdowncancellation": [
+    "methods-09-07.json"
+  ],
+  "issignature": [
+    "methods-04-09.json"
+  ],
+  "issimulated": [
+    "methods-00-01.json"
+  ],
+  "isslot": [
+    "methods-04-00.json"
+  ],
+  "isslottype": [
+    "methods-07-01.json"
+  ],
+  "issophrie": [
+    "methods-07-15.json"
+  ],
+  "issouleffect": [
+    "methods-07-17.json"
+  ],
+  "issourcesistersfight": [
+    "methods-06-03.json"
+  ],
+  "isspecialisation": [
+    "methods-04-04.json"
+  ],
+  "isspecies": [
+    "methods-07-15.json"
+  ],
+  "isspectator": [
+    "methods-04-03.json"
+  ],
+  "isspell": [
+    "methods-04-04.json",
+    "methods-07-15.json"
+  ],
+  "isstaff": [
+    "methods-04-07.json"
+  ],
+  "isstandby": [
+    "methods-00-00.json"
+  ],
+  "isstart": [
+    "methods-04-08.json"
+  ],
+  "isstat": [
+    "methods-04-01.json"
+  ],
+  "isstatline": [
+    "methods-07-06.json"
+  ],
+  "isstock": [
+    "methods-04-09.json"
+  ],
+  "issubsetof": [
+    "methods-07-12.json"
+  ],
+  "issue": [
+    "methods-07-17.json",
+    "methods-09-05.json"
+  ],
+  "issueasync": [
+    "methods-07-11.json"
+  ],
+  "issueticket": [
+    "methods-09-01.json"
+  ],
+  "issueticketasync": [
+    "methods-07-19.json"
+  ],
+  "issummon": [
+    "methods-07-13.json"
+  ],
+  "issummondeathdebit": [
+    "methods-07-05.json"
+  ],
+  "issummonedby": [
+    "methods-06-01.json"
+  ],
+  "issupersededmap": [
+    "methods-09-03.json"
+  ],
+  "issupersetof": [
+    "methods-07-12.json"
+  ],
+  "istaken": [
+    "methods-07-03.json"
+  ],
+  "istalking": [
+    "methods-07-03.json"
+  ],
+  "istaxcollectorpiece": [
+    "methods-07-06.json"
+  ],
+  "istaxcollectorspell": [
+    "methods-06-09.json"
+  ],
+  "isthebehaviouroritschain": [
+    "methods-07-05.json"
+  ],
+  "istheme": [
+    "methods-07-12.json"
+  ],
+  "istomb": [
+    "methods-04-08.json"
+  ],
+  "istrainingbag": [
+    "methods-07-13.json"
+  ],
+  "istrial": [
+    "methods-07-04.json"
+  ],
+  "isunder": [
+    "methods-07-01.json"
+  ],
+  "isunknownbox": [
+    "methods-07-11.json"
+  ],
+  "isup": [
+    "methods-07-01.json",
+    "methods-07-16.json"
+  ],
+  "isvalid": [
+    "methods-07-02.json"
+  ],
+  "isvalidguildname": [
+    "methods-06-06.json"
+  ],
+  "isvalidname": [
+    "methods-06-00.json",
+    "methods-06-01.json"
+  ],
+  "isvalidrankname": [
+    "methods-06-00.json"
+  ],
+  "isvalidtag": [
+    "methods-06-00.json"
+  ],
+  "isvestige": [
+    "methods-07-10.json"
+  ],
+  "isvetoed": [
+    "methods-07-12.json"
+  ],
+  "isvowel": [
+    "methods-04-08.json"
+  ],
+  "iswalkable": [
+    "methods-04-05.json"
+  ],
+  "iswalkableinfight": [
+    "methods-04-05.json"
+  ],
+  "iswall": [
+    "methods-07-01.json"
+  ],
+  "iswarfareweapon": [
+    "methods-06-01.json"
+  ],
+  "iswarzone": [
+    "methods-06-02.json"
+  ],
+  "iswayback": [
+    "methods-07-18.json"
+  ],
+  "iswayout": [
+    "methods-04-04.json"
+  ],
+  "isweapondamageeffect": [
+    "methods-07-04.json"
+  ],
+  "iswebtoken": [
+    "methods-07-19.json"
+  ],
+  "iswild": [
+    "methods-07-15.json"
+  ],
+  "isworkshop": [
+    "methods-07-18.json"
+  ],
+  "isworn": [
+    "methods-04-04.json",
+    "methods-07-06.json",
+    "methods-07-16.json"
+  ],
+  "isyear": [
+    "methods-07-17.json"
+  ]
+}

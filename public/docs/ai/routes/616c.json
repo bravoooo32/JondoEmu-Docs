@@ -1,0 +1,209 @@
+{
+  "alactivarseelestado": [
+    "methods-07-05.json"
+  ],
+  "alcruzarelumbral": [
+    "methods-07-05.json"
+  ],
+  "alertof": [
+    "methods-04-06.json"
+  ],
+  "alguno": [
+    "methods-06-01.json"
+  ],
+  "alias": [
+    "methods-09-05.json"
+  ],
+  "aligndoasync": [
+    "methods-04-00.json"
+  ],
+  "aligned": [
+    "methods-06-02.json"
+  ],
+  "aligngreeting": [
+    "methods-04-06.json"
+  ],
+  "alignholds": [
+    "methods-04-00.json"
+  ],
+  "alignment": [
+    "methods-09-00.json"
+  ],
+  "alignmentchanged": [
+    "methods-08-00.json"
+  ],
+  "alignmentof": [
+    "methods-08-00.json"
+  ],
+  "alignmentquestnumber": [
+    "methods-09-00.json"
+  ],
+  "alignmentside": [
+    "methods-09-00.json"
+  ],
+  "alineadoconunaliado": [
+    "methods-06-01.json"
+  ],
+  "all": [
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-07-00.json",
+    "methods-07-01.json",
+    "methods-07-02.json",
+    "methods-07-03.json",
+    "methods-07-06.json",
+    "methods-07-10.json",
+    "methods-07-14.json",
+    "methods-07-15.json",
+    "methods-07-18.json",
+    "methods-07-19.json",
+    "methods-08-00.json",
+    "methods-09-05.json"
+  ],
+  "allaccounts": [
+    "methods-07-03.json"
+  ],
+  "alldepleted": [
+    "methods-07-17.json"
+  ],
+  "alldreamrecords": [
+    "methods-07-11.json"
+  ],
+  "allguilds": [
+    "methods-07-09.json"
+  ],
+  "allhouses": [
+    "methods-07-09.json"
+  ],
+  "alliance": [
+    "methods-09-03.json",
+    "methods-09-04.json"
+  ],
+  "alliancedissolvedasync": [
+    "methods-06-08.json",
+    "methods-06-09.json"
+  ],
+  "allianceof": [
+    "methods-07-00.json"
+  ],
+  "alliancesheetcollector": [
+    "methods-06-09.json"
+  ],
+  "allieswithwave": [
+    "methods-07-14.json"
+  ],
+  "alljobsasync": [
+    "methods-06-02.json"
+  ],
+  "allmaps": [
+    "methods-04-05.json"
+  ],
+  "allof": [
+    "methods-07-11.json"
+  ],
+  "allon": [
+    "methods-07-15.json"
+  ],
+  "allowance": [
+    "methods-00-00.json"
+  ],
+  "allowed": [
+    "methods-06-09.json",
+    "methods-07-15.json",
+    "methods-07-17.json"
+  ],
+  "allowmapexitasync": [
+    "methods-06-10.json"
+  ],
+  "allowned": [
+    "methods-07-09.json"
+  ],
+  "allows": [
+    "methods-04-05.json",
+    "methods-07-02.json",
+    "methods-07-08.json",
+    "methods-07-15.json",
+    "methods-07-17.json"
+  ],
+  "allowsaggression": [
+    "methods-04-05.json"
+  ],
+  "allowsmerchants": [
+    "methods-04-05.json"
+  ],
+  "allowsplay": [
+    "methods-07-13.json"
+  ],
+  "allowspush": [
+    "methods-07-13.json"
+  ],
+  "allowstackle": [
+    "methods-07-13.json"
+  ],
+  "allowsupersededmapacknowledgements": [
+    "methods-09-03.json"
+  ],
+  "allpoints": [
+    "methods-07-00.json"
+  ],
+  "allspecialspells": [
+    "methods-09-06.json"
+  ],
+  "allvarints": [
+    "methods-09-03.json"
+  ],
+  "allycontrolprobeasync": [
+    "methods-06-02.json"
+  ],
+  "allydiedasync": [
+    "methods-06-01.json"
+  ],
+  "allyturnstartedasync": [
+    "methods-06-01.json"
+  ],
+  "almatarasync": [
+    "methods-06-04.json"
+  ],
+  "almorirasync": [
+    "methods-06-03.json"
+  ],
+  "along": [
+    "methods-09-02.json"
+  ],
+  "alongitsdiagonal": [
+    "methods-07-05.json"
+  ],
+  "alongsidealteration": [
+    "methods-06-00.json"
+  ],
+  "alponerseelestado": [
+    "methods-07-05.json"
+  ],
+  "alquitarseelestado": [
+    "methods-07-05.json"
+  ],
+  "alreadyhas": [
+    "methods-07-14.json"
+  ],
+  "alreadyin": [
+    "methods-07-12.json"
+  ],
+  "alreadyout": [
+    "methods-07-18.json"
+  ],
+  "altarof": [
+    "methods-07-01.json"
+  ],
+  "altaron": [
+    "methods-06-00.json"
+  ],
+  "altars": [
+    "methods-07-09.json"
+  ],
+  "alterationbonuses": [
+    "methods-09-00.json"
+  ],
+  "alternative": [
+    "methods-00-00.json"
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "keep": [
+    "methods-04-03.json",
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-07-09.json",
+    "methods-07-15.json"
+  ],
+  "keepasync": [
+    "methods-06-08.json"
+  ],
+  "keepdeathpersistenthooks": [
+    "methods-06-04.json"
+  ],
+  "keepknown": [
+    "methods-07-14.json"
+  ],
+  "keeplots": [
+    "methods-04-00.json"
+  ],
+  "keepplaceasync": [
+    "methods-04-03.json"
+  ],
+  "keepplayers": [
+    "methods-04-05.json"
+  ],
+  "keepquiet": [
+    "methods-04-05.json"
+  ],
+  "keeps": [
+    "methods-08-00.json"
+  ],
+  "keepsaint": [
+    "methods-07-01.json"
+  ],
+  "keepsfromdealingdamage": [
+    "methods-07-18.json"
+  ],
+  "keepshours": [
+    "methods-04-06.json"
+  ],
+  "keepsinasync": [
+    "methods-07-10.json"
+  ],
+  "keepsitsdoor": [
+    "methods-07-14.json"
+  ],
+  "keepsitself": [
+    "methods-06-00.json"
+  ],
+  "keepsnascheriteamulet": [
+    "methods-06-00.json"
+  ],
+  "keepsoutofportals": [
+    "methods-07-18.json"
+  ],
+  "keepssourcethreshold": [
+    "methods-06-03.json"
+  ],
+  "keepstanding": [
+    "methods-04-05.json"
+  ],
+  "keepsthescenescounters": [
+    "methods-07-05.json"
+  ],
+  "keepsturntime": [
+    "methods-06-05.json"
+  ],
+  "keepturn": [
+    "methods-07-07.json"
+  ],
+  "keepuidsabove": [
+    "methods-07-04.json"
+  ],
+  "kept": [
+    "methods-04-04.json"
+  ],
+  "keptby": [
+    "methods-04-00.json"
+  ],
+  "key": [
+    "methods-07-14.json",
+    "methods-07-17.json"
+  ],
+  "keyedinto": [
+    "methods-07-05.json"
+  ],
+  "keyobjective": [
+    "methods-07-16.json"
+  ],
+  "keyof": [
+    "methods-06-00.json",
+    "methods-07-12.json",
+    "methods-07-17.json",
+    "methods-09-03.json"
+  ],
+  "keyofferedfornothing": [
+    "methods-06-03.json"
+  ],
+  "keypadasync": [
+    "methods-06-07.json"
+  ],
+  "keyringcannotopen": [
+    "methods-06-03.json"
+  ],
+  "keyringitem": [
+    "methods-09-04.json"
+  ],
+  "keyringofferedfornothing": [
+    "methods-06-03.json"
+  ],
+  "keys": [
+    "methods-04-02.json",
+    "methods-07-14.json",
+    "methods-09-06.json"
+  ]
+}

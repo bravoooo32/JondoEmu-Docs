@@ -1,0 +1,166 @@
+{
+  "araknefamily": [
+    "methods-06-04.json"
+  ],
+  "area": [
+    "methods-07-10.json"
+  ],
+  "areaallyendasync": [
+    "methods-06-01.json"
+  ],
+  "areaallystartasync": [
+    "methods-06-01.json"
+  ],
+  "areacontroltakenasync": [
+    "methods-06-01.json"
+  ],
+  "areadamageasync": [
+    "methods-06-01.json"
+  ],
+  "areadeathasync": [
+    "methods-06-01.json"
+  ],
+  "areadistance": [
+    "methods-06-01.json"
+  ],
+  "areaof": [
+    "methods-00-00.json",
+    "methods-04-04.json",
+    "methods-04-05.json",
+    "methods-04-08.json"
+  ],
+  "areaofsubarea": [
+    "methods-07-10.json"
+  ],
+  "arearegeneratedasync": [
+    "methods-06-01.json"
+  ],
+  "areas": [
+    "methods-07-12.json"
+  ],
+  "areaskills": [
+    "methods-06-01.json"
+  ],
+  "areasummonedasync": [
+    "methods-06-01.json"
+  ],
+  "areatraptriggeredasync": [
+    "methods-06-01.json"
+  ],
+  "areaturnasync": [
+    "methods-06-01.json"
+  ],
+  "arefriends": [
+    "methods-07-01.json"
+  ],
+  "aremutual": [
+    "methods-07-03.json"
+  ],
+  "arenalight": [
+    "methods-07-08.json"
+  ],
+  "arenamapfor": [
+    "methods-04-00.json"
+  ],
+  "arenaof": [
+    "methods-07-01.json",
+    "methods-07-08.json"
+  ],
+  "arenasdrawnlike": [
+    "methods-07-12.json"
+  ],
+  "arenasof": [
+    "methods-07-12.json"
+  ],
+  "arenateamof": [
+    "methods-04-06.json"
+  ],
+  "arm": [
+    "methods-07-13.json"
+  ],
+  "armade": [
+    "methods-06-04.json"
+  ],
+  "armaequipada": [
+    "methods-06-04.json"
+  ],
+  "armedrowkey": [
+    "methods-07-05.json"
+  ],
+  "around": [
+    "methods-04-04.json",
+    "methods-04-05.json",
+    "methods-07-14.json"
+  ],
+  "arrancarelreloj": [
+    "methods-06-04.json"
+  ],
+  "arrancarparaunoasync": [
+    "methods-06-04.json"
+  ],
+  "arrangedbyasync": [
+    "methods-04-06.json"
+  ],
+  "arrangeoverride": [
+    "methods-12-00.json"
+  ],
+  "array": [
+    "methods-07-15.json"
+  ],
+  "array_": [
+    "methods-07-15.json"
+  ],
+  "arrayelements": [
+    "methods-07-15.json"
+  ],
+  "arrival": [
+    "methods-06-00.json",
+    "methods-07-08.json",
+    "methods-07-10.json"
+  ],
+  "arrivalcell": [
+    "methods-04-01.json"
+  ],
+  "arrivalmapof": [
+    "methods-07-08.json"
+  ],
+  "arrivalof": [
+    "methods-07-08.json"
+  ],
+  "arrivalon": [
+    "methods-06-10.json"
+  ],
+  "arrivalshieldendsasync": [
+    "methods-06-05.json"
+  ],
+  "arriveasync": [
+    "methods-06-09.json"
+  ],
+  "arrived": [
+    "methods-07-06.json",
+    "methods-07-10.json",
+    "methods-07-13.json",
+    "methods-09-05.json"
+  ],
+  "arrivedon": [
+    "methods-07-00.json"
+  ],
+  "arrives": [
+    "methods-04-02.json"
+  ],
+  "arrivesin": [
+    "methods-07-06.json"
+  ],
+  "arriveson": [
+    "methods-07-16.json"
+  ],
+  "arsenalof": [
+    "methods-04-02.json"
+  ],
+  "article": [
+    "methods-09-05.json"
+  ],
+  "articleprices": [
+    "methods-09-05.json"
+  ]
+}

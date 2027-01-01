@@ -1,0 +1,23 @@
+{
+  "erase": [
+    "methods-07-02.json",
+    "methods-07-11.json"
+  ],
+  "eraseaccount": [
+    "methods-07-12.json"
+  ],
+  "erasedream": [
+    "methods-07-11.json"
+  ],
+  "eraseseasonsafter": [
+    "methods-07-11.json"
+  ],
+  "errandasync": [
+    "methods-00-00.json"
+  ],
+  "error": [
+    "methods-04-01.json",
+    "methods-07-09.json",
+    "methods-09-00.json"
+  ]
+}

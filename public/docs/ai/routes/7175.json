@@ -1,0 +1,210 @@
+{
+  "quantity": [
+    "methods-07-10.json",
+    "methods-07-14.json",
+    "methods-07-17.json"
+  ],
+  "quarryof": [
+    "methods-07-12.json"
+  ],
+  "quarrythequestsname": [
+    "methods-07-05.json"
+  ],
+  "queenturnasync": [
+    "methods-07-07.json"
+  ],
+  "queryinteger": [
+    "methods-09-05.json"
+  ],
+  "questasync": [
+    "methods-06-02.json"
+  ],
+  "questatdestination": [
+    "methods-00-00.json"
+  ],
+  "questchoicehelps": [
+    "methods-00-00.json"
+  ],
+  "questchoicesafe": [
+    "methods-00-00.json"
+  ],
+  "questclickasync": [
+    "methods-00-00.json"
+  ],
+  "questclosereadingasync": [
+    "methods-00-00.json"
+  ],
+  "questdialoguereply": [
+    "methods-00-00.json"
+  ],
+  "questelementsshown": [
+    "methods-09-04.json"
+  ],
+  "questemoteasync": [
+    "methods-00-00.json"
+  ],
+  "questevidence": [
+    "methods-00-00.json"
+  ],
+  "questfightasync": [
+    "methods-00-00.json"
+  ],
+  "questgatherasync": [
+    "methods-00-00.json"
+  ],
+  "questgrade": [
+    "methods-07-13.json"
+  ],
+  "questgreeting": [
+    "methods-04-06.json"
+  ],
+  "questinfoasync": [
+    "methods-06-02.json"
+  ],
+  "questitemcount": [
+    "methods-08-00.json"
+  ],
+  "questitemsasync": [
+    "methods-06-02.json"
+  ],
+  "questitemsfor": [
+    "methods-06-02.json"
+  ],
+  "questmapsfornpc": [
+    "methods-00-00.json"
+  ],
+  "questobjectivesof": [
+    "methods-06-07.json"
+  ],
+  "questof": [
+    "methods-04-07.json",
+    "methods-06-02.json",
+    "methods-07-11.json"
+  ],
+  "questofobjective": [
+    "methods-04-07.json"
+  ],
+  "questofstep": [
+    "methods-04-07.json"
+  ],
+  "questonly": [
+    "methods-07-13.json"
+  ],
+  "questprogress": [
+    "methods-08-00.json"
+  ],
+  "questreenterasync": [
+    "methods-00-00.json"
+  ],
+  "questrequirements": [
+    "methods-00-00.json"
+  ],
+  "questreservecounts": [
+    "methods-00-00.json"
+  ],
+  "questreserveditems": [
+    "methods-00-00.json"
+  ],
+  "questreservefor": [
+    "methods-00-00.json"
+  ],
+  "questrouteto": [
+    "methods-00-00.json"
+  ],
+  "questsasync": [
+    "methods-06-02.json"
+  ],
+  "questsgivenby": [
+    "methods-07-16.json"
+  ],
+  "questsof": [
+    "methods-04-00.json",
+    "methods-04-06.json"
+  ],
+  "questsofferedby": [
+    "methods-07-16.json"
+  ],
+  "questsofside": [
+    "methods-07-00.json"
+  ],
+  "questsoul": [
+    "methods-06-08.json"
+  ],
+  "questspawns": [
+    "methods-04-06.json"
+  ],
+  "queststartedby": [
+    "methods-06-07.json"
+  ],
+  "queststep": [
+    "methods-08-00.json"
+  ],
+  "queststillpending": [
+    "methods-00-00.json"
+  ],
+  "questswitches": [
+    "methods-07-17.json"
+  ],
+  "questtalkasync": [
+    "methods-00-00.json"
+  ],
+  "questtravelasync": [
+    "methods-00-00.json"
+  ],
+  "questunderway": [
+    "methods-06-09.json"
+  ],
+  "questuseasync": [
+    "methods-00-00.json"
+  ],
+  "questwalkasync": [
+    "methods-00-00.json"
+  ],
+  "questwanteditems": [
+    "methods-00-00.json"
+  ],
+  "queuedungeonresponse": [
+    "methods-00-00.json"
+  ],
+  "queueinvitationresponse": [
+    "methods-00-00.json"
+  ],
+  "quietforbots": [
+    "methods-08-00.json"
+  ],
+  "quietfromhere": [
+    "methods-03-00.json"
+  ],
+  "quietwhile": [
+    "methods-03-00.json"
+  ],
+  "quitar": [
+    "methods-09-02.json"
+  ],
+  "quitardelsueno": [
+    "methods-07-14.json"
+  ],
+  "quitarlosglifoscaducadosasync": [
+    "methods-06-04.json"
+  ],
+  "quitasync": [
+    "methods-04-08.json",
+    "methods-06-05.json"
+  ],
+  "quitforthepartyasync": [
+    "methods-00-00.json"
+  ],
+  "quote": [
+    "methods-07-00.json",
+    "methods-07-02.json"
+  ],
+  "quoteasync": [
+    "methods-09-00.json"
+  ],
+  "quoteidentifier": [
+    "methods-07-03.json"
+  ],
+  "quotenicknameasync": [
+    "methods-09-06.json"
+  ]
+}

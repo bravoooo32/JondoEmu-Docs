@@ -1,0 +1,542 @@
+{
+  "cachecreateditem": [
+    "methods-07-06.json"
+  ],
+  "caduca": [
+    "methods-07-05.json"
+  ],
+  "caducidaddelafila": [
+    "methods-07-05.json"
+  ],
+  "caducidaddelenganche": [
+    "methods-07-05.json"
+  ],
+  "caensusinvocadosasync": [
+    "methods-06-04.json"
+  ],
+  "cageof": [
+    "methods-07-08.json"
+  ],
+  "calculatefixedheal": [
+    "methods-07-05.json"
+  ],
+  "calendar": [
+    "methods-07-15.json",
+    "methods-09-02.json"
+  ],
+  "calendareventof": [
+    "methods-07-17.json"
+  ],
+  "call": [
+    "methods-00-01.json",
+    "methods-04-04.json",
+    "methods-08-00.json"
+  ],
+  "callbuddiesasync": [
+    "methods-04-06.json"
+  ],
+  "called": [
+    "methods-00-01.json"
+  ],
+  "calloff": [
+    "methods-04-02.json"
+  ],
+  "calloffasync": [
+    "methods-04-05.json"
+  ],
+  "calltokoliseoasync": [
+    "methods-00-01.json"
+  ],
+  "cambiarrol": [
+    "methods-09-01.json"
+  ],
+  "canacceptinvitation": [
+    "methods-00-00.json"
+  ],
+  "canaim": [
+    "methods-04-02.json"
+  ],
+  "canattack": [
+    "methods-07-19.json"
+  ],
+  "canautomatecompanion": [
+    "methods-06-03.json"
+  ],
+  "canbeheld": [
+    "methods-04-03.json"
+  ],
+  "canbetackled": [
+    "methods-06-05.json"
+  ],
+  "canbetakenfrom": [
+    "methods-07-16.json"
+  ],
+  "canbuy": [
+    "methods-07-14.json"
+  ],
+  "canbuydiploma": [
+    "methods-07-15.json"
+  ],
+  "cancast": [
+    "methods-04-02.json",
+    "methods-07-14.json"
+  ],
+  "cancel": [
+    "methods-06-01.json",
+    "methods-06-10.json",
+    "methods-07-12.json"
+  ],
+  "cancelasync": [
+    "methods-04-06.json",
+    "methods-04-08.json",
+    "methods-06-06.json",
+    "methods-06-07.json"
+  ],
+  "cancelbid": [
+    "methods-07-01.json"
+  ],
+  "canceldungeonreservationasync": [
+    "methods-00-00.json"
+  ],
+  "cancelgatheringasync": [
+    "methods-04-03.json"
+  ],
+  "cancelharvest": [
+    "methods-11-00.json"
+  ],
+  "cancelinvitationasync": [
+    "methods-06-08.json"
+  ],
+  "cancelmoveasync": [
+    "methods-04-09.json"
+  ],
+  "cancelshutdown": [
+    "methods-06-02.json"
+  ],
+  "cancelstart": [
+    "methods-07-07.json"
+  ],
+  "cancelswapasync": [
+    "methods-06-05.json"
+  ],
+  "canchange": [
+    "methods-04-04.json",
+    "methods-06-01.json"
+  ],
+  "cancollect": [
+    "methods-07-03.json"
+  ],
+  "candidates": [
+    "methods-07-02.json",
+    "methods-07-13.json"
+  ],
+  "candrop": [
+    "methods-07-16.json"
+  ],
+  "candropitem": [
+    "methods-04-03.json"
+  ],
+  "canenable": [
+    "methods-06-01.json"
+  ],
+  "canenterbymatch": [
+    "methods-06-03.json"
+  ],
+  "canenterincarnationcave": [
+    "methods-06-07.json"
+  ],
+  "canfeed": [
+    "methods-07-15.json"
+  ],
+  "canfollowintofight": [
+    "methods-00-00.json"
+  ],
+  "canforget": [
+    "methods-04-05.json"
+  ],
+  "cangatherbeside": [
+    "methods-06-06.json"
+  ],
+  "cangiveupatonce": [
+    "methods-06-04.json"
+  ],
+  "canhandover": [
+    "methods-07-16.json"
+  ],
+  "canharvest": [
+    "methods-08-00.json"
+  ],
+  "canhold": [
+    "methods-04-03.json"
+  ],
+  "canlearn": [
+    "methods-04-05.json"
+  ],
+  "canleave": [
+    "methods-07-04.json"
+  ],
+  "canleavefrom": [
+    "methods-07-10.json"
+  ],
+  "canmate": [
+    "methods-04-01.json"
+  ],
+  "canmeet": [
+    "methods-07-11.json"
+  ],
+  "canmix": [
+    "methods-07-03.json"
+  ],
+  "cannotfight": [
+    "methods-06-08.json"
+  ],
+  "canonical": [
+    "methods-07-17.json"
+  ],
+  "canonicalmapof": [
+    "methods-07-09.json"
+  ],
+  "canpray": [
+    "methods-06-08.json"
+  ],
+  "canpullhideoutlever": [
+    "methods-06-07.json"
+  ],
+  "canreachguira": [
+    "methods-07-17.json"
+  ],
+  "canredeemcylinder": [
+    "methods-06-00.json"
+  ],
+  "canrefreshquestnpcs": [
+    "methods-07-03.json"
+  ],
+  "canreload": [
+    "methods-08-00.json"
+  ],
+  "canreplace": [
+    "methods-07-14.json"
+  ],
+  "canresumefight": [
+    "methods-09-03.json"
+  ],
+  "canrollresources": [
+    "methods-07-06.json"
+  ],
+  "cansharenpc": [
+    "methods-07-16.json"
+  ],
+  "cansharequestreply": [
+    "methods-06-08.json"
+  ],
+  "canstart": [
+    "methods-04-07.json"
+  ],
+  "cantackle": [
+    "methods-06-05.json"
+  ],
+  "canteleportasync": [
+    "methods-06-09.json"
+  ],
+  "canuse": [
+    "methods-06-00.json"
+  ],
+  "canuseportals": [
+    "methods-06-05.json",
+    "methods-07-14.json"
+  ],
+  "canwear": [
+    "methods-07-11.json"
+  ],
+  "canweartitle": [
+    "methods-07-11.json"
+  ],
+  "canwork": [
+    "methods-04-05.json"
+  ],
+  "capabilities": [
+    "methods-09-04.json"
+  ],
+  "capacitiesof": [
+    "methods-07-17.json"
+  ],
+  "capacity": [
+    "methods-06-09.json",
+    "methods-09-00.json",
+    "methods-09-01.json"
+  ],
+  "capacityof": [
+    "methods-06-00.json",
+    "methods-06-01.json"
+  ],
+  "capof": [
+    "methods-06-05.json"
+  ],
+  "capped": [
+    "methods-15-00.json"
+  ],
+  "caps": [
+    "methods-07-09.json"
+  ],
+  "capsoneoneverygrade": [
+    "methods-07-18.json"
+  ],
+  "capture": [
+    "methods-00-00.json",
+    "methods-07-02.json",
+    "methods-07-15.json",
+    "methods-07-17.json",
+    "methods-09-03.json"
+  ],
+  "capturecompanionaiturn": [
+    "methods-06-03.json"
+  ],
+  "capturecriterion": [
+    "methods-06-08.json"
+  ],
+  "captured": [
+    "methods-07-19.json"
+  ],
+  "caracteristicadelelemento": [
+    "methods-06-03.json"
+  ],
+  "caracteristicadelinvocado": [
+    "methods-07-18.json"
+  ],
+  "carcel": [
+    "methods-09-02.json"
+  ],
+  "card": [
+    "methods-04-03.json",
+    "methods-07-17.json",
+    "methods-09-00.json",
+    "methods-09-05.json",
+    "methods-12-00.json"
+  ],
+  "cardasync": [
+    "methods-06-00.json"
+  ],
+  "cardbackgroundof": [
+    "methods-07-19.json"
+  ],
+  "cardhint": [
+    "methods-12-00.json"
+  ],
+  "cardinformation": [
+    "methods-09-00.json"
+  ],
+  "cardjobsof": [
+    "methods-07-19.json"
+  ],
+  "cardmember": [
+    "methods-09-03.json"
+  ],
+  "cardmembers": [
+    "methods-06-00.json"
+  ],
+  "cardof": [
+    "methods-04-07.json",
+    "methods-06-00.json",
+    "methods-07-06.json"
+  ],
+  "carouselorder": [
+    "methods-06-04.json"
+  ],
+  "carried": [
+    "methods-06-09.json",
+    "methods-07-11.json",
+    "methods-07-17.json",
+    "methods-09-01.json"
+  ],
+  "carriedby": [
+    "methods-07-02.json"
+  ],
+  "carriedfollows": [
+    "methods-06-03.json"
+  ],
+  "carries": [
+    "methods-06-09.json",
+    "methods-07-02.json"
+  ],
+  "carrieseveryone": [
+    "methods-07-16.json"
+  ],
+  "carriesgoblinpower": [
+    "methods-06-02.json"
+  ],
+  "carry": [
+    "methods-04-02.json",
+    "methods-07-13.json",
+    "methods-09-01.json"
+  ],
+  "carryendedasync": [
+    "methods-06-03.json"
+  ],
+  "carryrowsasync": [
+    "methods-06-03.json"
+  ],
+  "carryrowsgoneasync": [
+    "methods-06-03.json"
+  ],
+  "cart": [
+    "methods-09-06.json"
+  ],
+  "cascadadepasivosasync": [
+    "methods-06-04.json"
+  ],
+  "casilladecolocacionsobrante": [
+    "methods-06-04.json"
+  ],
+  "casillalibrecerca": [
+    "methods-06-04.json"
+  ],
+  "casillasdelefecto": [
+    "methods-07-05.json"
+  ],
+  "cast": [
+    "methods-09-01.json"
+  ],
+  "castableat": [
+    "methods-07-11.json"
+  ],
+  "castableby": [
+    "methods-07-11.json"
+  ],
+  "castasattitudeasync": [
+    "methods-06-05.json"
+  ],
+  "castasync": [
+    "methods-04-02.json",
+    "methods-06-01.json",
+    "methods-06-04.json",
+    "methods-07-17.json"
+  ],
+  "castat": [
+    "methods-09-02.json"
+  ],
+  "castatasync": [
+    "methods-06-04.json"
+  ],
+  "casteffectsasync": [
+    "methods-06-04.json"
+  ],
+  "casterconditionfailed": [
+    "methods-09-02.json"
+  ],
+  "castermeets": [
+    "methods-07-05.json",
+    "methods-07-13.json",
+    "methods-07-18.json"
+  ],
+  "castermeetsasitbegan": [
+    "methods-07-13.json"
+  ],
+  "castermetin": [
+    "methods-07-18.json"
+  ],
+  "casterqualifies": [
+    "methods-07-05.json"
+  ],
+  "casterstatesbyrows": [
+    "methods-07-13.json"
+  ],
+  "castforfight": [
+    "methods-07-16.json"
+  ],
+  "castinfightasync": [
+    "methods-00-00.json"
+  ],
+  "castinggradeof": [
+    "methods-06-03.json"
+  ],
+  "castinterval": [
+    "methods-07-18.json"
+  ],
+  "castlately": [
+    "methods-04-02.json"
+  ],
+  "castleat": [
+    "methods-07-09.json"
+  ],
+  "castleof": [
+    "methods-07-08.json",
+    "methods-07-09.json"
+  ],
+  "castnetasync": [
+    "methods-06-03.json"
+  ],
+  "casts": [
+    "methods-04-02.json"
+  ],
+  "castsaspell": [
+    "methods-07-05.json"
+  ],
+  "castsattheparentcell": [
+    "methods-07-05.json"
+  ],
+  "castsdarkthoughts": [
+    "methods-07-07.json"
+  ],
+  "castsequence": [
+    "methods-09-02.json"
+  ],
+  "castsleft": [
+    "methods-04-02.json"
+  ],
+  "castspertarget": [
+    "methods-07-18.json"
+  ],
+  "castsperturn": [
+    "methods-07-18.json"
+  ],
+  "castswaves": [
+    "methods-00-00.json"
+  ],
+  "casttoallasync": [
+    "methods-06-04.json"
+  ],
+  "catalogue": [
+    "methods-07-14.json"
+  ],
+  "cataloguefor": [
+    "methods-07-14.json"
+  ],
+  "cataloguekey": [
+    "methods-07-06.json"
+  ],
+  "catalogueof": [
+    "methods-07-14.json"
+  ],
+  "cataloguepriceof": [
+    "methods-07-14.json"
+  ],
+  "catchasync": [
+    "methods-04-01.json"
+  ],
+  "catches": [
+    "methods-04-02.json",
+    "methods-07-01.json"
+  ],
+  "catchupextra": [
+    "methods-07-06.json"
+  ],
+  "category": [
+    "methods-09-01.json",
+    "methods-09-06.json"
+  ],
+  "categoryasync": [
+    "methods-07-00.json"
+  ],
+  "categorylist": [
+    "methods-07-00.json"
+  ],
+  "categoryof": [
+    "methods-04-05.json"
+  ],
+  "cauldronstationjob": [
+    "methods-06-07.json"
+  ],
+  "causadanodeelemento": [
+    "methods-07-05.json"
+  ]
+}

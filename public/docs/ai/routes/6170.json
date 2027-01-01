@@ -1,0 +1,257 @@
+{
+  "apagar": [
+    "methods-09-01.json"
+  ],
+  "apart": [
+    "methods-00-00.json",
+    "methods-04-02.json"
+  ],
+  "apcost": [
+    "methods-07-18.json"
+  ],
+  "aplicar": [
+    "methods-07-05.json"
+  ],
+  "aplicarefectosasync": [
+    "methods-06-04.json"
+  ],
+  "aplicarefectossinmuertesasync": [
+    "methods-06-04.json"
+  ],
+  "aplicarlascasillasnuestras": [
+    "methods-07-12.json"
+  ],
+  "aplicarlodelinvocadoasync": [
+    "methods-06-04.json"
+  ],
+  "aplicarlosescritos": [
+    "methods-07-13.json"
+  ],
+  "aplicarlosnuestros": [
+    "methods-07-18.json"
+  ],
+  "aplicarsinrelevo": [
+    "methods-07-05.json"
+  ],
+  "appearance": [
+    "methods-07-15.json"
+  ],
+  "appearancebones": [
+    "methods-07-03.json"
+  ],
+  "appearancechangedasync": [
+    "methods-06-01.json"
+  ],
+  "appearancelook": [
+    "methods-06-03.json",
+    "methods-07-03.json"
+  ],
+  "appearancemountfor": [
+    "methods-07-02.json"
+  ],
+  "appearanceof": [
+    "methods-07-19.json"
+  ],
+  "append": [
+    "methods-12-00.json"
+  ],
+  "appendescaped": [
+    "methods-03-00.json"
+  ],
+  "application": [
+    "methods-09-03.json"
+  ],
+  "applicationblock": [
+    "methods-09-00.json"
+  ],
+  "applicationgoneasync": [
+    "methods-06-00.json"
+  ],
+  "applicationinformation": [
+    "methods-09-00.json"
+  ],
+  "applicationmovedasync": [
+    "methods-06-06.json"
+  ],
+  "applicationof": [
+    "methods-07-00.json",
+    "methods-07-09.json"
+  ],
+  "applications": [
+    "methods-07-00.json",
+    "methods-07-09.json"
+  ],
+  "applicationsasync": [
+    "methods-06-00.json",
+    "methods-06-06.json"
+  ],
+  "applicationsby": [
+    "methods-07-09.json"
+  ],
+  "applied": [
+    "methods-04-02.json",
+    "methods-07-02.json"
+  ],
+  "appliedby": [
+    "methods-07-11.json"
+  ],
+  "applies": [
+    "methods-04-04.json",
+    "methods-07-13.json",
+    "methods-07-16.json"
+  ],
+  "appliesto": [
+    "methods-07-16.json"
+  ],
+  "appliestoowner": [
+    "methods-07-15.json"
+  ],
+  "apply": [
+    "methods-02-00.json",
+    "methods-04-02.json",
+    "methods-04-04.json",
+    "methods-04-08.json",
+    "methods-07-00.json",
+    "methods-07-02.json",
+    "methods-07-06.json",
+    "methods-07-07.json",
+    "methods-07-09.json",
+    "methods-07-10.json",
+    "methods-07-11.json",
+    "methods-07-12.json",
+    "methods-07-15.json",
+    "methods-08-00.json",
+    "methods-15-00.json"
+  ],
+  "applyasync": [
+    "methods-06-00.json",
+    "methods-06-06.json",
+    "methods-06-07.json",
+    "methods-06-09.json",
+    "methods-07-10.json"
+  ],
+  "applyauthored": [
+    "methods-07-14.json"
+  ],
+  "applybinding": [
+    "methods-07-07.json"
+  ],
+  "applybox": [
+    "methods-04-04.json"
+  ],
+  "applycachedrewrite": [
+    "methods-07-06.json"
+  ],
+  "applydeclarations": [
+    "methods-07-17.json"
+  ],
+  "applydefeat": [
+    "methods-06-03.json"
+  ],
+  "applydelayedhealingasync": [
+    "methods-06-04.json"
+  ],
+  "applyduependingasync": [
+    "methods-06-04.json"
+  ],
+  "applyemote": [
+    "methods-04-04.json"
+  ],
+  "applyenergy": [
+    "methods-04-04.json"
+  ],
+  "applyfor": [
+    "methods-07-06.json"
+  ],
+  "applyforget": [
+    "methods-04-04.json"
+  ],
+  "applyfromclientasync": [
+    "methods-06-06.json"
+  ],
+  "applygem": [
+    "methods-04-04.json"
+  ],
+  "applyglobalcooldown": [
+    "methods-06-03.json"
+  ],
+  "applyheal": [
+    "methods-04-04.json"
+  ],
+  "applyhealall": [
+    "methods-04-04.json"
+  ],
+  "applyhealing": [
+    "methods-07-05.json"
+  ],
+  "applyjob": [
+    "methods-04-04.json"
+  ],
+  "applyjobexperience": [
+    "methods-04-04.json"
+  ],
+  "applylanguage": [
+    "methods-12-00.json"
+  ],
+  "applylevels": [
+    "methods-04-04.json"
+  ],
+  "applyname": [
+    "methods-07-02.json"
+  ],
+  "applyone": [
+    "methods-07-04.json"
+  ],
+  "applyrank": [
+    "methods-06-06.json"
+  ],
+  "applyreward": [
+    "methods-07-14.json"
+  ],
+  "applyrules": [
+    "methods-06-05.json"
+  ],
+  "applyscroll": [
+    "methods-04-04.json"
+  ],
+  "applysettings": [
+    "methods-08-00.json"
+  ],
+  "applyslope": [
+    "methods-04-04.json"
+  ],
+  "applyslottedruneasync": [
+    "methods-06-09.json"
+  ],
+  "applysoulstonechanges": [
+    "methods-07-03.json",
+    "methods-07-06.json"
+  ],
+  "applyspell": [
+    "methods-04-04.json"
+  ],
+  "applythelaidauraasync": [
+    "methods-06-04.json"
+  ],
+  "applyto": [
+    "methods-07-04.json"
+  ],
+  "applyvictory": [
+    "methods-06-03.json"
+  ],
+  "applywrittenatstart": [
+    "methods-07-13.json"
+  ],
+  "approachasync": [
+    "methods-06-05.json"
+  ],
+  "approachpath": [
+    "methods-06-05.json"
+  ],
+  "aprenderaspectosportipo": [
+    "methods-07-14.json"
+  ],
+  "apuntarentrada": [
+    "methods-10-00.json"
+  ]
+}

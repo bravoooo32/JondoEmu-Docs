@@ -1,0 +1,175 @@
+{
+  "unanswered": [
+    "methods-04-09.json"
+  ],
+  "unapartedelgolpeasync": [
+    "methods-06-04.json"
+  ],
+  "unauthenticatedsessionsof": [
+    "methods-09-01.json"
+  ],
+  "unbanasync": [
+    "methods-04-08.json",
+    "methods-06-02.json"
+  ],
+  "unblock": [
+    "methods-07-07.json"
+  ],
+  "unblockasync": [
+    "methods-06-06.json"
+  ],
+  "uncomboasync": [
+    "methods-06-04.json"
+  ],
+  "uncover": [
+    "methods-07-06.json"
+  ],
+  "under": [
+    "methods-07-07.json"
+  ],
+  "underitsalteration": [
+    "methods-06-08.json"
+  ],
+  "underlings": [
+    "methods-04-05.json"
+  ],
+  "undo": [
+    "methods-04-05.json",
+    "methods-04-07.json"
+  ],
+  "undodged": [
+    "methods-04-02.json"
+  ],
+  "unenemigovivo": [
+    "methods-06-01.json"
+  ],
+  "unestampadoasync": [
+    "methods-06-04.json"
+  ],
+  "unfollow": [
+    "methods-04-06.json",
+    "methods-06-08.json",
+    "methods-07-06.json",
+    "methods-07-15.json",
+    "methods-09-05.json"
+  ],
+  "unfollowasync": [
+    "methods-06-08.json"
+  ],
+  "unfollowitem": [
+    "methods-06-07.json"
+  ],
+  "unfollowtype": [
+    "methods-06-07.json"
+  ],
+  "unfriend": [
+    "methods-07-01.json"
+  ],
+  "unfriendasync": [
+    "methods-09-01.json"
+  ],
+  "ungolpeasync": [
+    "methods-06-04.json"
+  ],
+  "unignore": [
+    "methods-07-03.json"
+  ],
+  "unignoreasync": [
+    "methods-04-08.json",
+    "methods-06-06.json"
+  ],
+  "unindex": [
+    "methods-07-12.json"
+  ],
+  "uniquedirectory": [
+    "methods-07-03.json"
+  ],
+  "unitbuybackof": [
+    "methods-07-14.json"
+  ],
+  "units": [
+    "methods-08-00.json"
+  ],
+  "unjailasync": [
+    "methods-06-02.json"
+  ],
+  "unlimitedkeys": [
+    "methods-09-04.json"
+  ],
+  "unlink": [
+    "methods-04-02.json"
+  ],
+  "unlistasync": [
+    "methods-04-01.json"
+  ],
+  "unlocked": [
+    "methods-09-02.json"
+  ],
+  "unlockedby": [
+    "methods-07-08.json"
+  ],
+  "unlockpaletteasync": [
+    "methods-06-08.json"
+  ],
+  "unlocks": [
+    "methods-07-07.json"
+  ],
+  "unlockslot": [
+    "methods-07-02.json"
+  ],
+  "unmovable": [
+    "methods-07-06.json"
+  ],
+  "unmute": [
+    "methods-07-17.json"
+  ],
+  "unmuteasync": [
+    "methods-04-08.json",
+    "methods-06-02.json"
+  ],
+  "unpacklengthprefixed": [
+    "methods-09-05.json"
+  ],
+  "unplant": [
+    "methods-07-04.json"
+  ],
+  "unreadyasync": [
+    "methods-04-09.json"
+  ],
+  "unregister": [
+    "methods-09-05.json"
+  ],
+  "unregisterasync": [
+    "methods-04-00.json"
+  ],
+  "unreleased": [
+    "methods-07-18.json"
+  ],
+  "unseencastat": [
+    "methods-09-02.json"
+  ],
+  "unshare": [
+    "methods-04-04.json"
+  ],
+  "unshareasync": [
+    "methods-04-04.json"
+  ],
+  "unstackasync": [
+    "methods-04-07.json"
+  ],
+  "untickfortest": [
+    "methods-07-16.json"
+  ],
+  "until": [
+    "methods-04-08.json"
+  ],
+  "untiltheirnextturn": [
+    "methods-07-05.json"
+  ],
+  "untrack": [
+    "methods-07-15.json"
+  ],
+  "unwrap": [
+    "methods-07-17.json"
+  ]
+}

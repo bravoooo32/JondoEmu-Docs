@@ -1,0 +1,54 @@
+{
+  "element": [
+    "methods-04-03.json",
+    "methods-06-09.json",
+    "methods-08-00.json",
+    "methods-09-06.json"
+  ],
+  "elementbygfx": [
+    "methods-07-10.json"
+  ],
+  "elementchanged": [
+    "methods-08-00.json"
+  ],
+  "elementfor": [
+    "methods-06-09.json"
+  ],
+  "elementof": [
+    "methods-04-00.json",
+    "methods-04-02.json",
+    "methods-07-14.json"
+  ],
+  "elementofdamage": [
+    "methods-07-14.json"
+  ],
+  "elementoftheblow": [
+    "methods-07-05.json"
+  ],
+  "elementsfor": [
+    "methods-04-07.json"
+  ],
+  "elementsof": [
+    "methods-07-09.json",
+    "methods-07-10.json"
+  ],
+  "elementson": [
+    "methods-04-05.json",
+    "methods-07-19.json"
+  ],
+  "eligible": [
+    "methods-07-07.json",
+    "methods-07-08.json",
+    "methods-07-14.json",
+    "methods-09-00.json"
+  ],
+  "eligibleforsalt": [
+    "methods-07-08.json"
+  ],
+  "elixirnamed": [
+    "methods-07-01.json"
+  ],
+  "elsewhere": [
+    "methods-06-02.json"
+  ]
+}

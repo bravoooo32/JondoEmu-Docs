@@ -1,0 +1,84 @@
+{
+  "goalblock": [
+    "methods-09-03.json"
+  ],
+  "goalmetasync": [
+    "methods-07-08.json"
+  ],
+  "goalof": [
+    "methods-07-08.json"
+  ],
+  "goalsof": [
+    "methods-07-07.json"
+  ],
+  "goasync": [
+    "methods-04-08.json",
+    "methods-06-00.json",
+    "methods-06-09.json"
+  ],
+  "goback": [
+    "methods-07-04.json"
+  ],
+  "goblincell": [
+    "methods-07-04.json"
+  ],
+  "goblinof": [
+    "methods-07-04.json"
+  ],
+  "goblinpowerasync": [
+    "methods-06-02.json"
+  ],
+  "goesonwithouthimasync": [
+    "methods-06-05.json"
+  ],
+  "goesthroughprisons": [
+    "methods-07-18.json"
+  ],
+  "goestoitsslot": [
+    "methods-04-04.json"
+  ],
+  "gohomeasync": [
+    "methods-04-04.json",
+    "methods-06-06.json"
+  ],
+  "goinsideasync": [
+    "methods-06-06.json"
+  ],
+  "golpedelarma": [
+    "methods-06-04.json"
+  ],
+  "golpes": [
+    "methods-07-05.json"
+  ],
+  "gone": [
+    "methods-04-02.json"
+  ],
+  "goneasync": [
+    "methods-06-00.json",
+    "methods-06-06.json",
+    "methods-06-08.json",
+    "methods-06-09.json"
+  ],
+  "gonecharactersin": [
+    "methods-07-03.json"
+  ],
+  "gooutasync": [
+    "methods-06-06.json"
+  ],
+  "gotoasync": [
+    "methods-00-00.json",
+    "methods-06-02.json"
+  ],
+  "gotohouseasync": [
+    "methods-06-06.json"
+  ],
+  "gotoitsline": [
+    "methods-06-02.json"
+  ],
+  "gotoownhallasync": [
+    "methods-06-06.json"
+  ],
+  "gotoroomasync": [
+    "methods-06-07.json"
+  ]
+}

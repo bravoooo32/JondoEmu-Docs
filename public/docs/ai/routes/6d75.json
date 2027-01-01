@@ -1,0 +1,43 @@
+{
+  "mulicrequirements": [
+    "methods-06-09.json"
+  ],
+  "multichoice": [
+    "methods-12-00.json"
+  ],
+  "multicraftasync": [
+    "methods-04-06.json"
+  ],
+  "multiplier": [
+    "methods-07-17.json",
+    "methods-15-00.json"
+  ],
+  "multiplierof": [
+    "methods-07-17.json"
+  ],
+  "multiply": [
+    "methods-00-00.json"
+  ],
+  "mustreplay": [
+    "methods-09-03.json"
+  ],
+  "mutationsheet": [
+    "methods-09-00.json"
+  ],
+  "mutationspells": [
+    "methods-09-06.json"
+  ],
+  "mute": [
+    "methods-07-17.json"
+  ],
+  "muteasync": [
+    "methods-04-08.json",
+    "methods-06-02.json"
+  ],
+  "mutual": [
+    "methods-09-03.json"
+  ],
+  "mutualplaying": [
+    "methods-06-06.json"
+  ]
+}

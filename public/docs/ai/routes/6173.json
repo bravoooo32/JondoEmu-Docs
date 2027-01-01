@@ -1,0 +1,153 @@
+{
+  "as": [
+    "methods-06-02.json"
+  ],
+  "ascarried": [
+    "methods-06-08.json"
+  ],
+  "asitemeffect": [
+    "methods-07-10.json"
+  ],
+  "ask": [
+    "methods-04-01.json",
+    "methods-06-01.json"
+  ],
+  "askasync": [
+    "methods-04-01.json",
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-04-08.json",
+    "methods-06-01.json",
+    "methods-06-09.json"
+  ],
+  "askcodeasync": [
+    "methods-04-04.json"
+  ],
+  "askingprice": [
+    "methods-07-09.json"
+  ],
+  "asks": [
+    "methods-04-03.json",
+    "methods-07-14.json"
+  ],
+  "asksforhalosorcounters": [
+    "methods-09-02.json"
+  ],
+  "asksonlytokillfirst": [
+    "methods-06-01.json"
+  ],
+  "asksthecastersstate": [
+    "methods-07-05.json"
+  ],
+  "asktoconfirmasync": [
+    "methods-06-04.json"
+  ],
+  "asleeproomof": [
+    "methods-07-01.json"
+  ],
+  "assertcachedspelldataisnotmutated": [
+    "methods-05-00.json"
+  ],
+  "assertcatalogs": [
+    "methods-06-02.json"
+  ],
+  "assertcharacterexperiencetable": [
+    "methods-05-00.json"
+  ],
+  "assertcharacterselectionneedsanaccount": [
+    "methods-05-00.json"
+  ],
+  "assertdatafilesgothroughpaths": [
+    "methods-05-00.json"
+  ],
+  "asserteightclientlimit": [
+    "methods-09-01.json"
+  ],
+  "assertguardsthrowinsteadofreturning": [
+    "methods-05-00.json"
+  ],
+  "assertinteractiveregistry": [
+    "methods-05-00.json"
+  ],
+  "assertitemqueriesarescopedtoowner": [
+    "methods-05-00.json"
+  ],
+  "assertitemuidsareserverwide": [
+    "methods-05-00.json"
+  ],
+  "assertjondocointemplateexists": [
+    "methods-05-00.json"
+  ],
+  "assertlanguagefollowsticket": [
+    "methods-09-05.json"
+  ],
+  "assertlengthprefixiscapped": [
+    "methods-05-00.json"
+  ],
+  "assertmonstersbringtheirspells": [
+    "methods-05-00.json"
+  ],
+  "assertnoplaintextpasswordcomparison": [
+    "methods-05-00.json"
+  ],
+  "assertnoseededcredentials": [
+    "methods-05-00.json"
+  ],
+  "assertownershipchecksarenotselfdisabling": [
+    "methods-05-00.json"
+  ],
+  "assertpacketshapesaretelling": [
+    "methods-05-00.json"
+  ],
+  "assertprofessioncatalog": [
+    "methods-05-00.json"
+  ],
+  "assertrelativemaplookup": [
+    "methods-05-00.json"
+  ],
+  "assertsamekeys": [
+    "methods-06-02.json"
+  ],
+  "assertsecretsarenotlogged": [
+    "methods-05-00.json"
+  ],
+  "assertshopcurrencyisoptional": [
+    "methods-05-00.json"
+  ],
+  "asserttwoclientsareisolated": [
+    "methods-09-01.json"
+  ],
+  "assertvendorsstandsomewheresensible": [
+    "methods-05-00.json"
+  ],
+  "assign": [
+    "methods-09-01.json"
+  ],
+  "assignallycontroller": [
+    "methods-06-03.json"
+  ],
+  "assignasync": [
+    "methods-06-00.json"
+  ],
+  "assignkamas": [
+    "methods-09-01.json"
+  ],
+  "assignrankasync": [
+    "methods-06-06.json"
+  ],
+  "associateasync": [
+    "methods-04-05.json"
+  ],
+  "asthingsstand": [
+    "methods-07-14.json"
+  ],
+  "astralstormasync": [
+    "methods-06-02.json"
+  ],
+  "astrialwants": [
+    "methods-07-04.json"
+  ],
+  "asubandoasync": [
+    "methods-06-04.json"
+  ]
+}

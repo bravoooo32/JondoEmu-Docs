@@ -1,0 +1,313 @@
+{
+  "sacredwaterneeded": [
+    "methods-07-16.json"
+  ],
+  "sacrificedforasync": [
+    "methods-06-03.json"
+  ],
+  "sadidatrees": [
+    "methods-09-02.json"
+  ],
+  "safeborderlanding": [
+    "methods-06-10.json"
+  ],
+  "said": [
+    "methods-06-02.json"
+  ],
+  "saidagain": [
+    "methods-06-02.json"
+  ],
+  "saintlinesof": [
+    "methods-06-00.json"
+  ],
+  "salalimpiada": [
+    "methods-06-02.json"
+  ],
+  "sale": [
+    "methods-09-00.json"
+  ],
+  "salelot": [
+    "methods-00-00.json"
+  ],
+  "saleshistory": [
+    "methods-09-05.json"
+  ],
+  "saleshistoryasync": [
+    "methods-06-07.json"
+  ],
+  "saleshistoryatentry": [
+    "methods-06-07.json"
+  ],
+  "saleshistoryof": [
+    "methods-06-07.json"
+  ],
+  "salesof": [
+    "methods-07-12.json"
+  ],
+  "salirdelasaurasasync": [
+    "methods-06-04.json"
+  ],
+  "saltof": [
+    "methods-07-08.json"
+  ],
+  "salvoasubandoasync": [
+    "methods-06-04.json"
+  ],
+  "same": [
+    "methods-04-05.json",
+    "methods-06-09.json",
+    "methods-09-01.json"
+  ],
+  "samecompanionaibudget": [
+    "methods-06-03.json"
+  ],
+  "samecompanionaiturn": [
+    "methods-06-03.json"
+  ],
+  "samedungeonroom": [
+    "methods-06-08.json"
+  ],
+  "sameelement": [
+    "methods-04-04.json"
+  ],
+  "sameexposure": [
+    "methods-07-13.json"
+  ],
+  "samefolder": [
+    "methods-12-00.json"
+  ],
+  "sameinstance": [
+    "methods-09-03.json"
+  ],
+  "sameonmaps": [
+    "methods-07-17.json"
+  ],
+  "sameplace": [
+    "methods-07-19.json"
+  ],
+  "samestack": [
+    "methods-07-01.json",
+    "methods-07-18.json"
+  ],
+  "sample": [
+    "methods-12-00.json"
+  ],
+  "sanction": [
+    "methods-09-00.json"
+  ],
+  "sanctuaryfightreturnedasync": [
+    "methods-07-08.json"
+  ],
+  "save": [
+    "methods-02-00.json",
+    "methods-04-00.json",
+    "methods-04-01.json",
+    "methods-04-03.json",
+    "methods-04-04.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-04-09.json",
+    "methods-07-02.json",
+    "methods-07-06.json",
+    "methods-07-07.json",
+    "methods-07-10.json",
+    "methods-07-15.json",
+    "methods-07-16.json",
+    "methods-07-17.json",
+    "methods-07-18.json",
+    "methods-07-19.json",
+    "methods-09-02.json",
+    "methods-12-00.json",
+    "methods-15-00.json"
+  ],
+  "saveachievement": [
+    "methods-07-04.json"
+  ],
+  "saveachievementcounter": [
+    "methods-07-04.json"
+  ],
+  "saveandremoveactorasync": [
+    "methods-08-00.json"
+  ],
+  "saveasitstands": [
+    "methods-07-16.json"
+  ],
+  "saveasync": [
+    "methods-04-06.json",
+    "methods-06-02.json",
+    "methods-06-09.json",
+    "methods-06-10.json"
+  ],
+  "saveaura": [
+    "methods-07-19.json"
+  ],
+  "savebarlevel": [
+    "methods-07-17.json"
+  ],
+  "savebody": [
+    "methods-07-19.json"
+  ],
+  "savecardbackground": [
+    "methods-07-19.json"
+  ],
+  "savecardjobs": [
+    "methods-07-19.json"
+  ],
+  "savecharacter": [
+    "methods-07-03.json"
+  ],
+  "savecharactercolors": [
+    "methods-07-03.json"
+  ],
+  "saveclicked": [
+    "methods-12-00.json"
+  ],
+  "savecraftersetting": [
+    "methods-07-04.json"
+  ],
+  "savecurrentcharacter": [
+    "methods-07-03.json"
+  ],
+  "saved": [
+    "methods-06-03.json"
+  ],
+  "savedafter": [
+    "methods-09-02.json"
+  ],
+  "savedalignmentlevel": [
+    "methods-09-05.json"
+  ],
+  "savedcolors": [
+    "methods-07-02.json"
+  ],
+  "savedream": [
+    "methods-07-04.json"
+  ],
+  "savedroom": [
+    "methods-07-05.json"
+  ],
+  "saveemote": [
+    "methods-07-04.json"
+  ],
+  "savefollower": [
+    "methods-08-00.json"
+  ],
+  "savefurniture": [
+    "methods-07-09.json"
+  ],
+  "savegauges": [
+    "methods-07-18.json"
+  ],
+  "saveidle": [
+    "methods-07-19.json"
+  ],
+  "saveinventoryitem": [
+    "methods-07-03.json"
+  ],
+  "saveitemposition": [
+    "methods-07-03.json"
+  ],
+  "savejobexperience": [
+    "methods-07-04.json"
+  ],
+  "savemissionpreferencesasync": [
+    "methods-06-06.json"
+  ],
+  "savemods": [
+    "methods-09-06.json"
+  ],
+  "savenickname": [
+    "methods-04-00.json"
+  ],
+  "savenow": [
+    "methods-12-00.json"
+  ],
+  "saveornament": [
+    "methods-07-19.json"
+  ],
+  "savepalette": [
+    "methods-09-02.json"
+  ],
+  "savepalettedirect": [
+    "methods-07-02.json"
+  ],
+  "savepodium": [
+    "methods-07-11.json"
+  ],
+  "savepointof": [
+    "methods-04-04.json",
+    "methods-06-03.json"
+  ],
+  "savepriority": [
+    "methods-07-15.json"
+  ],
+  "saveprofile": [
+    "methods-07-00.json",
+    "methods-07-09.json"
+  ],
+  "savequestprogress": [
+    "methods-07-04.json"
+  ],
+  "saverank": [
+    "methods-07-00.json",
+    "methods-07-09.json"
+  ],
+  "saveshown": [
+    "methods-07-02.json"
+  ],
+  "savetheme": [
+    "methods-07-09.json"
+  ],
+  "savetierasync": [
+    "methods-06-06.json"
+  ],
+  "savetitle": [
+    "methods-07-19.json"
+  ],
+  "saveto": [
+    "methods-15-00.json"
+  ],
+  "savevisit": [
+    "methods-04-03.json"
+  ],
+  "say": [
+    "methods-07-15.json",
+    "methods-09-01.json",
+    "methods-12-00.json"
+  ],
+  "sayagainasync": [
+    "methods-06-08.json"
+  ],
+  "sayasync": [
+    "methods-04-02.json",
+    "methods-04-03.json",
+    "methods-04-05.json",
+    "methods-04-07.json",
+    "methods-06-00.json",
+    "methods-09-01.json"
+  ],
+  "saygoodbyeasync": [
+    "methods-04-08.json"
+  ],
+  "sayleaderasync": [
+    "methods-04-03.json"
+  ],
+  "sayleftasync": [
+    "methods-04-08.json"
+  ],
+  "saypresenceasync": [
+    "methods-04-03.json"
+  ],
+  "says": [
+    "methods-04-06.json"
+  ],
+  "sayteam": [
+    "methods-07-15.json"
+  ],
+  "sayterritoryasync": [
+    "methods-04-07.json"
+  ],
+  "saywhynot": [
+    "methods-07-16.json"
+  ]
+}

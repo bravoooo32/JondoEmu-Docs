@@ -1,0 +1,102 @@
+{
+  "fragmentchance": [
+    "methods-07-01.json"
+  ],
+  "fragmentsfor": [
+    "methods-07-04.json"
+  ],
+  "frame": [
+    "methods-12-00.json"
+  ],
+  "framessince": [
+    "methods-00-00.json"
+  ],
+  "framesview": [
+    "methods-09-01.json"
+  ],
+  "free": [
+    "methods-04-02.json",
+    "methods-07-11.json",
+    "methods-07-14.json"
+  ],
+  "freeasync": [
+    "methods-04-08.json",
+    "methods-06-02.json"
+  ],
+  "freebeside": [
+    "methods-04-05.json"
+  ],
+  "freecell": [
+    "methods-04-02.json",
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-09-02.json"
+  ],
+  "freecellnear": [
+    "methods-04-03.json"
+  ],
+  "freeentryleft": [
+    "methods-07-04.json"
+  ],
+  "freename": [
+    "methods-04-09.json"
+  ],
+  "freesoulasync": [
+    "methods-06-02.json"
+  ],
+  "fresh": [
+    "methods-04-04.json",
+    "methods-07-01.json",
+    "methods-07-15.json",
+    "methods-07-17.json"
+  ],
+  "fresheffect": [
+    "methods-07-03.json"
+  ],
+  "fresheffectsof": [
+    "methods-07-03.json"
+  ],
+  "freshturn": [
+    "methods-09-02.json"
+  ],
+  "freshturnasync": [
+    "methods-06-04.json"
+  ],
+  "freshturnstepsasync": [
+    "methods-06-04.json"
+  ],
+  "friendof": [
+    "methods-04-02.json",
+    "methods-04-08.json"
+  ],
+  "friendsof": [
+    "methods-04-08.json",
+    "methods-07-01.json"
+  ],
+  "from": [
+    "methods-04-01.json",
+    "methods-07-00.json",
+    "methods-07-16.json"
+  ],
+  "fromcertificateasync": [
+    "methods-04-05.json"
+  ],
+  "fromedge": [
+    "methods-06-10.json"
+  ],
+  "fromhex": [
+    "methods-07-03.json"
+  ],
+  "fromindexed": [
+    "methods-01-00.json"
+  ],
+  "frominventory": [
+    "methods-07-09.json"
+  ],
+  "fromrgb": [
+    "methods-01-00.json"
+  ],
+  "fromthestoragesasync": [
+    "methods-06-09.json"
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "draconicrefusal": [
+    "methods-07-07.json"
+  ],
+  "dracoruneof": [
+    "methods-07-07.json"
+  ],
+  "draft": [
+    "methods-07-01.json",
+    "methods-09-06.json"
+  ],
+  "draftasync": [
+    "methods-06-00.json"
+  ],
+  "dragocircleready": [
+    "methods-07-16.json"
+  ],
+  "dragonready": [
+    "methods-06-00.json"
+  ],
+  "drainasync": [
+    "methods-00-01.json"
+  ],
+  "draw": [
+    "methods-04-01.json",
+    "methods-07-00.json",
+    "methods-07-02.json",
+    "methods-07-07.json",
+    "methods-07-08.json",
+    "methods-07-12.json",
+    "methods-07-15.json",
+    "methods-07-16.json",
+    "methods-07-17.json"
+  ],
+  "drawable": [
+    "methods-07-02.json"
+  ],
+  "drawasync": [
+    "methods-06-07.json"
+  ],
+  "drawcapacity": [
+    "methods-07-12.json"
+  ],
+  "drawchallenges": [
+    "methods-04-02.json"
+  ],
+  "drawcolour": [
+    "methods-07-08.json",
+    "methods-07-12.json"
+  ],
+  "drawdailyasync": [
+    "methods-06-07.json"
+  ],
+  "drawenemy": [
+    "methods-07-04.json"
+  ],
+  "drawfavor": [
+    "methods-07-04.json"
+  ],
+  "drawfavour": [
+    "methods-07-04.json"
+  ],
+  "drawfollowerasync": [
+    "methods-08-00.json"
+  ],
+  "drawfountain": [
+    "methods-07-04.json"
+  ],
+  "drawguardians": [
+    "methods-07-14.json"
+  ],
+  "drawing": [
+    "methods-04-04.json"
+  ],
+  "drawmonsters": [
+    "methods-07-14.json"
+  ],
+  "drawn": [
+    "methods-04-05.json",
+    "methods-06-03.json",
+    "methods-07-14.json"
+  ],
+  "drawnof": [
+    "methods-07-15.json"
+  ],
+  "drawntoslots": [
+    "methods-06-00.json"
+  ],
+  "drawoneforfountain": [
+    "methods-07-04.json"
+  ],
+  "drawroomreward": [
+    "methods-07-04.json"
+  ],
+  "drawsneighbours": [
+    "methods-09-05.json"
+  ],
+  "drawsneighboursnow": [
+    "methods-09-05.json"
+  ],
+  "drawtiwabbit": [
+    "methods-07-16.json"
+  ],
+  "drawweighted": [
+    "methods-07-15.json"
+  ],
+  "dreamasync": [
+    "methods-06-02.json"
+  ],
+  "dreambanddoneasync": [
+    "methods-06-06.json"
+  ],
+  "dreamerlevel": [
+    "methods-07-04.json"
+  ],
+  "dreamexperience": [
+    "methods-06-05.json"
+  ],
+  "dreamexperiencefor": [
+    "methods-06-05.json"
+  ],
+  "dreamlootof": [
+    "methods-06-05.json"
+  ],
+  "dreamof": [
+    "methods-06-02.json",
+    "methods-07-11.json"
+  ],
+  "dreamoverforguestsasync": [
+    "methods-06-03.json"
+  ],
+  "dreams": [
+    "methods-07-11.json"
+  ],
+  "dreamworth": [
+    "methods-06-06.json"
+  ],
+  "dress": [
+    "methods-04-00.json",
+    "methods-04-02.json",
+    "methods-04-03.json",
+    "methods-04-04.json",
+    "methods-04-08.json",
+    "methods-06-09.json",
+    "methods-07-06.json",
+    "methods-07-11.json"
+  ],
+  "dressed": [
+    "methods-04-02.json"
+  ],
+  "dressforevents": [
+    "methods-07-13.json"
+  ],
+  "drink": [
+    "methods-04-07.json"
+  ],
+  "driverof": [
+    "methods-09-02.json"
+  ],
+  "drop": [
+    "methods-04-01.json",
+    "methods-04-02.json",
+    "methods-04-07.json",
+    "methods-06-08.json",
+    "methods-07-09.json",
+    "methods-07-13.json",
+    "methods-07-16.json",
+    "methods-09-01.json"
+  ],
+  "dropapplication": [
+    "methods-07-00.json",
+    "methods-07-09.json"
+  ],
+  "dropasync": [
+    "methods-04-03.json",
+    "methods-04-07.json",
+    "methods-06-06.json",
+    "methods-09-05.json"
+  ],
+  "dropcandyeffectsasync": [
+    "methods-06-00.json"
+  ],
+  "dropfromtheboxasync": [
+    "methods-07-16.json"
+  ],
+  "dropguest": [
+    "methods-04-06.json"
+  ],
+  "dropmultiplier": [
+    "methods-06-05.json"
+  ],
+  "dropothersasync": [
+    "methods-04-00.json"
+  ],
+  "droppedbybossesonly": [
+    "methods-07-16.json"
+  ],
+  "droppercentforgrade": [
+    "methods-07-04.json"
+  ],
+  "drops": [
+    "methods-07-07.json"
+  ],
+  "dropsof": [
+    "methods-06-02.json"
+  ],
+  "droptableasync": [
+    "methods-06-02.json"
+  ]
+}

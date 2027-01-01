@@ -1,0 +1,36 @@
+{
+  "tymadorbombs": [
+    "methods-09-02.json"
+  ],
+  "tymadorcombos": [
+    "methods-09-02.json"
+  ],
+  "tymadorwalls": [
+    "methods-09-02.json"
+  ],
+  "typeasync": [
+    "methods-06-07.json"
+  ],
+  "typed": [
+    "methods-04-04.json"
+  ],
+  "typefor": [
+    "methods-09-00.json"
+  ],
+  "typeof": [
+    "methods-04-00.json",
+    "methods-04-03.json",
+    "methods-06-07.json",
+    "methods-07-04.json",
+    "methods-07-14.json"
+  ],
+  "typeofgfx": [
+    "methods-07-10.json"
+  ],
+  "typeofskin": [
+    "methods-07-06.json"
+  ],
+  "typeofzaap": [
+    "methods-07-10.json"
+  ]
+}

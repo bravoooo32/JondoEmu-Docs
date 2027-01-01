@@ -1,0 +1,24 @@
+{
+  "evaluate": [
+    "methods-06-03.json"
+  ],
+  "event": [
+    "methods-09-01.json"
+  ],
+  "events": [
+    "methods-09-06.json",
+    "methods-12-00.json"
+  ],
+  "everyspellmodifiers": [
+    "methods-06-04.json"
+  ],
+  "everyturnsfor": [
+    "methods-07-04.json"
+  ],
+  "evolutionsof": [
+    "methods-07-02.json"
+  ],
+  "evolve": [
+    "methods-04-02.json"
+  ]
+}

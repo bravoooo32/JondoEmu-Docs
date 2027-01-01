@@ -1,0 +1,318 @@
+{
+  "de": [
+    "methods-07-04.json",
+    "methods-07-18.json"
+  ],
+  "deal": [
+    "methods-04-00.json"
+  ],
+  "dealt": [
+    "methods-07-03.json"
+  ],
+  "death": [
+    "methods-06-07.json",
+    "methods-09-01.json"
+  ],
+  "debit": [
+    "methods-07-01.json"
+  ],
+  "debitcharacterkamas": [
+    "methods-07-01.json"
+  ],
+  "debitcoins": [
+    "methods-07-17.json"
+  ],
+  "debitkamas": [
+    "methods-07-01.json"
+  ],
+  "debugnotice": [
+    "methods-06-03.json"
+  ],
+  "debugspellasync": [
+    "methods-06-03.json"
+  ],
+  "debugturnasync": [
+    "methods-06-03.json"
+  ],
+  "decirleasync": [
+    "methods-06-07.json"
+  ],
+  "decisiontime": [
+    "methods-00-01.json"
+  ],
+  "declaration": [
+    "methods-07-17.json",
+    "methods-09-04.json"
+  ],
+  "declarations": [
+    "methods-07-03.json"
+  ],
+  "declare": [
+    "methods-00-00.json",
+    "methods-07-00.json",
+    "methods-07-02.json",
+    "methods-07-06.json",
+    "methods-07-16.json",
+    "methods-07-19.json"
+  ],
+  "declared": [
+    "methods-07-10.json"
+  ],
+  "declarereadyasync": [
+    "methods-06-04.json"
+  ],
+  "decode": [
+    "methods-07-02.json",
+    "methods-07-09.json",
+    "methods-09-03.json"
+  ],
+  "decodecolor": [
+    "methods-02-00.json"
+  ],
+  "decodecolors": [
+    "methods-02-00.json"
+  ],
+  "decoderequest": [
+    "methods-09-03.json"
+  ],
+  "decompose": [
+    "methods-07-16.json"
+  ],
+  "decoyred": [
+    "methods-07-07.json"
+  ],
+  "dedondeviene": [
+    "methods-07-04.json"
+  ],
+  "deepcopy": [
+    "methods-14-00.json"
+  ],
+  "defaultenddate": [
+    "methods-09-06.json"
+  ],
+  "defaultheadid": [
+    "methods-07-09.json"
+  ],
+  "defaultifemptytext": [
+    "methods-09-02.json"
+  ],
+  "defaultoutfit": [
+    "methods-07-01.json"
+  ],
+  "defaultranks": [
+    "methods-07-00.json",
+    "methods-07-09.json"
+  ],
+  "defeatasync": [
+    "methods-06-04.json"
+  ],
+  "defeatcostsin": [
+    "methods-06-03.json"
+  ],
+  "defeated": [
+    "methods-07-01.json"
+  ],
+  "defeatedasync": [
+    "methods-04-08.json",
+    "methods-07-08.json"
+  ],
+  "defeatsof": [
+    "methods-04-07.json"
+  ],
+  "defenceof": [
+    "methods-04-08.json"
+  ],
+  "defendasync": [
+    "methods-06-00.json"
+  ],
+  "defenderplacement": [
+    "methods-06-03.json"
+  ],
+  "defendersflagcell": [
+    "methods-06-05.json"
+  ],
+  "defenderstandson": [
+    "methods-06-05.json"
+  ],
+  "deferquest": [
+    "methods-00-00.json"
+  ],
+  "defineasync": [
+    "methods-04-01.json"
+  ],
+  "delaycountsinitscastersturns": [
+    "methods-07-05.json"
+  ],
+  "delayedblowasync": [
+    "methods-06-04.json"
+  ],
+  "deldado": [
+    "methods-07-05.json"
+  ],
+  "delelemento": [
+    "methods-07-05.json"
+  ],
+  "delete": [
+    "methods-04-04.json",
+    "methods-04-07.json",
+    "methods-07-01.json",
+    "methods-07-02.json",
+    "methods-07-10.json",
+    "methods-07-11.json",
+    "methods-07-12.json",
+    "methods-07-15.json",
+    "methods-07-18.json",
+    "methods-07-19.json"
+  ],
+  "deleteapplicationasync": [
+    "methods-06-00.json"
+  ],
+  "deleteasync": [
+    "methods-04-03.json",
+    "methods-04-06.json",
+    "methods-06-01.json",
+    "methods-06-07.json"
+  ],
+  "deletecharacter": [
+    "methods-07-03.json"
+  ],
+  "deletedream": [
+    "methods-07-04.json"
+  ],
+  "deletefriendasync": [
+    "methods-04-08.json"
+  ],
+  "deleteifpresent": [
+    "methods-07-02.json"
+  ],
+  "deleteoutfitasync": [
+    "methods-06-00.json"
+  ],
+  "deletequestprogress": [
+    "methods-07-04.json"
+  ],
+  "deleterank": [
+    "methods-07-09.json"
+  ],
+  "deleterankasync": [
+    "methods-06-06.json"
+  ],
+  "deliverasync": [
+    "methods-06-08.json",
+    "methods-07-08.json"
+  ],
+  "deliveredasync": [
+    "methods-07-11.json"
+  ],
+  "deliverquestachievementsasync": [
+    "methods-08-00.json"
+  ],
+  "deliveryitem": [
+    "methods-07-16.json"
+  ],
+  "delta": [
+    "methods-07-19.json"
+  ],
+  "dentrodeunasecuenciaasync": [
+    "methods-06-04.json"
+  ],
+  "departasync": [
+    "methods-06-08.json"
+  ],
+  "departedasync": [
+    "methods-06-00.json",
+    "methods-06-06.json"
+  ],
+  "departurezaapof": [
+    "methods-07-10.json"
+  ],
+  "deposit": [
+    "methods-04-00.json",
+    "methods-07-12.json"
+  ],
+  "depositall": [
+    "methods-04-00.json"
+  ],
+  "depositasync": [
+    "methods-07-01.json"
+  ],
+  "derive": [
+    "methods-07-08.json"
+  ],
+  "describe": [
+    "methods-04-04.json",
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-09-02.json",
+    "methods-09-05.json",
+    "methods-15-00.json"
+  ],
+  "described": [
+    "methods-04-09.json"
+  ],
+  "describefromtheworld": [
+    "methods-07-11.json"
+  ],
+  "describeskill": [
+    "methods-04-05.json"
+  ],
+  "description": [
+    "methods-09-05.json"
+  ],
+  "descriptions": [
+    "methods-09-05.json"
+  ],
+  "deserialize": [
+    "methods-07-04.json"
+  ],
+  "desnudo": [
+    "methods-09-05.json"
+  ],
+  "destination": [
+    "methods-07-01.json",
+    "methods-07-18.json"
+  ],
+  "destinations": [
+    "methods-04-04.json",
+    "methods-06-08.json",
+    "methods-06-10.json"
+  ],
+  "destinoporglifodedireccion": [
+    "methods-07-05.json"
+  ],
+  "destroyasync": [
+    "methods-04-04.json",
+    "methods-06-02.json"
+  ],
+  "destroycharacteritem": [
+    "methods-07-03.json"
+  ],
+  "desvanecerlasilusionesasync": [
+    "methods-06-04.json"
+  ],
+  "detail": [
+    "methods-07-00.json"
+  ],
+  "detailasync": [
+    "methods-06-08.json"
+  ],
+  "detailed": [
+    "methods-09-00.json"
+  ],
+  "details": [
+    "methods-04-03.json",
+    "methods-09-05.json",
+    "methods-09-06.json"
+  ],
+  "detailsasync": [
+    "methods-04-06.json",
+    "methods-07-00.json"
+  ],
+  "detailsof": [
+    "methods-06-09.json",
+    "methods-09-06.json"
+  ],
+  "devuelveelgolpe": [
+    "methods-07-05.json"
+  ]
+}

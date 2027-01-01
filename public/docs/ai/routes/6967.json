@@ -1,0 +1,15 @@
+{
+  "ignore": [
+    "methods-07-03.json"
+  ],
+  "ignoreasync": [
+    "methods-04-08.json",
+    "methods-06-06.json"
+  ],
+  "ignoredof": [
+    "methods-07-03.json"
+  ],
+  "igualessindelatar": [
+    "methods-07-02.json"
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "anadirfranja": [
+    "methods-07-04.json"
+  ],
+  "analysis": [
+    "methods-07-19.json"
+  ],
+  "ancestorsof": [
+    "methods-04-05.json",
+    "methods-07-17.json"
+  ],
+  "anchosdelasfilas": [
+    "methods-07-04.json"
+  ],
+  "and": [
+    "methods-07-17.json"
+  ],
+  "anguloenpantalla": [
+    "methods-06-04.json"
+  ],
+  "announce": [
+    "methods-04-05.json",
+    "methods-12-00.json"
+  ],
+  "announceappearanceasync": [
+    "methods-06-03.json"
+  ],
+  "announceasync": [
+    "methods-04-01.json",
+    "methods-04-08.json",
+    "methods-06-00.json",
+    "methods-06-01.json",
+    "methods-06-02.json",
+    "methods-06-09.json",
+    "methods-07-06.json",
+    "methods-09-00.json",
+    "methods-09-05.json",
+    "methods-09-06.json",
+    "methods-15-00.json"
+  ],
+  "announceforgelancechildasync": [
+    "methods-06-03.json"
+  ],
+  "announcegoneasync": [
+    "methods-06-08.json"
+  ],
+  "announcemappresenceasync": [
+    "methods-09-03.json"
+  ],
+  "announcement": [
+    "methods-09-04.json"
+  ],
+  "announcepointsasync": [
+    "methods-06-06.json"
+  ],
+  "announcepresenceasync": [
+    "methods-06-06.json",
+    "methods-09-03.json"
+  ],
+  "announcestretchasync": [
+    "methods-06-06.json"
+  ],
+  "announcetoallasync": [
+    "methods-06-02.json"
+  ],
+  "anomalydestinations": [
+    "methods-06-10.json"
+  ],
+  "anomalyworth": [
+    "methods-06-06.json"
+  ],
+  "anotarelgolpe": [
+    "methods-06-03.json"
+  ],
+  "anotarlacura": [
+    "methods-06-03.json"
+  ],
+  "anotherstackof": [
+    "methods-07-10.json"
+  ],
+  "answer": [
+    "methods-04-02.json",
+    "methods-06-00.json",
+    "methods-06-07.json",
+    "methods-06-09.json",
+    "methods-07-07.json",
+    "methods-07-11.json",
+    "methods-09-01.json"
+  ],
+  "answerapplicationasync": [
+    "methods-06-00.json",
+    "methods-06-06.json"
+  ],
+  "answerasync": [
+    "methods-04-00.json",
+    "methods-04-01.json",
+    "methods-04-03.json",
+    "methods-04-05.json",
+    "methods-06-01.json",
+    "methods-06-06.json",
+    "methods-06-07.json",
+    "methods-06-10.json"
+  ],
+  "answerchoiceasync": [
+    "methods-06-05.json"
+  ],
+  "answerdungeonofferasync": [
+    "methods-00-00.json"
+  ],
+  "answerguildinvitationasync": [
+    "methods-00-00.json"
+  ],
+  "answering": [
+    "methods-07-19.json"
+  ],
+  "answerinvitation": [
+    "methods-07-07.json"
+  ],
+  "answerinvitationasync": [
+    "methods-06-00.json",
+    "methods-06-02.json",
+    "methods-06-06.json",
+    "methods-06-07.json"
+  ],
+  "answerinviteasync": [
+    "methods-09-01.json"
+  ],
+  "answernewoutfitasync": [
+    "methods-06-00.json"
+  ],
+  "answerof": [
+    "methods-07-04.json"
+  ],
+  "answerofferasync": [
+    "methods-06-07.json"
+  ],
+  "answerpartyinvitationasync": [
+    "methods-00-00.json"
+  ],
+  "answerruneproposalasync": [
+    "methods-06-09.json"
+  ],
+  "answersthecounter": [
+    "methods-07-18.json"
+  ],
+  "answerwithdrawalasync": [
+    "methods-06-09.json"
+  ],
+  "anunciarelalcanceasync": [
+    "methods-06-04.json"
+  ],
+  "anunciareldobleasync": [
+    "methods-06-04.json"
+  ],
+  "anunciarelencadenadoasync": [
+    "methods-06-04.json"
+  ],
+  "anunciarmudanzaasync": [
+    "methods-09-05.json"
+  ],
+  "any": [
+    "methods-06-01.json"
+  ],
+  "anyhasreplyfor": [
+    "methods-07-14.json"
+  ],
+  "anyoffers": [
+    "methods-07-14.json"
+  ],
+  "anypast": [
+    "methods-07-01.json"
+  ],
+  "anyprey": [
+    "methods-04-02.json"
+  ],
+  "anyrule": [
+    "methods-06-01.json"
+  ],
+  "anywearable": [
+    "methods-07-16.json"
+  ]
+}

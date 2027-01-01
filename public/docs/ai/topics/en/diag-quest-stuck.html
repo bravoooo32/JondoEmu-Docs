@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Stuck quest or objective not credited</title><style>body{font:16px/1.65 system-ui;max-width:1000px;margin:32px auto;padding:0 20px;background:#101827;color:#e5edf7;overflow-wrap:anywhere}a{color:#93c5fd}nav{padding:12px 0;border-bottom:1px solid #41516a}pre{white-space:pre-wrap}table{display:block;overflow:auto}td,th{padding:8px;border-bottom:1px solid #41516a}input{font:inherit;padding:10px;width:95%;background:#202e42;color:white;border:1px solid #64748b}article{padding:12px;border-bottom:1px solid #41516a}</style></head><body><nav><a href="../../../mechanisms-v212.html">Index</a> · <a href="../fr/diag-quest-stuck.html">FR</a> · <a href="../en/diag-quest-stuck.html">EN</a> · <a href="../es/diag-quest-stuck.html">ES</a> · <a href="diag-quest-stuck.md">Markdown</a> · <a href="../diag-quest-stuck.json">JSON</a></nav><h1>Stuck quest or objective not credited</h1>
+<p>An objective stays active after an action, fight or dialogue; the journal fails to update.</p>
+<p>Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5
+Status: incomplet</p>
+<h2>Evidence to collect</h2>
+<ul>
+<li>questId, stepId, objectiveId, exact action, character and state before/after, NPC or monster, client and commit.</li>
+<li>Compare server state and journal after map return and reconnection.</li>
+</ul>
+<h2>Diagnostic tree — check in this order</h2>
+<ol>
+<li>For a client request trace PlayerActionDispatch to QuestHandler.ObjectiveAsync: QuestClaims.ClientMayClaim rejects objectives the server must establish itself. Do not bypass this guard.</li>
+<li>Check Quests bindings/catalogue for actual objective type (dialogue, fight, inventory, etc.) and its server-side producer; read Quests.TickAsync and content rules. Distinguish missing trigger from rejected action.</li>
+<li>If server progress is correct but UI is stale, inspect QuestStateService.SendProgressAsync, PushAfterStepAsync and FlushProgressAsync. Returning from a fight can defer events and dialogue; do not force duplicate sends.</li>
+</ol>
+<h2>Validation and invariants</h2>
+<ul>
+<li>Reproduce from a valid initial objective state, with wrong then right action; verify one credit and state after reconnection.</li>
+<li>Test journal separately and objective progress during combat or on map return.</li>
+</ul>
+<h2>Documented precedent</h2>
+<p>QuestStateFlowTests.Woodcutter_victory_credits_the_objective_without_redrawing_quest_ui_in_combat illustrates progress versus display.</p>
+<h2>AI retrieval tools</h2>
+<pre><code class="language-bash">python impact.py ObjectiveAsync --depth 2
+python impact.py QuestClaims --depth 2
+python impact.py TickAsync --depth 2
+python impact.py SendProgressAsync --depth 2
+python impact.py FlushProgressAsync --depth 2
+</code></pre>
+<h2>Candidate tests, not run here</h2>
+<ul>
+<li><code>QuestStateFlowTests</code> — <code>Jondo.Unity.Tests/Quests/QuestStateFlowTests.cs:181</code></li>
+<li><code>QuestStateTests</code> — <code>Jondo.Unity.Server.Tests/QuestStateTests.cs:33</code></li>
+</ul>
+<pre><code class="language-bash">dotnet test Jondo.Unity.Tests -c Release --filter &quot;FullyQualifiedName~QuestStateFlowTests&quot;
+dotnet test Jondo.Unity.Server.Tests -c Release --filter &quot;FullyQualifiedName~QuestStateTests&quot;
+</code></pre>
+<h2>Related guides</h2>
+<ul>
+<li><a href="change-quest.md">Change or fix a quest</a></li>
+<li><a href="diag-npc-visibility.md">Missing, invisible or inaccessible NPC</a></li>
+<li><a href="debug-session.md">Debug player-context leakage</a></li>
+</ul>
+<h2>Pinned sources</h2>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/PlayerActionDispatch.cs#L55">Jondo.Unity.Server/Network/PlayerActionDispatch.cs:55</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Quests.cs#L3370">Jondo.Unity.Server/Managers/Quests.cs:3370</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/QuestHandler.cs#L31">Jondo.Unity.Server/Handlers/QuestHandler.cs:31</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/QuestHandler.cs#L37">Jondo.Unity.Server/Handlers/QuestHandler.cs:37</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/QuestStateService.cs#L38">Jondo.Unity.Server/Network/QuestStateService.cs:38</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/QuestStateService.cs#L70">Jondo.Unity.Server/Network/QuestStateService.cs:70</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/QuestStateService.cs#L88">Jondo.Unity.Server/Network/QuestStateService.cs:88</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Quests/QuestStateFlowTests.cs#L181">Jondo.Unity.Tests/Quests/QuestStateFlowTests.cs:181</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server.Tests/QuestStateTests.cs#L33">Jondo.Unity.Server.Tests/QuestStateTests.cs:33</a></li>
+</ul>
+</body></html>

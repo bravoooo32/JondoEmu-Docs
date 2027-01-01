@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Missing, invisible or inaccessible NPC</title><style>body{font:16px/1.65 system-ui;max-width:1000px;margin:32px auto;padding:0 20px;background:#101827;color:#e5edf7;overflow-wrap:anywhere}a{color:#93c5fd}nav{padding:12px 0;border-bottom:1px solid #41516a}pre{white-space:pre-wrap}table{display:block;overflow:auto}td,th{padding:8px;border-bottom:1px solid #41516a}input{font:inherit;padding:10px;width:95%;background:#202e42;color:white;border:1px solid #64748b}article{padding:12px;border-bottom:1px solid #41516a}</style></head><body><nav><a href="../../../mechanisms-v212.html">Index</a> · <a href="../fr/diag-npc-visibility.html">FR</a> · <a href="../en/diag-npc-visibility.html">EN</a> · <a href="../es/diag-npc-visibility.html">ES</a> · <a href="diag-npc-visibility.md">Markdown</a> · <a href="../diag-npc-visibility.json">JSON</a></nav><h1>Missing, invisible or inaccessible NPC</h1>
+<p>An NPC is absent, its dialogue cannot be opened, or visibility differs across characters.</p>
+<p>Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5
+Status: incomplet</p>
+<h2>Evidence to collect</h2>
+<ul>
+<li>mapId, npcId and contextualId if known; quest/step state, event, client, commit.</li>
+<li>Compare two characters at different progression levels and determine whether the NPC is absent at load or after an objective.</li>
+</ul>
+<h2>Diagnostic tree — check in this order</h2>
+<ol>
+<li>Inspect NpcSpawns and authored placement: Npcs.Read then Npcs.Of(mapId). If absent from actual loaded placements, check data and template availability before visibility.</li>
+<li>If Of lists it but it is hidden, inspect Npcs.VisibleNow and VisibleAsThingsStand: quest criterion, seasonal rules, cleared rooms, dungeon guardian and character context. Npcs.Find refuses invisible actors.</li>
+<li>If server visibility is correct, inspect Npcs.Of → VisibleNow → MapActorMessages.Npc in MapInformationMessages. If only dialogue is missing, verify NpcDialogues.For and quest state instead of relocating the NPC.</li>
+</ol>
+<h2>Validation and invariants</h2>
+<ul>
+<li>Check visibility and interaction for eligible and ineligible characters before/after objective and map reload.</li>
+<li>Do not remove criteria for everyone; correct only the faulty data/rule.</li>
+</ul>
+<h2>Documented precedent</h2>
+<p>BrotherhoodQuestNpcVisibilityTests checks NPC appearance/disappearance for only the quest owner; AbsentNpcPlacementTests covers a placement referring to a missing world NPC or map.</p>
+<h2>AI retrieval tools</h2>
+<pre><code class="language-bash">python impact.py VisibleNow --depth 2
+python impact.py VisibleAsThingsStand --depth 2
+python impact.py NpcDialogues --depth 2
+python impact.py MapInformationMessages --depth 2
+python impact.py NpcSpawns --kind table
+python impact.py NpcTemplates --kind table
+</code></pre>
+<h2>Candidate tests, not run here</h2>
+<ul>
+<li><code>BrotherhoodQuestNpcVisibilityTests</code> — <code>Jondo.Unity.Tests/Quests/BrotherhoodQuestNpcVisibilityTests.cs:19</code></li>
+<li><code>AbsentNpcPlacementTests</code> — <code>Jondo.Unity.Tests/World/AbsentNpcPlacementTests.cs:20</code></li>
+</ul>
+<pre><code class="language-bash">dotnet test Jondo.Unity.Tests -c Release --filter &quot;FullyQualifiedName~AbsentNpcPlacementTests|FullyQualifiedName~BrotherhoodQuestNpcVisibilityTests&quot;
+</code></pre>
+<h2>Related guides</h2>
+<ul>
+<li><a href="change-quest.md">Change or fix a quest</a></li>
+<li><a href="monde.md">World, maps and interactions</a></li>
+<li><a href="debug-session.md">Debug player-context leakage</a></li>
+</ul>
+<h2>Pinned sources</h2>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Npcs.cs#L71">Jondo.Unity.Server/Managers/Npcs.cs:71</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Npcs.cs#L75">Jondo.Unity.Server/Managers/Npcs.cs:75</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Npcs.cs#L222">Jondo.Unity.Server/Managers/Npcs.cs:222</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Npcs.cs#L620">Jondo.Unity.Server/Managers/Npcs.cs:620</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Npcs.cs#L638">Jondo.Unity.Server/Managers/Npcs.cs:638</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/NpcDialogues.cs#L87">Jondo.Unity.Server/Managers/NpcDialogues.cs:87</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationMessages.cs#L134">Jondo.Unity.Server/Network/MapInformationMessages.cs:134</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Quests/BrotherhoodQuestNpcVisibilityTests.cs#L19">Jondo.Unity.Tests/Quests/BrotherhoodQuestNpcVisibilityTests.cs:19</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/World/AbsentNpcPlacementTests.cs#L20">Jondo.Unity.Tests/World/AbsentNpcPlacementTests.cs:20</a></li>
+</ul>
+</body></html>

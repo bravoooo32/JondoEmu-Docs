@@ -1,0 +1,58 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Botín ausente, tasa inesperada o receptor incorrecto</title><style>body{font:16px/1.65 system-ui;max-width:1000px;margin:32px auto;padding:0 20px;background:#101827;color:#e5edf7;overflow-wrap:anywhere}a{color:#93c5fd}nav{padding:12px 0;border-bottom:1px solid #41516a}pre{white-space:pre-wrap}table{display:block;overflow:auto}td,th{padding:8px;border-bottom:1px solid #41516a}input{font:inherit;padding:10px;width:95%;background:#202e42;color:white;border:1px solid #64748b}article{padding:12px;border-bottom:1px solid #41516a}</style></head><body><nav><a href="../../../mechanisms-v212.html">Index</a> · <a href="../fr/diag-loot.html">FR</a> · <a href="../en/diag-loot.html">EN</a> · <a href="../es/diag-loot.html">ES</a> · <a href="diag-loot.md">Markdown</a> · <a href="../diag-loot.json">JSON</a></nav><h1>Botín ausente, tasa inesperada o receptor incorrecto</h1>
+<p>Un objeto no cae, la tasa parece incorrecta o se asigna a otro personaje.</p>
+<p>Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5
+Status: incomplet</p>
+<h2>Información que recopilar</h2>
+<ul>
+<li>ID de monstruo y grado, itemId, misión/criterios, prospección real, modo de combate, personajes y configuración; resultado esperado y observado.</li>
+<li>Distinguir vista previa del bestiario, pantalla de resultados, inventario y asignación a otro personaje.</li>
+</ul>
+<h2>Árbol de diagnóstico — comprobar en este orden</h2>
+<ol>
+<li>Si solo falla la vista previa comparar GroupPreview.ChanceOf con el grado. Si falla el sorteo real comprobar DatabaseManager.DropPercentForGrade y lista globalDrops (tasa común), criterios y NoProspecting en RollLoot.</li>
+<li>Seguir PlanRewards → RollLoot; comprobar SessionContext del receptor, ProspectingOf y DropMultiplier. Probabilidad no nula no garantiza un objeto en un intento.</li>
+<li>Si el sorteo contiene el objeto pero no el inventario/pantalla, inspeccionar plan y reparto en FightRewards y liquidación en EndFightAsync. No corregir el sorteo si el error aparece después.</li>
+</ol>
+<h2>Validación e invariantes</h2>
+<ul>
+<li>Reproducir con grado controlado, prospección conocida y criterio verdadero/falso; preferir pruebas deterministas.</li>
+<li>Dos ganadores: comprobar que bonos y objetos ligados a misión llegan al personaje correcto y no se duplica la liquidación.</li>
+</ul>
+<h2>Precedente documentado</h2>
+<p>MonsterDropGradeTests verifica datos del sexto grado; ProspectingLootTests verifica que la prospección es del personaje que sortea el botín.</p>
+<h2>Herramientas de búsqueda IA</h2>
+<pre><code class="language-bash">python impact.py RollLoot --depth 2
+python impact.py PlanRewards --depth 2
+python impact.py DropPercentForGrade --depth 2
+python impact.py ChanceOf --depth 2
+python impact.py RouteSharedLoot --depth 2
+</code></pre>
+<h2>Pruebas candidatas, no ejecutadas aquí</h2>
+<ul>
+<li><code>MonsterDropGradeTests</code> — <code>Jondo.Unity.Tests/Economy/MonsterDropGradeTests.cs:42</code></li>
+<li><code>ProspectingLootTests</code> — <code>Jondo.Unity.Tests/Economy/ProspectingLootTests.cs:34</code></li>
+</ul>
+<pre><code class="language-bash">dotnet test Jondo.Unity.Tests -c Release --filter &quot;FullyQualifiedName~MonsterDropGradeTests|FullyQualifiedName~ProspectingLootTests&quot;
+</code></pre>
+<h2>Guías relacionadas</h2>
+<ul>
+<li><a href="change-loot.md">Cambiar botín y prospección</a></li>
+<li><a href="debug-session.md">Depurar fuga de contexto del jugador</a></li>
+<li><a href="diag-fight-end.md">Combate bloqueado al final o sin pantalla de resultados</a></li>
+</ul>
+<h2>Pinned sources</h2>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightRewards.cs#L91">Jondo.Unity.Server/Handlers/FightRewards.cs:91</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightRewards.cs#L112">Jondo.Unity.Server/Handlers/FightRewards.cs:112</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightRewards.cs#L141">Jondo.Unity.Server/Handlers/FightRewards.cs:141</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightRewards.cs#L206">Jondo.Unity.Server/Handlers/FightRewards.cs:206</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightRewards.cs#L296">Jondo.Unity.Server/Handlers/FightRewards.cs:296</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L15874">Jondo.Unity.Server/Handlers/FightHandler.cs:15874</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L5346">Jondo.Unity.Server/Managers/DatabaseManager.cs:5346</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L5357">Jondo.Unity.Server/Managers/DatabaseManager.cs:5357</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GroupPreview.cs#L51">Jondo.Unity.Server/Managers/GroupPreview.cs:51</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L14760">Jondo.Unity.Server/Handlers/FightHandler.cs:14760</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Economy/MonsterDropGradeTests.cs#L42">Jondo.Unity.Tests/Economy/MonsterDropGradeTests.cs:42</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Economy/ProspectingLootTests.cs#L34">Jondo.Unity.Tests/Economy/ProspectingLootTests.cs:34</a></li>
+</ul>
+</body></html>

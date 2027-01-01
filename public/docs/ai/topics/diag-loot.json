@@ -1,0 +1,172 @@
+{
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "kind": "diagnostic",
+  "record": {
+    "slug": "diag-loot",
+    "texts": {
+      "fr": {
+        "title": "Drop absent, taux inattendu ou mauvais receveur",
+        "summary": "Un objet ne tombe pas, son taux semble faux ou son attribution est incorrecte.",
+        "keywords": [
+          "drop",
+          "drops",
+          "butin",
+          "loot",
+          "prospection",
+          "taux de drop",
+          "objet ne tombe pas",
+          "récompense",
+          "bestiaire"
+        ],
+        "collect": [
+          "ID du monstre et grade, itemId, quête/conditions, prospection réelle, mode de combat, personnages et paramètres de serveur ; résultat attendu et observé.",
+          "Distinguer aperçu du bestiaire, résultat affiché, inventaire et attribution à un autre personnage."
+        ],
+        "steps": [
+          "Si seul l’aperçu est faux, comparer GroupPreview.ChanceOf à la donnée du grade. Si le tirage manque, vérifier DatabaseManager.DropPercentForGrade et l’autre liste globalDrops (taux commun), conditions et NoProspecting dans RollLoot.",
+          "Suivre PlanRewards → RollLoot ; contrôler SessionContext du bénéficiaire, ProspectingOf et DropMultiplier ; une probabilité non nulle n’implique pas que l’objet doit tomber sur un essai.",
+          "Si le tirage contient l’objet mais l’inventaire/écran non, inspecter le plan de récompenses et son attribution dans FightRewards, puis le règlement dans EndFightAsync. Ne pas corriger le tirage si l’écart est après celui-ci."
+        ],
+        "invariants": [
+          "Reproduire avec données de grade contrôlées, prospection connue et critère vrai/faux ; préférer tests déterministes aux séries aléatoires.",
+          "Deux gagnants : vérifier que les bonus et objets liés à une quête sont attribués au bon personnage, et que le règlement n’est pas doublé."
+        ],
+        "known": "MonsterDropGradeTests vérifie entre autres le sixième grade ; ProspectingLootTests vérifie que la prospection appartient au joueur qui tire le butin."
+      },
+      "en": {
+        "title": "Missing loot, unexpected rate or wrong recipient",
+        "summary": "An item does not drop, the rate seems wrong, or allocation is incorrect.",
+        "keywords": [
+          "loot",
+          "drop",
+          "drops",
+          "prospecting",
+          "drop rate",
+          "missing loot",
+          "reward",
+          "bestiary"
+        ],
+        "collect": [
+          "Monster ID and grade, itemId, quest/conditions, real prospecting, fight mode, characters and server settings; expected and observed result.",
+          "Distinguish bestiary preview, result screen, inventory and allocation to another character."
+        ],
+        "steps": [
+          "If only preview is wrong compare GroupPreview.ChanceOf with grade data. If actual roll is wrong check DatabaseManager.DropPercentForGrade and the separate globalDrops list (shared rate), conditions and NoProspecting in RollLoot.",
+          "Trace PlanRewards → RollLoot; check recipient SessionContext, ProspectingOf and DropMultiplier. A nonzero probability does not guarantee a drop on one trial.",
+          "If the roll contains the item but inventory/screen does not, inspect the reward plan and routing in FightRewards then settlement in EndFightAsync. Do not fix rolling if the first mismatch happens later."
+        ],
+        "invariants": [
+          "Reproduce with controlled grade data, known prospecting and true/false criterion; prefer deterministic tests over random trials.",
+          "Two winners: ensure bonus and quest-bound items go to correct character and settlement is not duplicated."
+        ],
+        "known": "MonsterDropGradeTests checks sixth-grade data; ProspectingLootTests checks prospecting belongs to the player rolling loot."
+      },
+      "es": {
+        "title": "Botín ausente, tasa inesperada o receptor incorrecto",
+        "summary": "Un objeto no cae, la tasa parece incorrecta o se asigna a otro personaje.",
+        "keywords": [
+          "botín",
+          "drop",
+          "drops",
+          "prospección",
+          "tasa de drop",
+          "recompensa",
+          "bestiario"
+        ],
+        "collect": [
+          "ID de monstruo y grado, itemId, misión/criterios, prospección real, modo de combate, personajes y configuración; resultado esperado y observado.",
+          "Distinguir vista previa del bestiario, pantalla de resultados, inventario y asignación a otro personaje."
+        ],
+        "steps": [
+          "Si solo falla la vista previa comparar GroupPreview.ChanceOf con el grado. Si falla el sorteo real comprobar DatabaseManager.DropPercentForGrade y lista globalDrops (tasa común), criterios y NoProspecting en RollLoot.",
+          "Seguir PlanRewards → RollLoot; comprobar SessionContext del receptor, ProspectingOf y DropMultiplier. Probabilidad no nula no garantiza un objeto en un intento.",
+          "Si el sorteo contiene el objeto pero no el inventario/pantalla, inspeccionar plan y reparto en FightRewards y liquidación en EndFightAsync. No corregir el sorteo si el error aparece después."
+        ],
+        "invariants": [
+          "Reproducir con grado controlado, prospección conocida y criterio verdadero/falso; preferir pruebas deterministas.",
+          "Dos ganadores: comprobar que bonos y objetos ligados a misión llegan al personaje correcto y no se duplica la liquidación."
+        ],
+        "known": "MonsterDropGradeTests verifica datos del sexto grado; ProspectingLootTests verifica que la prospección es del personaje que sortea el botín."
+      }
+    },
+    "sources": [
+      {
+        "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+        "line": 91,
+        "token": "ProspectingOf"
+      },
+      {
+        "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+        "line": 112,
+        "token": "DropMultiplier"
+      },
+      {
+        "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+        "line": 141,
+        "token": "PlanRewards"
+      },
+      {
+        "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+        "line": 206,
+        "token": "RollLoot"
+      },
+      {
+        "path": "Jondo.Unity.Server/Handlers/FightRewards.cs",
+        "line": 296,
+        "token": "RouteSharedLoot"
+      },
+      {
+        "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+        "line": 15874,
+        "token": "RollLoot"
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+        "line": 5346,
+        "token": "DropPercentForGrade"
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+        "line": 5357,
+        "token": "globalDrops"
+      },
+      {
+        "path": "Jondo.Unity.Server/Managers/GroupPreview.cs",
+        "line": 51,
+        "token": "ChanceOf"
+      },
+      {
+        "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+        "line": 14760,
+        "token": "EndFightAsync"
+      }
+    ],
+    "tests": [
+      {
+        "path": "Jondo.Unity.Tests/Economy/MonsterDropGradeTests.cs",
+        "line": 42,
+        "token": "The_array_gives"
+      },
+      {
+        "path": "Jondo.Unity.Tests/Economy/ProspectingLootTests.cs",
+        "line": 34,
+        "token": "Prospecting_belongs"
+      }
+    ],
+    "symbols": [
+      "RollLoot",
+      "PlanRewards",
+      "DropPercentForGrade",
+      "ChanceOf",
+      "RouteSharedLoot"
+    ],
+    "tables": [],
+    "related": [
+      "change-loot",
+      "debug-session",
+      "diag-fight-end"
+    ],
+    "queries": [],
+    "status": "source-reviewed-runtime-unverified"
+  }
+}

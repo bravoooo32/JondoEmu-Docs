@@ -1,0 +1,63 @@
+{
+  "kick": [
+    "methods-09-06.json",
+    "methods-12-00.json"
+  ],
+  "kickasync": [
+    "methods-04-03.json",
+    "methods-04-04.json",
+    "methods-04-06.json",
+    "methods-04-08.json",
+    "methods-06-02.json",
+    "methods-06-06.json",
+    "methods-06-07.json",
+    "methods-06-08.json"
+  ],
+  "kickclicked": [
+    "methods-12-00.json"
+  ],
+  "kickcooldown": [
+    "methods-07-12.json"
+  ],
+  "kickmerchantasync": [
+    "methods-04-04.json"
+  ],
+  "kill": [
+    "methods-06-02.json"
+  ],
+  "killgoals": [
+    "methods-07-08.json"
+  ],
+  "killorderasync": [
+    "methods-06-01.json"
+  ],
+  "killorderofthegroupasync": [
+    "methods-06-01.json"
+  ],
+  "killsenemiesonly": [
+    "methods-06-05.json"
+  ],
+  "killsfromthecentre": [
+    "methods-07-05.json"
+  ],
+  "killsitscaster": [
+    "methods-06-05.json"
+  ],
+  "kind": [
+    "methods-04-05.json"
+  ],
+  "kindfor": [
+    "methods-07-11.json"
+  ],
+  "kindof": [
+    "methods-04-06.json",
+    "methods-07-02.json",
+    "methods-07-11.json",
+    "methods-07-17.json",
+    "methods-09-00.json",
+    "methods-09-02.json"
+  ],
+  "kindsoftheblow": [
+    "methods-06-04.json"
+  ]
+}

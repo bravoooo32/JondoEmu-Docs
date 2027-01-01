@@ -1,0 +1,117 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Équiper un objet et synchroniser l’inventaire</title><style>body{font:16px/1.65 system-ui;max-width:1000px;margin:32px auto;padding:0 20px;background:#101827;color:#e5edf7;overflow-wrap:anywhere}a{color:#93c5fd}nav{padding:12px 0;border-bottom:1px solid #41516a}pre{white-space:pre-wrap}table{display:block;overflow:auto}td,th{padding:8px;border-bottom:1px solid #41516a}input{font:inherit;padding:10px;width:95%;background:#202e42;color:white;border:1px solid #64748b}article{padding:12px;border-bottom:1px solid #41516a}</style></head><body><nav><a href="../../../mechanisms-v212.html">Index</a> · <a href="../fr/flow-equipment.html">FR</a> · <a href="../en/flow-equipment.html">EN</a> · <a href="../es/flow-equipment.html">ES</a> · <a href="flow-equipment.md">Markdown</a> · <a href="../flow-equipment.json">JSON</a></nav><h1>Équiper un objet et synchroniser l’inventaire</h1>
+<p>Du déplacement d’un UID jusqu’aux statistiques, au look et à la persistance.</p>
+<p>Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5
+Status: incomplet</p>
+<p>Revue statique du commit épinglé, pas une trace runtime. Les références et alias sont vérifiés dans la source; ne pas mélanger les profils.</p>
+<h2>Chaîne d’exécution</h2>
+<h3>1. Demande du client</h3>
+<p>ObjectSetPositionRequest est filtré par GameEntryDispatch.IsAllowed puis MoveAsync pousse la session. UID zéro ignoré, position 0 = amulette (pas le sac 63). Après placement de combat, déplacement refusé et position actuelle renvoyée si connue. Nourrir familier légendaire peut consommer la demande.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/GameNodeProxy.cs#L656">Jondo.Unity.Server/Network/GameNodeProxy.cs:656</a> — <code>case Game.ObjectSetPositionRequest position:</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/EquipmentHandler.cs#L93">Jondo.Unity.Server/Handlers/EquipmentHandler.cs:93</a> — <code>public static async Task MoveAsync</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/EquipmentHandler.cs#L37">Jondo.Unity.Server/Handlers/EquipmentHandler.cs:37</a> — <code>public const int Bag = 63</code></li>
+</ul>
+<h3>2. Validation</h3>
+<p>MoveItemAsync vérifie objet lié, propriété UID, type de percepteur, compatibilité slot, doublon de set/Dofus, niveau et critères. Les contrôles de port se font avant mutation; le retour au sac est distinct. En cas de refus, correction de position ou erreur de niveau.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/EquipmentHandler.cs#L129">Jondo.Unity.Server/Handlers/EquipmentHandler.cs:129</a> — <code>public static async Task&lt;bool&gt; MoveItemAsync</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/EquipmentHandler.cs#L136">Jondo.Unity.Server/Handlers/EquipmentHandler.cs:136</a> — <code>Managers.BoundItems.Refuses(session, uid, position)</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/EquipmentHandler.cs#L173">Jondo.Unity.Server/Handlers/EquipmentHandler.cs:173</a> — <code>!Managers.Equipment.MayGoIn(loSuyo.Template, position)</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/EquipmentHandler.cs#L213">Jondo.Unity.Server/Handlers/EquipmentHandler.cs:213</a> — <code>!await ItemUseHandler.CriterionHoldsAsync</code></li>
+</ul>
+<h3>3. Piles et remplacement</h3>
+<p>Si pile et destination portée, SplitOne crée un UID pour une unité, annonce quantité restante et nouvel objet, puis remplace l’UID de travail. Les anciens occupants retournent au sac, fusion possible uniquement avec pile compatible et sans fusionner avec objet entrant.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/EquipmentHandler.cs#L225">Jondo.Unity.Server/Handlers/EquipmentHandler.cs:225</a> — <code>Managers.Equipment.SplitOne(session, stack)</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/EquipmentHandler.cs#L236">Jondo.Unity.Server/Handlers/EquipmentHandler.cs:236</a> — <code>Managers.Equipment.Occupants(session, position, uid)</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/EquipmentHandler.cs#L42">Jondo.Unity.Server/Handlers/EquipmentHandler.cs:42</a> — <code>private static async Task ReturnToBagAsync</code></li>
+</ul>
+<h3>4. Persistance</h3>
+<p>SaveItemPosition UPDATE CharacterItems avec UID ET CharacterId, position et effets éventuels (puits de forgemagie). Equipment.Move modifie EquipmentItems; RememberWorn actualise la vue portée même si Move ne connaît pas UID. Note: le booléen SQL ne bloque pas systématiquement la mutation mémoire; vérifier ce cas lors d’un défaut de persistance.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/EquipmentHandler.cs#L262">Jondo.Unity.Server/Handlers/EquipmentHandler.cs:262</a> — <code>bool stored = DatabaseManager.SaveItemPosition</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L4173">Jondo.Unity.Server/Managers/DatabaseManager.cs:4173</a> — <code>public static bool SaveItemPosition</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Equipment.cs#L448">Jondo.Unity.Server/Managers/Equipment.cs:448</a> — <code>public static bool Move(GameSession session</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/EquipmentHandler.cs#L272">Jondo.Unity.Server/Handlers/EquipmentHandler.cs:272</a> — <code>Managers.Equipment.RememberWorn(session, uid, position, moved?.Effects)</code></li>
+</ul>
+<h3>5. Synchronisation</h3>
+<p>ObjectMovementEvent indique position; rafraîchit wardrobe, poids, présence et apparence, attitudes, bonus de set (SetUpdateEvent). Si known et sheet, envoie caractéristiques et rafraîchit placement combat; ExperienceLimitHandler notifie changement de bonus XP. Une anomalie graphique sans état faux est à diagnostiquer dans ces sorties.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/EquipmentHandler.cs#L39">Jondo.Unity.Server/Handlers/EquipmentHandler.cs:39</a> — <code>private static Task MovedAsync</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/EquipmentHandler.cs#L279">Jondo.Unity.Server/Handlers/EquipmentHandler.cs:279</a> — <code>await InventoryMessages.WeighAsync(session)</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/EquipmentHandler.cs#L290">Jondo.Unity.Server/Handlers/EquipmentHandler.cs:290</a> — <code>await MapPresenceService.Live.RefreshAsync</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/EquipmentHandler.cs#L317">Jondo.Unity.Server/Handlers/EquipmentHandler.cs:317</a> — <code>await session.SendAsync(new Game.SetUpdateEvent</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/EquipmentHandler.cs#L329">Jondo.Unity.Server/Handlers/EquipmentHandler.cs:329</a> — <code>await CharacteristicsMessages.Live.SendAsync(session)</code></li>
+</ul>
+<h2>Données et stockage</h2>
+<ul>
+<li><code>SessionState.EquipmentItems</code>, <code>content/items/bound.json</code>, <code>ItemTemplates</code></li>
+<li><code>CharacterItems</code>, <code>ItemTemplates</code></li>
+</ul>
+<h2>Messages et profils</h2>
+<table>
+<thead>
+<tr>
+  <th>Message</th>
+  <th>3.6.10.10</th>
+  <th>3.8.1.2</th>
+  <th>3.8.2.5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>ObjectSetPositionRequest</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L1068">iuk</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L1172">ixj</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L1127">iws</a></td>
+</tr>
+<tr>
+  <td><code>ObjectMovementEvent</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L1274">ivq</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L1323">ivr</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L1278">iux</a></td>
+</tr>
+<tr>
+  <td><code>ObjectDeletedEvent</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L1093">ium</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L1197">ivu</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L1152">iuh</a></td>
+</tr>
+<tr>
+  <td><code>ObjectAddedEvent</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L1056">iua</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L1160">iwn</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L1115">iuu</a></td>
+</tr>
+<tr>
+  <td><code>ObjectQuantityEvent</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L1240">ivj</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L1289">ivs</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L1244">iuv</a></td>
+</tr>
+<tr>
+  <td><code>SetUpdateEvent</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L7059">iwd</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L6786">iul</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L6924">iwk</a></td>
+</tr>
+</tbody>
+</table>
+<h2>Tests à lire (non exécutés en V5)</h2>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Economy/EquipOneOfAStackTests.cs#L293">Jondo.Unity.Tests/Economy/EquipOneOfAStackTests.cs:293</a> — <code>One_goes_on_and_the_other_stays_in_the_bag</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Economy/EquipOneOfAStackTests.cs#L156">Jondo.Unity.Tests/Economy/EquipOneOfAStackTests.cs:156</a> — <code>A_failed_merge_keeps_the_destination_stack_and_caches_unchanged</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/World/EquipLevelTests.cs#L71">Jondo.Unity.Tests/World/EquipLevelTests.cs:71</a> — <code>Taking_something_off_is_never_refused</code></li>
+</ul>
+<h2>Risques de régression</h2>
+<p>Tester UID étranger, slot incompatible, pile, remplacement et reconnexion; ne pas affaiblir critères. Vérifier état mémoire, SQL, poids et statistiques séparément.</p>
+<h2>Limites</h2>
+<p>Ne couvre pas tous les usages, suppressions ou échanges; atomicité des changements multiples non garantie par ce parcours.</p>
+<h2>Pour approfondir</h2>
+<ul>
+<li><a href="change-inventory.md">change-inventory</a></li>
+<li><a href="flow-fight-rewards.md">Butin et récompenses de combat</a></li>
+<li><a href="debug-session.md">debug-session</a></li>
+</ul>
+<h2>Pinned sources</h2>
+</body></html>

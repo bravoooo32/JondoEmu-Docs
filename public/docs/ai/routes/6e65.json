@@ -1,0 +1,192 @@
+{
+  "near": [
+    "methods-09-05.json"
+  ],
+  "nearest": [
+    "methods-04-02.json",
+    "methods-04-06.json",
+    "methods-06-01.json",
+    "methods-07-13.json"
+  ],
+  "nearestarchmonster": [
+    "methods-07-13.json"
+  ],
+  "nearestgrade": [
+    "methods-07-06.json"
+  ],
+  "nearestwalkable": [
+    "methods-04-05.json"
+  ],
+  "nearnaturalmaximum": [
+    "methods-07-06.json"
+  ],
+  "nearnpc": [
+    "methods-07-13.json"
+  ],
+  "nearplayer": [
+    "methods-00-01.json"
+  ],
+  "needed": [
+    "methods-00-01.json"
+  ],
+  "needs": [
+    "methods-04-08.json"
+  ],
+  "needsselection": [
+    "methods-07-02.json"
+  ],
+  "neighbour": [
+    "methods-06-10.json"
+  ],
+  "neighbourpast": [
+    "methods-06-10.json"
+  ],
+  "neighbours": [
+    "methods-04-05.json"
+  ],
+  "neighboursof": [
+    "methods-07-16.json"
+  ],
+  "neighboursofsubarea": [
+    "methods-07-10.json"
+  ],
+  "netbyitem": [
+    "methods-07-02.json"
+  ],
+  "netbyspell": [
+    "methods-07-02.json"
+  ],
+  "netspellof": [
+    "methods-06-03.json"
+  ],
+  "networkon": [
+    "methods-07-19.json"
+  ],
+  "neverwalks": [
+    "methods-07-13.json"
+  ],
+  "new": [
+    "methods-04-06.json",
+    "methods-09-05.json"
+  ],
+  "newborncapacity": [
+    "methods-07-01.json"
+  ],
+  "newcharacteritem": [
+    "methods-07-03.json"
+  ],
+  "news": [
+    "methods-04-00.json"
+  ],
+  "newseed": [
+    "methods-07-04.json"
+  ],
+  "newsheet": [
+    "methods-04-05.json"
+  ],
+  "next": [
+    "methods-04-00.json",
+    "methods-06-00.json",
+    "methods-07-00.json",
+    "methods-07-06.json",
+    "methods-07-09.json",
+    "methods-07-10.json",
+    "methods-07-14.json",
+    "methods-07-15.json"
+  ],
+  "nextaction": [
+    "methods-04-02.json"
+  ],
+  "nextasync": [
+    "methods-04-00.json"
+  ],
+  "nextblow": [
+    "methods-07-13.json"
+  ],
+  "nextblows": [
+    "methods-07-13.json"
+  ],
+  "nextchange": [
+    "methods-07-15.json"
+  ],
+  "nextcharacterid": [
+    "methods-07-03.json"
+  ],
+  "nextdepth": [
+    "methods-07-05.json"
+  ],
+  "nextdreamwaveasync": [
+    "methods-06-05.json"
+  ],
+  "nextfloor": [
+    "methods-04-03.json",
+    "methods-04-07.json"
+  ],
+  "nextfloorof": [
+    "methods-07-07.json"
+  ],
+  "nexthintasync": [
+    "methods-06-02.json"
+  ],
+  "nextid": [
+    "methods-04-07.json"
+  ],
+  "nextinline": [
+    "methods-07-00.json",
+    "methods-07-09.json"
+  ],
+  "nextitemuid": [
+    "methods-07-04.json"
+  ],
+  "nextlevelfloor": [
+    "methods-07-06.json",
+    "methods-09-00.json"
+  ],
+  "nextmapsend": [
+    "methods-09-04.json"
+  ],
+  "nextnumber": [
+    "methods-07-15.json"
+  ],
+  "nextof": [
+    "methods-04-04.json",
+    "methods-07-18.json"
+  ],
+  "nextplacement": [
+    "methods-06-03.json"
+  ],
+  "nextrelative": [
+    "methods-07-12.json"
+  ],
+  "nextreset": [
+    "methods-07-04.json"
+  ],
+  "nextroom": [
+    "methods-07-05.json"
+  ],
+  "nextstandinforthescene": [
+    "methods-07-05.json"
+  ],
+  "nexttimedwaveasync": [
+    "methods-06-05.json"
+  ],
+  "nextto": [
+    "methods-09-02.json"
+  ],
+  "nextturnasync": [
+    "methods-04-02.json"
+  ],
+  "nextuid": [
+    "methods-06-08.json",
+    "methods-07-12.json"
+  ],
+  "nextwave": [
+    "methods-06-02.json"
+  ],
+  "nextweeklyline": [
+    "methods-09-03.json"
+  ],
+  "nextweeklyreset": [
+    "methods-09-03.json"
+  ]
+}

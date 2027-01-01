@@ -1,0 +1,346 @@
+{
+  "shape": [
+    "methods-07-06.json",
+    "methods-07-18.json"
+  ],
+  "share": [
+    "methods-04-06.json",
+    "methods-07-02.json",
+    "methods-07-07.json",
+    "methods-07-08.json"
+  ],
+  "shareasync": [
+    "methods-04-03.json",
+    "methods-04-04.json",
+    "methods-06-07.json"
+  ],
+  "shared": [
+    "methods-04-02.json",
+    "methods-04-06.json"
+  ],
+  "sharedcastavailable36": [
+    "methods-06-05.json"
+  ],
+  "sharedobjective": [
+    "methods-07-16.json"
+  ],
+  "sharedof": [
+    "methods-07-09.json"
+  ],
+  "sharedsalt36": [
+    "methods-07-08.json"
+  ],
+  "sharedwith": [
+    "methods-07-09.json"
+  ],
+  "sharefightsalt": [
+    "methods-07-08.json"
+  ],
+  "sharehavenbagchests": [
+    "methods-07-18.json"
+  ],
+  "shareoutafterwar": [
+    "methods-07-00.json"
+  ],
+  "sharequestactionasync": [
+    "methods-07-02.json"
+  ],
+  "sharereadingasync": [
+    "methods-06-08.json"
+  ],
+  "shareshavenbag": [
+    "methods-09-03.json",
+    "methods-09-04.json"
+  ],
+  "sharesinthisround": [
+    "methods-06-04.json"
+  ],
+  "sharethebag": [
+    "methods-06-09.json"
+  ],
+  "sharewithguildasync": [
+    "methods-06-07.json"
+  ],
+  "sheet": [
+    "methods-04-06.json",
+    "methods-04-08.json",
+    "methods-07-19.json",
+    "methods-09-05.json"
+  ],
+  "sheetasync": [
+    "methods-06-00.json"
+  ],
+  "sheetentry": [
+    "methods-09-02.json"
+  ],
+  "sheetfromstate": [
+    "methods-06-03.json"
+  ],
+  "sheetof": [
+    "methods-04-02.json",
+    "methods-06-03.json",
+    "methods-06-09.json",
+    "methods-07-14.json"
+  ],
+  "sheets": [
+    "methods-06-09.json"
+  ],
+  "sheetvalue": [
+    "methods-07-06.json"
+  ],
+  "sheetvalues": [
+    "methods-06-09.json"
+  ],
+  "shieldarrivalsasync": [
+    "methods-06-05.json"
+  ],
+  "shielded": [
+    "methods-07-14.json"
+  ],
+  "shieldsfromblow": [
+    "methods-07-18.json"
+  ],
+  "shopasync": [
+    "methods-06-02.json"
+  ],
+  "shopcatalogue": [
+    "methods-06-07.json"
+  ],
+  "shopof": [
+    "methods-04-01.json",
+    "methods-04-05.json"
+  ],
+  "shopsubscriptiondays": [
+    "methods-06-07.json"
+  ],
+  "short": [
+    "methods-04-07.json"
+  ],
+  "shortest": [
+    "methods-12-00.json"
+  ],
+  "shouldride": [
+    "methods-00-00.json"
+  ],
+  "shouldsee": [
+    "methods-07-16.json"
+  ],
+  "show": [
+    "methods-07-02.json",
+    "methods-07-19.json",
+    "methods-12-00.json"
+  ],
+  "showagainasync": [
+    "methods-04-06.json",
+    "methods-04-09.json",
+    "methods-06-09.json"
+  ],
+  "showasync": [
+    "methods-04-00.json",
+    "methods-04-01.json",
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-04-08.json",
+    "methods-06-02.json",
+    "methods-06-06.json",
+    "methods-06-08.json",
+    "methods-06-09.json",
+    "methods-07-00.json",
+    "methods-07-11.json",
+    "methods-07-12.json",
+    "methods-07-15.json",
+    "methods-07-19.json",
+    "methods-09-06.json"
+  ],
+  "showcellasync": [
+    "methods-04-03.json"
+  ],
+  "showchallengetargetasync": [
+    "methods-06-04.json"
+  ],
+  "showchangedasync": [
+    "methods-06-02.json"
+  ],
+  "showclosedexitasync": [
+    "methods-07-08.json"
+  ],
+  "showcollectorasync": [
+    "methods-04-08.json"
+  ],
+  "showcolourasync": [
+    "methods-07-08.json"
+  ],
+  "showcontactasync": [
+    "methods-04-08.json"
+  ],
+  "showdoorasync": [
+    "methods-04-04.json"
+  ],
+  "showfightonmapasync": [
+    "methods-06-05.json"
+  ],
+  "showflagasync": [
+    "methods-04-06.json"
+  ],
+  "showfoesasync": [
+    "methods-04-00.json"
+  ],
+  "showguildasync": [
+    "methods-06-06.json"
+  ],
+  "showguildestatesasync": [
+    "methods-04-01.json"
+  ],
+  "showinbackgroundasync": [
+    "methods-09-05.json"
+  ],
+  "showinbatchesasync": [
+    "methods-09-05.json"
+  ],
+  "showivorycoins": [
+    "methods-07-06.json"
+  ],
+  "showlevelupasync": [
+    "methods-04-09.json"
+  ],
+  "showlifeasync": [
+    "methods-04-06.json"
+  ],
+  "showlookasync": [
+    "methods-04-09.json"
+  ],
+  "showmapasync": [
+    "methods-07-17.json"
+  ],
+  "showmapstagingasync": [
+    "methods-09-04.json"
+  ],
+  "showmemberasync": [
+    "methods-04-03.json"
+  ],
+  "shown": [
+    "methods-04-01.json",
+    "methods-04-02.json",
+    "methods-04-04.json",
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-06-05.json",
+    "methods-06-07.json",
+    "methods-07-02.json",
+    "methods-07-16.json",
+    "methods-09-01.json"
+  ],
+  "shownagain": [
+    "methods-09-05.json"
+  ],
+  "shownasync": [
+    "methods-09-05.json"
+  ],
+  "shownby": [
+    "methods-07-19.json"
+  ],
+  "shownfor": [
+    "methods-04-07.json"
+  ],
+  "shownto": [
+    "methods-04-06.json"
+  ],
+  "shownwhereheisasync": [
+    "methods-06-04.json"
+  ],
+  "showplaceasync": [
+    "methods-04-06.json"
+  ],
+  "showpotasync": [
+    "methods-06-08.json"
+  ],
+  "showreleasedasync": [
+    "methods-06-06.json"
+  ],
+  "showresultasync": [
+    "methods-04-01.json"
+  ],
+  "showrightsasync": [
+    "methods-04-04.json"
+  ],
+  "showrunningasync": [
+    "methods-06-06.json"
+  ],
+  "shows": [
+    "methods-04-04.json",
+    "methods-04-06.json"
+  ],
+  "showsheetasync": [
+    "methods-04-06.json"
+  ],
+  "showsizeasync": [
+    "methods-06-09.json"
+  ],
+  "showstateasync": [
+    "methods-04-03.json",
+    "methods-04-08.json",
+    "methods-06-06.json"
+  ],
+  "showstatusasync": [
+    "methods-04-00.json"
+  ],
+  "showtargetasync": [
+    "methods-06-01.json"
+  ],
+  "showtargetsasync": [
+    "methods-04-02.json"
+  ],
+  "showtaxasync": [
+    "methods-04-05.json"
+  ],
+  "showtherestasync": [
+    "methods-09-04.json"
+  ],
+  "showtoasync": [
+    "methods-07-17.json"
+  ],
+  "showtopsasync": [
+    "methods-06-09.json"
+  ],
+  "showtradeasync": [
+    "methods-04-04.json",
+    "methods-04-06.json"
+  ],
+  "showwaterpassageasync": [
+    "methods-07-08.json"
+  ],
+  "showweaponofasync": [
+    "methods-06-05.json"
+  ],
+  "shuffle": [
+    "methods-07-08.json"
+  ],
+  "shuffled": [
+    "methods-07-08.json"
+  ],
+  "shut": [
+    "methods-04-05.json",
+    "methods-07-02.json"
+  ],
+  "shutdown": [
+    "methods-00-00.json",
+    "methods-09-06.json"
+  ],
+  "shutdownasync": [
+    "methods-04-08.json",
+    "methods-06-02.json"
+  ],
+  "shutlaterasync": [
+    "methods-06-07.json",
+    "methods-07-00.json",
+    "methods-07-15.json"
+  ],
+  "shutout": [
+    "methods-04-03.json"
+  ],
+  "shuts": [
+    "methods-07-03.json"
+  ]
+}

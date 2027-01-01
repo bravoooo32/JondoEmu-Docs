@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Spell refused, wrong damage or effect</title><style>body{font:16px/1.65 system-ui;max-width:1000px;margin:32px auto;padding:0 20px;background:#101827;color:#e5edf7;overflow-wrap:anywhere}a{color:#93c5fd}nav{padding:12px 0;border-bottom:1px solid #41516a}pre{white-space:pre-wrap}table{display:block;overflow:auto}td,th{padding:8px;border-bottom:1px solid #41516a}input{font:inherit;padding:10px;width:95%;background:#202e42;color:white;border:1px solid #64748b}article{padding:12px;border-bottom:1px solid #41516a}</style></head><body><nav><a href="../../../mechanisms-v212.html">Index</a> · <a href="../fr/diag-spell.html">FR</a> · <a href="../en/diag-spell.html">EN</a> · <a href="../es/diag-spell.html">ES</a> · <a href="diag-spell.md">Markdown</a> · <a href="../diag-spell.json">JSON</a></nav><h1>Spell refused, wrong damage or effect</h1>
+<p>A spell cannot be cast, costs wrong AP or produces an unexpected effect.</p>
+<p>Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5
+Status: incomplet</p>
+<h2>Evidence to collect</h2>
+<ul>
+<li>spellId, grade, class, caster, target/cell, AP/states/range, normal or critical, fight and profile.</li>
+<li>Determine whether request is refused, server state is wrong, or only displayed event differs.</li>
+</ul>
+<h2>Diagnostic tree — check in this order</h2>
+<ol>
+<li>Trace GameNodeProxy → FightHandler.HandleLiveRequestAsync → CastAsync: check current fight, phase/turn, cast rules and cost. Do not disable guards to permit a spell.</li>
+<li>If cast succeeds inspect SpellEffects.De/Criticos (grade and rows), SpellModifiers then EffectEngine. Distinguish erroneous spell data from a general rule affecting multiple spells.</li>
+<li>If server HP, states or AP are correct but display differs, inspect CombatActions and wire message instead of the formula.</li>
+</ol>
+<h2>Validation and invariants</h2>
+<ul>
+<li>Valid/invalid casts, normal/critical, target/cell, AP and range; verify state and event.</li>
+<li>For a shared formula add a regression case for another spell using the effect.</li>
+</ul>
+<h2>Documented precedent</h2>
+<p>SpellDamageOrderTests checks reduction and bonus ordering; SpellModifierTests covers AP modifiers and criticals.</p>
+<h2>AI retrieval tools</h2>
+<pre><code class="language-bash">python impact.py CastAsync --depth 2
+python impact.py HandleLiveRequestAsync --depth 2
+python impact.py SpellEffects --depth 2
+python impact.py EffectEngine --depth 2
+python impact.py SpellModifiers --depth 2
+</code></pre>
+<h2>Candidate tests, not run here</h2>
+<ul>
+<li><code>SpellDamageOrderTests</code> — <code>Jondo.Unity.Tests/Combat/SpellDamageOrderTests.cs:32</code></li>
+<li><code>SpellModifierTests</code> — <code>Jondo.Unity.Tests/Combat/SpellModifierTests.cs:111</code></li>
+</ul>
+<pre><code class="language-bash">dotnet test Jondo.Unity.Tests -c Release --filter &quot;FullyQualifiedName~SpellDamageOrderTests|FullyQualifiedName~SpellModifierTests&quot;
+</code></pre>
+<h2>Related guides</h2>
+<ul>
+<li><a href="change-spell.md">Change a spell or effect</a></li>
+<li><a href="diag-protocol.md">Action unresponsive or works only on one version</a></li>
+</ul>
+<h2>Pinned sources</h2>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/GameNodeProxy.cs#L1040">Jondo.Unity.Server/Network/GameNodeProxy.cs:1040</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L2159">Jondo.Unity.Server/Handlers/FightHandler.cs:2159</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L5817">Jondo.Unity.Server/Handlers/FightHandler.cs:5817</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/SpellEffects.cs#L520">Jondo.Unity.Server/Managers/SpellEffects.cs:520</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/SpellEffects.cs#L523">Jondo.Unity.Server/Managers/SpellEffects.cs:523</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/EffectEngine.cs#L3284">Jondo.Unity.Server/Managers/EffectEngine.cs:3284</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/SpellModifiers.cs#L40">Jondo.Unity.Server/Managers/SpellModifiers.cs:40</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/CombatActions.cs#L7">Jondo.Unity.Server/Network/CombatActions.cs:7</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Combat/SpellDamageOrderTests.cs#L32">Jondo.Unity.Tests/Combat/SpellDamageOrderTests.cs:32</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Combat/SpellModifierTests.cs#L111">Jondo.Unity.Tests/Combat/SpellModifierTests.cs:111</a></li>
+</ul>
+</body></html>

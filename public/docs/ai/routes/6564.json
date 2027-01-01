@@ -1,0 +1,21 @@
+{
+  "edgesof": [
+    "methods-07-09.json"
+  ],
+  "edit": [
+    "methods-07-11.json"
+  ],
+  "editable": [
+    "methods-08-00.json"
+  ],
+  "editasync": [
+    "methods-06-07.json"
+  ],
+  "editrankasync": [
+    "methods-06-00.json",
+    "methods-06-06.json"
+  ],
+  "editsettings": [
+    "methods-12-00.json"
+  ]
+}

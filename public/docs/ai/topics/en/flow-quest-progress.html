@@ -1,0 +1,110 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quest progress and validation</title><style>body{font:16px/1.65 system-ui;max-width:1000px;margin:32px auto;padding:0 20px;background:#101827;color:#e5edf7;overflow-wrap:anywhere}a{color:#93c5fd}nav{padding:12px 0;border-bottom:1px solid #41516a}pre{white-space:pre-wrap}table{display:block;overflow:auto}td,th{padding:8px;border-bottom:1px solid #41516a}input{font:inherit;padding:10px;width:95%;background:#202e42;color:white;border:1px solid #64748b}article{padding:12px;border-bottom:1px solid #41516a}</style></head><body><nav><a href="../../../mechanisms-v212.html">Index</a> · <a href="../fr/flow-quest-progress.html">FR</a> · <a href="../en/flow-quest-progress.html">EN</a> · <a href="../es/flow-quest-progress.html">ES</a> · <a href="flow-quest-progress.md">Markdown</a> · <a href="../flow-quest-progress.json">JSON</a></nav><h1>Quest progress and validation</h1>
+<p>From claim or server event to persisted step and journal.</p>
+<p>Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5
+Status: incomplet</p>
+<p>Static review of the pinned commit, not a runtime trace. References and aliases are checked in source; never mix profiles.</p>
+<h2>Execution chain</h2>
+<h3>1. Entry point</h3>
+<p>A client claim passes PlayerActionDispatch and ObjectiveAsync: positive IDs; QuestClaims.ClientMayClaim requires a known objective not watched by the server. Server events (fight, gather, arrival, dialogue) have own producers, e.g. OnGatheredAsync. Do not make victory a simple client claim.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/PlayerActionDispatch.cs#L55">Jondo.Unity.Server/Network/PlayerActionDispatch.cs:55</a> — <code>case QuestObjectiveValidationRequest claim:</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/QuestHandler.cs#L31">Jondo.Unity.Server/Handlers/QuestHandler.cs:31</a> — <code>public static async Task ObjectiveAsync</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.World/Quests/QuestClaims.cs#L31">Jondo.Unity.World/Quests/QuestClaims.cs:31</a> — <code>public static bool ClientMayClaim</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Quests.cs#L2303">Jondo.Unity.Server/Managers/Quests.cs:2303</a> — <code>public static async Task OnGatheredAsync</code></li>
+</ul>
+<h3>2. Internal progress</h3>
+<p>TickAsync pushes session, requires Log, tracks NPC changes and calls QuestLog.Tick. QuestLog rejects absent/finished quest, unknown step, nonincluded or done objective; partial count if amount and Needed &gt; 1, otherwise adds objective to Done. move.Nothing skips AfterMoveAsync.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Quests.cs#L3370">Jondo.Unity.Server/Managers/Quests.cs:3370</a> — <code>public static async Task TickAsync</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.World/Quests/QuestProgress.cs#L450">Jondo.Unity.World/Quests/QuestProgress.cs:450</a> — <code>public QuestMove Tick(int questId</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.World/Quests/QuestProgress.cs#L466">Jondo.Unity.World/Quests/QuestProgress.cs:466</a> — <code>if (wanted == null || !run.IncludesObjective</code></li>
+</ul>
+<h3>3. Save and rewards</h3>
+<p>AfterMoveAsync saves before notifying: Save serializes QuestLog.Pack(run), StepId, Finished and timestamp. SaveQuestProgress writes CharacterQuests. Distinguishes objective, step and quest completion; pays step, refreshes marks/journal, unfollows and invokes achievements/alignment. TickAsync also applies order/beat item rules.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Quests.cs#L3419">Jondo.Unity.Server/Managers/Quests.cs:3419</a> — <code>private static async Task AfterMoveAsync</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Quests.cs#L3686">Jondo.Unity.Server/Managers/Quests.cs:3686</a> — <code>private static void Save(int questId, QuestRun run)</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L5580">Jondo.Unity.Server/Managers/DatabaseManager.cs:5580</a> — <code>public static void SaveQuestProgress</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L5589">Jondo.Unity.Server/Managers/DatabaseManager.cs:5589</a> — <code>INSERT INTO CharacterQuests (CharacterId, QuestId, StepId, Objectives, Completed, CompletedAt)</code></li>
+</ul>
+<h3>4. Notifications</h3>
+<p>QuestStateService sends progress immediately or queues during fight return; a live combat tutorial action can be immediate. PushAfterStepAsync defers off-map dialogue; return flush sends events then dialogues, checking CharacterId. Reconnect rereads persisted journal.</p>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/QuestStateService.cs#L38">Jondo.Unity.Server/Network/QuestStateService.cs:38</a> — <code>internal static Task SendProgressAsync</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/QuestStateService.cs#L70">Jondo.Unity.Server/Network/QuestStateService.cs:70</a> — <code>internal static Task PushAfterStepAsync</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/QuestStateService.cs#L88">Jondo.Unity.Server/Network/QuestStateService.cs:88</a> — <code>internal static async Task FlushProgressAsync</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/MapInformationService.cs#L63">Jondo.Unity.Server/Network/MapInformationService.cs:63</a> — <code>await QuestStateService.FlushProgressAsync(session)</code></li>
+</ul>
+<h2>Data and storage</h2>
+<ul>
+<li><code>QuestBook</code>, <code>QuestBindings</code>, <code>QuestLog</code>, <code>content/quests/</code></li>
+<li><code>CharacterQuests</code></li>
+</ul>
+<h2>Messages and profiles</h2>
+<table>
+<thead>
+<tr>
+  <th>Message</th>
+  <th>3.6.10.10</th>
+  <th>3.8.1.2</th>
+  <th>3.8.2.5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>QuestObjectiveValidationRequest</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L215">idw</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L313">ieo</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L266">ied</a></td>
+</tr>
+<tr>
+  <td><code>QuestObjectiveValidatedEvent</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L10692">ieb</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L10335">ifb</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L10471">ieb</a></td>
+</tr>
+<tr>
+  <td><code>QuestStepValidatedEvent</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L8754">idz</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L8422">iff</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L8560">iex</a></td>
+</tr>
+<tr>
+  <td><code>QuestValidatedEvent</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L8766">ied</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L8434">ifi</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L8572">idq</a></td>
+</tr>
+<tr>
+  <td><code>QuestsEvent</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L6680">idr</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L6407">ifs</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L6545">idx</a></td>
+</tr>
+<tr>
+  <td><code>NpcsMapQuestStatusUpdateEvent</code></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Mappings/game-3.6.10.10.json#L6854">iom</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.1.2/game.json#L6581">ipb</a></td>
+  <td><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/Profiles/3.8.2.5/game.json#L6719">ipm</a></td>
+</tr>
+</tbody>
+</table>
+<h2>Tests to inspect (not run in V5)</h2>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Quests/QuestClaimsTests.cs#L33">Jondo.Unity.Tests/Quests/QuestClaimsTests.cs:33</a> — <code>An_objective_the_server_works_out_is_not_taken_on_the_clients_word</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Quests/QuestClaimsTests.cs#L69">Jondo.Unity.Tests/Quests/QuestClaimsTests.cs:69</a> — <code>An_objective_the_catalogue_does_not_know_is_not_claimed</code></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Quests/QuestStateFlowTests.cs#L181">Jondo.Unity.Tests/Quests/QuestStateFlowTests.cs:181</a> — <code>Woodcutter_victory_credits_the_objective_without_redrawing_quest_ui_in_combat</code></li>
+</ul>
+<h2>Regression risks</h2>
+<p>Do not bypass claim guard; inspect objective, step, producer, reward and re-emission after return. Test duplicate and reconnect; do not advance quest before criterion-bound roll.</p>
+<h2>Limits</h2>
+<p>This does not enumerate every binding type or reward; inspect specialized content hooks.</p>
+<h2>Further reading</h2>
+<ul>
+<li><a href="diag-quest-stuck.md">diag-quest-stuck</a></li>
+<li><a href="change-quest.md">change-quest</a></li>
+<li><a href="flow-fight-rewards.md">Combat loot and rewards</a></li>
+<li><a href="flow-map-information.md">Map loading and visibility</a></li>
+</ul>
+<h2>Pinned sources</h2>
+</body></html>

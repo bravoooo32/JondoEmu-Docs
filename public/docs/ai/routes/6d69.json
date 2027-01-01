@@ -1,0 +1,145 @@
+{
+  "miaouasync": [
+    "methods-07-15.json"
+  ],
+  "middleofthefloor": [
+    "methods-07-12.json"
+  ],
+  "midnotes": [
+    "methods-06-01.json"
+  ],
+  "midspecialallyturnstarted": [
+    "methods-06-01.json"
+  ],
+  "midspecialdamageasync": [
+    "methods-06-01.json"
+  ],
+  "midspecialdisplacedasync": [
+    "methods-06-01.json"
+  ],
+  "midspecialeffectappliedasync": [
+    "methods-06-01.json"
+  ],
+  "midspecialenemyturnended": [
+    "methods-06-01.json"
+  ],
+  "midspecialenemyturnstartedasync": [
+    "methods-06-01.json"
+  ],
+  "midspecialforbiddenspellcastasync": [
+    "methods-06-01.json"
+  ],
+  "midspecialguerrillerodamageasync": [
+    "methods-06-01.json"
+  ],
+  "midspecialkaoenemydiedasync": [
+    "methods-06-01.json"
+  ],
+  "midspecialstateaddedasync": [
+    "methods-06-01.json"
+  ],
+  "midspecialzombieenemydiedasync": [
+    "methods-06-01.json"
+  ],
+  "migrateserver": [
+    "methods-07-02.json",
+    "methods-07-03.json"
+  ],
+  "migrateserverreceipts": [
+    "methods-07-01.json"
+  ],
+  "mimicryslotof": [
+    "methods-07-03.json"
+  ],
+  "minahit": [
+    "methods-06-01.json"
+  ],
+  "minavulnerable": [
+    "methods-06-01.json"
+  ],
+  "mine": [
+    "methods-04-00.json",
+    "methods-09-04.json"
+  ],
+  "minimumpowerfor": [
+    "methods-07-17.json"
+  ],
+  "minority": [
+    "methods-07-00.json"
+  ],
+  "minplayersof": [
+    "methods-07-07.json"
+  ],
+  "minutes": [
+    "methods-07-10.json"
+  ],
+  "minutesbeforegivingup": [
+    "methods-07-19.json"
+  ],
+  "minutesleft": [
+    "methods-07-01.json",
+    "methods-07-11.json",
+    "methods-07-17.json"
+  ],
+  "minutesof": [
+    "methods-07-06.json",
+    "methods-07-10.json"
+  ],
+  "minutessincereceived": [
+    "methods-07-06.json"
+  ],
+  "mirror": [
+    "methods-04-03.json"
+  ],
+  "mirroredfroms": [
+    "methods-07-14.json"
+  ],
+  "missedinstruction": [
+    "methods-07-19.json"
+  ],
+  "missedmove": [
+    "methods-07-09.json"
+  ],
+  "missesitscentre": [
+    "methods-07-14.json"
+  ],
+  "missingat": [
+    "methods-07-17.json"
+  ],
+  "missingfor": [
+    "methods-07-16.json"
+  ],
+  "missinglife": [
+    "methods-09-00.json"
+  ],
+  "missinglifeafterwin": [
+    "methods-06-03.json"
+  ],
+  "missingplaces": [
+    "methods-00-00.json"
+  ],
+  "mission": [
+    "methods-09-03.json"
+  ],
+  "missioncompleteline": [
+    "methods-09-03.json"
+  ],
+  "missionconfigurationline": [
+    "methods-09-03.json"
+  ],
+  "missionof": [
+    "methods-07-07.json"
+  ],
+  "missionpreferencesasync": [
+    "methods-06-06.json"
+  ],
+  "missionrerollline": [
+    "methods-09-03.json"
+  ],
+  "missionsasync": [
+    "methods-06-06.json"
+  ],
+  "miturno": [
+    "methods-06-04.json"
+  ]
+}

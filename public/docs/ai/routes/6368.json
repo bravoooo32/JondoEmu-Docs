@@ -1,0 +1,429 @@
+{
+  "chain": [
+    "methods-04-02.json",
+    "methods-06-08.json",
+    "methods-08-00.json"
+  ],
+  "chains": [
+    "methods-07-01.json"
+  ],
+  "challengeasync": [
+    "methods-00-01.json",
+    "methods-07-07.json"
+  ],
+  "challengesshown": [
+    "methods-04-02.json"
+  ],
+  "challengestate": [
+    "methods-04-02.json"
+  ],
+  "chance": [
+    "methods-04-04.json",
+    "methods-07-16.json"
+  ],
+  "chanceat": [
+    "methods-04-04.json",
+    "methods-07-11.json"
+  ],
+  "chanceof": [
+    "methods-07-07.json"
+  ],
+  "chances": [
+    "methods-07-13.json"
+  ],
+  "chancesmet": [
+    "methods-07-01.json"
+  ],
+  "chancewithbonus": [
+    "methods-15-00.json"
+  ],
+  "change": [
+    "methods-04-02.json",
+    "methods-04-03.json",
+    "methods-04-05.json",
+    "methods-04-08.json",
+    "methods-12-00.json"
+  ],
+  "changeasync": [
+    "methods-04-03.json",
+    "methods-04-06.json",
+    "methods-04-08.json"
+  ],
+  "changebagasync": [
+    "methods-04-09.json"
+  ],
+  "changecodeasync": [
+    "methods-04-04.json",
+    "methods-06-07.json"
+  ],
+  "changed": [
+    "methods-04-02.json",
+    "methods-04-08.json",
+    "methods-12-00.json"
+  ],
+  "changedasync": [
+    "methods-04-04.json",
+    "methods-04-07.json",
+    "methods-06-07.json"
+  ],
+  "changedfor": [
+    "methods-06-08.json"
+  ],
+  "changelanguage": [
+    "methods-12-00.json"
+  ],
+  "changemapasync": [
+    "methods-00-00.json",
+    "methods-04-09.json",
+    "methods-06-10.json"
+  ],
+  "changepassword": [
+    "methods-07-03.json",
+    "methods-09-06.json"
+  ],
+  "changeplacementcellasync": [
+    "methods-06-04.json"
+  ],
+  "changeprice": [
+    "methods-07-12.json",
+    "methods-08-00.json"
+  ],
+  "changepriceasync": [
+    "methods-04-00.json",
+    "methods-06-07.json"
+  ],
+  "changeroomasync": [
+    "methods-06-07.json"
+  ],
+  "changes": [
+    "methods-04-04.json"
+  ],
+  "changesexes": [
+    "methods-04-07.json"
+  ],
+  "changeskinasync": [
+    "methods-04-05.json"
+  ],
+  "changessideforreal": [
+    "methods-07-08.json"
+  ],
+  "changestateasync": [
+    "methods-06-02.json"
+  ],
+  "changesthelook": [
+    "methods-07-17.json"
+  ],
+  "changesweight": [
+    "methods-09-04.json"
+  ],
+  "changethemeasync": [
+    "methods-06-07.json"
+  ],
+  "changetiwabbitasync": [
+    "methods-07-16.json"
+  ],
+  "chantalintroreplies": [
+    "methods-06-00.json"
+  ],
+  "character": [
+    "methods-04-05.json",
+    "methods-06-07.json",
+    "methods-06-08.json",
+    "methods-09-00.json",
+    "methods-09-04.json",
+    "methods-09-06.json"
+  ],
+  "characterbelongstoaccount": [
+    "methods-07-03.json"
+  ],
+  "charactercount": [
+    "methods-07-00.json"
+  ],
+  "characterdeleted": [
+    "methods-08-00.json"
+  ],
+  "characterdeletedasync": [
+    "methods-04-03.json"
+  ],
+  "charactergoneasync": [
+    "methods-06-00.json",
+    "methods-06-06.json"
+  ],
+  "characteridof": [
+    "methods-06-06.json"
+  ],
+  "characteridofname": [
+    "methods-07-03.json"
+  ],
+  "characteristic": [
+    "methods-04-09.json",
+    "methods-07-00.json",
+    "methods-09-00.json",
+    "methods-09-06.json"
+  ],
+  "characteristicof": [
+    "methods-06-08.json"
+  ],
+  "characteristicofelement": [
+    "methods-07-05.json"
+  ],
+  "characteristics": [
+    "methods-07-18.json",
+    "methods-09-05.json"
+  ],
+  "characteristicsat": [
+    "methods-07-17.json"
+  ],
+  "characterkamas": [
+    "methods-07-01.json"
+  ],
+  "characterlevel": [
+    "methods-08-00.json"
+  ],
+  "characterlookof": [
+    "methods-06-03.json"
+  ],
+  "characternametaken": [
+    "methods-07-03.json",
+    "methods-08-00.json"
+  ],
+  "characterof": [
+    "methods-04-04.json"
+  ],
+  "characteronly": [
+    "methods-07-10.json"
+  ],
+  "characters": [
+    "methods-04-03.json"
+  ],
+  "characterslotsleft": [
+    "methods-08-00.json"
+  ],
+  "charactersof": [
+    "methods-04-09.json",
+    "methods-08-00.json"
+  ],
+  "charactervitals": [
+    "methods-08-00.json"
+  ],
+  "charge": [
+    "methods-07-03.json"
+  ],
+  "cheapest": [
+    "methods-04-00.json"
+  ],
+  "cheapestkamapriceof": [
+    "methods-07-14.json"
+  ],
+  "cheapestoffer": [
+    "methods-00-00.json"
+  ],
+  "check": [
+    "methods-00-00.json",
+    "methods-04-03.json",
+    "methods-07-06.json",
+    "methods-07-12.json",
+    "methods-09-01.json"
+  ],
+  "checkaccount": [
+    "methods-09-00.json"
+  ],
+  "checkasync": [
+    "methods-04-00.json",
+    "methods-04-08.json",
+    "methods-07-00.json",
+    "methods-07-11.json",
+    "methods-07-15.json"
+  ],
+  "checkavailability": [
+    "methods-07-17.json"
+  ],
+  "checkcharacterslist": [
+    "methods-09-01.json"
+  ],
+  "checkchatmessages": [
+    "methods-09-01.json"
+  ],
+  "checkclone": [
+    "methods-07-12.json"
+  ],
+  "checkcombolines": [
+    "methods-09-02.json"
+  ],
+  "checkdiefaceasync": [
+    "methods-06-01.json"
+  ],
+  "checkdiseasedamageasync": [
+    "methods-06-01.json"
+  ],
+  "checkenvelope": [
+    "methods-09-01.json"
+  ],
+  "checkeverything": [
+    "methods-09-00.json"
+  ],
+  "checkfightoverasync": [
+    "methods-06-05.json"
+  ],
+  "checkmarkedhitasync": [
+    "methods-06-01.json"
+  ],
+  "checkmarkedkillasync": [
+    "methods-06-01.json"
+  ],
+  "checkmeasuredagainstoffered": [
+    "methods-07-03.json"
+  ],
+  "checkoutasync": [
+    "methods-09-06.json"
+  ],
+  "checkpopulation": [
+    "methods-00-01.json"
+  ],
+  "checkprofile": [
+    "methods-15-00.json"
+  ],
+  "checkreach": [
+    "methods-04-09.json"
+  ],
+  "checksighttargetasync": [
+    "methods-06-01.json"
+  ],
+  "checkspecialfinishasync": [
+    "methods-06-01.json"
+  ],
+  "checkteam": [
+    "methods-07-15.json"
+  ],
+  "checkuniqueproperties": [
+    "methods-09-05.json"
+  ],
+  "checkverdict": [
+    "methods-07-08.json"
+  ],
+  "checkworldmessages": [
+    "methods-09-01.json"
+  ],
+  "chest": [
+    "methods-04-09.json",
+    "methods-07-12.json"
+  ],
+  "chestaccessfor": [
+    "methods-06-06.json"
+  ],
+  "chestcodeof": [
+    "methods-07-09.json"
+  ],
+  "chestcountof": [
+    "methods-07-09.json"
+  ],
+  "chestelement": [
+    "methods-04-03.json"
+  ],
+  "chestfor": [
+    "methods-04-04.json"
+  ],
+  "chestline": [
+    "methods-09-03.json"
+  ],
+  "chestof": [
+    "methods-04-03.json",
+    "methods-07-09.json",
+    "methods-07-12.json"
+  ],
+  "chestreplyasync": [
+    "methods-06-07.json"
+  ],
+  "chestsin": [
+    "methods-07-09.json"
+  ],
+  "child": [
+    "methods-07-13.json"
+  ],
+  "childinsert": [
+    "methods-07-17.json"
+  ],
+  "childof": [
+    "methods-04-01.json",
+    "methods-07-12.json"
+  ],
+  "childstart": [
+    "methods-15-00.json"
+  ],
+  "chip": [
+    "methods-12-00.json"
+  ],
+  "choice": [
+    "methods-07-05.json",
+    "methods-12-00.json"
+  ],
+  "choiceblocker": [
+    "methods-06-08.json"
+  ],
+  "choiceof": [
+    "methods-07-07.json",
+    "methods-07-18.json",
+    "methods-09-06.json"
+  ],
+  "choiceroom": [
+    "methods-07-05.json"
+  ],
+  "choicesof": [
+    "methods-04-00.json"
+  ],
+  "choked": [
+    "methods-07-06.json"
+  ],
+  "choose": [
+    "methods-04-00.json",
+    "methods-06-09.json",
+    "methods-07-02.json",
+    "methods-07-07.json",
+    "methods-07-08.json",
+    "methods-07-17.json"
+  ],
+  "chooseasync": [
+    "methods-06-05.json",
+    "methods-06-09.json"
+  ],
+  "choosebeforehisturnasync": [
+    "methods-06-05.json"
+  ],
+  "choosehallasync": [
+    "methods-06-06.json"
+  ],
+  "chooselandingcell": [
+    "methods-06-10.json"
+  ],
+  "choosenicknameasync": [
+    "methods-04-00.json"
+  ],
+  "chooseornamentasync": [
+    "methods-06-09.json"
+  ],
+  "choosequestplan": [
+    "methods-00-00.json"
+  ],
+  "chooseroomasync": [
+    "methods-06-02.json"
+  ],
+  "choosethemeasync": [
+    "methods-06-06.json"
+  ],
+  "choosetierasync": [
+    "methods-06-06.json"
+  ],
+  "choosetitleasync": [
+    "methods-06-09.json"
+  ],
+  "chosen": [
+    "methods-06-03.json",
+    "methods-07-19.json"
+  ],
+  "chosenfrom": [
+    "methods-07-05.json"
+  ],
+  "chosenreferences": [
+    "methods-09-06.json"
+  ]
+}

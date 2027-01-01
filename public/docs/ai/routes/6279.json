@@ -1,0 +1,82 @@
+{
+  "bycharacter": [
+    "methods-07-15.json"
+  ],
+  "bycontext": [
+    "methods-07-03.json",
+    "methods-07-04.json"
+  ],
+  "bycontextid": [
+    "methods-07-15.json",
+    "methods-07-18.json"
+  ],
+  "bycoordinates": [
+    "methods-06-10.json"
+  ],
+  "byelementid": [
+    "methods-07-10.json"
+  ],
+  "byentry": [
+    "methods-07-01.json"
+  ],
+  "byeveryname": [
+    "methods-07-05.json"
+  ],
+  "byguardian": [
+    "methods-07-01.json"
+  ],
+  "byid": [
+    "methods-07-00.json",
+    "methods-07-07.json",
+    "methods-07-09.json"
+  ],
+  "bylaunchertoken": [
+    "methods-13-00.json"
+  ],
+  "bylinks": [
+    "methods-07-05.json"
+  ],
+  "bymonster": [
+    "methods-07-19.json"
+  ],
+  "byname": [
+    "methods-07-00.json",
+    "methods-07-05.json",
+    "methods-07-09.json"
+  ],
+  "bypassword": [
+    "methods-13-00.json"
+  ],
+  "byquest": [
+    "methods-07-19.json"
+  ],
+  "byreply": [
+    "methods-07-06.json"
+  ],
+  "byroom": [
+    "methods-07-01.json"
+  ],
+  "byseed": [
+    "methods-07-04.json"
+  ],
+  "bytag": [
+    "methods-07-00.json"
+  ],
+  "bytes": [
+    "methods-09-01.json",
+    "methods-09-03.json",
+    "methods-09-05.json",
+    "methods-12-00.json"
+  ],
+  "bytesifnotempty": [
+    "methods-09-05.json"
+  ],
+  "byuid": [
+    "methods-07-06.json",
+    "methods-07-11.json"
+  ],
+  "byuuid": [
+    "methods-07-00.json",
+    "methods-07-18.json"
+  ]
+}

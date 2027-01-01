@@ -1,0 +1,658 @@
+{
+  "stack": [
+    "methods-09-06.json"
+  ],
+  "stackfor": [
+    "methods-07-06.json"
+  ],
+  "stackremaining": [
+    "methods-09-04.json"
+  ],
+  "stacks": [
+    "methods-07-06.json"
+  ],
+  "stacksof": [
+    "methods-06-09.json"
+  ],
+  "stackuidof": [
+    "methods-07-18.json"
+  ],
+  "stage": [
+    "methods-07-03.json",
+    "methods-07-10.json"
+  ],
+  "stagecell": [
+    "methods-09-02.json"
+  ],
+  "stageformove": [
+    "methods-09-01.json"
+  ],
+  "stageofband": [
+    "methods-09-02.json"
+  ],
+  "staginghint": [
+    "methods-08-00.json"
+  ],
+  "stagingof": [
+    "methods-07-07.json"
+  ],
+  "stagingon": [
+    "methods-07-15.json"
+  ],
+  "stairsof": [
+    "methods-07-08.json"
+  ],
+  "staked": [
+    "methods-04-09.json"
+  ],
+  "stampasync": [
+    "methods-07-14.json"
+  ],
+  "stand": [
+    "methods-04-06.json",
+    "methods-04-08.json"
+  ],
+  "standasync": [
+    "methods-00-00.json"
+  ],
+  "standing": [
+    "methods-04-06.json",
+    "methods-07-09.json",
+    "methods-07-10.json"
+  ],
+  "standingevent": [
+    "methods-07-09.json"
+  ],
+  "standinginhalos": [
+    "methods-06-03.json"
+  ],
+  "standings": [
+    "methods-09-00.json"
+  ],
+  "standingsof": [
+    "methods-07-07.json"
+  ],
+  "stands": [
+    "methods-04-02.json",
+    "methods-07-19.json"
+  ],
+  "standson": [
+    "methods-07-16.json"
+  ],
+  "standsonthemap": [
+    "methods-09-05.json"
+  ],
+  "standwheretheirbehaviourtakesthem": [
+    "methods-06-03.json"
+  ],
+  "start": [
+    "methods-00-01.json",
+    "methods-04-01.json",
+    "methods-04-03.json",
+    "methods-04-04.json",
+    "methods-06-02.json",
+    "methods-06-08.json",
+    "methods-07-01.json",
+    "methods-07-03.json",
+    "methods-07-07.json",
+    "methods-07-10.json",
+    "methods-07-14.json",
+    "methods-07-18.json",
+    "methods-09-00.json",
+    "methods-09-03.json",
+    "methods-09-04.json",
+    "methods-09-07.json",
+    "methods-13-00.json",
+    "methods-15-00.json"
+  ],
+  "startable": [
+    "methods-04-04.json",
+    "methods-04-06.json"
+  ],
+  "startaggressionasync": [
+    "methods-04-02.json"
+  ],
+  "startallies": [
+    "methods-07-14.json"
+  ],
+  "startallycells": [
+    "methods-07-14.json"
+  ],
+  "startarenaasync": [
+    "methods-04-02.json"
+  ],
+  "startasync": [
+    "methods-04-00.json",
+    "methods-04-02.json",
+    "methods-04-05.json",
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-06-06.json",
+    "methods-06-07.json",
+    "methods-06-08.json",
+    "methods-07-11.json",
+    "methods-07-16.json"
+  ],
+  "startclock": [
+    "methods-07-08.json"
+  ],
+  "startcriterionholds": [
+    "methods-06-07.json"
+  ],
+  "startdebugarena": [
+    "methods-06-03.json"
+  ],
+  "startduelasync": [
+    "methods-04-02.json"
+  ],
+  "started": [
+    "methods-06-09.json",
+    "methods-09-04.json"
+  ],
+  "startedasync": [
+    "methods-06-00.json",
+    "methods-06-07.json"
+  ],
+  "startentryfightasync": [
+    "methods-09-04.json"
+  ],
+  "startfightasync": [
+    "methods-06-04.json"
+  ],
+  "startfromdocumentasync": [
+    "methods-06-08.json"
+  ],
+  "startgameplay": [
+    "methods-08-00.json"
+  ],
+  "startgigalodonasync": [
+    "methods-07-08.json"
+  ],
+  "startguardedasync": [
+    "methods-04-02.json"
+  ],
+  "startingarenas": [
+    "methods-07-04.json"
+  ],
+  "startingat": [
+    "methods-07-11.json"
+  ],
+  "startingblock": [
+    "methods-09-03.json"
+  ],
+  "startingdreampoints": [
+    "methods-07-04.json"
+  ],
+  "startingmonsters": [
+    "methods-06-01.json"
+  ],
+  "startingrating": [
+    "methods-07-11.json"
+  ],
+  "startjondobotasync": [
+    "methods-06-07.json"
+  ],
+  "startlobbybots": [
+    "methods-00-01.json"
+  ],
+  "startmainquestfromreplyasync": [
+    "methods-06-08.json"
+  ],
+  "startmanagedpopulation": [
+    "methods-00-01.json"
+  ],
+  "startmod": [
+    "methods-08-00.json"
+  ],
+  "startmureinefromholeasync": [
+    "methods-07-08.json"
+  ],
+  "startof": [
+    "methods-04-07.json"
+  ],
+  "startone": [
+    "methods-15-00.json"
+  ],
+  "startplacementcountdown": [
+    "methods-06-03.json"
+  ],
+  "startpopulation": [
+    "methods-08-00.json"
+  ],
+  "startquestfromreplyasync": [
+    "methods-06-08.json"
+  ],
+  "startsbyitself": [
+    "methods-07-07.json"
+  ],
+  "startseason": [
+    "methods-07-11.json"
+  ],
+  "startservicesandwaitasync": [
+    "methods-15-00.json"
+  ],
+  "startsfight": [
+    "methods-04-06.json"
+  ],
+  "startsfor": [
+    "methods-07-19.json"
+  ],
+  "startsharedasync": [
+    "methods-07-16.json"
+  ],
+  "startsharedquestasync": [
+    "methods-06-08.json"
+  ],
+  "startspellsasync": [
+    "methods-04-08.json"
+  ],
+  "startthenextrun": [
+    "methods-15-00.json"
+  ],
+  "startturn": [
+    "methods-04-02.json"
+  ],
+  "startuperror": [
+    "methods-08-00.json"
+  ],
+  "startupfailure": [
+    "methods-15-00.json"
+  ],
+  "startwhoeverisleftasync": [
+    "methods-06-05.json"
+  ],
+  "startwork": [
+    "methods-04-09.json"
+  ],
+  "starve": [
+    "methods-04-05.json"
+  ],
+  "stat": [
+    "methods-04-02.json",
+    "methods-04-03.json",
+    "methods-07-13.json"
+  ],
+  "statcost": [
+    "methods-04-08.json"
+  ],
+  "state": [
+    "methods-04-08.json",
+    "methods-07-00.json",
+    "methods-07-10.json",
+    "methods-09-04.json",
+    "methods-09-05.json"
+  ],
+  "stateasync": [
+    "methods-09-00.json"
+  ],
+  "stateblock": [
+    "methods-09-03.json"
+  ],
+  "stated": [
+    "methods-04-03.json"
+  ],
+  "statefor": [
+    "methods-04-03.json",
+    "methods-07-08.json",
+    "methods-07-13.json"
+  ],
+  "statelocked": [
+    "methods-07-17.json"
+  ],
+  "stateof": [
+    "methods-04-03.json",
+    "methods-04-06.json",
+    "methods-06-02.json",
+    "methods-06-09.json",
+    "methods-07-00.json",
+    "methods-07-10.json",
+    "methods-07-15.json",
+    "methods-07-17.json",
+    "methods-09-03.json"
+  ],
+  "statesallow": [
+    "methods-04-02.json"
+  ],
+  "statesasitlanded": [
+    "methods-07-05.json"
+  ],
+  "statesof": [
+    "methods-04-04.json",
+    "methods-09-05.json"
+  ],
+  "statesofeverybody": [
+    "methods-06-04.json"
+  ],
+  "statesofitsownrows": [
+    "methods-07-05.json"
+  ],
+  "statistics": [
+    "methods-09-02.json",
+    "methods-09-06.json"
+  ],
+  "statisticsasync": [
+    "methods-06-02.json"
+  ],
+  "statisticsbehind": [
+    "methods-06-03.json"
+  ],
+  "statisticskindof": [
+    "methods-06-05.json"
+  ],
+  "statisticstext": [
+    "methods-06-02.json"
+  ],
+  "statlevel": [
+    "methods-01-00.json"
+  ],
+  "statof": [
+    "methods-00-00.json",
+    "methods-04-04.json",
+    "methods-07-05.json"
+  ],
+  "statref": [
+    "methods-04-09.json"
+  ],
+  "stats": [
+    "methods-04-02.json"
+  ],
+  "statsasync": [
+    "methods-06-02.json"
+  ],
+  "statsof": [
+    "methods-04-09.json",
+    "methods-06-02.json"
+  ],
+  "statsourceof": [
+    "methods-06-04.json"
+  ],
+  "stattotals": [
+    "methods-07-06.json"
+  ],
+  "statue": [
+    "methods-09-04.json"
+  ],
+  "statuegateasync": [
+    "methods-06-07.json"
+  ],
+  "statueof": [
+    "methods-04-04.json"
+  ],
+  "statueright": [
+    "methods-07-08.json"
+  ],
+  "statuesof": [
+    "methods-07-08.json"
+  ],
+  "status": [
+    "methods-00-01.json",
+    "methods-04-00.json",
+    "methods-08-00.json",
+    "methods-09-03.json",
+    "methods-09-06.json",
+    "methods-12-00.json"
+  ],
+  "statuskind": [
+    "methods-09-06.json"
+  ],
+  "statuslines": [
+    "methods-12-00.json"
+  ],
+  "statusof": [
+    "methods-09-00.json"
+  ],
+  "statweight": [
+    "methods-07-14.json"
+  ],
+  "stays": [
+    "methods-04-08.json"
+  ],
+  "staysastomb": [
+    "methods-06-02.json"
+  ],
+  "stayswithwinner": [
+    "methods-06-05.json"
+  ],
+  "steal": [
+    "methods-04-01.json"
+  ],
+  "stealkamas": [
+    "methods-04-02.json"
+  ],
+  "stealslife": [
+    "methods-04-01.json",
+    "methods-07-14.json"
+  ],
+  "steamerturrets": [
+    "methods-09-02.json"
+  ],
+  "stepafter": [
+    "methods-07-11.json"
+  ],
+  "stepaside": [
+    "methods-09-02.json"
+  ],
+  "stepasync": [
+    "methods-04-01.json",
+    "methods-07-08.json"
+  ],
+  "stepof": [
+    "methods-04-07.json",
+    "methods-07-18.json"
+  ],
+  "steporientation": [
+    "methods-06-06.json"
+  ],
+  "steppedasync": [
+    "methods-06-08.json",
+    "methods-07-15.json"
+  ],
+  "stepsfrom": [
+    "methods-00-00.json"
+  ],
+  "stepshandedoverby": [
+    "methods-07-16.json"
+  ],
+  "stepsof": [
+    "methods-04-07.json"
+  ],
+  "stepswalkedasync": [
+    "methods-06-04.json"
+  ],
+  "steptime": [
+    "methods-04-00.json"
+  ],
+  "sterilizeasync": [
+    "methods-04-05.json",
+    "methods-04-06.json"
+  ],
+  "still": [
+    "methods-06-03.json"
+  ],
+  "stillbanned": [
+    "methods-09-00.json"
+  ],
+  "stillopen": [
+    "methods-04-09.json"
+  ],
+  "stillplaying": [
+    "methods-00-00.json"
+  ],
+  "stillsending": [
+    "methods-09-04.json"
+  ],
+  "stillshown": [
+    "methods-09-05.json"
+  ],
+  "stillthere": [
+    "methods-04-00.json",
+    "methods-04-05.json",
+    "methods-06-09.json"
+  ],
+  "stilltoplay": [
+    "methods-07-05.json"
+  ],
+  "stillwaits": [
+    "methods-07-16.json"
+  ],
+  "stock": [
+    "methods-04-09.json"
+  ],
+  "stockcount": [
+    "methods-06-09.json"
+  ],
+  "stoneof": [
+    "methods-04-01.json"
+  ],
+  "stoneswith": [
+    "methods-04-00.json",
+    "methods-04-07.json"
+  ],
+  "stop": [
+    "methods-00-01.json",
+    "methods-04-01.json",
+    "methods-08-00.json",
+    "methods-09-00.json",
+    "methods-09-03.json",
+    "methods-09-04.json",
+    "methods-09-07.json",
+    "methods-12-00.json",
+    "methods-13-00.json"
+  ],
+  "stopalllobbybots": [
+    "methods-00-01.json"
+  ],
+  "stopasync": [
+    "methods-06-06.json",
+    "methods-07-11.json"
+  ],
+  "stopat": [
+    "methods-07-18.json"
+  ],
+  "stopattheportal": [
+    "methods-06-05.json"
+  ],
+  "stopatthetrap": [
+    "methods-06-04.json"
+  ],
+  "stopbeingpublicasync": [
+    "methods-04-06.json"
+  ],
+  "stopfollowingasync": [
+    "methods-04-06.json"
+  ],
+  "stopladderasync": [
+    "methods-06-06.json"
+  ],
+  "stoplegacypopulation": [
+    "methods-00-01.json"
+  ],
+  "stoplisteningasync": [
+    "methods-06-06.json"
+  ],
+  "stoplisteningplayerasync": [
+    "methods-06-06.json"
+  ],
+  "stoplobbybots": [
+    "methods-00-01.json"
+  ],
+  "stopmovement": [
+    "methods-06-10.json"
+  ],
+  "stoppingcells": [
+    "methods-07-01.json",
+    "methods-07-05.json"
+  ],
+  "stops": [
+    "methods-07-06.json"
+  ],
+  "stopservices": [
+    "methods-15-00.json"
+  ],
+  "stopsharing": [
+    "methods-07-09.json"
+  ],
+  "stopshowing": [
+    "methods-07-19.json"
+  ],
+  "stopwatchingasync": [
+    "methods-04-03.json",
+    "methods-06-05.json"
+  ],
+  "storage": [
+    "methods-09-00.json",
+    "methods-09-04.json"
+  ],
+  "store": [
+    "methods-04-00.json",
+    "methods-04-01.json",
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-07-00.json",
+    "methods-07-01.json",
+    "methods-07-05.json",
+    "methods-07-19.json",
+    "methods-08-00.json"
+  ],
+  "stored": [
+    "methods-07-07.json"
+  ],
+  "storedids": [
+    "methods-09-03.json"
+  ],
+  "storeditem": [
+    "methods-09-04.json"
+  ],
+  "storedpreferences": [
+    "methods-09-03.json"
+  ],
+  "storedsheet": [
+    "methods-09-05.json"
+  ],
+  "storesavepoint": [
+    "methods-04-04.json"
+  ],
+  "str": [
+    "methods-09-05.json"
+  ],
+  "streamof": [
+    "methods-09-04.json"
+  ],
+  "streetdoorof": [
+    "methods-06-06.json"
+  ],
+  "strifnotempty": [
+    "methods-09-05.json"
+  ],
+  "strikeanyway": [
+    "methods-00-00.json"
+  ],
+  "strings": [
+    "methods-07-10.json"
+  ],
+  "strip": [
+    "methods-07-19.json"
+  ],
+  "strippingrows": [
+    "methods-06-05.json"
+  ],
+  "strippingrowsthroughchild": [
+    "methods-06-05.json"
+  ],
+  "stripworth": [
+    "methods-07-14.json"
+  ],
+  "strollasync": [
+    "methods-04-00.json"
+  ],
+  "strongestlevel": [
+    "methods-07-00.json"
+  ],
+  "struck": [
+    "methods-04-02.json",
+    "methods-04-03.json"
+  ],
+  "styleindex": [
+    "methods-00-00.json"
+  ]
+}

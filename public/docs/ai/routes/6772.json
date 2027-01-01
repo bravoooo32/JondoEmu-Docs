@@ -1,0 +1,160 @@
+{
+  "grade": [
+    "methods-07-15.json"
+  ],
+  "gradeat": [
+    "methods-07-02.json"
+  ],
+  "gradefor": [
+    "methods-07-13.json",
+    "methods-07-17.json",
+    "methods-07-18.json"
+  ],
+  "gradeforlevel": [
+    "methods-07-13.json"
+  ],
+  "gradeisatitslevel": [
+    "methods-07-18.json"
+  ],
+  "gradeof": [
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-07-02.json",
+    "methods-07-09.json",
+    "methods-07-17.json",
+    "methods-09-05.json"
+  ],
+  "gradeon": [
+    "methods-07-00.json"
+  ],
+  "graderightafter": [
+    "methods-07-02.json"
+  ],
+  "gradesspreadoverlevels": [
+    "methods-07-18.json"
+  ],
+  "gradode": [
+    "methods-07-18.json"
+  ],
+  "gradodelainvocacion": [
+    "methods-06-04.json"
+  ],
+  "grant": [
+    "methods-07-02.json",
+    "methods-07-05.json",
+    "methods-07-07.json",
+    "methods-07-18.json"
+  ],
+  "grantasync": [
+    "methods-06-08.json",
+    "methods-07-06.json",
+    "methods-07-15.json"
+  ],
+  "grantdue": [
+    "methods-07-19.json"
+  ],
+  "granthavenbaglottery": [
+    "methods-07-07.json"
+  ],
+  "grantrooms": [
+    "methods-07-09.json"
+  ],
+  "granttheme": [
+    "methods-07-09.json"
+  ],
+  "grantwitheffectsasync": [
+    "methods-07-06.json"
+  ],
+  "graphicsof": [
+    "methods-07-19.json"
+  ],
+  "gravediggerpotionasync": [
+    "methods-06-02.json"
+  ],
+  "greedy": [
+    "methods-07-13.json"
+  ],
+  "green": [
+    "methods-07-07.json"
+  ],
+  "greetasync": [
+    "methods-00-00.json"
+  ],
+  "greeting": [
+    "methods-07-16.json"
+  ],
+  "greetingof": [
+    "methods-04-06.json"
+  ],
+  "greetingparameters": [
+    "methods-06-00.json"
+  ],
+  "gremioasync": [
+    "methods-06-02.json"
+  ],
+  "groundfrom": [
+    "methods-07-06.json"
+  ],
+  "groundsfor": [
+    "methods-04-05.json"
+  ],
+  "group": [
+    "methods-09-02.json",
+    "methods-12-00.json"
+  ],
+  "groupcells": [
+    "methods-07-13.json"
+  ],
+  "groupfor": [
+    "methods-04-00.json"
+  ],
+  "groupinfos": [
+    "methods-09-00.json"
+  ],
+  "grouplevel": [
+    "methods-06-01.json"
+  ],
+  "groupof": [
+    "methods-06-09.json",
+    "methods-07-01.json",
+    "methods-07-07.json",
+    "methods-07-08.json",
+    "methods-07-11.json",
+    "methods-07-12.json"
+  ],
+  "groups": [
+    "methods-04-09.json",
+    "methods-09-00.json"
+  ],
+  "groupseed": [
+    "methods-07-01.json"
+  ],
+  "groupsize": [
+    "methods-04-01.json"
+  ],
+  "groupson": [
+    "methods-07-08.json"
+  ],
+  "growasync": [
+    "methods-04-00.json"
+  ],
+  "growbackasync": [
+    "methods-04-03.json"
+  ],
+  "growcombos": [
+    "methods-04-02.json"
+  ],
+  "growgroup": [
+    "methods-04-03.json"
+  ],
+  "grown": [
+    "methods-08-00.json"
+  ],
+  "grows": [
+    "methods-04-06.json"
+  ],
+  "growth": [
+    "methods-04-00.json",
+    "methods-08-00.json"
+  ]
+}

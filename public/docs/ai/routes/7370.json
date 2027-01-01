@@ -1,0 +1,264 @@
+{
+  "spanishtext": [
+    "methods-07-11.json"
+  ],
+  "spareasync": [
+    "methods-06-08.json"
+  ],
+  "sparequestitems": [
+    "methods-08-00.json"
+  ],
+  "spawn": [
+    "methods-04-05.json",
+    "methods-07-07.json"
+  ],
+  "spawnasync": [
+    "methods-06-02.json",
+    "methods-07-16.json"
+  ],
+  "spawncomposed": [
+    "methods-07-13.json"
+  ],
+  "spawndecoy": [
+    "methods-07-07.json"
+  ],
+  "spawnforasync": [
+    "methods-07-16.json"
+  ],
+  "spawnmonsters": [
+    "methods-07-12.json"
+  ],
+  "spawnnamed": [
+    "methods-07-13.json"
+  ],
+  "spawnnpc": [
+    "methods-07-12.json"
+  ],
+  "specialof": [
+    "methods-07-04.json"
+  ],
+  "specialtriggerasync": [
+    "methods-06-01.json"
+  ],
+  "speciesof": [
+    "methods-07-02.json"
+  ],
+  "specific": [
+    "methods-09-04.json"
+  ],
+  "spectatorlist": [
+    "methods-06-05.json"
+  ],
+  "spectatorshomeasync": [
+    "methods-06-05.json"
+  ],
+  "spectatorsof": [
+    "methods-06-05.json"
+  ],
+  "spectatorsoutasync": [
+    "methods-06-05.json"
+  ],
+  "spectatorsseetheendasync": [
+    "methods-06-05.json"
+  ],
+  "speed": [
+    "methods-07-16.json"
+  ],
+  "spell": [
+    "methods-09-06.json"
+  ],
+  "spellbar": [
+    "methods-06-04.json",
+    "methods-09-06.json"
+  ],
+  "spellbonus": [
+    "methods-07-15.json"
+  ],
+  "spellcooldowns": [
+    "methods-06-04.json"
+  ],
+  "spellcrosses": [
+    "methods-07-06.json"
+  ],
+  "spelleffectsremoved": [
+    "methods-09-01.json"
+  ],
+  "spellgrades": [
+    "methods-07-13.json"
+  ],
+  "spellinslot": [
+    "methods-07-17.json"
+  ],
+  "spelllayout": [
+    "methods-09-06.json"
+  ],
+  "spelllevel": [
+    "methods-04-07.json"
+  ],
+  "spellname": [
+    "methods-07-02.json"
+  ],
+  "spellnames": [
+    "methods-07-18.json"
+  ],
+  "spellof": [
+    "methods-04-09.json",
+    "methods-07-15.json"
+  ],
+  "spellofequippednet": [
+    "methods-07-17.json"
+  ],
+  "spelloflevel": [
+    "methods-06-09.json",
+    "methods-07-07.json",
+    "methods-07-11.json",
+    "methods-07-17.json"
+  ],
+  "spellruleholds": [
+    "methods-07-06.json"
+  ],
+  "spells": [
+    "methods-06-02.json"
+  ],
+  "spellsat": [
+    "methods-04-05.json"
+  ],
+  "spellsbornwaiting": [
+    "methods-06-04.json"
+  ],
+  "spellschangedasync": [
+    "methods-06-09.json"
+  ],
+  "spellsfor": [
+    "methods-07-07.json"
+  ],
+  "spellsof": [
+    "methods-00-00.json",
+    "methods-04-00.json",
+    "methods-04-03.json",
+    "methods-06-08.json",
+    "methods-07-11.json",
+    "methods-07-14.json",
+    "methods-07-18.json"
+  ],
+  "spend": [
+    "methods-04-01.json",
+    "methods-07-00.json",
+    "methods-07-17.json"
+  ],
+  "spendasync": [
+    "methods-06-01.json",
+    "methods-06-08.json",
+    "methods-07-03.json",
+    "methods-07-16.json",
+    "methods-07-17.json"
+  ],
+  "spendatlaunchasync": [
+    "methods-06-10.json"
+  ],
+  "spendcapitalasync": [
+    "methods-00-01.json"
+  ],
+  "spenddungeonadmission": [
+    "methods-07-03.json"
+  ],
+  "spendforshop": [
+    "methods-07-01.json"
+  ],
+  "spendfreeentry": [
+    "methods-07-04.json"
+  ],
+  "spendguildkamas": [
+    "methods-07-09.json"
+  ],
+  "spenditemandrememberuse": [
+    "methods-07-03.json"
+  ],
+  "spendoneasync": [
+    "methods-06-07.json"
+  ],
+  "spendsalt": [
+    "methods-07-08.json"
+  ],
+  "spendslot": [
+    "methods-07-12.json"
+  ],
+  "spendtradeable": [
+    "methods-07-01.json"
+  ],
+  "spent": [
+    "methods-04-02.json",
+    "methods-06-00.json",
+    "methods-09-02.json"
+  ],
+  "spentasync": [
+    "methods-04-07.json"
+  ],
+  "spentby": [
+    "methods-07-17.json"
+  ],
+  "spentcapital": [
+    "methods-06-02.json"
+  ],
+  "spentdungeons": [
+    "methods-07-04.json"
+  ],
+  "spirititetier": [
+    "methods-07-15.json"
+  ],
+  "split": [
+    "methods-04-01.json",
+    "methods-04-04.json",
+    "methods-07-11.json",
+    "methods-07-16.json"
+  ],
+  "splitbyserver": [
+    "methods-07-01.json"
+  ],
+  "splitone": [
+    "methods-07-06.json"
+  ],
+  "splittarget": [
+    "methods-06-01.json"
+  ],
+  "spoils": [
+    "methods-04-02.json",
+    "methods-04-08.json"
+  ],
+  "spoilsof": [
+    "methods-06-05.json"
+  ],
+  "spoken": [
+    "methods-04-08.json"
+  ],
+  "spotof": [
+    "methods-07-06.json",
+    "methods-07-08.json"
+  ],
+  "spotsof": [
+    "methods-07-08.json"
+  ],
+  "spouse": [
+    "methods-09-00.json"
+  ],
+  "spousehereasync": [
+    "methods-04-05.json"
+  ],
+  "spouseof": [
+    "methods-04-05.json",
+    "methods-07-12.json"
+  ],
+  "spousesex": [
+    "methods-04-05.json"
+  ],
+  "spread": [
+    "methods-07-13.json"
+  ],
+  "spreadcells": [
+    "methods-07-09.json",
+    "methods-07-12.json"
+  ],
+  "springasync": [
+    "methods-04-02.json"
+  ]
+}

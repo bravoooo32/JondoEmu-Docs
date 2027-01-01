@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Missing loot, unexpected rate or wrong recipient</title><style>body{font:16px/1.65 system-ui;max-width:1000px;margin:32px auto;padding:0 20px;background:#101827;color:#e5edf7;overflow-wrap:anywhere}a{color:#93c5fd}nav{padding:12px 0;border-bottom:1px solid #41516a}pre{white-space:pre-wrap}table{display:block;overflow:auto}td,th{padding:8px;border-bottom:1px solid #41516a}input{font:inherit;padding:10px;width:95%;background:#202e42;color:white;border:1px solid #64748b}article{padding:12px;border-bottom:1px solid #41516a}</style></head><body><nav><a href="../../../mechanisms-v212.html">Index</a> · <a href="../fr/diag-loot.html">FR</a> · <a href="../en/diag-loot.html">EN</a> · <a href="../es/diag-loot.html">ES</a> · <a href="diag-loot.md">Markdown</a> · <a href="../diag-loot.json">JSON</a></nav><h1>Missing loot, unexpected rate or wrong recipient</h1>
+<p>An item does not drop, the rate seems wrong, or allocation is incorrect.</p>
+<p>Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5
+Status: incomplet</p>
+<h2>Evidence to collect</h2>
+<ul>
+<li>Monster ID and grade, itemId, quest/conditions, real prospecting, fight mode, characters and server settings; expected and observed result.</li>
+<li>Distinguish bestiary preview, result screen, inventory and allocation to another character.</li>
+</ul>
+<h2>Diagnostic tree — check in this order</h2>
+<ol>
+<li>If only preview is wrong compare GroupPreview.ChanceOf with grade data. If actual roll is wrong check DatabaseManager.DropPercentForGrade and the separate globalDrops list (shared rate), conditions and NoProspecting in RollLoot.</li>
+<li>Trace PlanRewards → RollLoot; check recipient SessionContext, ProspectingOf and DropMultiplier. A nonzero probability does not guarantee a drop on one trial.</li>
+<li>If the roll contains the item but inventory/screen does not, inspect the reward plan and routing in FightRewards then settlement in EndFightAsync. Do not fix rolling if the first mismatch happens later.</li>
+</ol>
+<h2>Validation and invariants</h2>
+<ul>
+<li>Reproduce with controlled grade data, known prospecting and true/false criterion; prefer deterministic tests over random trials.</li>
+<li>Two winners: ensure bonus and quest-bound items go to correct character and settlement is not duplicated.</li>
+</ul>
+<h2>Documented precedent</h2>
+<p>MonsterDropGradeTests checks sixth-grade data; ProspectingLootTests checks prospecting belongs to the player rolling loot.</p>
+<h2>AI retrieval tools</h2>
+<pre><code class="language-bash">python impact.py RollLoot --depth 2
+python impact.py PlanRewards --depth 2
+python impact.py DropPercentForGrade --depth 2
+python impact.py ChanceOf --depth 2
+python impact.py RouteSharedLoot --depth 2
+</code></pre>
+<h2>Candidate tests, not run here</h2>
+<ul>
+<li><code>MonsterDropGradeTests</code> — <code>Jondo.Unity.Tests/Economy/MonsterDropGradeTests.cs:42</code></li>
+<li><code>ProspectingLootTests</code> — <code>Jondo.Unity.Tests/Economy/ProspectingLootTests.cs:34</code></li>
+</ul>
+<pre><code class="language-bash">dotnet test Jondo.Unity.Tests -c Release --filter &quot;FullyQualifiedName~MonsterDropGradeTests|FullyQualifiedName~ProspectingLootTests&quot;
+</code></pre>
+<h2>Related guides</h2>
+<ul>
+<li><a href="change-loot.md">Change drops and prospecting</a></li>
+<li><a href="debug-session.md">Debug player-context leakage</a></li>
+<li><a href="diag-fight-end.md">Fight stuck at the end or missing result screen</a></li>
+</ul>
+<h2>Pinned sources</h2>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightRewards.cs#L91">Jondo.Unity.Server/Handlers/FightRewards.cs:91</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightRewards.cs#L112">Jondo.Unity.Server/Handlers/FightRewards.cs:112</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightRewards.cs#L141">Jondo.Unity.Server/Handlers/FightRewards.cs:141</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightRewards.cs#L206">Jondo.Unity.Server/Handlers/FightRewards.cs:206</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightRewards.cs#L296">Jondo.Unity.Server/Handlers/FightRewards.cs:296</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L15874">Jondo.Unity.Server/Handlers/FightHandler.cs:15874</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L5346">Jondo.Unity.Server/Managers/DatabaseManager.cs:5346</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L5357">Jondo.Unity.Server/Managers/DatabaseManager.cs:5357</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GroupPreview.cs#L51">Jondo.Unity.Server/Managers/GroupPreview.cs:51</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L14760">Jondo.Unity.Server/Handlers/FightHandler.cs:14760</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Economy/MonsterDropGradeTests.cs#L42">Jondo.Unity.Tests/Economy/MonsterDropGradeTests.cs:42</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Economy/ProspectingLootTests.cs#L34">Jondo.Unity.Tests/Economy/ProspectingLootTests.cs:34</a></li>
+</ul>
+</body></html>

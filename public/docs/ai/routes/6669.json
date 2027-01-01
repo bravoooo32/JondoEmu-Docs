@@ -1,0 +1,510 @@
+{
+  "ficha": [
+    "methods-09-02.json"
+  ],
+  "fichaatodosasync": [
+    "methods-06-04.json"
+  ],
+  "fichaparalaguardia": [
+    "methods-06-03.json"
+  ],
+  "field": [
+    "methods-09-01.json",
+    "methods-09-06.json",
+    "methods-12-00.json"
+  ],
+  "fieldof": [
+    "methods-06-01.json"
+  ],
+  "fields": [
+    "methods-06-06.json"
+  ],
+  "fightasync": [
+    "methods-04-00.json",
+    "methods-04-01.json",
+    "methods-04-04.json"
+  ],
+  "fightattitudes": [
+    "methods-07-01.json"
+  ],
+  "fightbeginsasync": [
+    "methods-04-07.json"
+  ],
+  "fightbuffsnapshot": [
+    "methods-06-05.json"
+  ],
+  "fightbyid": [
+    "methods-06-05.json"
+  ],
+  "fightdetailsasync": [
+    "methods-06-05.json"
+  ],
+  "fightelsewhereasync": [
+    "methods-07-16.json"
+  ],
+  "fightended": [
+    "methods-06-00.json",
+    "methods-06-08.json",
+    "methods-07-14.json"
+  ],
+  "fightendedasync": [
+    "methods-06-01.json",
+    "methods-06-06.json",
+    "methods-06-08.json",
+    "methods-06-09.json",
+    "methods-07-06.json",
+    "methods-07-08.json",
+    "methods-07-17.json"
+  ],
+  "fighter": [
+    "methods-04-02.json",
+    "methods-04-08.json",
+    "methods-09-05.json",
+    "methods-09-06.json"
+  ],
+  "fighterblock": [
+    "methods-09-02.json"
+  ],
+  "fighterdetail": [
+    "methods-06-05.json"
+  ],
+  "fighterleftasync": [
+    "methods-06-00.json"
+  ],
+  "fighterof": [
+    "methods-04-02.json"
+  ],
+  "fighters": [
+    "methods-04-08.json"
+  ],
+  "fightersin": [
+    "methods-06-02.json"
+  ],
+  "fightersinplayorder": [
+    "methods-06-03.json"
+  ],
+  "fightersof": [
+    "methods-07-14.json"
+  ],
+  "fighterview": [
+    "methods-09-02.json"
+  ],
+  "fightkey": [
+    "methods-09-06.json"
+  ],
+  "fightline": [
+    "methods-09-06.json"
+  ],
+  "fightmaplabel": [
+    "methods-06-03.json"
+  ],
+  "fightmapsnapshot": [
+    "methods-06-03.json"
+  ],
+  "fightmonstersasync": [
+    "methods-00-00.json"
+  ],
+  "fightof": [
+    "methods-06-03.json"
+  ],
+  "fightoffthemapasync": [
+    "methods-06-05.json"
+  ],
+  "fightofgroup": [
+    "methods-06-05.json"
+  ],
+  "fightonasync": [
+    "methods-04-02.json"
+  ],
+  "fightoptionasync": [
+    "methods-06-05.json"
+  ],
+  "fightover": [
+    "methods-04-04.json",
+    "methods-07-03.json"
+  ],
+  "fightoverasync": [
+    "methods-04-01.json",
+    "methods-04-07.json"
+  ],
+  "fightoverfortheworldasync": [
+    "methods-06-05.json"
+  ],
+  "fightresume": [
+    "methods-06-04.json"
+  ],
+  "fightrowsof": [
+    "methods-07-04.json"
+  ],
+  "fights": [
+    "methods-09-04.json"
+  ],
+  "fightsamongbots": [
+    "methods-00-00.json"
+  ],
+  "fightsinawar": [
+    "methods-06-02.json"
+  ],
+  "fightsinwaves": [
+    "methods-07-04.json"
+  ],
+  "fightsleftof": [
+    "methods-06-00.json"
+  ],
+  "fightsonmap": [
+    "methods-06-05.json"
+  ],
+  "fightstartedasync": [
+    "methods-06-01.json",
+    "methods-06-09.json"
+  ],
+  "fightstarts": [
+    "methods-04-08.json"
+  ],
+  "fightsunderownprism": [
+    "methods-07-02.json"
+  ],
+  "fightthefissureasync": [
+    "methods-06-09.json"
+  ],
+  "fightthetreasureasync": [
+    "methods-06-09.json"
+  ],
+  "fighttimeline": [
+    "methods-06-05.json"
+  ],
+  "fighttorejoin": [
+    "methods-06-04.json"
+  ],
+  "fighttypeof": [
+    "methods-06-05.json"
+  ],
+  "fightview": [
+    "methods-09-02.json"
+  ],
+  "figureof": [
+    "methods-07-05.json"
+  ],
+  "fijardirecciones": [
+    "methods-07-18.json"
+  ],
+  "filasarmadas": [
+    "methods-06-04.json"
+  ],
+  "fill": [
+    "methods-04-00.json",
+    "methods-04-01.json",
+    "methods-04-05.json",
+    "methods-04-07.json",
+    "methods-07-05.json",
+    "methods-07-09.json",
+    "methods-07-10.json",
+    "methods-07-14.json",
+    "methods-07-19.json",
+    "methods-12-00.json"
+  ],
+  "fillasync": [
+    "methods-06-07.json"
+  ],
+  "fillauthored": [
+    "methods-07-19.json"
+  ],
+  "fillbagasync": [
+    "methods-04-09.json"
+  ],
+  "fillgaugesasync": [
+    "methods-06-01.json"
+  ],
+  "fillmissingasync": [
+    "methods-06-01.json"
+  ],
+  "fillmissingheads": [
+    "methods-07-03.json"
+  ],
+  "filter": [
+    "methods-07-05.json"
+  ],
+  "filtergroupmemberindices": [
+    "methods-07-16.json"
+  ],
+  "finalgoals": [
+    "methods-07-08.json"
+  ],
+  "finalrulesof": [
+    "methods-07-04.json"
+  ],
+  "finalstatue": [
+    "methods-07-08.json"
+  ],
+  "finalwave": [
+    "methods-07-04.json"
+  ],
+  "find": [
+    "methods-04-00.json",
+    "methods-04-01.json",
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-04-08.json",
+    "methods-06-00.json",
+    "methods-06-06.json",
+    "methods-07-02.json",
+    "methods-07-07.json",
+    "methods-07-10.json",
+    "methods-07-12.json",
+    "methods-07-13.json",
+    "methods-07-14.json",
+    "methods-07-17.json",
+    "methods-07-18.json",
+    "methods-09-06.json"
+  ],
+  "findbid": [
+    "methods-07-01.json"
+  ],
+  "findbycharacter": [
+    "methods-09-05.json"
+  ],
+  "findbyname": [
+    "methods-09-05.json"
+  ],
+  "findcharacter": [
+    "methods-08-00.json",
+    "methods-09-03.json",
+    "methods-09-05.json"
+  ],
+  "findclient": [
+    "methods-04-05.json"
+  ],
+  "finddatafile": [
+    "methods-07-04.json"
+  ],
+  "finddragon": [
+    "methods-07-00.json"
+  ],
+  "finde": [
+    "methods-06-05.json"
+  ],
+  "findelanzamiento": [
+    "methods-09-01.json"
+  ],
+  "findencounterasync": [
+    "methods-00-00.json"
+  ],
+  "findgiver": [
+    "methods-07-00.json"
+  ],
+  "findharvest": [
+    "methods-08-00.json"
+  ],
+  "findinbag": [
+    "methods-06-03.json"
+  ],
+  "findjudges": [
+    "methods-07-02.json"
+  ],
+  "findlastcocobur": [
+    "methods-06-02.json"
+  ],
+  "findof": [
+    "methods-04-04.json"
+  ],
+  "findonline": [
+    "methods-06-01.json"
+  ],
+  "findparis": [
+    "methods-07-15.json",
+    "methods-07-19.json",
+    "methods-09-00.json",
+    "methods-09-05.json"
+  ],
+  "findpath": [
+    "methods-08-00.json"
+  ],
+  "findpresence": [
+    "methods-08-00.json"
+  ],
+  "findpvpcharacters": [
+    "methods-08-00.json"
+  ],
+  "findride": [
+    "methods-06-01.json"
+  ],
+  "findselectedcharacter": [
+    "methods-08-00.json"
+  ],
+  "findselectedsession": [
+    "methods-08-00.json"
+  ],
+  "findsession": [
+    "methods-09-00.json",
+    "methods-09-03.json",
+    "methods-09-04.json"
+  ],
+  "findslastcocobur": [
+    "methods-07-04.json"
+  ],
+  "findunit": [
+    "methods-07-11.json"
+  ],
+  "finish": [
+    "methods-00-00.json",
+    "methods-04-00.json",
+    "methods-04-07.json",
+    "methods-07-07.json",
+    "methods-07-12.json"
+  ],
+  "finishasync": [
+    "methods-04-08.json",
+    "methods-06-06.json",
+    "methods-07-07.json",
+    "methods-07-08.json",
+    "methods-07-16.json"
+  ],
+  "finished": [
+    "methods-04-04.json",
+    "methods-04-07.json",
+    "methods-07-00.json",
+    "methods-07-10.json"
+  ],
+  "finishedasync": [
+    "methods-04-07.json"
+  ],
+  "finishedblock": [
+    "methods-09-03.json"
+  ],
+  "finishedof": [
+    "methods-04-07.json",
+    "methods-07-07.json"
+  ],
+  "finishedquests": [
+    "methods-07-00.json"
+  ],
+  "finishfairyuseasync": [
+    "methods-06-02.json"
+  ],
+  "finishlaterasync": [
+    "methods-04-03.json"
+  ],
+  "finishpendingfightasync": [
+    "methods-06-03.json"
+  ],
+  "finishteamasync": [
+    "methods-06-04.json"
+  ],
+  "fire": [
+    "methods-04-02.json",
+    "methods-07-13.json"
+  ],
+  "fireasync": [
+    "methods-07-07.json"
+  ],
+  "fireclasshookonceasync": [
+    "methods-06-04.json"
+  ],
+  "fireemptyruneasync": [
+    "methods-06-04.json"
+  ],
+  "firehookasync": [
+    "methods-06-04.json"
+  ],
+  "firemonsterglyphwhereitliesasync": [
+    "methods-06-04.json"
+  ],
+  "fireoneglyphasync": [
+    "methods-06-04.json"
+  ],
+  "first": [
+    "methods-07-14.json",
+    "methods-07-16.json"
+  ],
+  "firstdimensionwaveasync": [
+    "methods-06-05.json"
+  ],
+  "firstfragmentchance": [
+    "methods-07-08.json"
+  ],
+  "firstfreeslot": [
+    "methods-07-17.json"
+  ],
+  "firstlevelof": [
+    "methods-07-04.json"
+  ],
+  "firstmonth": [
+    "methods-07-01.json"
+  ],
+  "firstobjectiveof": [
+    "methods-07-07.json"
+  ],
+  "firstselectasync": [
+    "methods-04-00.json"
+  ],
+  "firstturnof": [
+    "methods-06-01.json"
+  ],
+  "firstvarint": [
+    "methods-09-00.json"
+  ],
+  "firstword": [
+    "methods-06-02.json"
+  ],
+  "fissurefight": [
+    "methods-06-09.json"
+  ],
+  "fit": [
+    "methods-04-07.json"
+  ],
+  "fitat": [
+    "methods-04-01.json"
+  ],
+  "fitlife": [
+    "methods-04-09.json"
+  ],
+  "fits": [
+    "methods-04-01.json",
+    "methods-04-08.json",
+    "methods-04-09.json",
+    "methods-06-08.json",
+    "methods-07-01.json",
+    "methods-07-09.json",
+    "methods-07-16.json",
+    "methods-09-01.json",
+    "methods-09-06.json"
+  ],
+  "fitsgrouplevel": [
+    "methods-06-07.json"
+  ],
+  "fitsparty": [
+    "methods-07-02.json"
+  ],
+  "fitsthesummonlimit": [
+    "methods-06-04.json"
+  ],
+  "fitting": [
+    "methods-07-12.json"
+  ],
+  "fixasync": [
+    "methods-06-01.json"
+  ],
+  "fixed": [
+    "methods-04-02.json",
+    "methods-04-05.json",
+    "methods-06-01.json"
+  ],
+  "fixed32": [
+    "methods-09-05.json"
+  ],
+  "fixed64": [
+    "methods-09-05.json"
+  ],
+  "fixedhealpoints": [
+    "methods-07-05.json"
+  ],
+  "fixedids": [
+    "methods-06-01.json"
+  ],
+  "fixedsummoncells": [
+    "methods-07-13.json"
+  ],
+  "fixthewaysleft": [
+    "methods-07-18.json"
+  ]
+}

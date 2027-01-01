@@ -1,0 +1,16 @@
+{
+  "occupantof": [
+    "methods-07-13.json"
+  ],
+  "occupants": [
+    "methods-07-06.json"
+  ],
+  "occupied": [
+    "methods-04-02.json",
+    "methods-06-05.json",
+    "methods-07-14.json"
+  ],
+  "ocracharges": [
+    "methods-09-02.json"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "slide": [
+    "methods-04-02.json",
+    "methods-07-13.json"
+  ],
+  "slope": [
+    "methods-04-07.json"
+  ],
+  "slopeof": [
+    "methods-04-04.json"
+  ],
+  "slotat": [
+    "methods-07-02.json"
+  ],
+  "slotfor": [
+    "methods-04-00.json"
+  ],
+  "slotof": [
+    "methods-04-09.json",
+    "methods-07-03.json"
+  ],
+  "slotsat": [
+    "methods-04-04.json"
+  ],
+  "slotsfor": [
+    "methods-04-04.json",
+    "methods-07-01.json"
+  ],
+  "slotsgrewasync": [
+    "methods-04-09.json"
+  ],
+  "slotsholding": [
+    "methods-07-17.json"
+  ],
+  "slotsof": [
+    "methods-00-00.json",
+    "methods-04-00.json"
+  ],
+  "slotstaken": [
+    "methods-06-01.json"
+  ],
+  "slow": [
+    "methods-06-07.json"
+  ]
+}

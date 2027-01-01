@@ -1,0 +1,135 @@
+{
+  "hold": [
+    "methods-07-16.json"
+  ],
+  "holdback": [
+    "methods-04-03.json"
+  ],
+  "holdbackuntilborn": [
+    "methods-07-05.json"
+  ],
+  "holderof": [
+    "methods-04-08.json",
+    "methods-04-09.json"
+  ],
+  "holdfortests": [
+    "methods-15-00.json"
+  ],
+  "holding": [
+    "methods-07-15.json"
+  ],
+  "holdnotice": [
+    "methods-07-10.json"
+  ],
+  "holds": [
+    "methods-04-00.json",
+    "methods-04-02.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-07-01.json",
+    "methods-07-04.json",
+    "methods-07-05.json",
+    "methods-07-08.json",
+    "methods-07-10.json",
+    "methods-07-11.json",
+    "methods-07-17.json",
+    "methods-07-18.json",
+    "methods-08-00.json"
+  ],
+  "holdsinasync": [
+    "methods-06-02.json"
+  ],
+  "holdson": [
+    "methods-04-03.json"
+  ],
+  "holdsone": [
+    "methods-07-06.json"
+  ],
+  "holdspoints": [
+    "methods-07-14.json"
+  ],
+  "holdssequenceasync": [
+    "methods-09-03.json"
+  ],
+  "holdsthecombo": [
+    "methods-07-02.json"
+  ],
+  "holdstotalk": [
+    "methods-07-03.json"
+  ],
+  "holdsweapon": [
+    "methods-07-06.json"
+  ],
+  "homeasync": [
+    "methods-06-09.json"
+  ],
+  "homesideof": [
+    "methods-07-08.json"
+  ],
+  "hooknumber": [
+    "methods-07-02.json"
+  ],
+  "hooknumberof": [
+    "methods-07-02.json"
+  ],
+  "hookof": [
+    "methods-07-02.json"
+  ],
+  "hordemonsoul": [
+    "methods-06-08.json"
+  ],
+  "host": [
+    "methods-04-05.json"
+  ],
+  "hostof": [
+    "methods-06-02.json"
+  ],
+  "hour": [
+    "methods-07-11.json"
+  ],
+  "hoursaway": [
+    "methods-04-08.json"
+  ],
+  "hoursleft": [
+    "methods-04-01.json",
+    "methods-04-06.json"
+  ],
+  "hoursoffline": [
+    "methods-09-03.json"
+  ],
+  "hourssincereceived": [
+    "methods-07-06.json"
+  ],
+  "hourstodailyreset": [
+    "methods-06-07.json"
+  ],
+  "housechest": [
+    "methods-07-18.json"
+  ],
+  "housechestsprefix": [
+    "methods-07-18.json"
+  ],
+  "housefor": [
+    "methods-00-00.json"
+  ],
+  "houseidof": [
+    "methods-07-09.json"
+  ],
+  "houseof": [
+    "methods-04-04.json",
+    "methods-06-06.json"
+  ],
+  "houses": [
+    "methods-04-01.json",
+    "methods-08-00.json",
+    "methods-09-04.json"
+  ],
+  "howmany": [
+    "methods-00-00.json",
+    "methods-07-06.json"
+  ],
+  "howmanyworn": [
+    "methods-07-06.json"
+  ]
+}

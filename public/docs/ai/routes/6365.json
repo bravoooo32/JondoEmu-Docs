@@ -1,0 +1,55 @@
+{
+  "ceiling": [
+    "methods-06-06.json"
+  ],
+  "ceilingof": [
+    "methods-07-09.json"
+  ],
+  "celdalibremascercana": [
+    "methods-07-05.json"
+  ],
+  "cellat": [
+    "methods-04-05.json"
+  ],
+  "cellbeside": [
+    "methods-06-03.json"
+  ],
+  "celldistance": [
+    "methods-08-00.json"
+  ],
+  "cellfor": [
+    "methods-00-00.json",
+    "methods-04-00.json"
+  ],
+  "cellof": [
+    "methods-04-04.json",
+    "methods-07-08.json"
+  ],
+  "cells": [
+    "methods-04-01.json",
+    "methods-07-09.json",
+    "methods-07-12.json",
+    "methods-07-14.json",
+    "methods-07-18.json",
+    "methods-09-02.json"
+  ],
+  "cellsfor": [
+    "methods-07-09.json"
+  ],
+  "cellsofeverybody": [
+    "methods-06-04.json"
+  ],
+  "cellson": [
+    "methods-07-14.json"
+  ],
+  "celltoggle": [
+    "methods-12-00.json"
+  ],
+  "cerrarconversacion": [
+    "methods-06-08.json"
+  ],
+  "certificateof": [
+    "methods-04-05.json",
+    "methods-07-11.json"
+  ]
+}

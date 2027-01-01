@@ -1,0 +1,153 @@
+{
+  "publico": [
+    "methods-06-04.json"
+  ],
+  "publish": [
+    "methods-08-00.json"
+  ],
+  "publishasync": [
+    "methods-07-10.json",
+    "methods-07-16.json"
+  ],
+  "publishcells": [
+    "methods-07-12.json"
+  ],
+  "puertade": [
+    "methods-07-04.json"
+  ],
+  "pull": [
+    "methods-07-09.json",
+    "methods-07-11.json"
+  ],
+  "pullasync": [
+    "methods-07-00.json"
+  ],
+  "pulledasync": [
+    "methods-07-15.json"
+  ],
+  "punish": [
+    "methods-04-02.json"
+  ],
+  "puntosquecuentan": [
+    "methods-07-05.json"
+  ],
+  "puntosquepierde": [
+    "methods-07-05.json"
+  ],
+  "puppetdiedasync": [
+    "methods-06-01.json"
+  ],
+  "puppetsummoned": [
+    "methods-06-01.json"
+  ],
+  "purchase": [
+    "methods-07-00.json",
+    "methods-07-07.json",
+    "methods-07-17.json"
+  ],
+  "purchaseasync": [
+    "methods-06-06.json",
+    "methods-09-00.json"
+  ],
+  "purchasecount": [
+    "methods-07-12.json",
+    "methods-08-00.json"
+  ],
+  "purchasedeffects": [
+    "methods-07-14.json",
+    "methods-08-00.json"
+  ],
+  "purchases": [
+    "methods-07-01.json"
+  ],
+  "purge": [
+    "methods-09-05.json"
+  ],
+  "purse": [
+    "methods-04-02.json"
+  ],
+  "push": [
+    "methods-04-02.json",
+    "methods-09-01.json",
+    "methods-09-03.json"
+  ],
+  "pushafterstepasync": [
+    "methods-06-08.json",
+    "methods-09-05.json"
+  ],
+  "pushdamage": [
+    "methods-09-01.json"
+  ],
+  "pushed": [
+    "methods-07-14.json"
+  ],
+  "pushedintothewall": [
+    "methods-09-02.json"
+  ],
+  "pushtaken": [
+    "methods-07-05.json"
+  ],
+  "put": [
+    "methods-02-00.json",
+    "methods-04-03.json",
+    "methods-04-04.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-04-09.json",
+    "methods-07-10.json",
+    "methods-07-18.json"
+  ],
+  "putall": [
+    "methods-09-02.json"
+  ],
+  "putasync": [
+    "methods-04-01.json",
+    "methods-04-09.json"
+  ],
+  "putat": [
+    "methods-09-02.json"
+  ],
+  "putback": [
+    "methods-04-05.json",
+    "methods-07-07.json"
+  ],
+  "putbomb": [
+    "methods-04-02.json"
+  ],
+  "putflag": [
+    "methods-07-19.json"
+  ],
+  "putfortests": [
+    "methods-07-10.json"
+  ],
+  "putinbag": [
+    "methods-04-01.json"
+  ],
+  "putinbar": [
+    "methods-07-17.json"
+  ],
+  "puton": [
+    "methods-07-09.json"
+  ],
+  "putonasync": [
+    "methods-00-00.json",
+    "methods-04-00.json",
+    "methods-06-09.json",
+    "methods-07-01.json"
+  ],
+  "putonthebar": [
+    "methods-06-07.json"
+  ],
+  "putout": [
+    "methods-09-06.json"
+  ],
+  "putoutasync": [
+    "methods-06-08.json"
+  ],
+  "putoutlaterasync": [
+    "methods-07-00.json"
+  ],
+  "putspell": [
+    "methods-04-07.json"
+  ]
+}

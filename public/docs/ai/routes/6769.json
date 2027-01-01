@@ -1,0 +1,139 @@
+{
+  "gidof": [
+    "methods-04-01.json"
+  ],
+  "gidofstack": [
+    "methods-07-10.json"
+  ],
+  "giftasync": [
+    "methods-04-08.json",
+    "methods-06-02.json"
+  ],
+  "gifts": [
+    "methods-07-09.json"
+  ],
+  "give": [
+    "methods-04-00.json",
+    "methods-04-02.json",
+    "methods-04-04.json",
+    "methods-06-09.json",
+    "methods-07-06.json",
+    "methods-07-11.json"
+  ],
+  "giveasync": [
+    "methods-04-00.json",
+    "methods-04-04.json",
+    "methods-04-07.json",
+    "methods-06-06.json",
+    "methods-06-07.json",
+    "methods-06-09.json",
+    "methods-07-06.json",
+    "methods-07-16.json"
+  ],
+  "giveback": [
+    "methods-06-09.json"
+  ],
+  "givebirthasync": [
+    "methods-04-01.json"
+  ],
+  "givecontrolledparticipantexperience": [
+    "methods-06-03.json"
+  ],
+  "giveeachasync": [
+    "methods-07-16.json"
+  ],
+  "giveexpeditionstheirbosses": [
+    "methods-07-05.json"
+  ],
+  "giveexperienceasync": [
+    "methods-07-02.json"
+  ],
+  "givefragmentasync": [
+    "methods-07-08.json"
+  ],
+  "givefromreplyasync": [
+    "methods-06-08.json"
+  ],
+  "giveitemsasync": [
+    "methods-06-00.json"
+  ],
+  "givejobexperienceasync": [
+    "methods-06-09.json"
+  ],
+  "givekamasasync": [
+    "methods-07-02.json"
+  ],
+  "givemasterweaponbackasync": [
+    "methods-06-05.json"
+  ],
+  "given": [
+    "methods-07-19.json"
+  ],
+  "givenasync": [
+    "methods-04-04.json"
+  ],
+  "givenawayasync": [
+    "methods-06-04.json"
+  ],
+  "givenbycharacteristics": [
+    "methods-01-00.json"
+  ],
+  "givenitems": [
+    "methods-06-00.json"
+  ],
+  "givenow": [
+    "methods-07-16.json"
+  ],
+  "giventotheplayed": [
+    "methods-06-03.json"
+  ],
+  "givepointsbackasync": [
+    "methods-06-04.json"
+  ],
+  "givepriority": [
+    "methods-07-03.json"
+  ],
+  "giverewardsasync": [
+    "methods-04-07.json"
+  ],
+  "giverolledasync": [
+    "methods-07-06.json"
+  ],
+  "gives": [
+    "methods-04-00.json",
+    "methods-04-04.json"
+  ],
+  "givesalterations": [
+    "methods-06-00.json"
+  ],
+  "givesback": [
+    "methods-06-00.json"
+  ],
+  "givescharacteristics": [
+    "methods-06-00.json"
+  ],
+  "givesexperience": [
+    "methods-06-03.json"
+  ],
+  "givesitselfback": [
+    "methods-06-09.json"
+  ],
+  "givestate": [
+    "methods-09-02.json"
+  ],
+  "givestateasync": [
+    "methods-06-04.json"
+  ],
+  "givethechainitsgooffsback": [
+    "methods-07-05.json"
+  ],
+  "givetokensasync": [
+    "methods-06-06.json"
+  ],
+  "giveup": [
+    "methods-04-02.json"
+  ],
+  "giveupasync": [
+    "methods-06-09.json"
+  ]
+}

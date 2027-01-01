@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fight stuck at the end or missing result screen</title><style>body{font:16px/1.65 system-ui;max-width:1000px;margin:32px auto;padding:0 20px;background:#101827;color:#e5edf7;overflow-wrap:anywhere}a{color:#93c5fd}nav{padding:12px 0;border-bottom:1px solid #41516a}pre{white-space:pre-wrap}table{display:block;overflow:auto}td,th{padding:8px;border-bottom:1px solid #41516a}input{font:inherit;padding:10px;width:95%;background:#202e42;color:white;border:1px solid #64748b}article{padding:12px;border-bottom:1px solid #41516a}</style></head><body><nav><a href="../../../mechanisms-v212.html">Index</a> · <a href="../fr/diag-fight-end.html">FR</a> · <a href="../en/diag-fight-end.html">EN</a> · <a href="../es/diag-fight-end.html">ES</a> · <a href="diag-fight-end.md">Markdown</a> · <a href="../diag-fight-end.json">JSON</a></nav><h1>Fight stuck at the end or missing result screen</h1>
+<p>Last enemy is dead or defeat declared, but a player remains in the fight, gets no results or cannot return to map.</p>
+<p>Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5
+Status: incomplet</p>
+<h2>Evidence to collect</h2>
+<ul>
+<li>fightId, fight type and rules, turn, living sides, waves, fight state, expected result, last event and possible ACK; client and commit.</li>
+<li>Distinguish truly ongoing fight, claimed settlement, missing result, incomplete map return and missing replacement group.</li>
+</ul>
+<h2>Diagnostic tree — check in this order</h2>
+<ol>
+<li>Check victory rule and living fighters; special fights (survival, protected ally, waves) do not all finish at the last visible enemy. Inspect incoming paths of EndFightAsync with impact.py.</li>
+<li>If EndFightAsync was called, check TryClaimSettlement; never bypass the guard. Trace PlanRewards then TerminarParaUnoAsync for each participant and SpectatorsSeeTheEndAsync. Check winner/loser results.</li>
+<li>If results exist but player is stuck inspect BackOnTheMapAsync, FightOffTheMapAsync and FightOverForTheWorldAsync. On surrender check the death sequence acknowledgement before results.</li>
+</ol>
+<h2>Validation and invariants</h2>
+<ul>
+<li>Test victory, defeat and surrender with two participants, plus special rule when relevant. Verify single result and reward per player, audience and map return.</li>
+<li>Do not force a second settlement to repair a missing screen.</li>
+</ul>
+<h2>Documented precedent</h2>
+<p>FightEndTests covers survival and defeat in bot turn; FightAbandonmentTests checks results wait for death sequence acknowledgment.</p>
+<h2>AI retrieval tools</h2>
+<pre><code class="language-bash">python impact.py EndFightAsync --depth 2
+python impact.py TryClaimSettlement --depth 2
+python impact.py TerminarParaUnoAsync --depth 2
+python impact.py BackOnTheMapAsync --depth 2
+python impact.py FightOverForTheWorldAsync --depth 2
+</code></pre>
+<h2>Candidate tests, not run here</h2>
+<ul>
+<li><code>FightEndTests</code> — <code>Jondo.Unity.Tests/Combat/FightEndTests.cs:25</code></li>
+<li><code>FightEndTests</code> — <code>Jondo.Unity.Tests/Combat/FightEndTests.cs:92</code></li>
+<li><code>FightAbandonmentTests</code> — <code>Jondo.Unity.Tests/Combat/FightAbandonmentTests.cs:34</code></li>
+</ul>
+<pre><code class="language-bash">dotnet test Jondo.Unity.Tests -c Release --filter &quot;FullyQualifiedName~FightAbandonmentTests|FullyQualifiedName~FightEndTests&quot;
+</code></pre>
+<h2>Related guides</h2>
+<ul>
+<li><a href="combat.md">Combat, spells and effects</a></li>
+<li><a href="diag-loot.md">Missing loot, unexpected rate or wrong recipient</a></li>
+<li><a href="diag-player-presence.md">Invisible or ghost player after map change</a></li>
+</ul>
+<h2>Pinned sources</h2>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L14760">Jondo.Unity.Server/Handlers/FightHandler.cs:14760</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L14762">Jondo.Unity.Server/Handlers/FightHandler.cs:14762</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L14773">Jondo.Unity.Server/Handlers/FightHandler.cs:14773</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L14785">Jondo.Unity.Server/Handlers/FightHandler.cs:14785</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L14796">Jondo.Unity.Server/Handlers/FightHandler.cs:14796</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L14799">Jondo.Unity.Server/Handlers/FightHandler.cs:14799</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L14809">Jondo.Unity.Server/Handlers/FightHandler.cs:14809</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Combat/FightEndTests.cs#L25">Jondo.Unity.Tests/Combat/FightEndTests.cs:25</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Combat/FightEndTests.cs#L92">Jondo.Unity.Tests/Combat/FightEndTests.cs:92</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Combat/FightAbandonmentTests.cs#L34">Jondo.Unity.Tests/Combat/FightAbandonmentTests.cs:34</a></li>
+</ul>
+</body></html>

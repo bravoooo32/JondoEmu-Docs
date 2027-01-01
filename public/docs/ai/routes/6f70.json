@@ -1,0 +1,220 @@
+{
+  "open": [
+    "methods-04-00.json",
+    "methods-04-01.json",
+    "methods-04-02.json",
+    "methods-04-03.json",
+    "methods-04-04.json",
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-04-09.json",
+    "methods-06-00.json",
+    "methods-07-00.json",
+    "methods-07-01.json",
+    "methods-07-02.json",
+    "methods-07-03.json",
+    "methods-07-04.json",
+    "methods-07-06.json",
+    "methods-07-07.json",
+    "methods-07-08.json",
+    "methods-07-09.json",
+    "methods-07-10.json",
+    "methods-07-11.json",
+    "methods-07-12.json",
+    "methods-07-13.json",
+    "methods-07-15.json",
+    "methods-07-17.json",
+    "methods-07-18.json",
+    "methods-07-19.json"
+  ],
+  "openasync": [
+    "methods-04-00.json",
+    "methods-04-01.json",
+    "methods-04-03.json",
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-04-09.json",
+    "methods-06-00.json",
+    "methods-06-01.json",
+    "methods-06-03.json",
+    "methods-06-06.json",
+    "methods-06-07.json",
+    "methods-06-08.json",
+    "methods-06-09.json",
+    "methods-06-10.json",
+    "methods-07-01.json",
+    "methods-07-15.json"
+  ],
+  "openatprismasync": [
+    "methods-06-08.json"
+  ],
+  "openbookasync": [
+    "methods-06-00.json"
+  ],
+  "openchestasync": [
+    "methods-04-04.json",
+    "methods-06-07.json"
+  ],
+  "opendialog": [
+    "methods-06-06.json"
+  ],
+  "opendialogasync": [
+    "methods-06-07.json"
+  ],
+  "opendirectoryasync": [
+    "methods-04-01.json"
+  ],
+  "opendoorkeypadasync": [
+    "methods-06-07.json"
+  ],
+  "opendownload": [
+    "methods-09-01.json"
+  ],
+  "openeditorasync": [
+    "methods-06-07.json"
+  ],
+  "openedonitsfirstmove": [
+    "methods-07-05.json"
+  ],
+  "openerbefore": [
+    "methods-07-14.json"
+  ],
+  "openerof": [
+    "methods-07-08.json"
+  ],
+  "openexchange": [
+    "methods-06-09.json"
+  ],
+  "openfavorasync": [
+    "methods-06-07.json"
+  ],
+  "openfightonmapasync": [
+    "methods-06-05.json"
+  ],
+  "openfile": [
+    "methods-09-01.json"
+  ],
+  "openfortaxcollectorasync": [
+    "methods-06-08.json"
+  ],
+  "openfoundingasync": [
+    "methods-06-06.json"
+  ],
+  "opengateasync": [
+    "methods-07-10.json"
+  ],
+  "opening": [
+    "methods-06-00.json",
+    "methods-06-03.json",
+    "methods-06-06.json",
+    "methods-07-18.json"
+  ],
+  "openingfor": [
+    "methods-06-08.json"
+  ],
+  "openingof": [
+    "methods-04-06.json"
+  ],
+  "openingreplies": [
+    "methods-06-09.json"
+  ],
+  "openingrowof": [
+    "methods-07-05.json"
+  ],
+  "openingsfor": [
+    "methods-06-08.json"
+  ],
+  "openmachineasync": [
+    "methods-06-07.json"
+  ],
+  "openmasterasync": [
+    "methods-06-07.json"
+  ],
+  "openpaddock": [
+    "methods-06-00.json"
+  ],
+  "openplanningtableasync": [
+    "methods-06-09.json"
+  ],
+  "openpurchaseasync": [
+    "methods-06-07.json"
+  ],
+  "openreadonly": [
+    "methods-07-00.json"
+  ],
+  "opens": [
+    "methods-07-02.json",
+    "methods-07-05.json"
+  ],
+  "opensaleasync": [
+    "methods-06-07.json"
+  ],
+  "openshopasync": [
+    "methods-06-06.json",
+    "methods-06-07.json"
+  ],
+  "openssurrender": [
+    "methods-06-07.json"
+  ],
+  "openstockasync": [
+    "methods-04-05.json"
+  ],
+  "opensup": [
+    "methods-04-02.json"
+  ],
+  "openthejailsasync": [
+    "methods-07-08.json"
+  ],
+  "opento": [
+    "methods-04-01.json",
+    "methods-04-05.json"
+  ],
+  "openwarnings": [
+    "methods-04-08.json"
+  ],
+  "openwindowasync": [
+    "methods-06-06.json"
+  ],
+  "openworkshopasync": [
+    "methods-04-09.json"
+  ],
+  "openworldarenasof": [
+    "methods-07-12.json"
+  ],
+  "openworlddatabase": [
+    "methods-08-00.json"
+  ],
+  "opponent": [
+    "methods-07-15.json"
+  ],
+  "opposite": [
+    "methods-07-17.json"
+  ],
+  "optional": [
+    "methods-09-00.json",
+    "methods-09-06.json"
+  ],
+  "optionalplayer": [
+    "methods-09-03.json"
+  ],
+  "optionalpositive": [
+    "methods-09-00.json"
+  ],
+  "optionalstring": [
+    "methods-09-05.json"
+  ],
+  "options": [
+    "methods-07-14.json",
+    "methods-09-04.json"
+  ],
+  "optionsof": [
+    "methods-04-03.json"
+  ],
+  "optionupdate": [
+    "methods-06-05.json"
+  ]
+}

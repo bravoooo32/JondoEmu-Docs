@@ -1,0 +1,539 @@
+{
+  "teachasync": [
+    "methods-04-04.json",
+    "methods-06-08.json"
+  ],
+  "teachauraasync": [
+    "methods-04-08.json"
+  ],
+  "teachesaspell": [
+    "methods-06-08.json"
+  ],
+  "team": [
+    "methods-07-15.json"
+  ],
+  "teamdown": [
+    "methods-04-02.json"
+  ],
+  "teamidentity": [
+    "methods-06-05.json"
+  ],
+  "teamof": [
+    "methods-04-03.json",
+    "methods-04-07.json"
+  ],
+  "teamofmark": [
+    "methods-04-03.json"
+  ],
+  "teamsnapshotof": [
+    "methods-06-05.json"
+  ],
+  "teamupdate": [
+    "methods-06-05.json"
+  ],
+  "tearasync": [
+    "methods-07-09.json"
+  ],
+  "teleport": [
+    "methods-04-02.json",
+    "methods-07-13.json",
+    "methods-09-01.json"
+  ],
+  "teleportasync": [
+    "methods-04-04.json",
+    "methods-04-09.json",
+    "methods-06-02.json",
+    "methods-06-10.json"
+  ],
+  "teleportlistasync": [
+    "methods-06-08.json"
+  ],
+  "teleportnearasync": [
+    "methods-06-04.json"
+  ],
+  "teleports": [
+    "methods-07-05.json"
+  ],
+  "teleportsbeforetheblows": [
+    "methods-07-05.json"
+  ],
+  "teleportsfirstasync": [
+    "methods-06-04.json"
+  ],
+  "teletransportarcontelefrag": [
+    "methods-07-05.json"
+  ],
+  "tell": [
+    "methods-04-05.json",
+    "methods-06-01.json"
+  ],
+  "tellallasync": [
+    "methods-06-07.json"
+  ],
+  "tellasync": [
+    "methods-04-01.json",
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-06-03.json",
+    "methods-06-06.json",
+    "methods-06-07.json",
+    "methods-06-08.json",
+    "methods-06-10.json",
+    "methods-07-16.json",
+    "methods-09-01.json"
+  ],
+  "tellconnectionasync": [
+    "methods-04-08.json",
+    "methods-06-06.json"
+  ],
+  "tellcostasync": [
+    "methods-06-10.json"
+  ],
+  "tellcountasync": [
+    "methods-04-03.json"
+  ],
+  "telldeadasync": [
+    "methods-07-06.json"
+  ],
+  "telleveryoneasync": [
+    "methods-06-06.json"
+  ],
+  "tellfinishedasync": [
+    "methods-06-06.json"
+  ],
+  "tellfloorasync": [
+    "methods-07-08.json"
+  ],
+  "tellfriendsasync": [
+    "methods-09-01.json"
+  ],
+  "tellhandedoverasync": [
+    "methods-04-06.json"
+  ],
+  "tellheaderasync": [
+    "methods-09-04.json"
+  ],
+  "tellhonourasync": [
+    "methods-04-02.json"
+  ],
+  "tellkamasasync": [
+    "methods-04-02.json"
+  ],
+  "telllater": [
+    "methods-04-05.json"
+  ],
+  "telllostasync": [
+    "methods-06-00.json",
+    "methods-09-00.json"
+  ],
+  "tellmanagersasync": [
+    "methods-06-00.json"
+  ],
+  "tellmembersasync": [
+    "methods-06-00.json"
+  ],
+  "tellmissionasync": [
+    "methods-06-06.json"
+  ],
+  "tellnewsasync": [
+    "methods-04-02.json"
+  ],
+  "tellotherchestsasync": [
+    "methods-06-09.json"
+  ],
+  "tellothersasync": [
+    "methods-06-09.json"
+  ],
+  "tellownerasync": [
+    "methods-06-09.json"
+  ],
+  "tellparticipantsasync": [
+    "methods-06-06.json"
+  ],
+  "tellparticipantstateasync": [
+    "methods-06-06.json"
+  ],
+  "tellpendingasync": [
+    "methods-06-06.json"
+  ],
+  "tellpresencesasync": [
+    "methods-09-01.json"
+  ],
+  "tellraidonmapasync": [
+    "methods-07-08.json",
+    "methods-07-09.json"
+  ],
+  "tellreadersasync": [
+    "methods-04-01.json"
+  ],
+  "tellregrowthasync": [
+    "methods-06-06.json"
+  ],
+  "tellrestartedasync": [
+    "methods-06-06.json"
+  ],
+  "tellrunningcaptainasync": [
+    "methods-06-06.json"
+  ],
+  "tellrunningraidasync": [
+    "methods-06-06.json"
+  ],
+  "tellrunningstateasync": [
+    "methods-06-06.json"
+  ],
+  "tellrunningwatchersasync": [
+    "methods-06-06.json"
+  ],
+  "tellsellerasync": [
+    "methods-04-04.json",
+    "methods-06-07.json"
+  ],
+  "tellshutasync": [
+    "methods-07-00.json",
+    "methods-07-15.json"
+  ],
+  "tellsiegesasync": [
+    "methods-04-06.json"
+  ],
+  "tellspouseasync": [
+    "methods-04-05.json"
+  ],
+  "telltakenoffasync": [
+    "methods-06-08.json"
+  ],
+  "tellteamasync": [
+    "methods-04-00.json",
+    "methods-04-03.json"
+  ],
+  "telltheguildasync": [
+    "methods-06-07.json"
+  ],
+  "tellthemapasync": [
+    "methods-06-06.json"
+  ],
+  "tellthesellerasync": [
+    "methods-06-07.json"
+  ],
+  "tellthestreetasync": [
+    "methods-06-07.json"
+  ],
+  "tellthewayoutasync": [
+    "methods-06-03.json"
+  ],
+  "telltheweekasync": [
+    "methods-06-06.json"
+  ],
+  "tellunsharedasync": [
+    "methods-04-04.json"
+  ],
+  "tellupdatedasync": [
+    "methods-06-06.json"
+  ],
+  "template": [
+    "methods-04-04.json",
+    "methods-08-00.json"
+  ],
+  "templateof": [
+    "methods-04-07.json",
+    "methods-07-06.json",
+    "methods-07-14.json",
+    "methods-07-17.json"
+  ],
+  "templateordefaultpriceof": [
+    "methods-07-14.json"
+  ],
+  "templatepinsinplace": [
+    "methods-07-13.json"
+  ],
+  "templatepricein": [
+    "methods-07-14.json"
+  ],
+  "templatepriceof": [
+    "methods-07-14.json"
+  ],
+  "templefight": [
+    "methods-06-09.json"
+  ],
+  "tendsbyrows": [
+    "methods-07-13.json"
+  ],
+  "term": [
+    "methods-07-17.json"
+  ],
+  "terminarparaunoasync": [
+    "methods-06-05.json"
+  ],
+  "terracircleready": [
+    "methods-07-16.json"
+  ],
+  "testaccount": [
+    "methods-09-02.json"
+  ],
+  "testachievement": [
+    "methods-09-01.json"
+  ],
+  "testalign": [
+    "methods-09-01.json"
+  ],
+  "testbots": [
+    "methods-09-02.json"
+  ],
+  "testcapture": [
+    "methods-09-01.json"
+  ],
+  "testcarried": [
+    "methods-09-01.json"
+  ],
+  "testcast": [
+    "methods-09-02.json"
+  ],
+  "testchallenge": [
+    "methods-09-01.json"
+  ],
+  "testcharacters": [
+    "methods-09-02.json"
+  ],
+  "testclearportalsasync": [
+    "methods-06-05.json"
+  ],
+  "testclock": [
+    "methods-09-01.json"
+  ],
+  "testclosedialogue": [
+    "methods-09-01.json"
+  ],
+  "testcommand": [
+    "methods-09-01.json"
+  ],
+  "testcreate": [
+    "methods-09-02.json"
+  ],
+  "testcrit": [
+    "methods-09-01.json"
+  ],
+  "testdispatch": [
+    "methods-09-02.json"
+  ],
+  "testdofus2cinematic": [
+    "methods-09-01.json"
+  ],
+  "testdofus2experience": [
+    "methods-09-01.json"
+  ],
+  "testdofus2give": [
+    "methods-09-01.json"
+  ],
+  "testdofus2goto": [
+    "methods-09-01.json"
+  ],
+  "testdofus2kamas": [
+    "methods-09-01.json"
+  ],
+  "testdofus2player": [
+    "methods-09-01.json"
+  ],
+  "testendturn": [
+    "methods-09-02.json"
+  ],
+  "testequip": [
+    "methods-09-01.json"
+  ],
+  "testevents": [
+    "methods-09-01.json"
+  ],
+  "testfight": [
+    "methods-09-02.json"
+  ],
+  "testfinish": [
+    "methods-09-01.json"
+  ],
+  "testfinishasync": [
+    "methods-06-04.json"
+  ],
+  "testgive": [
+    "methods-09-01.json"
+  ],
+  "testgoto": [
+    "methods-09-01.json"
+  ],
+  "testgroups": [
+    "methods-09-02.json"
+  ],
+  "testguildkamas": [
+    "methods-09-01.json"
+  ],
+  "testheadless": [
+    "methods-09-01.json"
+  ],
+  "testheadlessframes": [
+    "methods-09-01.json"
+  ],
+  "testheadlesssend": [
+    "methods-09-01.json"
+  ],
+  "testheadlessstop": [
+    "methods-09-01.json"
+  ],
+  "testhurtasync": [
+    "methods-06-04.json"
+  ],
+  "testinject": [
+    "methods-09-02.json"
+  ],
+  "testitem": [
+    "methods-09-01.json"
+  ],
+  "testitemlist": [
+    "methods-09-01.json"
+  ],
+  "testkill": [
+    "methods-09-01.json"
+  ],
+  "testkillasync": [
+    "methods-06-04.json"
+  ],
+  "testlaunch": [
+    "methods-09-02.json"
+  ],
+  "testlineage": [
+    "methods-09-01.json"
+  ],
+  "testlogs": [
+    "methods-09-01.json"
+  ],
+  "testlosealteration": [
+    "methods-09-01.json"
+  ],
+  "testmonsters": [
+    "methods-09-02.json"
+  ],
+  "testplace": [
+    "methods-09-02.json"
+  ],
+  "testquest": [
+    "methods-09-01.json"
+  ],
+  "testquests": [
+    "methods-09-01.json"
+  ],
+  "testrefresh": [
+    "methods-09-02.json"
+  ],
+  "testreload": [
+    "methods-09-01.json"
+  ],
+  "testreply": [
+    "methods-09-01.json"
+  ],
+  "testroute": [
+    "methods-09-02.json"
+  ],
+  "testscenario": [
+    "methods-09-01.json"
+  ],
+  "testscenarios": [
+    "methods-09-01.json"
+  ],
+  "testseason": [
+    "methods-09-01.json"
+  ],
+  "testsession": [
+    "methods-09-02.json"
+  ],
+  "testsessiononline": [
+    "methods-09-02.json"
+  ],
+  "testsettleafterakillasync": [
+    "methods-06-04.json"
+  ],
+  "testshow": [
+    "methods-09-02.json"
+  ],
+  "testsight": [
+    "methods-09-02.json"
+  ],
+  "testspell": [
+    "methods-09-02.json"
+  ],
+  "testspells": [
+    "methods-09-02.json"
+  ],
+  "teststage": [
+    "methods-09-02.json"
+  ],
+  "teststate": [
+    "methods-09-02.json"
+  ],
+  "teststatus": [
+    "methods-09-02.json"
+  ],
+  "testtalk": [
+    "methods-09-01.json"
+  ],
+  "testteam": [
+    "methods-09-02.json"
+  ],
+  "testtoken": [
+    "methods-09-02.json"
+  ],
+  "testuse": [
+    "methods-09-01.json"
+  ],
+  "testuseitem": [
+    "methods-09-01.json"
+  ],
+  "testwalk": [
+    "methods-09-02.json"
+  ],
+  "testwalkasync": [
+    "methods-06-03.json"
+  ],
+  "testwanted": [
+    "methods-09-02.json"
+  ],
+  "testworld": [
+    "methods-09-01.json"
+  ],
+  "text": [
+    "methods-04-00.json",
+    "methods-04-03.json",
+    "methods-04-04.json",
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-06-02.json",
+    "methods-07-02.json",
+    "methods-07-04.json",
+    "methods-07-05.json",
+    "methods-07-09.json",
+    "methods-07-10.json",
+    "methods-07-13.json",
+    "methods-07-15.json",
+    "methods-07-16.json",
+    "methods-09-00.json",
+    "methods-09-01.json",
+    "methods-09-03.json",
+    "methods-09-05.json",
+    "methods-12-00.json"
+  ],
+  "textinput": [
+    "methods-12-00.json"
+  ],
+  "textkeyssaying": [
+    "methods-07-01.json"
+  ],
+  "texto": [
+    "methods-07-18.json",
+    "methods-09-01.json",
+    "methods-09-02.json"
+  ],
+  "textof": [
+    "methods-09-01.json"
+  ],
+  "texts": [
+    "methods-06-00.json",
+    "methods-06-06.json"
+  ],
+  "textsof": [
+    "methods-07-06.json"
+  ]
+}

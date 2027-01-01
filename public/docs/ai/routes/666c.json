@@ -1,0 +1,64 @@
+{
+  "flag": [
+    "methods-04-00.json",
+    "methods-07-18.json"
+  ],
+  "flagasync": [
+    "methods-06-09.json"
+  ],
+  "flagchangedasync": [
+    "methods-06-09.json"
+  ],
+  "flagof": [
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-04-07.json"
+  ],
+  "float": [
+    "methods-09-00.json",
+    "methods-09-05.json"
+  ],
+  "floating": [
+    "methods-07-07.json"
+  ],
+  "floor": [
+    "methods-04-03.json",
+    "methods-04-07.json",
+    "methods-07-10.json"
+  ],
+  "floorof": [
+    "methods-04-04.json",
+    "methods-04-05.json",
+    "methods-07-07.json",
+    "methods-07-08.json",
+    "methods-07-09.json"
+  ],
+  "flooron": [
+    "methods-07-12.json"
+  ],
+  "floorwarp": [
+    "methods-04-04.json"
+  ],
+  "floorwarps": [
+    "methods-04-04.json"
+  ],
+  "florbodycells": [
+    "methods-07-08.json"
+  ],
+  "florcell": [
+    "methods-07-08.json"
+  ],
+  "flowerobjects": [
+    "methods-07-08.json"
+  ],
+  "flush": [
+    "methods-09-07.json",
+    "methods-12-00.json"
+  ],
+  "flushprogressasync": [
+    "methods-09-05.json"
+  ],
+  "flyasync": [
+    "methods-04-07.json"
+  ]
+}

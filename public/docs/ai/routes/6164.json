@@ -1,0 +1,237 @@
+{
+  "add": [
+    "methods-04-00.json",
+    "methods-04-02.json",
+    "methods-04-05.json",
+    "methods-04-07.json",
+    "methods-07-00.json",
+    "methods-07-01.json",
+    "methods-07-02.json",
+    "methods-07-03.json",
+    "methods-07-04.json",
+    "methods-07-06.json",
+    "methods-07-07.json",
+    "methods-07-09.json",
+    "methods-07-10.json",
+    "methods-07-12.json",
+    "methods-07-15.json",
+    "methods-07-17.json",
+    "methods-07-18.json",
+    "methods-08-00.json",
+    "methods-09-01.json",
+    "methods-12-00.json"
+  ],
+  "addasync": [
+    "methods-04-05.json",
+    "methods-04-07.json",
+    "methods-06-02.json"
+  ],
+  "addbackground": [
+    "methods-12-00.json"
+  ],
+  "addbot": [
+    "methods-04-02.json"
+  ],
+  "addcell": [
+    "methods-12-00.json"
+  ],
+  "addcompanion": [
+    "methods-06-03.json"
+  ],
+  "addcontactasync": [
+    "methods-06-06.json"
+  ],
+  "added": [
+    "methods-08-00.json",
+    "methods-09-02.json"
+  ],
+  "addeffects": [
+    "methods-09-01.json"
+  ],
+  "addexperience": [
+    "methods-04-09.json"
+  ],
+  "addfighter": [
+    "methods-06-07.json"
+  ],
+  "addfloorpassages": [
+    "methods-07-18.json"
+  ],
+  "addfriendasync": [
+    "methods-04-08.json"
+  ],
+  "addgroup": [
+    "methods-12-00.json"
+  ],
+  "addguildexperience": [
+    "methods-07-09.json"
+  ],
+  "addguildhalldoors": [
+    "methods-07-18.json"
+  ],
+  "addherocompanion": [
+    "methods-06-03.json"
+  ],
+  "addhonour": [
+    "methods-07-00.json",
+    "methods-08-00.json"
+  ],
+  "addinventoryitem": [
+    "methods-11-00.json"
+  ],
+  "additem": [
+    "methods-07-18.json"
+  ],
+  "additemasync": [
+    "methods-07-01.json"
+  ],
+  "additemstoinventory": [
+    "methods-07-04.json"
+  ],
+  "additemtoinventory": [
+    "methods-07-04.json"
+  ],
+  "additionalentry": [
+    "methods-09-02.json"
+  ],
+  "addjobexperience": [
+    "methods-11-00.json"
+  ],
+  "addkamasasync": [
+    "methods-07-01.json"
+  ],
+  "addlobbybotasync": [
+    "methods-00-01.json"
+  ],
+  "addlog": [
+    "methods-03-00.json"
+  ],
+  "addmany": [
+    "methods-07-12.json"
+  ],
+  "addmember": [
+    "methods-07-00.json"
+  ],
+  "addmemberasync": [
+    "methods-06-08.json"
+  ],
+  "addmonster": [
+    "methods-04-03.json"
+  ],
+  "addnamed": [
+    "methods-07-10.json"
+  ],
+  "addnotificationasync": [
+    "methods-14-00.json"
+  ],
+  "addonfreeslot": [
+    "methods-07-06.json"
+  ],
+  "addpartymemberasync": [
+    "methods-08-00.json"
+  ],
+  "addpiecetoinventory": [
+    "methods-07-04.json"
+  ],
+  "addplayer": [
+    "methods-04-02.json"
+  ],
+  "addraidpassages": [
+    "methods-07-18.json"
+  ],
+  "addressof": [
+    "methods-09-01.json"
+  ],
+  "addriddle": [
+    "methods-07-06.json"
+  ],
+  "addrow": [
+    "methods-12-00.json"
+  ],
+  "adds": [
+    "methods-07-04.json"
+  ],
+  "addsource": [
+    "methods-07-18.json"
+  ],
+  "addstate": [
+    "methods-07-13.json"
+  ],
+  "addto": [
+    "methods-06-09.json"
+  ],
+  "addzones": [
+    "methods-07-16.json"
+  ],
+  "adjacencybonus": [
+    "methods-07-16.json"
+  ],
+  "adminasync": [
+    "methods-06-01.json",
+    "methods-09-06.json"
+  ],
+  "administrarpersonaje": [
+    "methods-09-01.json"
+  ],
+  "administratorspells": [
+    "methods-09-06.json"
+  ],
+  "adminnameof": [
+    "methods-07-08.json"
+  ],
+  "admit": [
+    "methods-06-02.json",
+    "methods-07-03.json",
+    "methods-13-00.json"
+  ],
+  "admitcontrolledparticipant": [
+    "methods-06-03.json"
+  ],
+  "admitjoiningparticipants": [
+    "methods-06-03.json"
+  ],
+  "admitlobbybotasync": [
+    "methods-00-01.json"
+  ],
+  "admitopeningparticipants": [
+    "methods-06-03.json"
+  ],
+  "adopt": [
+    "methods-07-15.json"
+  ],
+  "adoptrunning": [
+    "methods-12-00.json"
+  ],
+  "adultat": [
+    "methods-04-05.json"
+  ],
+  "advance": [
+    "methods-07-01.json",
+    "methods-07-07.json",
+    "methods-07-18.json"
+  ],
+  "advancebyfightasync": [
+    "methods-07-08.json"
+  ],
+  "advancegoalasync": [
+    "methods-07-08.json"
+  ],
+  "advancestatuesasync": [
+    "methods-07-08.json"
+  ],
+  "advancetempleasync": [
+    "methods-06-03.json"
+  ],
+  "adventuregradeindex": [
+    "methods-07-00.json"
+  ],
+  "adventuretwinboard": [
+    "methods-07-12.json"
+  ],
+  "adviseasync": [
+    "methods-04-02.json"
+  ],
+  "adyacente": [
+    "methods-06-01.json"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "item": [
+    "methods-09-02.json",
+    "methods-09-03.json",
+    "methods-09-04.json"
+  ],
+  "itemasync": [
+    "methods-06-02.json",
+    "methods-06-07.json"
+  ],
+  "itembody": [
+    "methods-09-01.json"
+  ],
+  "itembonuspercent": [
+    "methods-07-02.json"
+  ],
+  "itemchange": [
+    "methods-07-09.json"
+  ],
+  "itemlevelrequirement": [
+    "methods-07-03.json"
+  ],
+  "itemlist": [
+    "methods-07-14.json"
+  ],
+  "itemname": [
+    "methods-07-02.json"
+  ],
+  "itemof": [
+    "methods-04-06.json",
+    "methods-09-01.json"
+  ],
+  "itemoffers": [
+    "methods-06-07.json"
+  ],
+  "itemofmove": [
+    "methods-06-06.json"
+  ],
+  "items": [
+    "methods-00-00.json",
+    "methods-07-13.json",
+    "methods-07-16.json",
+    "methods-07-18.json"
+  ],
+  "itemseason": [
+    "methods-07-15.json"
+  ],
+  "itemsetasync": [
+    "methods-06-02.json"
+  ],
+  "itemsof": [
+    "methods-04-03.json",
+    "methods-07-01.json",
+    "methods-07-12.json",
+    "methods-07-18.json"
+  ],
+  "itemtemplatesoftype": [
+    "methods-07-04.json"
+  ],
+  "itemtypeof": [
+    "methods-06-06.json"
+  ],
+  "itemtypeofskin": [
+    "methods-07-03.json"
+  ],
+  "itemusedasync": [
+    "methods-04-07.json",
+    "methods-07-16.json"
+  ],
+  "itscastersturnhascome": [
+    "methods-06-04.json"
+  ],
+  "itsquestisopentohim": [
+    "methods-06-08.json"
+  ]
+}

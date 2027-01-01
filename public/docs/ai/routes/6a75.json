@@ -1,0 +1,37 @@
+{
+  "judge": [
+    "methods-07-10.json",
+    "methods-07-18.json",
+    "methods-07-19.json"
+  ],
+  "judgeasync": [
+    "methods-06-01.json"
+  ],
+  "judged": [
+    "methods-04-02.json"
+  ],
+  "judgedactors": [
+    "methods-08-00.json"
+  ],
+  "judgeend": [
+    "methods-04-02.json"
+  ],
+  "judgethestatebeforeit": [
+    "methods-07-18.json"
+  ],
+  "julithchargeasync": [
+    "methods-06-01.json"
+  ],
+  "jumpinasync": [
+    "methods-04-04.json"
+  ],
+  "jumps": [
+    "methods-07-13.json"
+  ],
+  "juntarvendedores": [
+    "methods-07-14.json"
+  ],
+  "juntoaobstaculo": [
+    "methods-06-01.json"
+  ]
+}

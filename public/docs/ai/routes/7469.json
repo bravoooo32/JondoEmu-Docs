@@ -1,0 +1,92 @@
+{
+  "tick": [
+    "methods-07-03.json",
+    "methods-12-00.json"
+  ],
+  "tickallasync": [
+    "methods-06-00.json"
+  ],
+  "tickalterationsasync": [
+    "methods-09-03.json"
+  ],
+  "tickasync": [
+    "methods-00-00.json",
+    "methods-06-00.json",
+    "methods-06-01.json",
+    "methods-06-02.json",
+    "methods-06-07.json",
+    "methods-06-08.json",
+    "methods-07-10.json",
+    "methods-07-16.json"
+  ],
+  "ticketasync": [
+    "methods-00-00.json",
+    "methods-00-01.json",
+    "methods-04-00.json",
+    "methods-04-03.json"
+  ],
+  "ticketcoolingdown": [
+    "methods-07-19.json"
+  ],
+  "ticketoverasync": [
+    "methods-00-01.json"
+  ],
+  "tickquestobjectivesasync": [
+    "methods-06-07.json"
+  ],
+  "tier": [
+    "methods-09-03.json"
+  ],
+  "tierfor": [
+    "methods-07-07.json"
+  ],
+  "tierof": [
+    "methods-07-07.json",
+    "methods-07-18.json"
+  ],
+  "tileof": [
+    "methods-07-06.json"
+  ],
+  "timetravelasync": [
+    "methods-06-09.json"
+  ],
+  "timezoneoffsetminutes": [
+    "methods-09-05.json"
+  ],
+  "timing": [
+    "methods-07-14.json"
+  ],
+  "tirarcritico": [
+    "methods-06-03.json"
+  ],
+  "tirareldado": [
+    "methods-06-04.json"
+  ],
+  "tirarporcentaje": [
+    "methods-06-03.json"
+  ],
+  "tired": [
+    "methods-07-18.json"
+  ],
+  "tiredby": [
+    "methods-07-18.json"
+  ],
+  "tirednessof": [
+    "methods-04-05.json"
+  ],
+  "titangroup": [
+    "methods-06-03.json"
+  ],
+  "title": [
+    "methods-07-19.json"
+  ],
+  "titledcard": [
+    "methods-12-00.json"
+  ],
+  "titlefor": [
+    "methods-07-11.json"
+  ],
+  "titleof": [
+    "methods-12-00.json"
+  ]
+}

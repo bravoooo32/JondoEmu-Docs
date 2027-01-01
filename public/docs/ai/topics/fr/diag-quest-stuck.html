@@ -1,0 +1,56 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quête bloquée ou objectif non validé</title><style>body{font:16px/1.65 system-ui;max-width:1000px;margin:32px auto;padding:0 20px;background:#101827;color:#e5edf7;overflow-wrap:anywhere}a{color:#93c5fd}nav{padding:12px 0;border-bottom:1px solid #41516a}pre{white-space:pre-wrap}table{display:block;overflow:auto}td,th{padding:8px;border-bottom:1px solid #41516a}input{font:inherit;padding:10px;width:95%;background:#202e42;color:white;border:1px solid #64748b}article{padding:12px;border-bottom:1px solid #41516a}</style></head><body><nav><a href="../../../mechanisms-v212.html">Index</a> · <a href="../fr/diag-quest-stuck.html">FR</a> · <a href="../en/diag-quest-stuck.html">EN</a> · <a href="../es/diag-quest-stuck.html">ES</a> · <a href="diag-quest-stuck.md">Markdown</a> · <a href="../diag-quest-stuck.json">JSON</a></nav><h1>Quête bloquée ou objectif non validé</h1>
+<p>Un objectif reste actif après une action, un combat ou un dialogue ; un journal ne se met pas à jour.</p>
+<p>Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5
+Status: incomplet</p>
+<h2>Informations à relever</h2>
+<ul>
+<li>questId, stepId, objectiveId, action précise, personnage et état avant/après, interlocuteur ou monstre, client et commit.</li>
+<li>Comparer l’état serveur et le journal après retour à la carte puis reconnexion.</li>
+</ul>
+<h2>Arbre de diagnostic — vérifier dans cet ordre</h2>
+<ol>
+<li>Pour une demande client, suivre PlayerActionDispatch vers QuestHandler.ObjectiveAsync : QuestClaims.ClientMayClaim refuse les objectifs que le serveur doit valider lui-même. Ne pas contourner ce refus.</li>
+<li>Vérifier Quests et ses bindings/catalogue pour le type réel d’objectif (dialogue, combat, inventaire, etc.) puis le producteur serveur correspondant ; lire Quests.TickAsync et les règles du contenu. Distinguer action non déclenchée et action rejetée.</li>
+<li>Si progression côté serveur correcte mais UI obsolète, inspecter QuestStateService.SendProgressAsync, PushAfterStepAsync et FlushProgressAsync. Le retour après combat peut différer des événements et dialogues ; ne pas forcer de double émission.</li>
+</ol>
+<h2>Validation et invariants</h2>
+<ul>
+<li>Reproduire l’objectif à partir d’un état initial valide, avec action incorrecte puis correcte ; vérifier une seule validation et l’état après reconnexion.</li>
+<li>Tester séparément le journal et le cas d’un objectif progressant pendant un combat ou au retour de carte.</li>
+</ul>
+<h2>Précédent documenté</h2>
+<p>QuestStateFlowTests.Woodcutter_victory_credits_the_objective_without_redrawing_quest_ui_in_combat illustre la séparation entre progression et affichage.</p>
+<h2>Outils de recherche pour l’IA</h2>
+<pre><code class="language-bash">python impact.py ObjectiveAsync --depth 2
+python impact.py QuestClaims --depth 2
+python impact.py TickAsync --depth 2
+python impact.py SendProgressAsync --depth 2
+python impact.py FlushProgressAsync --depth 2
+</code></pre>
+<h2>Tests candidats, non exécutés ici</h2>
+<ul>
+<li><code>QuestStateFlowTests</code> — <code>Jondo.Unity.Tests/Quests/QuestStateFlowTests.cs:181</code></li>
+<li><code>QuestStateTests</code> — <code>Jondo.Unity.Server.Tests/QuestStateTests.cs:33</code></li>
+</ul>
+<pre><code class="language-bash">dotnet test Jondo.Unity.Tests -c Release --filter &quot;FullyQualifiedName~QuestStateFlowTests&quot;
+dotnet test Jondo.Unity.Server.Tests -c Release --filter &quot;FullyQualifiedName~QuestStateTests&quot;
+</code></pre>
+<h2>Guides associés</h2>
+<ul>
+<li><a href="change-quest.md">Modifier ou réparer une quête</a></li>
+<li><a href="diag-npc-visibility.md">PNJ absent, invisible ou inaccessible</a></li>
+<li><a href="debug-session.md">Déboguer une fuite de contexte joueur</a></li>
+</ul>
+<h2>Pinned sources</h2>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/PlayerActionDispatch.cs#L55">Jondo.Unity.Server/Network/PlayerActionDispatch.cs:55</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Quests.cs#L3370">Jondo.Unity.Server/Managers/Quests.cs:3370</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/QuestHandler.cs#L31">Jondo.Unity.Server/Handlers/QuestHandler.cs:31</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/QuestHandler.cs#L37">Jondo.Unity.Server/Handlers/QuestHandler.cs:37</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/QuestStateService.cs#L38">Jondo.Unity.Server/Network/QuestStateService.cs:38</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/QuestStateService.cs#L70">Jondo.Unity.Server/Network/QuestStateService.cs:70</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/QuestStateService.cs#L88">Jondo.Unity.Server/Network/QuestStateService.cs:88</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Tests/Quests/QuestStateFlowTests.cs#L181">Jondo.Unity.Tests/Quests/QuestStateFlowTests.cs:181</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server.Tests/QuestStateTests.cs#L33">Jondo.Unity.Server.Tests/QuestStateTests.cs:33</a></li>
+</ul>
+</body></html>

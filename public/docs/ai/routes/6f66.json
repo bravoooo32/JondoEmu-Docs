@@ -1,0 +1,212 @@
+{
+  "of": [
+    "methods-00-00.json",
+    "methods-04-00.json",
+    "methods-04-01.json",
+    "methods-04-02.json",
+    "methods-04-03.json",
+    "methods-04-04.json",
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-06-00.json",
+    "methods-06-01.json",
+    "methods-06-08.json",
+    "methods-06-09.json",
+    "methods-07-00.json",
+    "methods-07-01.json",
+    "methods-07-02.json",
+    "methods-07-03.json",
+    "methods-07-04.json",
+    "methods-07-05.json",
+    "methods-07-06.json",
+    "methods-07-07.json",
+    "methods-07-08.json",
+    "methods-07-09.json",
+    "methods-07-10.json",
+    "methods-07-11.json",
+    "methods-07-12.json",
+    "methods-07-13.json",
+    "methods-07-14.json",
+    "methods-07-15.json",
+    "methods-07-16.json",
+    "methods-07-17.json",
+    "methods-07-18.json",
+    "methods-07-19.json",
+    "methods-08-00.json",
+    "methods-09-00.json",
+    "methods-12-00.json"
+  ],
+  "ofaccount": [
+    "methods-04-03.json",
+    "methods-07-12.json"
+  ],
+  "ofacity": [
+    "methods-04-06.json"
+  ],
+  "ofactor": [
+    "methods-04-06.json"
+  ],
+  "ofadministrator": [
+    "methods-07-11.json"
+  ],
+  "ofalliance": [
+    "methods-07-15.json",
+    "methods-07-18.json"
+  ],
+  "ofbreed": [
+    "methods-07-11.json"
+  ],
+  "ofcharacter": [
+    "methods-07-00.json",
+    "methods-07-14.json"
+  ],
+  "ofchest": [
+    "methods-07-19.json"
+  ],
+  "ofdetonatorskill": [
+    "methods-07-18.json"
+  ],
+  "ofelement": [
+    "methods-07-12.json"
+  ],
+  "offboard": [
+    "methods-07-14.json"
+  ],
+  "offer": [
+    "methods-04-03.json",
+    "methods-07-00.json",
+    "methods-07-07.json",
+    "methods-07-12.json",
+    "methods-08-00.json",
+    "methods-09-00.json",
+    "methods-09-01.json"
+  ],
+  "offerasync": [
+    "methods-06-01.json",
+    "methods-06-02.json",
+    "methods-06-07.json"
+  ],
+  "offerchangedasync": [
+    "methods-06-07.json"
+  ],
+  "offerdungeonasync": [
+    "methods-04-06.json"
+  ],
+  "offered": [
+    "methods-06-02.json",
+    "methods-07-10.json"
+  ],
+  "offeredalreadytoday": [
+    "methods-07-16.json"
+  ],
+  "offeredatcreation": [
+    "methods-07-09.json"
+  ],
+  "offeredfreely": [
+    "methods-07-01.json",
+    "methods-07-09.json"
+  ],
+  "offeredon": [
+    "methods-04-06.json"
+  ],
+  "offeredrightnowby": [
+    "methods-07-16.json"
+  ],
+  "offeredtoday": [
+    "methods-07-01.json"
+  ],
+  "offerfavorasync": [
+    "methods-06-02.json"
+  ],
+  "offeringof": [
+    "methods-06-00.json",
+    "methods-07-07.json"
+  ],
+  "offerlinkedclassic": [
+    "methods-07-03.json"
+  ],
+  "offerof": [
+    "methods-06-09.json"
+  ],
+  "offerquality": [
+    "methods-00-00.json"
+  ],
+  "offers": [
+    "methods-04-06.json",
+    "methods-07-01.json",
+    "methods-07-07.json",
+    "methods-07-08.json"
+  ],
+  "offerschangedasync": [
+    "methods-04-06.json"
+  ],
+  "offersdice": [
+    "methods-07-04.json"
+  ],
+  "offersof": [
+    "methods-07-12.json"
+  ],
+  "offerswapasync": [
+    "methods-06-05.json"
+  ],
+  "offerto": [
+    "methods-04-06.json"
+  ],
+  "offerwithdrawalasync": [
+    "methods-06-09.json"
+  ],
+  "offitslines": [
+    "methods-06-01.json"
+  ],
+  "ofguild": [
+    "methods-04-03.json",
+    "methods-04-04.json",
+    "methods-04-06.json",
+    "methods-07-07.json"
+  ],
+  "ofinspection": [
+    "methods-07-12.json"
+  ],
+  "oflevel": [
+    "methods-04-08.json"
+  ],
+  "ofname": [
+    "methods-07-19.json"
+  ],
+  "ofowner": [
+    "methods-04-05.json"
+  ],
+  "ofparticipant": [
+    "methods-07-07.json"
+  ],
+  "ofquest": [
+    "methods-07-19.json"
+  ],
+  "ofroom": [
+    "methods-07-05.json",
+    "methods-07-07.json"
+  ],
+  "ofseller": [
+    "methods-07-12.json"
+  ],
+  "ofsession": [
+    "methods-07-11.json"
+  ],
+  "ofthesamegroup": [
+    "methods-07-05.json"
+  ],
+  "oftheweek": [
+    "methods-07-15.json"
+  ],
+  "ofthisserver": [
+    "methods-07-07.json"
+  ],
+  "oftype": [
+    "methods-07-04.json"
+  ],
+  "ofwornitems": [
+    "methods-07-10.json"
+  ]
+}

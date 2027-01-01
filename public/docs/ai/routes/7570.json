@@ -1,0 +1,90 @@
+{
+  "update": [
+    "methods-04-04.json",
+    "methods-07-10.json",
+    "methods-07-15.json",
+    "methods-09-04.json"
+  ],
+  "updateachievementsasync": [
+    "methods-08-00.json"
+  ],
+  "updateasync": [
+    "methods-06-08.json"
+  ],
+  "updatecaptain": [
+    "methods-07-07.json"
+  ],
+  "updatecaptainasync": [
+    "methods-06-06.json"
+  ],
+  "updatecart": [
+    "methods-07-17.json"
+  ],
+  "updatecharacteritem": [
+    "methods-07-03.json"
+  ],
+  "updatedescriptionasync": [
+    "methods-06-06.json"
+  ],
+  "updatehallcountasync": [
+    "methods-06-05.json"
+  ],
+  "updateitemasync": [
+    "methods-04-06.json"
+  ],
+  "updatemanagedpopulation": [
+    "methods-00-01.json"
+  ],
+  "updatemapmutationasync": [
+    "methods-06-07.json"
+  ],
+  "updatemarkers": [
+    "methods-07-15.json"
+  ],
+  "updatenote": [
+    "methods-07-07.json"
+  ],
+  "updateoutfitasync": [
+    "methods-06-00.json"
+  ],
+  "updatepopulation": [
+    "methods-08-00.json"
+  ],
+  "updater_isupdateavailable": [
+    "methods-09-07.json",
+    "methods-14-00.json"
+  ],
+  "updater_isupdateavailable_processasync": [
+    "methods-14-00.json"
+  ],
+  "updateranksasync": [
+    "methods-06-06.json"
+  ],
+  "updatesettings": [
+    "methods-08-00.json"
+  ],
+  "upgrade": [
+    "methods-04-03.json"
+  ],
+  "upgradeasync": [
+    "methods-04-03.json"
+  ],
+  "upgradespell": [
+    "methods-04-03.json"
+  ],
+  "upgradespellasync": [
+    "methods-04-09.json"
+  ],
+  "uploadstarts": [
+    "methods-06-07.json"
+  ],
+  "upsert": [
+    "methods-07-02.json"
+  ],
+  "uptoobstacle": [
+    "methods-04-03.json"
+  ],
+  "uptotrap": [
+    "methods-04-02.json"
+  ]
+}

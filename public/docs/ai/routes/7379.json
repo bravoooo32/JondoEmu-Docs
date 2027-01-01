@@ -1,0 +1,23 @@
+{
+  "syncasync": [
+    "methods-06-08.json"
+  ],
+  "syncforgelanceproximityasync": [
+    "methods-06-03.json"
+  ],
+  "synchalosasync": [
+    "methods-06-03.json"
+  ],
+  "synchronized": [
+    "methods-07-11.json"
+  ],
+  "syncjobexperienceasync": [
+    "methods-06-09.json"
+  ],
+  "synclanceprotectionasync": [
+    "methods-06-03.json"
+  ],
+  "syncpermissionasync": [
+    "methods-06-08.json"
+  ]
+}

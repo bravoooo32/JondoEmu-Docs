@@ -1,0 +1,95 @@
+{
+  "won": [
+    "methods-04-01.json",
+    "methods-07-02.json",
+    "methods-07-10.json",
+    "methods-07-14.json",
+    "methods-07-18.json",
+    "methods-07-19.json"
+  ],
+  "wonasync": [
+    "methods-04-07.json",
+    "methods-04-08.json",
+    "methods-06-07.json",
+    "methods-07-11.json"
+  ],
+  "wonin": [
+    "methods-06-01.json"
+  ],
+  "wonnotice": [
+    "methods-04-00.json"
+  ],
+  "word": [
+    "methods-12-00.json"
+  ],
+  "words": [
+    "methods-07-16.json"
+  ],
+  "wordsof": [
+    "methods-07-04.json"
+  ],
+  "worked": [
+    "methods-07-18.json"
+  ],
+  "workof": [
+    "methods-07-07.json",
+    "methods-07-08.json"
+  ],
+  "world": [
+    "methods-07-02.json"
+  ],
+  "worldof": [
+    "methods-04-05.json"
+  ],
+  "worn": [
+    "methods-04-02.json",
+    "methods-04-04.json",
+    "methods-04-06.json",
+    "methods-04-08.json",
+    "methods-07-02.json",
+    "methods-07-06.json",
+    "methods-07-15.json",
+    "methods-09-06.json"
+  ],
+  "wornin": [
+    "methods-00-00.json"
+  ],
+  "wornitemsof": [
+    "methods-07-06.json"
+  ],
+  "wornof": [
+    "methods-07-06.json"
+  ],
+  "worntemplates": [
+    "methods-07-06.json"
+  ],
+  "worntreat": [
+    "methods-07-15.json"
+  ],
+  "worth": [
+    "methods-00-00.json",
+    "methods-04-02.json",
+    "methods-04-05.json",
+    "methods-06-06.json",
+    "methods-07-14.json",
+    "methods-07-16.json"
+  ],
+  "worthof": [
+    "methods-06-09.json"
+  ],
+  "worthofblow": [
+    "methods-07-14.json"
+  ],
+  "worthon": [
+    "methods-04-02.json"
+  ],
+  "wouldgive": [
+    "methods-06-08.json"
+  ],
+  "wouldgiveeach": [
+    "methods-07-16.json"
+  ],
+  "wouldloseally": [
+    "methods-07-13.json"
+  ]
+}

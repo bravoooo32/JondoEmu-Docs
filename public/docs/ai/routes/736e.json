@@ -1,0 +1,31 @@
+{
+  "snapshot": [
+    "methods-06-07.json",
+    "methods-06-09.json",
+    "methods-07-06.json",
+    "methods-09-00.json",
+    "methods-09-02.json",
+    "methods-09-03.json",
+    "methods-09-04.json",
+    "methods-09-05.json",
+    "methods-09-06.json"
+  ],
+  "snapshotbonus": [
+    "methods-09-02.json"
+  ],
+  "snapshotfor": [
+    "methods-06-08.json"
+  ],
+  "snapshotmap": [
+    "methods-09-02.json"
+  ],
+  "snapshotmaps": [
+    "methods-09-02.json"
+  ],
+  "snapshotreward": [
+    "methods-09-02.json"
+  ],
+  "snapshotroom": [
+    "methods-09-02.json"
+  ]
+}

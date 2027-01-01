@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Action unresponsive or works only on one version</title><style>body{font:16px/1.65 system-ui;max-width:1000px;margin:32px auto;padding:0 20px;background:#101827;color:#e5edf7;overflow-wrap:anywhere}a{color:#93c5fd}nav{padding:12px 0;border-bottom:1px solid #41516a}pre{white-space:pre-wrap}table{display:block;overflow:auto}td,th{padding:8px;border-bottom:1px solid #41516a}input{font:inherit;padding:10px;width:95%;background:#202e42;color:white;border:1px solid #64748b}article{padding:12px;border-bottom:1px solid #41516a}</style></head><body><nav><a href="../../../mechanisms-v212.html">Index</a> · <a href="../fr/diag-protocol.html">FR</a> · <a href="../en/diag-protocol.html">EN</a> · <a href="../es/diag-protocol.html">ES</a> · <a href="diag-protocol.md">Markdown</a> · <a href="../diag-protocol.json">JSON</a></nav><h1>Action unresponsive or works only on one version</h1>
+<p>An interaction fails or gets no response on 3.6 or 3.8 while working on another profile.</p>
+<p>Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5
+Status: incomplet</p>
+<h2>Evidence to collect</h2>
+<ul>
+<li>Full client version and compiled GameCodec.JondoVersion, commit, stable message if known, alias, UID, phase, rejection reason and reproducible action. Strip secrets and user content.</li>
+<li>Determine whether request decodes, dispatches, mutates state appropriately and returns a readable message.</li>
+</ul>
+<h2>Diagnostic tree — check in this order</h2>
+<ol>
+<li>Check docs/protocol-targets.md and GameCodec.JondoVersion: default game 3.6.10.10, default connection 3.6.10.11; 3.8 profiles select their own schemas at build time. Do not mix aliases.</li>
+<li>If rejected before dispatch, trace GameNodeProxy and RequestDiagnostics.Describe/Record: search packet.rejected, profile, alias, UID, reason. missing_mapping and missing_handler are different layers; consult version-specific mappings.</li>
+<li>If mapped and handler called, inspect GameEntryDispatch.IsAllowed, gameplay behavior, post-action state and outbound writer/codec. Do not disable an interaction or authorization just to avoid a failing profile.</li>
+</ol>
+<h2>Validation and invariants</h2>
+<ul>
+<li>Repeat equivalent action for each target, verify stable type, fields and UID/event; run target-specific codec tests and client reproduction.</li>
+<li>Do not claim 3.8 validation based on the 311 V3 tests, which ran on the default profile.</li>
+</ul>
+<h2>Documented precedent</h2>
+<p>RequestDiagnosticsTests covers unknown requests, alias, profile and signed UID, and checks that user content is not logged.</p>
+<h2>AI retrieval tools</h2>
+<pre><code class="language-bash">python impact.py RequestDiagnostics --depth 2
+python impact.py GameNodeProxy --depth 2
+python impact.py GameCodec --depth 2
+python impact.py GameEntryDispatch --depth 2
+</code></pre>
+<h2>Candidate tests, not run here</h2>
+<ul>
+<li><code>RequestDiagnosticsTests</code> — <code>Jondo.Unity.Server.Tests/RequestDiagnosticsTests.cs:30</code></li>
+<li><code>RequestDiagnosticsTests</code> — <code>Jondo.Unity.Server.Tests/RequestDiagnosticsTests.cs:87</code></li>
+<li><code>CodecTests</code> — <code>Jondo.Unity.Protocol.Game.Tests/CodecTests.cs:79</code></li>
+</ul>
+<pre><code class="language-bash">dotnet test Jondo.Unity.Server.Tests -c Release --filter &quot;FullyQualifiedName~RequestDiagnosticsTests&quot;
+dotnet test Jondo.Unity.Protocol.Game.Tests -c Release --filter &quot;FullyQualifiedName~CodecTests&quot;
+</code></pre>
+<h2>Related guides</h2>
+<ul>
+<li><a href="debug-protocol.md">Debug a network request</a></li>
+<li><a href="protocol-maps.md">Protocol mappings by version</a></li>
+<li><a href="validation-v3.md">Coverage and executed tests</a></li>
+</ul>
+<h2>Pinned sources</h2>
+<ul>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/docs/protocol-targets.md#L24">docs/protocol-targets.md:24</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Wire/GameCodec.cs#L19">Jondo.Unity.Protocol.Game.Wire/GameCodec.cs:19</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/GameNodeProxy.cs#L444">Jondo.Unity.Server/Network/GameNodeProxy.cs:444</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/RequestDiagnostics.cs#L13">Jondo.Unity.Server/Network/RequestDiagnostics.cs:13</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/RequestDiagnostics.cs#L32">Jondo.Unity.Server/Network/RequestDiagnostics.cs:32</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/FightHandler.cs#L2161">Jondo.Unity.Server/Handlers/FightHandler.cs:2161</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server.Tests/RequestDiagnosticsTests.cs#L30">Jondo.Unity.Server.Tests/RequestDiagnosticsTests.cs:30</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server.Tests/RequestDiagnosticsTests.cs#L87">Jondo.Unity.Server.Tests/RequestDiagnosticsTests.cs:87</a></li>
+<li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Protocol.Game.Tests/CodecTests.cs#L79">Jondo.Unity.Protocol.Game.Tests/CodecTests.cs:79</a></li>
+</ul>
+</body></html>

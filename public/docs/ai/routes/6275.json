@@ -1,0 +1,919 @@
+{
+  "budget": [
+    "methods-00-00.json"
+  ],
+  "buff": [
+    "methods-09-01.json"
+  ],
+  "buffer": [
+    "methods-07-01.json",
+    "methods-09-00.json"
+  ],
+  "buffsworth": [
+    "methods-07-14.json"
+  ],
+  "build": [
+    "methods-06-01.json",
+    "methods-06-09.json",
+    "methods-07-00.json",
+    "methods-07-01.json",
+    "methods-07-02.json",
+    "methods-07-06.json",
+    "methods-07-16.json",
+    "methods-09-04.json",
+    "methods-09-05.json",
+    "methods-12-00.json"
+  ],
+  "buildabsences": [
+    "methods-09-06.json"
+  ],
+  "buildaccessiblepaddocks": [
+    "methods-09-00.json"
+  ],
+  "buildaccounttag": [
+    "methods-09-03.json"
+  ],
+  "buildaction": [
+    "methods-09-02.json"
+  ],
+  "buildactorleft": [
+    "methods-09-01.json"
+  ],
+  "buildactorremoved": [
+    "methods-09-01.json"
+  ],
+  "buildadded": [
+    "methods-09-06.json"
+  ],
+  "buildaggressablestatus": [
+    "methods-09-00.json"
+  ],
+  "buildallfighters": [
+    "methods-09-02.json"
+  ],
+  "buildalltypes": [
+    "methods-07-07.json"
+  ],
+  "buildalmostfinished": [
+    "methods-09-00.json"
+  ],
+  "buildappearanceevent": [
+    "methods-07-02.json"
+  ],
+  "buildapplicationanswered": [
+    "methods-09-00.json"
+  ],
+  "buildapplicationarrived": [
+    "methods-09-00.json"
+  ],
+  "buildapplicationdeleted": [
+    "methods-09-00.json"
+  ],
+  "buildapplications": [
+    "methods-09-00.json"
+  ],
+  "buildapplicationsmoved": [
+    "methods-09-00.json"
+  ],
+  "buildattacked": [
+    "methods-09-05.json",
+    "methods-09-06.json"
+  ],
+  "buildbinopened": [
+    "methods-09-06.json"
+  ],
+  "buildbodylook": [
+    "methods-07-02.json"
+  ],
+  "buildbook": [
+    "methods-06-00.json"
+  ],
+  "buildbred": [
+    "methods-09-00.json"
+  ],
+  "buildbreedfailed": [
+    "methods-09-00.json"
+  ],
+  "buildbroken": [
+    "methods-09-06.json"
+  ],
+  "buildbuff": [
+    "methods-09-02.json"
+  ],
+  "buildbuffexpired": [
+    "methods-09-02.json"
+  ],
+  "buildbuffgone": [
+    "methods-09-02.json"
+  ],
+  "buildbuyeropened": [
+    "methods-09-05.json"
+  ],
+  "buildcard": [
+    "methods-12-00.json"
+  ],
+  "buildcardview": [
+    "methods-09-00.json"
+  ],
+  "buildcarry": [
+    "methods-09-02.json"
+  ],
+  "buildchallenge": [
+    "methods-09-02.json"
+  ],
+  "buildchallengeobjective": [
+    "methods-09-02.json"
+  ],
+  "buildchallengeresult": [
+    "methods-09-02.json"
+  ],
+  "buildchanged": [
+    "methods-09-04.json",
+    "methods-09-05.json"
+  ],
+  "buildclaimresult": [
+    "methods-09-04.json"
+  ],
+  "buildcloned": [
+    "methods-09-00.json"
+  ],
+  "buildclonefailed": [
+    "methods-09-00.json"
+  ],
+  "buildclosed": [
+    "methods-09-06.json"
+  ],
+  "buildcodekeypad": [
+    "methods-09-04.json"
+  ],
+  "buildcoderesult": [
+    "methods-09-04.json"
+  ],
+  "buildcollected": [
+    "methods-09-06.json"
+  ],
+  "buildcombocast": [
+    "methods-09-02.json"
+  ],
+  "buildcommissionimpossible": [
+    "methods-09-06.json"
+  ],
+  "buildcommissionrequested": [
+    "methods-09-06.json"
+  ],
+  "buildcompanionfighter": [
+    "methods-06-03.json"
+  ],
+  "buildconsult": [
+    "methods-09-06.json"
+  ],
+  "buildcooldowns": [
+    "methods-09-02.json"
+  ],
+  "buildcount": [
+    "methods-09-06.json"
+  ],
+  "buildcrafted": [
+    "methods-09-06.json"
+  ],
+  "buildcrafteropened": [
+    "methods-09-06.json"
+  ],
+  "buildcreationresult": [
+    "methods-09-00.json"
+  ],
+  "buildcreationstarted": [
+    "methods-09-00.json"
+  ],
+  "buildcustomeropened": [
+    "methods-09-06.json"
+  ],
+  "builddamage": [
+    "methods-09-02.json"
+  ],
+  "builddate": [
+    "methods-06-09.json"
+  ],
+  "builddeath": [
+    "methods-09-02.json"
+  ],
+  "builddetailedlist": [
+    "methods-09-00.json"
+  ],
+  "builddetails": [
+    "methods-09-00.json"
+  ],
+  "builddialog": [
+    "methods-09-06.json"
+  ],
+  "builddiganswer": [
+    "methods-09-06.json"
+  ],
+  "builddirectory": [
+    "methods-09-00.json"
+  ],
+  "builddisplacement": [
+    "methods-09-02.json"
+  ],
+  "builddouble": [
+    "methods-09-02.json"
+  ],
+  "builddreamstate": [
+    "methods-09-02.json"
+  ],
+  "builddroptable": [
+    "methods-09-02.json"
+  ],
+  "buildeffectsduration": [
+    "methods-09-02.json"
+  ],
+  "buildelementchanged": [
+    "methods-09-04.json"
+  ],
+  "buildemote": [
+    "methods-09-00.json"
+  ],
+  "buildend": [
+    "methods-09-04.json"
+  ],
+  "buildequipmentchanged": [
+    "methods-09-06.json"
+  ],
+  "builderror": [
+    "methods-09-06.json"
+  ],
+  "buildexperiencegained": [
+    "methods-07-02.json"
+  ],
+  "buildextracted": [
+    "methods-09-00.json"
+  ],
+  "buildextractionfailed": [
+    "methods-09-00.json"
+  ],
+  "buildfeepaid": [
+    "methods-09-00.json"
+  ],
+  "buildfeeunpaid": [
+    "methods-09-00.json"
+  ],
+  "buildfightadded": [
+    "methods-09-06.json"
+  ],
+  "buildfighter": [
+    "methods-07-11.json"
+  ],
+  "buildfighteradded": [
+    "methods-09-06.json"
+  ],
+  "buildfighterremoved": [
+    "methods-09-06.json"
+  ],
+  "buildfightersheet": [
+    "methods-09-02.json"
+  ],
+  "buildfightremoved": [
+    "methods-09-06.json"
+  ],
+  "buildfightresult": [
+    "methods-09-05.json",
+    "methods-09-06.json"
+  ],
+  "buildfightresults": [
+    "methods-09-02.json"
+  ],
+  "buildfights": [
+    "methods-09-06.json"
+  ],
+  "buildfightstatistics": [
+    "methods-09-02.json"
+  ],
+  "buildfinished": [
+    "methods-09-06.json"
+  ],
+  "buildfinishresult": [
+    "methods-09-04.json"
+  ],
+  "buildgamenodepacket": [
+    "methods-09-05.json"
+  ],
+  "buildgaugedisabled": [
+    "methods-09-00.json"
+  ],
+  "buildgaugeenabled": [
+    "methods-09-00.json"
+  ],
+  "buildgaugesfilled": [
+    "methods-09-00.json"
+  ],
+  "buildgaugessimulated": [
+    "methods-09-00.json"
+  ],
+  "buildglyph": [
+    "methods-09-02.json"
+  ],
+  "buildglyphgone": [
+    "methods-09-02.json"
+  ],
+  "buildglyphtriggered": [
+    "methods-09-02.json"
+  ],
+  "buildgone": [
+    "methods-09-05.json"
+  ],
+  "buildguildchestopened": [
+    "methods-09-06.json"
+  ],
+  "buildguildchestviewer": [
+    "methods-09-06.json"
+  ],
+  "buildguildchestviewers": [
+    "methods-09-06.json"
+  ],
+  "buildguildraidshow": [
+    "methods-09-03.json"
+  ],
+  "buildhavenbagopened": [
+    "methods-09-06.json"
+  ],
+  "buildheal": [
+    "methods-09-02.json"
+  ],
+  "buildhousechestopened": [
+    "methods-09-06.json"
+  ],
+  "buildhunt": [
+    "methods-09-06.json"
+  ],
+  "buildillusion": [
+    "methods-09-02.json"
+  ],
+  "buildillusiongone": [
+    "methods-09-02.json"
+  ],
+  "buildimpossible": [
+    "methods-09-06.json"
+  ],
+  "buildinfo": [
+    "methods-09-04.json"
+  ],
+  "buildinfomessage": [
+    "methods-09-01.json"
+  ],
+  "buildinformation": [
+    "methods-09-00.json"
+  ],
+  "buildinvisibledetected": [
+    "methods-09-02.json"
+  ],
+  "buildinvitation": [
+    "methods-09-04.json"
+  ],
+  "buildinvitationanswerresult": [
+    "methods-09-04.json"
+  ],
+  "buildinvitationforinvited": [
+    "methods-09-00.json"
+  ],
+  "buildinvitationforinviter": [
+    "methods-09-00.json"
+  ],
+  "buildinvited": [
+    "methods-09-00.json"
+  ],
+  "builditemarrived": [
+    "methods-09-01.json"
+  ],
+  "builditemgone": [
+    "methods-09-01.json"
+  ],
+  "builditemquantity": [
+    "methods-09-01.json"
+  ],
+  "builditemsarrived": [
+    "methods-09-06.json"
+  ],
+  "buildjoblevelup": [
+    "methods-09-06.json"
+  ],
+  "buildjoined": [
+    "methods-09-00.json"
+  ],
+  "buildjoomovementpacket": [
+    "methods-06-05.json"
+  ],
+  "buildjvmpacket": [
+    "methods-06-05.json"
+  ],
+  "buildkamas": [
+    "methods-09-01.json",
+    "methods-09-06.json"
+  ],
+  "buildkkupacket": [
+    "methods-06-07.json"
+  ],
+  "buildladderrewardsobtained": [
+    "methods-09-04.json"
+  ],
+  "buildlaid": [
+    "methods-09-06.json"
+  ],
+  "buildlifesheet": [
+    "methods-09-02.json"
+  ],
+  "buildlifestate": [
+    "methods-09-04.json"
+  ],
+  "buildlist": [
+    "methods-09-00.json"
+  ],
+  "buildlisted": [
+    "methods-09-05.json"
+  ],
+  "buildlisting": [
+    "methods-06-00.json"
+  ],
+  "buildlook": [
+    "methods-07-02.json"
+  ],
+  "buildlookchanged": [
+    "methods-09-02.json"
+  ],
+  "buildlooks": [
+    "methods-06-07.json"
+  ],
+  "buildlost": [
+    "methods-09-00.json"
+  ],
+  "buildluqpacket": [
+    "methods-06-07.json"
+  ],
+  "buildmatingpreview": [
+    "methods-09-00.json"
+  ],
+  "buildmatingpreviewfailed": [
+    "methods-09-00.json"
+  ],
+  "buildmembergone": [
+    "methods-09-00.json"
+  ],
+  "buildmembership": [
+    "methods-09-00.json"
+  ],
+  "buildmemberupdate": [
+    "methods-09-00.json"
+  ],
+  "buildmetrics": [
+    "methods-12-00.json"
+  ],
+  "buildmodificationresult": [
+    "methods-09-00.json"
+  ],
+  "buildmodificationstarted": [
+    "methods-09-00.json",
+    "methods-09-06.json"
+  ],
+  "buildmodified": [
+    "methods-09-06.json"
+  ],
+  "buildmonsterfighter": [
+    "methods-06-03.json"
+  ],
+  "buildmountlook": [
+    "methods-07-02.json"
+  ],
+  "buildnewwave": [
+    "methods-09-02.json"
+  ],
+  "buildnotice": [
+    "methods-09-01.json"
+  ],
+  "buildnoticerefused": [
+    "methods-09-00.json"
+  ],
+  "buildnpcdialog": [
+    "methods-09-01.json"
+  ],
+  "buildofferadded": [
+    "methods-09-05.json"
+  ],
+  "buildoffered": [
+    "methods-09-06.json"
+  ],
+  "buildofferremoved": [
+    "methods-09-05.json"
+  ],
+  "buildofferupdated": [
+    "methods-09-05.json"
+  ],
+  "buildopened": [
+    "methods-06-08.json",
+    "methods-09-00.json",
+    "methods-09-06.json"
+  ],
+  "buildosavora": [
+    "methods-12-00.json"
+  ],
+  "buildotherjob": [
+    "methods-09-06.json"
+  ],
+  "buildpaddock": [
+    "methods-09-00.json"
+  ],
+  "buildpaddockupdate": [
+    "methods-09-00.json"
+  ],
+  "buildparticipantstatus": [
+    "methods-09-03.json"
+  ],
+  "buildpayment": [
+    "methods-09-06.json"
+  ],
+  "buildpaymentinfo": [
+    "methods-09-06.json"
+  ],
+  "buildpaymentline": [
+    "methods-09-06.json"
+  ],
+  "buildpendingrewards": [
+    "methods-09-04.json"
+  ],
+  "buildphase": [
+    "methods-09-06.json"
+  ],
+  "buildplay": [
+    "methods-07-09.json"
+  ],
+  "buildplayerfighter": [
+    "methods-06-03.json"
+  ],
+  "buildplayerraids": [
+    "methods-09-04.json"
+  ],
+  "buildpods": [
+    "methods-09-01.json"
+  ],
+  "buildpointsdodged": [
+    "methods-09-02.json"
+  ],
+  "buildpointsgiven": [
+    "methods-09-02.json"
+  ],
+  "buildpointslost": [
+    "methods-09-02.json"
+  ],
+  "buildportal": [
+    "methods-09-02.json"
+  ],
+  "buildportalstate": [
+    "methods-09-02.json"
+  ],
+  "buildpot": [
+    "methods-06-08.json"
+  ],
+  "buildpresets": [
+    "methods-09-06.json"
+  ],
+  "buildpresetspells": [
+    "methods-09-06.json"
+  ],
+  "buildpricehistory": [
+    "methods-06-07.json"
+  ],
+  "buildpurchased": [
+    "methods-09-03.json"
+  ],
+  "buildpurchasenotice": [
+    "methods-09-05.json"
+  ],
+  "buildpurchaseresult": [
+    "methods-09-03.json"
+  ],
+  "buildpushdamage": [
+    "methods-09-02.json"
+  ],
+  "buildputonsale": [
+    "methods-09-04.json"
+  ],
+  "buildquantity": [
+    "methods-09-06.json"
+  ],
+  "buildraidladder": [
+    "methods-09-04.json"
+  ],
+  "buildraidupdated": [
+    "methods-09-03.json"
+  ],
+  "buildrandomgroup": [
+    "methods-07-13.json"
+  ],
+  "buildready": [
+    "methods-09-06.json"
+  ],
+  "buildrecruitmentcard": [
+    "methods-09-00.json"
+  ],
+  "buildregenerationstarted": [
+    "methods-09-01.json"
+  ],
+  "buildremoved": [
+    "methods-09-06.json"
+  ],
+  "buildremovedby": [
+    "methods-09-06.json"
+  ],
+  "buildrenamed": [
+    "methods-09-00.json"
+  ],
+  "buildrestartresult": [
+    "methods-09-04.json"
+  ],
+  "buildresult": [
+    "methods-09-02.json",
+    "methods-09-04.json"
+  ],
+  "buildreward": [
+    "methods-09-02.json"
+  ],
+  "buildrewarded": [
+    "methods-09-00.json"
+  ],
+  "buildrideresults": [
+    "methods-09-00.json"
+  ],
+  "buildridesadded": [
+    "methods-09-00.json"
+  ],
+  "buildroom": [
+    "methods-09-02.json"
+  ],
+  "buildround": [
+    "methods-09-02.json"
+  ],
+  "buildruneresult": [
+    "methods-09-06.json"
+  ],
+  "buildrunningcaptain": [
+    "methods-09-04.json"
+  ],
+  "buildrunningcaptainresult": [
+    "methods-09-04.json"
+  ],
+  "buildrunningfinished": [
+    "methods-09-04.json"
+  ],
+  "buildrunningleaveresult": [
+    "methods-09-04.json"
+  ],
+  "buildrunningparticipantstate": [
+    "methods-09-04.json"
+  ],
+  "buildrunningraid": [
+    "methods-09-04.json"
+  ],
+  "buildrunningrestarted": [
+    "methods-09-04.json"
+  ],
+  "buildsaleshistory": [
+    "methods-09-05.json"
+  ],
+  "buildsalewindow": [
+    "methods-09-04.json"
+  ],
+  "buildscriptmarker": [
+    "methods-09-02.json"
+  ],
+  "buildselleropened": [
+    "methods-09-05.json"
+  ],
+  "buildsellerremoved": [
+    "methods-09-05.json"
+  ],
+  "buildsellingupdate": [
+    "methods-09-04.json"
+  ],
+  "buildsequenceend": [
+    "methods-09-02.json"
+  ],
+  "buildsequencestart": [
+    "methods-09-02.json"
+  ],
+  "buildset": [
+    "methods-09-00.json"
+  ],
+  "buildsettings": [
+    "methods-06-00.json"
+  ],
+  "buildshowrunningraid": [
+    "methods-09-04.json"
+  ],
+  "buildsidebar": [
+    "methods-12-00.json"
+  ],
+  "buildspellbar": [
+    "methods-09-02.json"
+  ],
+  "buildspelleffectsremoved": [
+    "methods-09-02.json"
+  ],
+  "buildspellglyph": [
+    "methods-09-02.json"
+  ],
+  "buildspellmodifier": [
+    "methods-09-02.json"
+  ],
+  "buildspellmodifierdeclared": [
+    "methods-09-02.json"
+  ],
+  "buildspells": [
+    "methods-09-06.json"
+  ],
+  "buildstable": [
+    "methods-09-00.json"
+  ],
+  "buildstackgrew": [
+    "methods-09-06.json"
+  ],
+  "buildstackused": [
+    "methods-09-06.json"
+  ],
+  "buildstartanswerresult": [
+    "methods-09-03.json"
+  ],
+  "buildstartprompt": [
+    "methods-09-03.json"
+  ],
+  "buildstartrefused": [
+    "methods-09-03.json"
+  ],
+  "buildstartresponse": [
+    "methods-09-03.json"
+  ],
+  "buildstarttimedout": [
+    "methods-09-03.json"
+  ],
+  "buildstate": [
+    "methods-09-06.json"
+  ],
+  "buildsubareainformation": [
+    "methods-06-00.json"
+  ],
+  "buildsummon": [
+    "methods-09-02.json"
+  ],
+  "buildsummonspellbar": [
+    "methods-09-02.json"
+  ],
+  "buildsurrenderopen": [
+    "methods-09-02.json"
+  ],
+  "buildsurrenderoptions": [
+    "methods-09-02.json"
+  ],
+  "buildsurrenderresult": [
+    "methods-09-02.json"
+  ],
+  "buildsurrenderunlocked": [
+    "methods-09-02.json"
+  ],
+  "buildsurrendervote": [
+    "methods-09-02.json"
+  ],
+  "buildswap": [
+    "methods-09-02.json"
+  ],
+  "buildsystemmessage": [
+    "methods-09-01.json"
+  ],
+  "buildtackled": [
+    "methods-09-06.json"
+  ],
+  "buildteams": [
+    "methods-09-02.json"
+  ],
+  "buildteleport": [
+    "methods-09-02.json"
+  ],
+  "buildthrow": [
+    "methods-09-02.json"
+  ],
+  "buildtopbar": [
+    "methods-12-00.json"
+  ],
+  "buildtops": [
+    "methods-09-06.json"
+  ],
+  "buildtrap": [
+    "methods-09-02.json"
+  ],
+  "buildtriggerstaging": [
+    "methods-09-02.json"
+  ],
+  "buildturnend": [
+    "methods-09-02.json"
+  ],
+  "buildturnstart": [
+    "methods-09-02.json"
+  ],
+  "buildtypeitems": [
+    "methods-09-05.json"
+  ],
+  "buildunoffered": [
+    "methods-09-06.json"
+  ],
+  "buildupdate": [
+    "methods-06-01.json",
+    "methods-09-04.json"
+  ],
+  "buildvisibility": [
+    "methods-09-02.json"
+  ],
+  "buildweeklyreset": [
+    "methods-09-03.json"
+  ],
+  "buildweight": [
+    "methods-09-06.json"
+  ],
+  "buildwindowcontent": [
+    "methods-09-00.json"
+  ],
+  "buildyourturn": [
+    "methods-09-02.json"
+  ],
+  "builtinrequiredrole": [
+    "methods-06-02.json"
+  ],
+  "bulktransferasync": [
+    "methods-09-03.json"
+  ],
+  "bulletinmessage": [
+    "methods-06-06.json"
+  ],
+  "bump": [
+    "methods-07-11.json"
+  ],
+  "buscar": [
+    "methods-07-04.json"
+  ],
+  "buscarlaraizdelcodigo": [
+    "methods-05-00.json"
+  ],
+  "buscarmapas": [
+    "methods-09-02.json"
+  ],
+  "busy": [
+    "methods-04-01.json",
+    "methods-04-08.json",
+    "methods-06-09.json",
+    "methods-07-04.json"
+  ],
+  "button": [
+    "methods-12-00.json"
+  ],
+  "buy": [
+    "methods-07-01.json",
+    "methods-07-04.json",
+    "methods-07-12.json"
+  ],
+  "buyandpayformarket": [
+    "methods-07-12.json"
+  ],
+  "buyasync": [
+    "methods-04-00.json",
+    "methods-04-04.json",
+    "methods-04-05.json",
+    "methods-04-06.json",
+    "methods-04-07.json",
+    "methods-06-02.json",
+    "methods-06-07.json",
+    "methods-06-08.json",
+    "methods-07-09.json"
+  ],
+  "buybackof": [
+    "methods-07-14.json"
+  ],
+  "buyeachasync": [
+    "methods-00-00.json"
+  ],
+  "buyformarket": [
+    "methods-08-00.json"
+  ],
+  "buylisting": [
+    "methods-07-12.json"
+  ],
+  "buylotsasync": [
+    "methods-00-00.json"
+  ],
+  "buyoracle": [
+    "methods-07-09.json"
+  ],
+  "buyoracleasync": [
+    "methods-06-06.json"
+  ],
+  "buywithasync": [
+    "methods-04-07.json"
+  ],
+  "buywithtokens": [
+    "methods-07-03.json"
+  ]
+}

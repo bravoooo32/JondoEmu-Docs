@@ -1,0 +1,75 @@
+{
+  "hide": [
+    "methods-07-10.json"
+  ],
+  "hidecollectorasync": [
+    "methods-04-08.json"
+  ],
+  "hidenpcsasync": [
+    "methods-06-08.json"
+  ],
+  "hides": [
+    "methods-07-10.json"
+  ],
+  "hidesitssideonly": [
+    "methods-06-05.json"
+  ],
+  "higher": [
+    "methods-07-11.json"
+  ],
+  "highest": [
+    "methods-04-09.json",
+    "methods-07-16.json"
+  ],
+  "highestgeneration": [
+    "methods-07-12.json"
+  ],
+  "highestgrade": [
+    "methods-07-18.json"
+  ],
+  "highestleague": [
+    "methods-07-11.json"
+  ],
+  "highlevelchallengegroup": [
+    "methods-07-00.json"
+  ],
+  "hijoretenidoparaelnacido": [
+    "methods-06-04.json"
+  ],
+  "hints": [
+    "methods-07-14.json"
+  ],
+  "hire": [
+    "methods-04-03.json",
+    "methods-04-08.json"
+  ],
+  "hireasync": [
+    "methods-04-08.json"
+  ],
+  "hirecost": [
+    "methods-04-03.json"
+  ],
+  "hiredelay": [
+    "methods-04-03.json"
+  ],
+  "hisclientisthere": [
+    "methods-06-04.json"
+  ],
+  "hisclientleftasync": [
+    "methods-06-04.json"
+  ],
+  "history": [
+    "methods-07-01.json"
+  ],
+  "historyof": [
+    "methods-07-12.json"
+  ],
+  "hit": [
+    "methods-04-02.json",
+    "methods-06-02.json",
+    "methods-07-14.json"
+  ],
+  "hitsenemies": [
+    "methods-07-14.json"
+  ]
+}
