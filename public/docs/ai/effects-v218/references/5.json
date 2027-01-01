@@ -1,0 +1,384 @@
+{
+  "effectId": 5,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 149,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "5",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Apply(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2SpellLevel, int, bool, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>, Jondo.Unity.Server.Dofus2.Dofus2Mark?)",
+        "line": 102
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 827,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "5",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Push(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2EffectRow, int, int, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>)",
+        "line": 820
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightReactions.cs",
+      "line": 169,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "5",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Answer(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Fighter, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>)",
+        "line": 164
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 6644,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "5",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.ParseSpellCombatData(Microsoft.Data.Sqlite.SqliteDataReader)",
+        "line": 6564
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 6646,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "5",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.ParseSpellCombatData(Microsoft.Data.Sqlite.SqliteDataReader)",
+        "line": 6564
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1008,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Empujar",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.CollisionOf(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.Server.Managers.SpellEffect, int, Jondo.Unity.World.Maps.Zone.PushResult, int)",
+        "line": 974
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 3793,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.Push",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4635,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.Push",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7097,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Empujar",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Network/ControlApiCross.cs",
+      "line": 35,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.Push",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.DisplacementOf(Jondo.Unity.World.Fights.Fighter, int)",
+        "line": 26
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Network/ControlApiTest.cs",
+      "line": 826,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.Push",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.TestStage(string)",
+        "line": 742
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/CrucibleBlowsTests.cs",
+      "line": 25,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "5",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EffectSupportTests.cs",
+      "line": 51,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.Push",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EffectSupportTests.The_effects_with_code_are_reported_as_such(int)",
+        "line": 50
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ForgelanceTests.cs",
+      "line": 319,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "5",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ForgelanceTests.An_area_kill_does_not_drop_the_surviving_targets_effects()",
+        "line": 308
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/GolosotronPushTests.cs",
+      "line": 32,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "5",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HarnessStageAndVerdictTests.cs",
+      "line": 150,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "5",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HarnessStageAndVerdictTests.Room_behind_for_a_push_still_comes_before_the_belaura()",
+        "line": 145
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/KlimRoomsTests.cs",
+      "line": 162,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "5",
+      "method": {
+        "name": "Push()",
+        "line": 161
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/KrobeSelfKillTests.cs",
+      "line": 194,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "5",
+      "method": {
+        "name": "Play(int)",
+        "line": 188
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/KwapousseeTests.cs",
+      "line": 74,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "5",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.KwapousseeTests.PushAsync(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter)",
+        "line": 72
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MonsterEffectsTests.cs",
+      "line": 203,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "5",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MonsterEffectsTests.The_forced_push_moves_the_unmovable()",
+        "line": 194
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ObsidiantreObligationTests.cs",
+      "line": 80,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "5",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ObsidiantreObligationTests.PushAsync(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter)",
+        "line": 78
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/PushCrashSideTests.cs",
+      "line": 46,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectSupport.Push",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.PushCrashSideTests.CrashTaken(int, int)",
+        "line": 31
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/PushCrashSideTests.cs",
+      "line": 46,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.Push",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.PushCrashSideTests.CrashTaken(int, int)",
+        "line": 31
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/PushCrashTests.cs",
+      "line": 36,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "5",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.PushCrashTests.Push(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int)",
+        "line": 34
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SuperGuinoTests.cs",
+      "line": 93,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "5",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SuperGuinoTests.Pushed_he_heals_whoever_hits_him()",
+        "line": 89
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SuperGuinoTests.cs",
+      "line": 140,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "5",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SuperGuinoTests.Every_push_of_the_fight_sets_off_his_heal_on_the_attacker()",
+        "line": 136
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/WabbitSpellsTests.cs",
+      "line": 106,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.Push",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.WabbitSpellsTests.A_push_on_the_wobot_still_burns_the_pusher()",
+        "line": 92
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/WabbitSpellsTests.cs",
+      "line": 106,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.Push",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.WabbitSpellsTests.A_push_on_the_wobot_still_burns_the_pusher()",
+        "line": 92
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/XliiMovedStateTests.cs",
+      "line": 35,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "5",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.XliiMovedStateTests.Pushed_late_in_the_fight_he_is_in_state_237()",
+        "line": 31
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ZuhulPrisonTests.cs",
+      "line": 243,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "5",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ZuhulPrisonTests.A_push_stops_at_the_prison_s_border()",
+        "line": 231
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ZuhulPrisonTests.cs",
+      "line": 277,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "5",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ZuhulPrisonTests.Nobody_is_walked_or_pushed_onto_zuhul_s_body()",
+        "line": 255
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ZurcarakTests.cs",
+      "line": 117,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "5",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ZurcarakTests.A_weapon_s_side_lines_land_with_no_spell()",
+        "line": 109
+      }
+    }
+  ]
+}

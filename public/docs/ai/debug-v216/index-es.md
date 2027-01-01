@@ -1,5 +1,7 @@
 # JondoEmu V216 — ES
 
+[Effects V218](../effects-v218/index-es.md) · [Crear un hechizo / mod](../effects-v218/mod-es.md)
+
 [SQL / SQLite V217](../sql-v217/index-es.md) — abre una sola ficha si intervienen datos.
 
 Empieza aquí; selecciona una ficha que coincida con el síntoma. Si es ambiguo, pide solo evidencia que falte.

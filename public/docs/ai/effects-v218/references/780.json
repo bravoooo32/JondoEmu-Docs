@@ -1,0 +1,30 @@
+{
+  "effectId": 780,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13659,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "780",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.RevivesOrOnlyPulls(int, int)",
+        "line": 13656
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MonsterReviveAndPullTests.cs",
+      "line": 75,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "780",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MonsterReviveAndPullTests.A_monster_brings_back_its_fallen_ally()",
+        "line": 71
+      }
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "effectId": 950,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 71,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 13591,
+    "criticalRows": 1164,
+    "distinctSpellIds": 3750,
+    "distinctLevelIds": 6283,
+    "sampleSpellIds": [
+      307,
+      353,
+      413,
+      506,
+      552,
+      556,
+      573,
+      578
+    ],
+    "allSpellIds": "../spell-ids/950.json"
+  },
+  "symbols": [
+    {
+      "name": "PonerEstado",
+      "expr": "EffectSupport.AddState",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2368,
+      "id": 950
+    },
+    {
+      "name": "AddState",
+      "expr": "950",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 288,
+      "id": 950
+    }
+  ],
+  "keywords": {
+    "fr": [
+      "état",
+      "ajouter état",
+      "retirer état",
+      "désactiver état"
+    ],
+    "en": [
+      "state",
+      "add state",
+      "remove state"
+    ],
+    "es": [
+      "estado",
+      "añadir estado",
+      "quitar estado"
+    ]
+  },
+  "referenceCount": 121,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 775,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "PonerEstado",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.StatesOfItsOwnRows(int, int)",
+        "line": 771
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 783,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "PonerEstado",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.StatesOfItsOwnRows(int, int)",
+        "line": 771
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1919,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.AddState",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.IsForcedMoveOf(Jondo.Unity.Server.Managers.SpellEffect, Jondo.Unity.World.Fights.Fighter)",
+        "line": 1912
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2301,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "PonerEstado",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.DestinoPorGlifoDeDireccion(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.Server.Managers.SpellEffect)",
+        "line": 2292
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 7014,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.AddState",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.GiveStateAsync(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int)",
+        "line": 7010
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 8030,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.AddState",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.ResucitarAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, int, int, int, Jondo.Unity.Server.Managers.SpellEffect, bool, Jondo.Unity.World.Fights.Fighter, bool)",
+        "line": 7963
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 14346,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.AddState",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.ShieldArrivalsAsync(Jondo.Unity.World.Fights.FightInstance, int)",
+        "line": 14333
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Network/ControlApiScenarios.cs",
+      "line": 199,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.AddState",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.GiveState(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int)",
+        "line": 195
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossCellEffectsTests.cs",
+      "line": 410,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.AddState",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BossCellEffectsTests.Joris_s_precision_frees_the_one_zuhul_shut_in()",
+        "line": 407
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossCellEffectsTests.cs",
+      "line": 613,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "950",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BossCellEffectsTests.A_percentage_of_all_damage_multiplies_the_blow()",
+        "line": 600
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/CarryAndThrowTests.cs",
+      "line": 181,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.AddState",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.CarryAndThrowTests.Board.NewsAsync()",
+        "line": 168
+      }
+    }
+  ],
+  "fullReferences": "../references/950.json",
+  "verifiedNotes": []
+}

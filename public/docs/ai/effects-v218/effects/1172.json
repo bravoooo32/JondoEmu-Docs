@@ -1,0 +1,55 @@
+{
+  "effectId": 1172,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 107,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Characteristic",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 125,
+    "criticalRows": 20,
+    "distinctSpellIds": 92,
+    "distinctLevelIds": 110,
+    "sampleSpellIds": [
+      4676,
+      5099,
+      5454,
+      5455,
+      6152,
+      6304,
+      6377,
+      6423
+    ],
+    "allSpellIds": "../spell-ids/1172.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 1,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/MalteregoDeathTests.cs",
+      "line": 72,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1172",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MalteregoDeathTests.The_summoner_pays_when_its_copy_falls_rounds_after_the_summoning()",
+        "line": 57
+      }
+    }
+  ],
+  "fullReferences": "../references/1172.json",
+  "verifiedNotes": []
+}

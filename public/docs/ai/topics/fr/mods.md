@@ -1,5 +1,7 @@
 # Extensions et mods serveur
 
+[Effects V218](../../effects-v218/index-fr.md) · [Créer un sort / mod](../../effects-v218/mod-fr.md)
+
 Contrat public, packaging et cycle de vie des extensions.
 
 Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5

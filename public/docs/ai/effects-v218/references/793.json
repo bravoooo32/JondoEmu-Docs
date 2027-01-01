@@ -1,0 +1,114 @@
+{
+  "effectId": 793,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1470,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "793",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.IsAnAlternatingHook(Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect)",
+        "line": 1468
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1473,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "793",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.IsAnAlternatingHook(Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect)",
+        "line": 1468
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 3734,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "CastsOnTheTurnOnce",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossMechanicsTests.cs",
+      "line": 153,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "793",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BossMechanicsTests.A_delay_cast_before_the_first_turn_counts_from_round_one()",
+        "line": 149
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/CountHarebourgClockworkTests.cs",
+      "line": 36,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "793",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.CountHarebourgClockworkTests.A_blow_from_afar_after_3628_takes_life_from_those_far_away()",
+        "line": 33
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/CountHarebourgClockworkTests.cs",
+      "line": 61,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "793",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.CountHarebourgClockworkTests.A_melee_blow_on_3415_hands_its_damage_on()",
+        "line": 58
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/KorriandreGlyphTests.cs",
+      "line": 24,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "793",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.KorriandreGlyphTests.A_sporakne_ending_its_turn_on_the_glyph_lifts_his_invulnerability()",
+        "line": 21
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ToxoliatBravuraTests.cs",
+      "line": 45,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "793",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ToxoliatBravuraTests.The_player_lays_the_glyph_at_his_own_turn_start_and_survives_it()",
+        "line": 42
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ToxoliatBravuraTests.cs",
+      "line": 68,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "793",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ToxoliatBravuraTests.Ending_the_turn_inside_his_own_glyph_kills_him()",
+        "line": 65
+      }
+    }
+  ]
+}

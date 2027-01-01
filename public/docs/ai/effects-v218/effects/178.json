@@ -1,0 +1,42 @@
+{
+  "effectId": 178,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 49,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Characteristic",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 65,
+    "criticalRows": 28,
+    "distinctSpellIds": 28,
+    "distinctLevelIds": 52,
+    "sampleSpellIds": [
+      582,
+      1060,
+      1385,
+      2083,
+      2239,
+      2548,
+      2670,
+      2947
+    ],
+    "allSpellIds": "../spell-ids/178.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 0,
+  "sampleReferences": [],
+  "fullReferences": "../references/178.json",
+  "verifiedNotes": []
+}

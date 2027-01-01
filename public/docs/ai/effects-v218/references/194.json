@@ -1,0 +1,18 @@
+{
+  "effectId": 194,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Managers/OsatopiaSeason.cs",
+      "line": 466,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "194",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.OsatopiaSeason.ScheduledReward(string, string, System.Func<int, Jondo.Unity.Server.Managers.AlterationCatalogue.Definition?>)",
+        "line": 438
+      }
+    }
+  ]
+}

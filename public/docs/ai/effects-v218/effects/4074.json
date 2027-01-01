@@ -1,0 +1,83 @@
+{
+  "effectId": 4074,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": null,
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 0,
+    "criticalRows": 0,
+    "distinctSpellIds": 0,
+    "distinctLevelIds": 0,
+    "sampleSpellIds": [],
+    "allSpellIds": "../spell-ids/4074.json"
+  },
+  "symbols": [
+    {
+      "name": "PreviewMark",
+      "expr": "4074",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 175,
+      "id": 4074
+    }
+  ],
+  "keywords": {
+    "fr": [
+      "glyphe",
+      "marque au sol"
+    ],
+    "en": [
+      "glyph",
+      "ground mark"
+    ],
+    "es": [
+      "glifo",
+      "marca"
+    ]
+  },
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6252,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.PreviewMark",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossCellEffectsTests.cs",
+      "line": 194,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.PreviewMark",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BossCellEffectsTests.A_preview_mark_shows_and_the_named_dispel_takes_it()",
+        "line": 191
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossCellEffectsTests.cs",
+      "line": 202,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.PreviewMark",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BossCellEffectsTests.A_preview_mark_shows_and_the_named_dispel_takes_it()",
+        "line": 191
+      }
+    }
+  ],
+  "fullReferences": "../references/4074.json",
+  "verifiedNotes": []
+}

@@ -1,0 +1,75 @@
+{
+  "effectId": 1036,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 43,
+    "criticalRows": 1,
+    "distinctSpellIds": 21,
+    "distinctLevelIds": 23,
+    "sampleSpellIds": [
+      4809,
+      12196,
+      12940,
+      12974,
+      13963,
+      14357,
+      15341,
+      16749
+    ],
+    "allSpellIds": "../spell-ids/1036.json"
+  },
+  "symbols": [
+    {
+      "name": "RecargaMenos",
+      "expr": "1036",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1660,
+      "id": 1036
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 2,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6116,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "RecargaMenos",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6121,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "RecargaMenos",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    }
+  ],
+  "fullReferences": "../references/1036.json",
+  "verifiedNotes": []
+}

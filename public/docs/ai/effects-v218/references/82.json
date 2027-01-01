@@ -1,0 +1,54 @@
+{
+  "effectId": 82,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/AdventureScalingTests.cs",
+      "line": 233,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.RetiraPA",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.AdventureScalingTests.The_Source_s_adventure_fights_follow_the_strongest_character()",
+        "line": 212
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/AdventureScalingTests.cs",
+      "line": 388,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.RetiraPA",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.AdventureScalingTests.Sheet(Jondo.Unity.World.Fights.Fighter)",
+        "line": 385
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/PointRemovalTests.cs",
+      "line": 27,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.RetiraPA",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.PointRemovalTests.Person(long, int, int, int)",
+        "line": 23
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonSheetTests.cs",
+      "line": 65,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.RetiraPA",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonSheetTests.A_summon_escapes_tackles_and_dodges_by_its_agility_and_its_wisdom()",
+        "line": 57
+      }
+    }
+  ]
+}

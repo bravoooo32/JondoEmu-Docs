@@ -1,0 +1,67 @@
+{
+  "effectId": 186,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 25,
+    "category": 0,
+    "elementId": 5
+  },
+  "reportedSupport": "Characteristic",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 382,
+    "criticalRows": 188,
+    "distinctSpellIds": 203,
+    "distinctLevelIds": 365,
+    "sampleSpellIds": [
+      231,
+      338,
+      620,
+      739,
+      755,
+      826,
+      897,
+      943
+    ],
+    "allSpellIds": "../spell-ids/186.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 2,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/WaWabbitCastleTests.cs",
+      "line": 138,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "186",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.WaWabbitCastleTests.The_harness_calls_the_other_variant_of_338_conditional()",
+        "line": 125
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YopukaTests.cs",
+      "line": 77,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "186",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YopukaTests.The_sheets_copies_are_not_read()",
+        "line": 69
+      }
+    }
+  ],
+  "fullReferences": "../references/186.json",
+  "verifiedNotes": []
+}

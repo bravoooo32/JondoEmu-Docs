@@ -1,0 +1,151 @@
+{
+  "effectId": 6,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 2,
+    "elementId": -1
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 1101,
+    "criticalRows": 485,
+    "distinctSpellIds": 622,
+    "distinctLevelIds": 949,
+    "sampleSpellIds": [
+      288,
+      344,
+      528,
+      597,
+      606,
+      670,
+      774,
+      805
+    ],
+    "allSpellIds": "../spell-ids/6.json"
+  },
+  "symbols": [
+    {
+      "name": "Tirar",
+      "expr": "EffectSupport.Pull",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2363,
+      "id": 6
+    },
+    {
+      "name": "Pull",
+      "expr": "6",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 54,
+      "id": 6
+    }
+  ],
+  "keywords": {
+    "fr": [
+      "attirer",
+      "traction"
+    ],
+    "en": [
+      "pull",
+      "attract"
+    ],
+    "es": [
+      "atraer",
+      "tirar"
+    ]
+  },
+  "referenceCount": 23,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1165,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Tirar",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.PastThePortal(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.Server.Managers.Outcome)",
+        "line": 1145
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 3793,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.Pull",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4635,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.Pull",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4650,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.Pull",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EffectSupportTests.cs",
+      "line": 55,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.Pull",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EffectSupportTests.The_effects_with_code_are_reported_as_such(int)",
+        "line": 50
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MonsterCastVerdictTests.cs",
+      "line": 86,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.Pull",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MonsterCastVerdictTests.A_pull_whose_one_foe_stands_against_the_middle_is_blocked()",
+        "line": 74
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MonsterCastVerdictTests.cs",
+      "line": 107,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.Pull",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MonsterCastVerdictTests.A_pull_in_sight_only_does_not_count_a_foe_hidden_from_its_middle()",
+        "line": 95
+      }
+    }
+  ],
+  "fullReferences": "../references/6.json",
+  "verifiedNotes": []
+}

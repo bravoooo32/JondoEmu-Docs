@@ -1,0 +1,118 @@
+{
+  "effectId": 1041,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 2,
+    "elementId": -1
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 145,
+    "criticalRows": 75,
+    "distinctSpellIds": 78,
+    "distinctLevelIds": 137,
+    "sampleSpellIds": [
+      2904,
+      3064,
+      4034,
+      4217,
+      4449,
+      4720,
+      4875,
+      6337
+    ],
+    "allSpellIds": "../spell-ids/1041.json"
+  },
+  "symbols": [
+    {
+      "name": "Retroceder",
+      "expr": "EffectSupport.StepBack",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2366,
+      "id": 1041
+    },
+    {
+      "name": "StepBack",
+      "expr": "1041",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 282,
+      "id": 1041
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 6,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4609,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Retroceder",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7099,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Retroceder",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7123,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Retroceder",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 10585,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.StepBack",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.AplicarEfectosSinMuertesAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, bool, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool, bool, System.Collections.Generic.List<Jondo.Unity.Server.Managers.Outcome>)",
+        "line": 9446
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EffectSupportTests.cs",
+      "line": 56,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.StepBack",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EffectSupportTests.The_effects_with_code_are_reported_as_such(int)",
+        "line": 50
+      }
+    }
+  ],
+  "fullReferences": "../references/1041.json",
+  "verifiedNotes": []
+}

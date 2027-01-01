@@ -1,0 +1,99 @@
+{
+  "effectId": 51,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 30,
+    "criticalRows": 13,
+    "distinctSpellIds": 14,
+    "distinctLevelIds": 30,
+    "sampleSpellIds": [
+      3149,
+      12779,
+      12787,
+      12788,
+      12793,
+      12808,
+      12810,
+      12811
+    ],
+    "allSpellIds": "../spell-ids/51.json"
+  },
+  "symbols": [
+    {
+      "name": "Throw",
+      "expr": "51",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 81,
+      "id": 51
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4233,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.Throw",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6759,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.Throw",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 8363,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.Throw",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.TeleportsBeforeTheBlows(int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>)",
+        "line": 8352
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/MonsterTactics.cs",
+      "line": 1889,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.Throw",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MonsterTactics.AimsByRows(Jondo.Unity.Server.Managers.MonsterTactics.Board, Jondo.Unity.Server.Managers.MonsterTactics.Spell, Jondo.Unity.World.Fights.Fighter, int, System.Collections.Generic.List<Jondo.Unity.World.Fights.Fighter>, Jondo.Unity.Server.Managers.MonsterTactics.AimCache?)",
+        "line": 1839
+      }
+    }
+  ],
+  "fullReferences": "../references/51.json",
+  "verifiedNotes": []
+}

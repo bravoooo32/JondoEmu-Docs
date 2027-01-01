@@ -1,0 +1,142 @@
+{
+  "effectId": 1020,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 484,
+    "criticalRows": 118,
+    "distinctSpellIds": 234,
+    "distinctLevelIds": 368,
+    "sampleSpellIds": [
+      216,
+      2237,
+      3780,
+      4495,
+      8393,
+      10164,
+      10795,
+      10812
+    ],
+    "allSpellIds": "../spell-ids/1020.json"
+  },
+  "symbols": [
+    {
+      "name": "EscudoPorNivel",
+      "expr": "1020",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2008,
+      "id": 1020
+    },
+    {
+      "name": "ShieldPerLevel",
+      "expr": "EscudoPorNivel",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2012,
+      "id": 1020
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 10,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6934,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EscudoPorNivel",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6950,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EscudoPorNivel",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13841,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Managers.EffectEngine.ShieldPerLevel",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.HealsWithMoreThanItsHeal(int, int)",
+        "line": 13836
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Network/ControlApiTest.cs",
+      "line": 1592,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1020",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.VerifyEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, int, System.Collections.Generic.Dictionary<long, (int CurrentHP, int CurrentAP, int CurrentMP, int CellId, int Count, bool IsAlive)>, System.Collections.Generic.Dictionary<long, System.Collections.Generic.HashSet<int>>, System.Collections.Generic.List<(Jondo.Unity.World.Fights.Fighter Who, Jondo.Unity.World.Fights.Buff Row)>, System.Collections.Generic.List<Jondo.Unity.World.Fights.Glifo>, System.Func<Jondo.Unity.World.Fights.Fighter, string>, string?, System.Collections.Generic.IReadOnlyList<string>?, int, Jondo.Unity.World.Fights.HalosFound?)",
+        "line": 1556
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ClassTriggerTests.cs",
+      "line": 75,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "1020",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ClassTriggerTests.A_shield_sets_off_CS_on_the_one_who_puts_it()",
+        "line": 66
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ShieldTests.cs",
+      "line": 83,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1020",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ShieldTests.Every_catalogue_shield_row_works_at_every_spell_grade()",
+        "line": 64
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ShieldTests.cs",
+      "line": 109,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1020",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ShieldTests.Every_catalogue_shield_row_works_at_every_spell_grade()",
+        "line": 64
+      }
+    }
+  ],
+  "fullReferences": "../references/1020.json",
+  "verifiedNotes": []
+}

@@ -1,0 +1,89 @@
+{
+  "effectId": 98,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 2,
+    "elementId": 4
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 2634,
+    "criticalRows": 1740,
+    "distinctSpellIds": 1381,
+    "distinctLevelIds": 2304,
+    "sampleSpellIds": [
+      201,
+      205,
+      208,
+      259,
+      262,
+      263,
+      312,
+      317
+    ],
+    "allSpellIds": "../spell-ids/98.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [
+      "dégâts",
+      "dommages",
+      "vol de vie"
+    ],
+    "en": [
+      "damage",
+      "life steal"
+    ],
+    "es": [
+      "daño",
+      "robo de vida"
+    ]
+  },
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/ClassEffectTests.cs",
+      "line": 140,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "98",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ClassEffectTests.Cenit_scales_with_the_MP_left()",
+        "line": 127
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/FlechaDolorosaTests.cs",
+      "line": 56,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "98",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.FlechaDolorosaTests.Four_painful_arrows_answer_one_air_blow_once_each()",
+        "line": 39
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ToxinaGangTests.cs",
+      "line": 171,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "98",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ToxinaGangTests.The_potion_keeps_her_poison_off(bool)",
+        "line": 145
+      }
+    }
+  ],
+  "fullReferences": "../references/98.json",
+  "verifiedNotes": []
+}

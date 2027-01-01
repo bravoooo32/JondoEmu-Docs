@@ -1,0 +1,79 @@
+{
+  "effectId": 169,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 23,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Characteristic",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 465,
+    "criticalRows": 92,
+    "distinctSpellIds": 326,
+    "distinctLevelIds": 441,
+    "sampleSpellIds": [
+      500,
+      616,
+      630,
+      671,
+      721,
+      743,
+      772,
+      838
+    ],
+    "allSpellIds": "../spell-ids/169.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 12,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/ChienchienSkirmishTests.cs",
+      "line": 21,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "169",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ChienchienSkirmishTests.Next_to_an_enemy_the_chienchien_casts_escaramuza()",
+        "line": 18
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/JondoBotTacticsTests.cs",
+      "line": 187,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "169",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.JondoBotTacticsTests.Taking_points_takes_only_the_ones_he_has()",
+        "line": 183
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/JondoBotTacticsTests.cs",
+      "line": 188,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "169",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.JondoBotTacticsTests.Taking_points_takes_only_the_ones_he_has()",
+        "line": 183
+      }
+    }
+  ],
+  "fullReferences": "../references/169.json",
+  "verifiedNotes": []
+}

@@ -1,0 +1,114 @@
+{
+  "effectId": 765,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 436,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "765",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Hit(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Fighter, int, int, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>)",
+        "line": 434
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/KanniboulSneezeTests.cs",
+      "line": 47,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.InterceptaLosDanos",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.KanniboulSneezeTests.The_one_sneezed_on_takes_his_own_blows_on_it()",
+        "line": 27
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/KanniboulSneezeTests.cs",
+      "line": 47,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.InterceptaLosDanos",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.KanniboulSneezeTests.The_one_sneezed_on_takes_his_own_blows_on_it()",
+        "line": 27
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/LinkedDamageTests.cs",
+      "line": 65,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.InterceptaLosDanos",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.LinkedDamageTests.Sacrificio_puts_its_row_on_the_allies_around()",
+        "line": 54
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/LinkedDamageTests.cs",
+      "line": 65,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.InterceptaLosDanos",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.LinkedDamageTests.Sacrificio_puts_its_row_on_the_allies_around()",
+        "line": 54
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/LinkedDamageTests.cs",
+      "line": 70,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.InterceptaLosDanos",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.LinkedDamageTests.Sacrificio_puts_its_row_on_the_allies_around()",
+        "line": 54
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/LinkedDamageTests.cs",
+      "line": 70,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.InterceptaLosDanos",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.LinkedDamageTests.Sacrificio_puts_its_row_on_the_allies_around()",
+        "line": 54
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/LinkedDamageTests.cs",
+      "line": 86,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.InterceptaLosDanos",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.LinkedDamageTests.The_interceptor_takes_the_blow()",
+        "line": 77
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/LinkedDamageTests.cs",
+      "line": 110,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.InterceptaLosDanos",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.LinkedDamageTests.Albarrama_intercepts_the_melee_blows()",
+        "line": 98
+      }
+    }
+  ]
+}

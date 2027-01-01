@@ -1,0 +1,5 @@
+# Exact effect symbol lookup
+
+Lowercase the C# symbol, open one shard by its first two characters, then select the exact name. Multiple IDs are possible.
+
+[ac](./ac.json) · [ad](./ad.json) · [al](./al.json) · [at](./at.json) · [av](./av.json) · [ca](./ca.json) · [ch](./ch.json) · [co](./co.json) · [cr](./cr.json) · [cu](./cu.json) · [da](./da.json) · [de](./de.json) · [di](./di.json) · [dr](./dr.json) · [ef](./ef.json) · [em](./em.json) · [en](./en.json) · [es](./es.json) · [fi](./fi.json) · [fl](./fl.json) · [gi](./gi.json) · [gl](./gl.json) · [he](./he.json) · [il](./il.json) · [in](./in.json) · [ki](./ki.json) · [la](./la.json) · [ma](./ma.json) · [mi](./mi.json) · [mo](./mo.json) · [ne](./ne.json) · [ou](./ou.json) · [pl](./pl.json) · [po](./po.json) · [pr](./pr.json) · [pu](./pu.json) · [qu](./qu.json) · [re](./re.json) · [ro](./ro.json) · [ru](./ru.json) · [sc](./sc.json) · [sh](./sh.json) · [si](./si.json) · [sp](./sp.json) · [st](./st.json) · [su](./su.json) · [sw](./sw.json) · [ta](./ta.json) · [te](./te.json) · [th](./th.json) · [ti](./ti.json) · [to](./to.json) · [tr](./tr.json) · [tu](./tu.json) · [um](./um.json) · [vi](./vi.json)

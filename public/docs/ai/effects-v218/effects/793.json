@@ -1,0 +1,123 @@
+{
+  "effectId": 793,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 231,
+    "criticalRows": 17,
+    "distinctSpellIds": 119,
+    "distinctLevelIds": 154,
+    "sampleSpellIds": [
+      1196,
+      1201,
+      2411,
+      2526,
+      2569,
+      2676,
+      3196,
+      3276
+    ],
+    "allSpellIds": "../spell-ids/793.json"
+  },
+  "symbols": [
+    {
+      "name": "CastsOnTheTurnOnce",
+      "expr": "793",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1830,
+      "id": 793
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 9,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1470,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "793",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.IsAnAlternatingHook(Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect)",
+        "line": 1468
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1473,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "793",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.IsAnAlternatingHook(Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect)",
+        "line": 1468
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 3734,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "CastsOnTheTurnOnce",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossMechanicsTests.cs",
+      "line": 153,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "793",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BossMechanicsTests.A_delay_cast_before_the_first_turn_counts_from_round_one()",
+        "line": 149
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/CountHarebourgClockworkTests.cs",
+      "line": 36,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "793",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.CountHarebourgClockworkTests.A_blow_from_afar_after_3628_takes_life_from_those_far_away()",
+        "line": 33
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/CountHarebourgClockworkTests.cs",
+      "line": 61,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "793",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.CountHarebourgClockworkTests.A_melee_blow_on_3415_hands_its_damage_on()",
+        "line": 58
+      }
+    }
+  ],
+  "fullReferences": "../references/793.json",
+  "verifiedNotes": []
+}

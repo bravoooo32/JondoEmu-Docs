@@ -1,0 +1,29 @@
+{
+  "version": "V218",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogueRows": 872,
+  "effectCards": 879,
+  "spellLevelsScanned": 34823,
+  "normalEffectRows": 101653,
+  "criticalEffectRows": 25647,
+  "invalidJson": 0,
+  "nonArrayJson": 0,
+  "unrecognizedEffectRows": 0,
+  "reportedSupportCounts": {
+    "PanelOnly": 631,
+    "Direct": 44,
+    "Characteristic": 203,
+    "NoCatalogueRow": 1
+  },
+  "handledDirectlyIds": 44,
+  "staticCandidateRefs": 1238,
+  "methodMappedRefs": 1189,
+  "sourceFilesScanned": 2513,
+  "testsExecuted": false,
+  "notes": "SQLite bundled archive only; counts include rows even if client-only/delayed/different spell variant. The classifier is not a complete execution audit. Source lexical candidates are bounded by explicit effect-field comparisons/assignments and named test references.",
+  "linkedDiagnosticAndTopicCards": 15,
+  "modServices": 14,
+  "modHookTypes": 16,
+  "symbolShards": 56,
+  "sourceOnlyCards": 6
+}

@@ -1,0 +1,91 @@
+{
+  "effectId": 116,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 19,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Characteristic",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 566,
+    "criticalRows": 323,
+    "distinctSpellIds": 340,
+    "distinctLevelIds": 540,
+    "sampleSpellIds": [
+      255,
+      257,
+      293,
+      366,
+      737,
+      747,
+      789,
+      799
+    ],
+    "allSpellIds": "../spell-ids/116.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 7,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 6994,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "116",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.IvoryRangeAsync(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter)",
+        "line": 6982
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ShieldRowTests.cs",
+      "line": 76,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "116",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ShieldRowTests.A_critical_row_replaces_the_normal_one_under_a_cap_of_one()",
+        "line": 72
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ShieldRowTests.cs",
+      "line": 77,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "116",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ShieldRowTests.A_critical_row_replaces_the_normal_one_under_a_cap_of_one()",
+        "line": 72
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ShieldRowTests.cs",
+      "line": 80,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "116",
+      "method": {
+        "name": "Row(int)",
+        "line": 80
+      }
+    }
+  ],
+  "fullReferences": "../references/116.json",
+  "verifiedNotes": []
+}

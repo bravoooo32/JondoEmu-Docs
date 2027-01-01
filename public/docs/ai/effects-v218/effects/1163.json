@@ -1,0 +1,91 @@
+{
+  "effectId": 1163,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 600,
+    "criticalRows": 130,
+    "distinctSpellIds": 369,
+    "distinctLevelIds": 487,
+    "sampleSpellIds": [
+      215,
+      489,
+      2005,
+      2031,
+      2103,
+      2157,
+      3302,
+      3525
+    ],
+    "allSpellIds": "../spell-ids/1163.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 7,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/MonsterTactics.Planner.cs",
+      "line": 1860,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1163",
+      "method": {
+        "name": "Walk(int, int, int)",
+        "line": 1854
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ForgelanceTests.cs",
+      "line": 444,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1163",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ForgelanceTests.A_second_lance_requires_the_first_to_be_recalled()",
+        "line": 414
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ForgelanceTests.cs",
+      "line": 450,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1163",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ForgelanceTests.A_second_lance_requires_the_first_to_be_recalled()",
+        "line": 414
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ForgelanceTests.cs",
+      "line": 475,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1163",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ForgelanceTests.Throwing_and_retrieving_own_lance_restore_the_armed_state_and_power()",
+        "line": 453
+      }
+    }
+  ],
+  "fullReferences": "../references/1163.json",
+  "verifiedNotes": []
+}

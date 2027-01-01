@@ -1,0 +1,108 @@
+{
+  "effectId": 1181,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 42,
+    "criticalRows": 0,
+    "distinctSpellIds": 14,
+    "distinctLevelIds": 22,
+    "sampleSpellIds": [
+      14574,
+      14585,
+      14586,
+      14591,
+      14604,
+      14609,
+      14611,
+      14624
+    ],
+    "allSpellIds": "../spell-ids/1181.json"
+  },
+  "symbols": [
+    {
+      "name": "ColocaUnPortal",
+      "expr": "1181",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2457,
+      "id": 1181
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 5995,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "ColocaUnPortal",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/MonsterTactics.cs",
+      "line": 365,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.ColocaUnPortal",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Server/Network/ControlApiTest.cs",
+      "line": 1827,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Managers.EffectEngine.ColocaUnPortal",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.VerifyEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, int, System.Collections.Generic.Dictionary<long, (int CurrentHP, int CurrentAP, int CurrentMP, int CellId, int Count, bool IsAlive)>, System.Collections.Generic.Dictionary<long, System.Collections.Generic.HashSet<int>>, System.Collections.Generic.List<(Jondo.Unity.World.Fights.Fighter Who, Jondo.Unity.World.Fights.Buff Row)>, System.Collections.Generic.List<Jondo.Unity.World.Fights.Glifo>, System.Func<Jondo.Unity.World.Fights.Fighter, string>, string?, System.Collections.Generic.IReadOnlyList<string>?, int, Jondo.Unity.World.Fights.HalosFound?)",
+        "line": 1556
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/PortalTests.cs",
+      "line": 72,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectEngine.ColocaUnPortal",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.PortalTests.Laying(int, int, int, long)",
+        "line": 70
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/PortalTests.cs",
+      "line": 72,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.ColocaUnPortal",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.PortalTests.Laying(int, int, int, long)",
+        "line": 70
+      }
+    }
+  ],
+  "fullReferences": "../references/1181.json",
+  "verifiedNotes": []
+}

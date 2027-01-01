@@ -1,0 +1,18 @@
+{
+  "effectId": 2832,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 822,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "DanoDelPeorElemento",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ElementOfTheBlow(Jondo.Unity.Server.Managers.SpellEffect, Jondo.Unity.World.Fights.Fighter, int)",
+        "line": 815
+      }
+    }
+  ]
+}

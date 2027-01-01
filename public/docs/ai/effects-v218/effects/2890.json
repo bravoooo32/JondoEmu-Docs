@@ -1,0 +1,56 @@
+{
+  "effectId": 2890,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 2,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 1,
+    "criticalRows": 0,
+    "distinctSpellIds": 1,
+    "distinctLevelIds": 1,
+    "sampleSpellIds": [
+      24200
+    ],
+    "allSpellIds": "../spell-ids/2890.json"
+  },
+  "symbols": [
+    {
+      "name": "RoboDelPeorElemento",
+      "expr": "2890",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2073,
+      "id": 2890
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 1,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 822,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "RoboDelPeorElemento",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ElementOfTheBlow(Jondo.Unity.Server.Managers.SpellEffect, Jondo.Unity.World.Fights.Fighter, int)",
+        "line": 815
+      }
+    }
+  ],
+  "fullReferences": "../references/2890.json",
+  "verifiedNotes": []
+}

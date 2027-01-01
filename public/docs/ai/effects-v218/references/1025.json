@@ -1,0 +1,78 @@
+{
+  "effectId": 1025,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 5005,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "ActivaLasTrampas",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.NamedByTheMask(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.Server.Managers.SpellEffect, int, System.Collections.Generic.IReadOnlyDictionary<Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<int>>, System.Collections.Generic.IReadOnlyDictionary<Jondo.Unity.World.Fights.Fighter, int>, bool, bool, int)",
+        "line": 4983
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6142,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "ActivaLasTrampas",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/RazofTrapTriggerTests.cs",
+      "line": 45,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.ActivaLasTrampas",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.RazofTrapTriggerTests.Busca_sets_off_the_trap_next_to_the_one_it_hunts()",
+        "line": 42
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/RazofTrapTriggerTests.cs",
+      "line": 45,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.ActivaLasTrampas",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.RazofTrapTriggerTests.Busca_sets_off_the_trap_next_to_the_one_it_hunts()",
+        "line": 42
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/RazofTrapTriggerTests.cs",
+      "line": 55,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.ActivaLasTrampas",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.RazofTrapTriggerTests.A_trap_out_of_its_zone_stays()",
+        "line": 52
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/RazofTrapTriggerTests.cs",
+      "line": 55,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.ActivaLasTrampas",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.RazofTrapTriggerTests.A_trap_out_of_its_zone_stays()",
+        "line": 52
+      }
+    }
+  ]
+}

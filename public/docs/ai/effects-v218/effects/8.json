@@ -1,0 +1,139 @@
+{
+  "effectId": 8,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 392,
+    "criticalRows": 147,
+    "distinctSpellIds": 253,
+    "distinctLevelIds": 381,
+    "sampleSpellIds": [
+      319,
+      566,
+      577,
+      609,
+      610,
+      611,
+      612,
+      920
+    ],
+    "allSpellIds": "../spell-ids/8.json"
+  },
+  "symbols": [
+    {
+      "name": "IntercambiarPosiciones",
+      "expr": "8",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2361,
+      "id": 8
+    },
+    {
+      "name": "SwapPositions",
+      "expr": "8",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 130,
+      "id": 8
+    }
+  ],
+  "keywords": {
+    "fr": [
+      "téléportation",
+      "échange de position"
+    ],
+    "en": [
+      "teleport",
+      "swap position"
+    ],
+    "es": [
+      "teletransporte",
+      "intercambio de posición"
+    ]
+  },
+  "referenceCount": 8,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4620,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.SwapPositions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4635,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.SwapPositions",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7065,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "IntercambiarPosiciones",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7074,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "IntercambiarPosiciones",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/CrucibleBlowsTests.cs",
+      "line": 71,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "8",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.CrucibleBlowsTests.The_state_after_the_swap_lands_on_the_swapped_target()",
+        "line": 65
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MoonTotemTests.cs",
+      "line": 94,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "8",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MoonTotemTests.At_the_end_of_his_turn_the_player_swaps_with_a_totem()",
+        "line": 77
+      }
+    }
+  ],
+  "fullReferences": "../references/8.json",
+  "verifiedNotes": []
+}

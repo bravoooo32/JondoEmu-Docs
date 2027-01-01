@@ -1,0 +1,41 @@
+{
+  "effectId": 52,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 5,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 0,
+    "criticalRows": 0,
+    "distinctSpellIds": 0,
+    "distinctLevelIds": 0,
+    "sampleSpellIds": [],
+    "allSpellIds": "../spell-ids/52.json"
+  },
+  "symbols": [
+    {
+      "name": "Drop",
+      "expr": "52",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 87,
+      "id": 52
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 0,
+  "sampleReferences": [],
+  "fullReferences": "../references/52.json",
+  "verifiedNotes": []
+}

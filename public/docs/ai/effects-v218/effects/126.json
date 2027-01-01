@@ -1,0 +1,52 @@
+{
+  "effectId": 126,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 15,
+    "category": 0,
+    "elementId": 2
+  },
+  "reportedSupport": "Characteristic",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 115,
+    "criticalRows": 25,
+    "distinctSpellIds": 63,
+    "distinctLevelIds": 106,
+    "sampleSpellIds": [
+      283,
+      364,
+      714,
+      816,
+      1308,
+      1331,
+      1384,
+      1400
+    ],
+    "allSpellIds": "../spell-ids/126.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 1,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/VortexEyeTests.cs",
+      "line": 203,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "126",
+      "method": null
+    }
+  ],
+  "fullReferences": "../references/126.json",
+  "verifiedNotes": []
+}

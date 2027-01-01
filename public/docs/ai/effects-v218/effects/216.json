@@ -1,0 +1,55 @@
+{
+  "effectId": 216,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 35,
+    "category": 1,
+    "elementId": -1
+  },
+  "reportedSupport": "Characteristic",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 113,
+    "criticalRows": 17,
+    "distinctSpellIds": 69,
+    "distinctLevelIds": 96,
+    "sampleSpellIds": [
+      295,
+      809,
+      817,
+      938,
+      965,
+      1019,
+      1025,
+      1039
+    ],
+    "allSpellIds": "../spell-ids/216.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 1,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/KimboGlyphResistanceTests.cs",
+      "line": 25,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "216",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.KimboGlyphResistanceTests.The_odd_glyph_opens_him_to_earth_and_water()",
+        "line": 22
+      }
+    }
+  ],
+  "fullReferences": "../references/216.json",
+  "verifiedNotes": []
+}

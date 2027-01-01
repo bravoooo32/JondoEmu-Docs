@@ -1,0 +1,108 @@
+{
+  "effectId": 99,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/CrucibleBlowsTests.cs",
+      "line": 26,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "99",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/DamagePercentageTests.cs",
+      "line": 133,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "99",
+      "method": {
+        "name": "FireHit(int)",
+        "line": 124
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HorsemenFightTests.cs",
+      "line": 89,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "99",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HorsemenFightTests.WeakenAsync(Jondo.Unity.Tests.Combat.HorsemenFightTests.Scene, Jondo.Unity.World.Fights.Fighter)",
+        "line": 87
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HorsemenFightTests.cs",
+      "line": 161,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "99",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HorsemenFightTests.War_stays_out_of_reach_while_another_horseman_stands()",
+        "line": 155
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SadidaTempleTests.cs",
+      "line": 76,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "99",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SadidaTempleTests.Hit(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter)",
+        "line": 74
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SourceSistersEndingTests.cs",
+      "line": 46,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "99",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SumowaSidesTests.cs",
+      "line": 76,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "99",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SumowaSidesTests.Hit(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter)",
+        "line": 74
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YokaiThresholdTests.cs",
+      "line": 58,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "99",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YokaiThresholdTests.Hit(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int)",
+        "line": 56
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YopukaTests.cs",
+      "line": 770,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "99",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YopukaTests.Tumulto_hits_with_the_bonus_of_the_enemies_it_hits()",
+        "line": 755
+      }
+    }
+  ]
+}

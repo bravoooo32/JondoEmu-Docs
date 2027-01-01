@@ -1,0 +1,87 @@
+{
+  "effectId": 788,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 58,
+    "criticalRows": 39,
+    "distinctSpellIds": 16,
+    "distinctLevelIds": 43,
+    "sampleSpellIds": [
+      2144,
+      2146,
+      2149,
+      2152,
+      3055,
+      3397,
+      3578,
+      3930
+    ],
+    "allSpellIds": "../spell-ids/788.json"
+  },
+  "symbols": [
+    {
+      "name": "Punishment",
+      "expr": "788",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1987,
+      "id": 788
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7476,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Punishment",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MonsterEffectsTests.cs",
+      "line": 173,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectEngine.Punishment",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MonsterEffectsTests.Punishment_gives_the_blow_s_damage_up_to_its_cap_each_round()",
+        "line": 165
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MonsterEffectsTests.cs",
+      "line": 173,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.Punishment",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MonsterEffectsTests.Punishment_gives_the_blow_s_damage_up_to_its_cap_each_round()",
+        "line": 165
+      }
+    }
+  ],
+  "fullReferences": "../references/788.json",
+  "verifiedNotes": []
+}

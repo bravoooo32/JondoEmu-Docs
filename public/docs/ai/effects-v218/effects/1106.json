@@ -1,0 +1,63 @@
+{
+  "effectId": 1106,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 112,
+    "criticalRows": 50,
+    "distinctSpellIds": 75,
+    "distinctLevelIds": 110,
+    "sampleSpellIds": [
+      3185,
+      4294,
+      4341,
+      4417,
+      4805,
+      7191,
+      7408,
+      7847
+    ],
+    "allSpellIds": "../spell-ids/1106.json"
+  },
+  "symbols": [
+    {
+      "name": "Simetrico",
+      "expr": "1106",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2176,
+      "id": 1106
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 1,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6995,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Simetrico",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    }
+  ],
+  "fullReferences": "../references/1106.json",
+  "verifiedNotes": []
+}

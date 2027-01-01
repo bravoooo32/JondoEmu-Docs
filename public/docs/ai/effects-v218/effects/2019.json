@@ -1,0 +1,75 @@
+{
+  "effectId": 2019,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 12,
+    "criticalRows": 4,
+    "distinctSpellIds": 9,
+    "distinctLevelIds": 12,
+    "sampleSpellIds": [
+      6529,
+      6732,
+      6781,
+      6848,
+      7197,
+      8975,
+      11441,
+      29846
+    ],
+    "allSpellIds": "../spell-ids/2019.json"
+  },
+  "symbols": [
+    {
+      "name": "DisipaLasTrampas",
+      "expr": "2019",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1883,
+      "id": 2019
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 2,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6197,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "DisipaLasTrampas",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6201,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "DisipaLasTrampas",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    }
+  ],
+  "fullReferences": "../references/2019.json",
+  "verifiedNotes": []
+}

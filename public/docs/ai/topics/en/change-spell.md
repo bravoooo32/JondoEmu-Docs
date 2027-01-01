@@ -1,5 +1,7 @@
 # Change a spell or effect
 
+[Effects V218](../../effects-v218/index-en.md) · [Create a spell / mod](../../effects-v218/mod-en.md)
+
 Combat entry, validation, effect data, resolution and events.
 
 Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5

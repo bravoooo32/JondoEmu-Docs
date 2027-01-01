@@ -1,0 +1,86 @@
+{
+  "effectId": 99,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 2,
+    "elementId": 2
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 3036,
+    "criticalRows": 2023,
+    "distinctSpellIds": 1518,
+    "distinctLevelIds": 2536,
+    "sampleSpellIds": [
+      202,
+      203,
+      205,
+      223,
+      230,
+      235,
+      256,
+      262
+    ],
+    "allSpellIds": "../spell-ids/99.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [
+      "dégâts",
+      "dommages",
+      "vol de vie"
+    ],
+    "en": [
+      "damage",
+      "life steal"
+    ],
+    "es": [
+      "daño",
+      "robo de vida"
+    ]
+  },
+  "referenceCount": 9,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/CrucibleBlowsTests.cs",
+      "line": 26,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "99",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/DamagePercentageTests.cs",
+      "line": 133,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "99",
+      "method": {
+        "name": "FireHit(int)",
+        "line": 124
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HorsemenFightTests.cs",
+      "line": 89,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "99",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HorsemenFightTests.WeakenAsync(Jondo.Unity.Tests.Combat.HorsemenFightTests.Scene, Jondo.Unity.World.Fights.Fighter)",
+        "line": 87
+      }
+    }
+  ],
+  "fullReferences": "../references/99.json",
+  "verifiedNotes": []
+}

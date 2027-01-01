@@ -1,0 +1,52 @@
+{
+  "effectId": 91,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 2,
+    "elementId": 3
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 499,
+    "criticalRows": 449,
+    "distinctSpellIds": 267,
+    "distinctLevelIds": 488,
+    "sampleSpellIds": [
+      209,
+      236,
+      344,
+      347,
+      364,
+      530,
+      534,
+      577
+    ],
+    "allSpellIds": "../spell-ids/91.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [
+      "dégâts",
+      "dommages",
+      "vol de vie"
+    ],
+    "en": [
+      "damage",
+      "life steal"
+    ],
+    "es": [
+      "daño",
+      "robo de vida"
+    ]
+  },
+  "referenceCount": 0,
+  "sampleReferences": [],
+  "fullReferences": "../references/91.json",
+  "verifiedNotes": []
+}

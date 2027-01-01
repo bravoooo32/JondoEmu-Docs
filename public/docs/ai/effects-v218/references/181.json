@@ -1,0 +1,330 @@
+{
+  "effectId": 181,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 10336,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "181",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.AplicarEfectosSinMuertesAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, bool, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool, bool, System.Collections.Generic.List<Jondo.Unity.Server.Managers.Outcome>)",
+        "line": 9446
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Network/ControlApiTest.cs",
+      "line": 1806,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.Summon",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.VerifyEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, int, System.Collections.Generic.Dictionary<long, (int CurrentHP, int CurrentAP, int CurrentMP, int CellId, int Count, bool IsAlive)>, System.Collections.Generic.Dictionary<long, System.Collections.Generic.HashSet<int>>, System.Collections.Generic.List<(Jondo.Unity.World.Fights.Fighter Who, Jondo.Unity.World.Fights.Buff Row)>, System.Collections.Generic.List<Jondo.Unity.World.Fights.Glifo>, System.Func<Jondo.Unity.World.Fights.Fighter, string>, string?, System.Collections.Generic.IReadOnlyList<string>?, int, Jondo.Unity.World.Fights.HalosFound?)",
+        "line": 1556
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/CurseOfCraTests.cs",
+      "line": 29,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "181",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.CurseOfCraTests.BoardAsync()",
+        "line": 27
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EffectSupportTests.cs",
+      "line": 65,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.Summon",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EffectSupportTests.The_effects_with_code_are_reported_as_such(int)",
+        "line": 50
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HyrkulTombTests.cs",
+      "line": 25,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "181",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HyrkulTombTests.The_tomb_still_listens_rounds_later()",
+        "line": 22
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/JondoBotTacticsTests.cs",
+      "line": 202,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "181",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.JondoBotTacticsTests.A_summon_over_the_limit_is_worth_nothing()",
+        "line": 197
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MiauvizorDiceTests.cs",
+      "line": 25,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "181",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MiauvizorDiceTests.A_die_is_not_summoned_where_somebody_stands()",
+        "line": 21
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MonsterEffectsTests.cs",
+      "line": 32,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "181",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MonsterEffectsTests.A_zone_of_fixed_cells_is_its_cells()",
+        "line": 29
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SombraGlyphTests.cs",
+      "line": 35,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "181",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SombraGlyphTests.One_globiluz_and_its_light_opens_sombra_while_the_silueta_stands_in_it()",
+        "line": 32
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonCapacityTests.cs",
+      "line": 28,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectSupport.Summon",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonCapacityTests.A_summon_at_capacity_is_rejected_before_AP_is_spent_and_warns_the_client()",
+        "line": 13
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonCapacityTests.cs",
+      "line": 28,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.Summon",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonCapacityTests.A_summon_at_capacity_is_rejected_before_AP_is_spent_and_warns_the_client()",
+        "line": 13
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonCapacityTests.cs",
+      "line": 114,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.Summon",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonCapacityTests.A_summon_drawn_between_two_fits_a_capacity_of_one()",
+        "line": 110
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonCapacityTests.cs",
+      "line": 114,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.Summon",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonCapacityTests.A_summon_drawn_between_two_fits_a_capacity_of_one()",
+        "line": 110
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonCapacityTests.cs",
+      "line": 119,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.Summon",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonCapacityTests.A_summon_drawn_between_two_fits_a_capacity_of_one()",
+        "line": 110
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonCapacityTests.cs",
+      "line": 119,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.Summon",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonCapacityTests.A_summon_drawn_between_two_fits_a_capacity_of_one()",
+        "line": 110
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonCapacityTests.cs",
+      "line": 138,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectSupport.Summon",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonCapacityTests.A_summon_below_capacity_pays_its_AP_normally()",
+        "line": 130
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonCapacityTests.cs",
+      "line": 138,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.Summon",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonCapacityTests.A_summon_below_capacity_pays_its_AP_normally()",
+        "line": 130
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonOutsideTheHoleTests.cs",
+      "line": 34,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "181",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonOutsideTheHoleTests.Crocoburio_s_Forces_come_out_fifteen_cells_away(int)",
+        "line": 28
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonOutsideTheHoleTests.cs",
+      "line": 80,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "181",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonOutsideTheHoleTests.Without_a_hole_the_aimed_cell_stays()",
+        "line": 77
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonOutsideTheHoleTests.cs",
+      "line": 81,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "181",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonOutsideTheHoleTests.Without_a_hole_the_aimed_cell_stays()",
+        "line": 77
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonOutsideTheHoleTests.cs",
+      "line": 94,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "181",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonOutsideTheHoleTests.A_Bonbombe_comes_out_two_cells_from_its_character_clockwise()",
+        "line": 91
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonPlacementTests.cs",
+      "line": 52,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "181",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonPlacementTests.Kwakwas_four_bwaks_stay_on_the_floor_when_he_is_at_the_edge(int)",
+        "line": 41
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SumowaSidesTests.cs",
+      "line": 85,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "181",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SumowaSidesTests.A_line_written_eight_or_four_times_runs_one_way_each()",
+        "line": 78
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SumowaSidesTests.cs",
+      "line": 86,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "181",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SumowaSidesTests.A_line_written_eight_or_four_times_runs_one_way_each()",
+        "line": 78
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/WheelsOfFateTests.cs",
+      "line": 306,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "181",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.WheelsOfFateTests.Each_big_llama_calls_its_own_small_one(int, int)",
+        "line": 296
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YopukaTests.cs",
+      "line": 714,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "181",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YopukaTests.A_summon_is_born_at_the_grade_its_row_names()",
+        "line": 711
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Content/ForestPuppetRestorationTests.cs",
+      "line": 26,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "181",
+      "method": {
+        "name": "Jondo.Unity.Tests.Content.ForestPuppetRestorationTests.Cottage_encounter_uses_real_puppet_and_not_its_summon()",
+        "line": 12
+      }
+    }
+  ]
+}

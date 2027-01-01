@@ -1,0 +1,99 @@
+{
+  "effectId": 140,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 100,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Characteristic",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 119,
+    "criticalRows": 37,
+    "distinctSpellIds": 69,
+    "distinctLevelIds": 113,
+    "sampleSpellIds": [
+      937,
+      942,
+      1021,
+      1036,
+      1099,
+      1102,
+      1196,
+      1316
+    ],
+    "allSpellIds": "../spell-ids/140.json"
+  },
+  "symbols": [
+    {
+      "name": "TurnoCancelado",
+      "expr": "140",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1896,
+      "id": 140
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 10,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 4285,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Managers.EffectEngine.TurnoCancelado",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.ConfirmAsync(System.Net.Sockets.NetworkStream, bool)",
+        "line": 3884
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/VortexEyeTests.cs",
+      "line": 345,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "140",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.VortexEyeTests.Killed_again_under_its_star_a_monster_only_comes_back_as_an_inert_corpse()",
+        "line": 315
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/VortexEyeTests.cs",
+      "line": 387,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "140",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.VortexEyeTests.With_no_monster_left_the_characters_go_back_and_Vortex_loses_his_invulnerability()",
+        "line": 360
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/VortexEyeTests.cs",
+      "line": 395,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "140",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.VortexEyeTests.With_no_monster_left_the_characters_go_back_and_Vortex_loses_his_invulnerability()",
+        "line": 360
+      }
+    }
+  ],
+  "fullReferences": "../references/140.json",
+  "verifiedNotes": []
+}

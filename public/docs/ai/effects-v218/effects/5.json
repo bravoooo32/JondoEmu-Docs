@@ -1,0 +1,149 @@
+{
+  "effectId": 5,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 2,
+    "elementId": -1
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 1571,
+    "criticalRows": 984,
+    "distinctSpellIds": 923,
+    "distinctLevelIds": 1470,
+    "sampleSpellIds": [
+      204,
+      208,
+      229,
+      245,
+      324,
+      326,
+      330,
+      346
+    ],
+    "allSpellIds": "../spell-ids/5.json"
+  },
+  "symbols": [
+    {
+      "name": "Empujar",
+      "expr": "EffectSupport.Push",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 895,
+      "id": 5
+    },
+    {
+      "name": "Push",
+      "expr": "5",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 51,
+      "id": 5
+    }
+  ],
+  "keywords": {
+    "fr": [
+      "pousser",
+      "repoussement",
+      "poussée"
+    ],
+    "en": [
+      "push",
+      "knockback"
+    ],
+    "es": [
+      "empujar",
+      "empuje"
+    ]
+  },
+  "referenceCount": 32,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1008,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Empujar",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.CollisionOf(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.Server.Managers.SpellEffect, int, Jondo.Unity.World.Maps.Zone.PushResult, int)",
+        "line": 974
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 3793,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.Push",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4635,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.Push",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7097,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Empujar",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/CrucibleBlowsTests.cs",
+      "line": 25,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "5",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EffectSupportTests.cs",
+      "line": 51,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.Push",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EffectSupportTests.The_effects_with_code_are_reported_as_such(int)",
+        "line": 50
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ForgelanceTests.cs",
+      "line": 319,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "5",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ForgelanceTests.An_area_kill_does_not_drop_the_surviving_targets_effects()",
+        "line": 308
+      }
+    }
+  ],
+  "fullReferences": "../references/5.json",
+  "verifiedNotes": []
+}

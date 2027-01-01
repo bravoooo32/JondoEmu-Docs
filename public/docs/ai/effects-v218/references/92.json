@@ -1,0 +1,30 @@
+{
+  "effectId": 92,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/ProtozorreurPullTests.cs",
+      "line": 129,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "92",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ProtozorreurPullTests.From_afar_in_line_too(int, int, long, int, int, int, bool, int)",
+        "line": 91
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ProtozorreurPullTests.cs",
+      "line": 181,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "92",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ProtozorreurPullTests.His_hooks_outlive_the_real_start_of_the_fight()",
+        "line": 133
+      }
+    }
+  ]
+}

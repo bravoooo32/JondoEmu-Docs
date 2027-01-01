@@ -1,0 +1,336 @@
+{
+  "effectId": 150,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 26,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "150",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 306,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "150",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.OnTarget(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2SpellLevel, Jondo.Unity.Server.Dofus2.Dofus2EffectRow, int, int, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>, bool)",
+        "line": 206
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 683,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "150",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Set(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Fighter, int, Jondo.Unity.Server.Dofus2.Dofus2EffectRow, string?, int, int, int, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>)",
+        "line": 648
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 721,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "150",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Dispel(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Buff, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>)",
+        "line": 717
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 737,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "150",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.CountDown(Jondo.Unity.Server.Dofus2.Dofus2Fighter)",
+        "line": 729
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 4023,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.ConfirmAsync(System.Net.Sockets.NetworkStream, bool)",
+        "line": 3884
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 9325,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.VisibleOtraVezAsync(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter)",
+        "line": 9322
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 9345,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.DisipaLaInvisibilidadAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter)",
+        "line": 9343
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 10643,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.AplicarEfectosSinMuertesAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, bool, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool, bool, System.Collections.Generic.List<Jondo.Unity.Server.Managers.Outcome>)",
+        "line": 9446
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 10776,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.AplicarEfectosSinMuertesAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, bool, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool, bool, System.Collections.Generic.List<Jondo.Unity.Server.Managers.Outcome>)",
+        "line": 9446
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13791,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.HidesItsSideOnly(int, int)",
+        "line": 13785
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13841,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.HealsWithMoreThanItsHeal(int, int)",
+        "line": 13836
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6235,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7715,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/MonsterTactics.cs",
+      "line": 653,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.MonsterTactics.IsInvisible(Jondo.Unity.World.Fights.Fighter)",
+        "line": 652
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ChallengeRulesTests.cs",
+      "line": 1537,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ChallengeRulesTests.Hide(Jondo.Unity.World.Fights.Fighter)",
+        "line": 1536
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ChallengeRulesTests.cs",
+      "line": 1537,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ChallengeRulesTests.Hide(Jondo.Unity.World.Fights.Fighter)",
+        "line": 1536
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HiddenTrapTests.cs",
+      "line": 25,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.Visibility",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HiddenTrapTests.cs",
+      "line": 132,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HiddenTrapTests.A_trap_laid_unseen_shows_his_foes_where_he_stood()",
+        "line": 128
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HiddenTrapTests.cs",
+      "line": 132,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HiddenTrapTests.A_trap_laid_unseen_shows_his_foes_where_he_stood()",
+        "line": 128
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HiddenTrapTests.cs",
+      "line": 187,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HiddenTrapTests.His_steps_unseen_are_his_side_s_and_showing_again_tells_where_he_is()",
+        "line": 170
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HiddenTrapTests.cs",
+      "line": 187,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HiddenTrapTests.His_steps_unseen_are_his_side_s_and_showing_again_tells_where_he_is()",
+        "line": 170
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/OsavoraAltarTests.cs",
+      "line": 65,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "150",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.OsavoraAltarTests.Birth_echo_reaches_only_the_nearest_fighter_and_a_hit_reveals_it(bool)",
+        "line": 38
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/OsavoraAltarTests.cs",
+      "line": 66,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "150",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.OsavoraAltarTests.Birth_echo_reaches_only_the_nearest_fighter_and_a_hit_reveals_it(bool)",
+        "line": 38
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/OsavoraAltarTests.cs",
+      "line": 70,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "150",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.OsavoraAltarTests.Birth_echo_reaches_only_the_nearest_fighter_and_a_hit_reveals_it(bool)",
+        "line": 38
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/PushCrashTests.cs",
+      "line": 133,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.TodosLosDanos",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.PushCrashTests.A_crash_goes_through_the_pusher_s_150_and_the_taker_s_taken_percentages()",
+        "line": 123
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/StatesAsTheCastLandsTests.cs",
+      "line": 91,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.StatesAsTheCastLandsTests.Strengthstorm_rebounds_from_an_ally_far_away_and_off_an_unseen_enemy_but_not_from_the_dead()",
+        "line": 76
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/StatesAsTheCastLandsTests.cs",
+      "line": 91,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.StatesAsTheCastLandsTests.Strengthstorm_rebounds_from_an_ally_far_away_and_off_an_unseen_enemy_but_not_from_the_dead()",
+        "line": 76
+      }
+    }
+  ]
+}

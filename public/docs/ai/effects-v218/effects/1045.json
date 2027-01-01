@@ -1,0 +1,99 @@
+{
+  "effectId": 1045,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 211,
+    "criticalRows": 21,
+    "distinctSpellIds": 98,
+    "distinctLevelIds": 118,
+    "sampleSpellIds": [
+      298,
+      299,
+      300,
+      301,
+      4028,
+      4116,
+      4317,
+      4318
+    ],
+    "allSpellIds": "../spell-ids/1045.json"
+  },
+  "symbols": [
+    {
+      "name": "RecargaFijada",
+      "expr": "1045",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1661,
+      "id": 1045
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6116,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "RecargaFijada",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6128,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "RecargaFijada",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 6475,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Managers.EffectEngine.RecargaFijada",
+      "method": {
+        "name": "SetsItsWait(int, System.Func<int, bool>)",
+        "line": 6474
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 10896,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Managers.EffectEngine.RecargaFijada",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.AplicarEfectosSinMuertesAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, bool, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool, bool, System.Collections.Generic.List<Jondo.Unity.Server.Managers.Outcome>)",
+        "line": 9446
+      }
+    }
+  ],
+  "fullReferences": "../references/1045.json",
+  "verifiedNotes": []
+}

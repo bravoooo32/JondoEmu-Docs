@@ -1,0 +1,54 @@
+{
+  "effectId": 666,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 5970,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "SinEfectoAdicional",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/IdolRulesTests.cs",
+      "line": 73,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "666",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.IdolRulesTests.The_written_rows_replace_the_idol_spell_marker()",
+        "line": 65
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YopukaTests.cs",
+      "line": 521,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "666",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YopukaTests.A_critical_cast_runs_its_chain_on_the_critical_lists()",
+        "line": 506
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YopukaTests.cs",
+      "line": 522,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "666",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YopukaTests.A_critical_cast_runs_its_chain_on_the_critical_lists()",
+        "line": 506
+      }
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "effectId": 1109,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": 0
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 984,
+    "criticalRows": 185,
+    "distinctSpellIds": 558,
+    "distinctLevelIds": 838,
+    "sampleSpellIds": [
+      210,
+      269,
+      898,
+      2095,
+      2101,
+      3245,
+      3520,
+      3586
+    ],
+    "allSpellIds": "../spell-ids/1109.json"
+  },
+  "symbols": [
+    {
+      "name": "CuraPorcentual",
+      "expr": "EffectSupport.HealPercent",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2921,
+      "id": 1109
+    },
+    {
+      "name": "HealPercent",
+      "expr": "1109",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 372,
+      "id": 1109
+    }
+  ],
+  "keywords": {
+    "fr": [
+      "soin",
+      "soins",
+      "soigner",
+      "guérison"
+    ],
+    "en": [
+      "heal",
+      "healing",
+      "life restoration"
+    ],
+    "es": [
+      "curar",
+      "cura",
+      "curación"
+    ]
+  },
+  "referenceCount": 13,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7670,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "CuraPorcentual",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13435,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.HealPercent",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.TacticsFor(Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.IEnumerable<(int Spell, int Grade)>)",
+        "line": 13366
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13499,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.HealPercent",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.TacticsFor(Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.IEnumerable<(int Spell, int Grade)>)",
+        "line": 13366
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13839,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.HealPercent",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.HealsWithMoreThanItsHeal(int, int)",
+        "line": 13836
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EffectSupportTests.cs",
+      "line": 68,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.HealPercent",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EffectSupportTests.The_effects_with_code_are_reported_as_such(int)",
+        "line": 50
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HealingTests.cs",
+      "line": 163,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectSupport.HealPercent",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HealingTests.Percentage_healing_keeps_its_minimum_and_has_no_point_falloff()",
+        "line": 151
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HealingTests.cs",
+      "line": 163,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.HealPercent",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HealingTests.Percentage_healing_keeps_its_minimum_and_has_no_point_falloff()",
+        "line": 151
+      }
+    }
+  ],
+  "fullReferences": "../references/1109.json",
+  "verifiedNotes": []
+}

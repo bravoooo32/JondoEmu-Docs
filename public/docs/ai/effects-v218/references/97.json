@@ -1,0 +1,498 @@
+{
+  "effectId": 97,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/AnomalyGuardianTests.cs",
+      "line": 50,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.AnomalyGuardianTests.A_melee_blow_on_a_Proto_Noxine_takes_its_toll_once()",
+        "line": 35
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/AnomalyGuardianTests.cs",
+      "line": 110,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.AnomalyGuardianTests.A_melee_blow_on_a_sleeping_Agony_moves_her_radiation_on()",
+        "line": 93
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/AnomalyGuardianTests.cs",
+      "line": 186,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.AnomalyGuardianTests.The_Champions_chronomorphs_lose_their_invulnerability_in_line_or_in_diagonal()",
+        "line": 152
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/AnomalyGuardianTests.cs",
+      "line": 258,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.AnomalyGuardianTests.Qilby_takes_a_blow_from_range_in_his_first_phase()",
+        "line": 238
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossCellEffectsTests.cs",
+      "line": 54,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossCellEffectsTests.cs",
+      "line": 377,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BossCellEffectsTests.Zuhul_s_red_zone_is_his_body_in_front_of_him()",
+        "line": 351
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/CharacterStatisticsTests.cs",
+      "line": 118,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.CharacterStatisticsTests.The_biggest_blow_of_a_spell_and_of_a_weapon_are_kept_apart()",
+        "line": 114
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/CharacterStatisticsTests.cs",
+      "line": 154,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.CharacterStatisticsTests.A_knock_out_is_put_down_to_the_monster_that_did_it()",
+        "line": 149
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ClassTriggerTests.cs",
+      "line": 55,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ClassTriggerTests.A_kill_sets_off_K_on_the_killer()",
+        "line": 45
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/CountHarebourgClockTurnsTests.cs",
+      "line": 57,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.CountHarebourgClockTurnsTests.Odd_rounds_are_Huso_and_even_rounds_Medio_Tiempo()",
+        "line": 43
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/CountHarebourgClockworkTests.cs",
+      "line": 52,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.CountHarebourgClockworkTests.A_blow_from_afar_after_3628_takes_life_from_those_far_away()",
+        "line": 33
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/CountHarebourgClockworkTests.cs",
+      "line": 72,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.CountHarebourgClockworkTests.A_melee_blow_on_3415_hands_its_damage_on()",
+        "line": 58
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/DamagePercentageTests.cs",
+      "line": 42,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EsmigolZombieTests.cs",
+      "line": 48,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EsmigolZombieTests.KillTheZombieNextTo(int, int)",
+        "line": 25
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EsmigolZombieTests.cs",
+      "line": 90,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EsmigolZombieTests.A_revived_zombie_dying_next_to_him_lifts_it()",
+        "line": 71
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/GolosotronPushTests.cs",
+      "line": 70,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.GolosotronPushTests.MeleeBlowAsync(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter)",
+        "line": 68
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HarnessStageAndVerdictTests.cs",
+      "line": 133,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HarnessStageAndVerdictTests.A_spell_whose_rows_ask_for_the_belaura_puts_its_target_inside()",
+        "line": 126
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HarnessStageAndVerdictTests.cs",
+      "line": 169,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HarnessStageAndVerdictTests.Only_a_row_asking_for_a_halo_the_caster_has_on_moves_the_stage()",
+        "line": 159
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HarnessStageAndVerdictTests.cs",
+      "line": 170,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HarnessStageAndVerdictTests.Only_a_row_asking_for_a_halo_the_caster_has_on_moves_the_stage()",
+        "line": 159
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HarnessStageAndVerdictTests.cs",
+      "line": 171,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HarnessStageAndVerdictTests.Only_a_row_asking_for_a_halo_the_caster_has_on_moves_the_stage()",
+        "line": 159
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HarnessStageAndVerdictTests.cs",
+      "line": 185,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HarnessStageAndVerdictTests.A_belaura_handed_over_is_judged_round_its_bearer_wherever_the_caster_stands()",
+        "line": 178
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/JondoBotTacticsTests.cs",
+      "line": 352,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.JondoBotTacticsTests.An_invisible_enemy_is_aimed_at_where_he_was_last_seen()",
+        "line": 347
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/JondoBotTacticsTests.cs",
+      "line": 371,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": {
+        "name": "Poison(int)",
+        "line": 371
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/KanniboulSneezeTests.cs",
+      "line": 24,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/KralamarKrakenTests.cs",
+      "line": 49,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.KralamarKrakenTests.A_blow_his_resistances_swallow_still_marks_its_element()",
+        "line": 21
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/KrobeDisjunctionTests.cs",
+      "line": 55,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.KrobeDisjunctionTests.A_blow_on_an_invulnerable_Krobe_hurts_the_Malamibe()",
+        "line": 23
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/LinkedDamageTests.cs",
+      "line": 40,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MenoRuneTests.cs",
+      "line": 113,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MenoRuneTests.He_heals_by_what_a_player_suffers_and_by_nothing_off_an_invulnerable_one()",
+        "line": 91
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/PortalTests.cs",
+      "line": 371,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.PortalTests.A_blow_through_the_portals_sets_off_PDT()",
+        "line": 358
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/PortalTests.cs",
+      "line": 811,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.PortalTests.Resonancia_is_its_capture()",
+        "line": 793
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ProtectoraArenaTests.cs",
+      "line": 137,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ProtectoraArenaTests.A_zone_over_her_body_strikes_her_once()",
+        "line": 116
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ProtectoraArenaTests.cs",
+      "line": 142,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ProtectoraArenaTests.A_zone_over_her_body_strikes_her_once()",
+        "line": 116
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/QuestSacrificeTests.cs",
+      "line": 88,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.QuestSacrificeTests.The_guard_takes_no_damage_from_his_side()",
+        "line": 84
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/QuestSacrificeTests.cs",
+      "line": 98,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.QuestSacrificeTests.The_guard_dies_for_the_player_and_the_fight_is_won()",
+        "line": 93
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/QuestSacrificeTests.cs",
+      "line": 113,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.QuestSacrificeTests.Once_the_guard_is_gone_the_player_falls()",
+        "line": 107
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ReinforcementCounterTests.cs",
+      "line": 35,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ReinforcementCounterTests.Hit(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter)",
+        "line": 32
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/RenforticheTests.cs",
+      "line": 22,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ShieldTests.cs",
+      "line": 140,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ShieldTests.Ouginak_shield_absorbs_enemy_spell_damage(int, int, int)",
+        "line": 123
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/TejossusBaikalTests.cs",
+      "line": 58,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.TejossusBaikalTests.MeleeBlowAsync(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter)",
+        "line": 56
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ToxoliatToxmosisTests.cs",
+      "line": 44,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ToxoliatToxmosisTests.A_blow_on_him_leaves_the_per_MP_poison_on_the_attacker()",
+        "line": 20
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ZuhulPrisonTests.cs",
+      "line": 129,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ZuhulVTests.cs",
+      "line": 64,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ZuhulVTests.cs",
+      "line": 69,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "97",
+      "method": null
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "effectId": 792,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 11130,
+    "criticalRows": 552,
+    "distinctSpellIds": 3803,
+    "distinctLevelIds": 6069,
+    "sampleSpellIds": [
+      294,
+      295,
+      296,
+      297,
+      302,
+      305,
+      307,
+      413
+    ],
+    "allSpellIds": "../spell-ids/792.json"
+  },
+  "symbols": [
+    {
+      "name": "EfectoQueLanzaHechizo",
+      "expr": "EffectSupport.CastSpell",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2375,
+      "id": 792
+    },
+    {
+      "name": "LanzarHechizo",
+      "expr": "EfectoQueLanzaHechizo",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2376,
+      "id": 792
+    },
+    {
+      "name": "CastSpell",
+      "expr": "792",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 308,
+      "id": 792
+    }
+  ],
+  "keywords": {
+    "fr": [
+      "sort déclenché",
+      "lancer un autre sort"
+    ],
+    "en": [
+      "trigger spell",
+      "cast spell"
+    ],
+    "es": [
+      "lanzar hechizo",
+      "activar hechizo"
+    ]
+  },
+  "referenceCount": 37,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2412,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "LanzarHechizo",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.IsOuginakRageChain(Jondo.Unity.Server.Managers.SpellEffect)",
+        "line": 2411
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4852,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.CastSpell",
+      "method": {
+        "name": "Walk(int, int, int)",
+        "line": 4842
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7235,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "LanzarHechizo",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7242,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "LanzarHechizo",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BlopSpellsTests.cs",
+      "line": 111,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "792",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BlopSpellsTests.A_trigger_duration_row_lasts_to_the_casters_turn_only_on_the_caster()",
+        "line": 105
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EffectSupportTests.cs",
+      "line": 60,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.CastSpell",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EffectSupportTests.The_effects_with_code_are_reported_as_such(int)",
+        "line": 50
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EsmigolZombieTests.cs",
+      "line": 57,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "792",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EsmigolZombieTests.A_zombie_dying_next_to_the_boss_lifts_his_invulnerability()",
+        "line": 54
+      }
+    }
+  ],
+  "fullReferences": "../references/792.json",
+  "verifiedNotes": []
+}

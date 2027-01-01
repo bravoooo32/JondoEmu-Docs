@@ -1,0 +1,150 @@
+{
+  "effectId": 100,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 4170,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "100",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.ConfirmAsync(System.Net.Sockets.NetworkStream, bool)",
+        "line": 3884
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server.Tests/PlayerbotCompanionTests.cs",
+      "line": 140,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "100",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.PlayerbotCompanionTests.A_multi_hit_zone_that_would_drop_a_party_member_is_rejected()",
+        "line": 133
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/CrujidorDeHieloTests.cs",
+      "line": 123,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "100",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.CrujidorDeHieloTests.Blow(int)",
+        "line": 121
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/JondoBotTacticsTests.cs",
+      "line": 168,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "100",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.JondoBotTacticsTests.Rows_require_the_casters_state_before_their_targets_are_weighed(bool)",
+        "line": 153
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/JondoBotTacticsTests.cs",
+      "line": 169,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "100",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.JondoBotTacticsTests.Rows_require_the_casters_state_before_their_targets_are_weighed(bool)",
+        "line": 153
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/KlimRoomsTests.cs",
+      "line": 194,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "100",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.KlimRoomsTests.A_fallen_monster_s_glyphs_go_with_him()",
+        "line": 182
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/RainikronTacticalTests.cs",
+      "line": 68,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "100",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.RainikronTacticalTests.Four_pink_runes_stepped_on_kill_Rainikron()",
+        "line": 65
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonDeathDebitTests.cs",
+      "line": 28,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "100",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonDeathDebitTests.Arm_damage_sees_the_state_at_the_blow_before_its_own_cleanup(bool)",
+        "line": 11
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SuperGuinoTests.cs",
+      "line": 206,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "100",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SuperGuinoTests.Blow(int)",
+        "line": 204
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SylarghTransporterTests.cs",
+      "line": 43,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "100",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SylarghTransporterTests.Blow(int)",
+        "line": 41
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/TalKashaResurrectionTests.cs",
+      "line": 57,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "100",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.TalKashaResurrectionTests.KillAsync(Jondo.Unity.Tests.Combat.TalKashaResurrectionTests.Setup, Jondo.Unity.World.Fights.Fighter)",
+        "line": 52
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/VitalityLossTests.cs",
+      "line": 34,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "100",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.VitalityLossTests.Blow(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int)",
+        "line": 32
+      }
+    }
+  ]
+}

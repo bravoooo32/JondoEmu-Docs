@@ -1,0 +1,67 @@
+{
+  "effectId": 1008,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 74,
+    "criticalRows": 1,
+    "distinctSpellIds": 25,
+    "distinctLevelIds": 60,
+    "sampleSpellIds": [
+      2851,
+      2853,
+      2855,
+      3886,
+      4279,
+      4280,
+      4812,
+      4850
+    ],
+    "allSpellIds": "../spell-ids/1008.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 2,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/BombRulesTests.cs",
+      "line": 157,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "1008",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BombRulesTests.A_fourth_bomb_is_refused_before_it_costs_any_AP()",
+        "line": 147
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BombRulesTests.cs",
+      "line": 188,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "1008",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BombRulesTests.A_third_bomb_goes_through_and_pays()",
+        "line": 178
+      }
+    }
+  ],
+  "fullReferences": "../references/1008.json",
+  "verifiedNotes": []
+}

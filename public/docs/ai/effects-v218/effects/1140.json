@@ -1,0 +1,67 @@
+{
+  "effectId": 1140,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 2,
+    "elementId": 1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 15,
+    "criticalRows": 11,
+    "distinctSpellIds": 14,
+    "distinctLevelIds": 15,
+    "sampleSpellIds": [
+      3895,
+      4738,
+      5080,
+      5211,
+      6486,
+      7067,
+      8632,
+      9007
+    ],
+    "allSpellIds": "../spell-ids/1140.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 2,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/BlopSpellsTests.cs",
+      "line": 53,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1140",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BlopSpellsTests.The_projection_s_poison_waits_on_the_next_turn_of_one_who_has_played()",
+        "line": 38
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BlopSpellsTests.cs",
+      "line": 70,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "1140",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BlopSpellsTests.A_point_taken_before_the_turn_is_not_one_used()",
+        "line": 65
+      }
+    }
+  ],
+  "fullReferences": "../references/1140.json",
+  "verifiedNotes": []
+}

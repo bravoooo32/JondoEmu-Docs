@@ -1,0 +1,111 @@
+{
+  "effectId": 1091,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 758,
+    "criticalRows": 26,
+    "distinctSpellIds": 316,
+    "distinctLevelIds": 494,
+    "sampleSpellIds": [
+      1514,
+      2033,
+      2034,
+      2036,
+      2037,
+      3152,
+      3566,
+      3941
+    ],
+    "allSpellIds": "../spell-ids/1091.json"
+  },
+  "symbols": [
+    {
+      "name": "GlifoDeAura",
+      "expr": "1091",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1870,
+      "id": 1091
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6416,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "GlifoDeAura",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6456,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "GlifoDeAura",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Network/ControlApiTest.cs",
+      "line": 1839,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1091",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.VerifyEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, int, System.Collections.Generic.Dictionary<long, (int CurrentHP, int CurrentAP, int CurrentMP, int CellId, int Count, bool IsAlive)>, System.Collections.Generic.Dictionary<long, System.Collections.Generic.HashSet<int>>, System.Collections.Generic.List<(Jondo.Unity.World.Fights.Fighter Who, Jondo.Unity.World.Fights.Buff Row)>, System.Collections.Generic.List<Jondo.Unity.World.Fights.Glifo>, System.Func<Jondo.Unity.World.Fights.Fighter, string>, string?, System.Collections.Generic.IReadOnlyList<string>?, int, Jondo.Unity.World.Fights.HalosFound?)",
+        "line": 1556
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/QuTanAuraTests.cs",
+      "line": 33,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1091",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.QuTanAuraTests.A_portal_falling_while_he_stands_on_his_aura_lifts_his_invulnerability()",
+        "line": 30
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SumowaSidesTests.cs",
+      "line": 82,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1091",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SumowaSidesTests.A_line_written_eight_or_four_times_runs_one_way_each()",
+        "line": 78
+      }
+    }
+  ],
+  "fullReferences": "../references/1091.json",
+  "verifiedNotes": []
+}

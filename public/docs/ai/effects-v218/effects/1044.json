@@ -1,0 +1,87 @@
+{
+  "effectId": 1044,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 35,
+    "criticalRows": 4,
+    "distinctSpellIds": 12,
+    "distinctLevelIds": 15,
+    "sampleSpellIds": [
+      2988,
+      2989,
+      3443,
+      4971,
+      5640,
+      5706,
+      6347,
+      6735
+    ],
+    "allSpellIds": "../spell-ids/1044.json"
+  },
+  "symbols": [
+    {
+      "name": "SpellImmunity",
+      "expr": "1044",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 194,
+      "id": 1044
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 5929,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.SpellImmunity",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ImmuneToTheSpell(Jondo.Unity.World.Fights.Fighter, int, int)",
+        "line": 5927
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7816,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.SpellImmunity",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossCellEffectsTests.cs",
+      "line": 469,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.SpellImmunity",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BossCellEffectsTests.Immunity_to_a_spell_keeps_its_rows_off_the_bearer()",
+        "line": 464
+      }
+    }
+  ],
+  "fullReferences": "../references/1044.json",
+  "verifiedNotes": []
+}

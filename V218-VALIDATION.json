@@ -1,0 +1,12 @@
+{
+  "effectCardsChecked": 879,
+  "catalogueRowsRechecked": 872,
+  "usageAggregatesRechecked": 879,
+  "staticReferenceAnchorsChecked": 1238,
+  "joinedMethodAnchorsChecked": 1189,
+  "allSourcePositionsChecked": 1445,
+  "relativeLinksChecked": 7473,
+  "jsonFilesParsed": 2698,
+  "oneShotRoute": "141 verified (metadata, static source anchors, aggregates, actual admin usage IDs)",
+  "serverTestsExecuted": false
+}

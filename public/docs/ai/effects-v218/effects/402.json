@@ -1,0 +1,75 @@
+{
+  "effectId": 402,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 163,
+    "criticalRows": 26,
+    "distinctSpellIds": 97,
+    "distinctLevelIds": 139,
+    "sampleSpellIds": [
+      476,
+      947,
+      1497,
+      2699,
+      3168,
+      3195,
+      3345,
+      3486
+    ],
+    "allSpellIds": "../spell-ids/402.json"
+  },
+  "symbols": [
+    {
+      "name": "GlifoDeFinDeTurno",
+      "expr": "402",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1874,
+      "id": 402
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 2,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6418,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "GlifoDeFinDeTurno",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Network/ControlApiTest.cs",
+      "line": 1839,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "402",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.VerifyEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, int, System.Collections.Generic.Dictionary<long, (int CurrentHP, int CurrentAP, int CurrentMP, int CellId, int Count, bool IsAlive)>, System.Collections.Generic.Dictionary<long, System.Collections.Generic.HashSet<int>>, System.Collections.Generic.List<(Jondo.Unity.World.Fights.Fighter Who, Jondo.Unity.World.Fights.Buff Row)>, System.Collections.Generic.List<Jondo.Unity.World.Fights.Glifo>, System.Func<Jondo.Unity.World.Fights.Fighter, string>, string?, System.Collections.Generic.IReadOnlyList<string>?, int, Jondo.Unity.World.Fights.HalosFound?)",
+        "line": 1556
+      }
+    }
+  ],
+  "fullReferences": "../references/402.json",
+  "verifiedNotes": []
+}

@@ -12,3 +12,6 @@ Mon problème : [décrire ici]
 
 ## V217 SQL atlas
 For persistence diagnostics and proposed SQL, open [one SQL table card](public/docs/ai/sql-v217/index-en.md) (FR/ES equivalents). Fetch exact table path under `public/docs/ai/sql-v217/tables/<lowercase-name>.md` or JSON; do not load all 305 entries. Confirm the live database schema with read-only PRAGMA before a write; the bundled schema, static CREATE TABLE declarations and test fixtures are separate evidence. SQL references and method joins are static, not a runtime trace. Inspect migrations, content layers and caches before changing data.
+
+## V218 spell effects and mod routing
+For a spell or effect feature, use [the V218 effect atlas](public/docs/ai/effects-v218/index-en.md) (FR/ES equivalents); one exact EffectId card or [custom spell route](public/docs/ai/effects-v218/mod-en.md). The classifier is not exhaustive implementation proof. Inspect source, public mod capabilities, grant/authorization, client and cache before writing.

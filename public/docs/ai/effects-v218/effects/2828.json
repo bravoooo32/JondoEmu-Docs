@@ -1,0 +1,75 @@
+{
+  "effectId": 2828,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 2,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 34,
+    "criticalRows": 23,
+    "distinctSpellIds": 14,
+    "distinctLevelIds": 23,
+    "sampleSpellIds": [
+      11352,
+      12740,
+      12903,
+      14212,
+      23776,
+      23823,
+      23829,
+      24003
+    ],
+    "allSpellIds": "../spell-ids/2828.json"
+  },
+  "symbols": [
+    {
+      "name": "RoboDelMejorElemento",
+      "expr": "2828",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2073,
+      "id": 2828
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 2,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 820,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "RoboDelMejorElemento",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ElementOfTheBlow(Jondo.Unity.Server.Managers.SpellEffect, Jondo.Unity.World.Fights.Fighter, int)",
+        "line": 815
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BestElementStealTests.cs",
+      "line": 29,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "2828",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BestElementStealTests.A_best_element_steal_hits_and_heals_its_caster()",
+        "line": 16
+      }
+    }
+  ],
+  "fullReferences": "../references/2828.json",
+  "verifiedNotes": []
+}

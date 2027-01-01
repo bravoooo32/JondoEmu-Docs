@@ -1,0 +1,30 @@
+{
+  "effectId": 1189,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/ShorrokhDoubleTests.cs",
+      "line": 45,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.InvocaUnDobleDelLanzador",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ShorrokhDoubleTests.His_hit_brings_out_a_double_of_the_victim()",
+        "line": 21
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ShorrokhDoubleTests.cs",
+      "line": 45,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.InvocaUnDobleDelLanzador",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ShorrokhDoubleTests.His_hit_brings_out_a_double_of_the_victim()",
+        "line": 21
+      }
+    }
+  ]
+}

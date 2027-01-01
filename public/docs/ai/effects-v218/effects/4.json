@@ -1,0 +1,127 @@
+{
+  "effectId": 4,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 981,
+    "criticalRows": 221,
+    "distinctSpellIds": 425,
+    "distinctLevelIds": 665,
+    "sampleSpellIds": [
+      667,
+      835,
+      861,
+      949,
+      954,
+      956,
+      1016,
+      1118
+    ],
+    "allSpellIds": "../spell-ids/4.json"
+  },
+  "symbols": [
+    {
+      "name": "Teletransportar",
+      "expr": "4",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2158,
+      "id": 4
+    },
+    {
+      "name": "Teleport",
+      "expr": "4",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 129,
+      "id": 4
+    }
+  ],
+  "keywords": {
+    "fr": [
+      "téléportation",
+      "échange de position"
+    ],
+    "en": [
+      "teleport",
+      "swap position"
+    ],
+    "es": [
+      "teletransporte",
+      "intercambio de posición"
+    ]
+  },
+  "referenceCount": 6,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 3443,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Teletransportar",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4071,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Teletransportar",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4848,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Teletransportar",
+      "method": {
+        "name": "Walk(int, int, int)",
+        "line": 4842
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7036,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Teletransportar",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/KickroachDrawVerdictTests.cs",
+      "line": 40,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.Teleport",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.KickroachDrawVerdictTests.TeleportVerdict(bool)",
+        "line": 19
+      }
+    }
+  ],
+  "fullReferences": "../references/4.json",
+  "verifiedNotes": []
+}

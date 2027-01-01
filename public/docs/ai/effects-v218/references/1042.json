@@ -1,0 +1,126 @@
+{
+  "effectId": 1042,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightAi.cs",
+      "line": 259,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "1042",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Worth(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2SpellLevel, Jondo.Unity.Server.Dofus2.Dofus2EffectRow, int, int)",
+        "line": 244
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 113,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "1042",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Apply(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2SpellLevel, int, bool, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>, Jondo.Unity.Server.Dofus2.Dofus2Mark?)",
+        "line": 102
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 184,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "1042",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.OnCells(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2EffectRow, int, int, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>)",
+        "line": 158
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 10585,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.StepForward",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.AplicarEfectosSinMuertesAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, bool, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool, bool, System.Collections.Generic.List<Jondo.Unity.Server.Managers.Outcome>)",
+        "line": 9446
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4609,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Avanzar",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7099,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Avanzar",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7123,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Avanzar",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7133,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Avanzar",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Network/ControlApiTest.cs",
+      "line": 1679,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.StepForward",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.VerifyEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, int, System.Collections.Generic.Dictionary<long, (int CurrentHP, int CurrentAP, int CurrentMP, int CellId, int Count, bool IsAlive)>, System.Collections.Generic.Dictionary<long, System.Collections.Generic.HashSet<int>>, System.Collections.Generic.List<(Jondo.Unity.World.Fights.Fighter Who, Jondo.Unity.World.Fights.Buff Row)>, System.Collections.Generic.List<Jondo.Unity.World.Fights.Glifo>, System.Func<Jondo.Unity.World.Fights.Fighter, string>, string?, System.Collections.Generic.IReadOnlyList<string>?, int, Jondo.Unity.World.Fights.HalosFound?)",
+        "line": 1556
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EffectSupportTests.cs",
+      "line": 57,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.StepForward",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EffectSupportTests.The_effects_with_code_are_reported_as_such(int)",
+        "line": 50
+      }
+    }
+  ]
+}

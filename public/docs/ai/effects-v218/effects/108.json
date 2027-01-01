@@ -1,0 +1,148 @@
+{
+  "effectId": 108,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 2,
+    "elementId": 2
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 751,
+    "criticalRows": 446,
+    "distinctSpellIds": 309,
+    "distinctLevelIds": 656,
+    "sampleSpellIds": [
+      241,
+      252,
+      283,
+      292,
+      308,
+      333,
+      474,
+      480
+    ],
+    "allSpellIds": "../spell-ids/108.json"
+  },
+  "symbols": [
+    {
+      "name": "FireHeal",
+      "expr": "108",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 366,
+      "id": 108
+    }
+  ],
+  "keywords": {
+    "fr": [
+      "soin",
+      "soins",
+      "soigner",
+      "guérison"
+    ],
+    "en": [
+      "heal",
+      "healing",
+      "life restoration"
+    ],
+    "es": [
+      "curar",
+      "cura",
+      "curación"
+    ]
+  },
+  "referenceCount": 17,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13429,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.FireHeal",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.TacticsFor(Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.IEnumerable<(int Spell, int Grade)>)",
+        "line": 13366
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13499,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.FireHeal",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.TacticsFor(Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.IEnumerable<(int Spell, int Grade)>)",
+        "line": 13366
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13839,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.FireHeal",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.HealsWithMoreThanItsHeal(int, int)",
+        "line": 13836
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13844,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.FireHeal",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.HealsWithMoreThanItsHeal(int, int)",
+        "line": 13836
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server.Tests/PlayerbotCompanionTests.cs",
+      "line": 124,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.FireHeal",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.PlayerbotCompanionTests.Effect_rows_use_effective_heal_and_do_not_spend_points_on_overheal()",
+        "line": 115
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server.Tests/PlayerbotCompanionTests.cs",
+      "line": 124,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.FireHeal",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.PlayerbotCompanionTests.Effect_rows_use_effective_heal_and_do_not_spend_points_on_overheal()",
+        "line": 115
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EffectSupportTests.cs",
+      "line": 34,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.FireHeal",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EffectSupportTests.Fixed_healing_is_implemented_despite_its_catalogue_row()",
+        "line": 30
+      }
+    }
+  ],
+  "fullReferences": "../references/108.json",
+  "verifiedNotes": []
+}

@@ -1,0 +1,127 @@
+{
+  "effectId": 2960,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 381,
+    "criticalRows": 114,
+    "distinctSpellIds": 115,
+    "distinctLevelIds": 210,
+    "sampleSpellIds": [
+      12237,
+      12787,
+      12788,
+      12793,
+      12808,
+      12810,
+      12811,
+      12823
+    ],
+    "allSpellIds": "../spell-ids/2960.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 9,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4367,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "2960",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4434,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "2960",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4437,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "2960",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4854,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "2960",
+      "method": {
+        "name": "Walk(int, int, int)",
+        "line": 4842
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossCellEffectsTests.cs",
+      "line": 106,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "2960",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BossCellEffectsTests.The_dard_manager_s_relative_zones_take_in_its_own_fixed_cells()",
+        "line": 93
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ForgelanceTests.cs",
+      "line": 345,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "2960",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ForgelanceTests.A_child_cast_keeps_its_cell_without_naming_a_target_killed_by_the_parent()",
+        "line": 336
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MoonTotemTests.cs",
+      "line": 38,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "2960",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MoonTotemTests.Each_totem_comes_out_on_its_own_empty_cell()",
+        "line": 35
+      }
+    }
+  ],
+  "fullReferences": "../references/2960.json",
+  "verifiedNotes": []
+}

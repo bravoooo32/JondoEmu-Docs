@@ -1,0 +1,79 @@
+{
+  "effectId": 1060,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 99,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Characteristic",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 146,
+    "criticalRows": 3,
+    "distinctSpellIds": 79,
+    "distinctLevelIds": 125,
+    "sampleSpellIds": [
+      2042,
+      2569,
+      2928,
+      4702,
+      4842,
+      5497,
+      5515,
+      6285
+    ],
+    "allSpellIds": "../spell-ids/1060.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/ComboTests.cs",
+      "line": 233,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "1060",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ComboTests.The_size_is_a_hundred_plus_the_live_1060_buffs()",
+        "line": 227
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ComboTests.cs",
+      "line": 235,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "1060",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ComboTests.The_size_is_a_hundred_plus_the_live_1060_buffs()",
+        "line": 227
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ComboTests.cs",
+      "line": 241,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "1060",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ComboTests.The_size_is_a_hundred_plus_the_live_1060_buffs()",
+        "line": 227
+      }
+    }
+  ],
+  "fullReferences": "../references/1060.json",
+  "verifiedNotes": []
+}

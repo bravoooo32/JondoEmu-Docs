@@ -1,0 +1,618 @@
+{
+  "effectId": 952,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightAi.cs",
+      "line": 138,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "952",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.OpensUp(Jondo.Unity.Server.Dofus2.Dofus2Fighter)",
+        "line": 132
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 282,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "952",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.OnTarget(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2SpellLevel, Jondo.Unity.Server.Dofus2.Dofus2EffectRow, int, int, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>, bool)",
+        "line": 206
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 679,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "952",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Set(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Fighter, int, Jondo.Unity.Server.Dofus2.Dofus2EffectRow, string?, int, int, int, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>)",
+        "line": 648
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightReactions.cs",
+      "line": 20,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "952",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fighter.Holds(int)",
+        "line": 20
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightReactions.cs",
+      "line": 177,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "952",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Wait(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2SpellLevel, Jondo.Unity.Server.Dofus2.Dofus2EffectRow, Jondo.Unity.Server.Dofus2.Dofus2Trigger, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>)",
+        "line": 174
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 10800,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.AplicarEfectosSinMuertesAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, bool, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool, bool, System.Collections.Generic.List<Jondo.Unity.Server.Managers.Outcome>)",
+        "line": 9446
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 10803,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.AplicarEfectosSinMuertesAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, bool, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool, bool, System.Collections.Generic.List<Jondo.Unity.Server.Managers.Outcome>)",
+        "line": 9446
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 11413,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.EstadosQueVuelven(Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.IEnumerable<Jondo.Unity.World.Fights.Buff>)",
+        "line": 11409
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13379,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.TacticsFor(Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.IEnumerable<(int Spell, int Grade)>)",
+        "line": 13366
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13388,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.TacticsFor(Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.IEnumerable<(int Spell, int Grade)>)",
+        "line": 13366
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13539,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.TacticsFor(Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.IEnumerable<(int Spell, int Grade)>)",
+        "line": 13366
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13630,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.StrippingRows(int, int)",
+        "line": 13628
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7260,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Network/ControlApiCross.cs",
+      "line": 124,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "952",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.CrossStacking(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.Server.Network.ControlApi.Scenario)",
+        "line": 109
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Network/ControlApiTest.cs",
+      "line": 1845,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.VerifyEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, int, System.Collections.Generic.Dictionary<long, (int CurrentHP, int CurrentAP, int CurrentMP, int CellId, int Count, bool IsAlive)>, System.Collections.Generic.Dictionary<long, System.Collections.Generic.HashSet<int>>, System.Collections.Generic.List<(Jondo.Unity.World.Fights.Fighter Who, Jondo.Unity.World.Fights.Buff Row)>, System.Collections.Generic.List<Jondo.Unity.World.Fights.Glifo>, System.Func<Jondo.Unity.World.Fights.Fighter, string>, string?, System.Collections.Generic.IReadOnlyList<string>?, int, Jondo.Unity.World.Fights.HalosFound?)",
+        "line": 1556
+      }
+    },
+    {
+      "path": "Jondo.Unity.World/Fights/Buff.cs",
+      "line": 491,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.World.Fights.Buffs.QuitarLoDe(long, System.Func<Jondo.Unity.World.Fights.Buff, bool>, bool)",
+        "line": 480
+      }
+    },
+    {
+      "path": "Jondo.Unity.World/Fights/Buff.cs",
+      "line": 550,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.World.Fights.Buffs.Estados.get",
+        "line": 548
+      }
+    },
+    {
+      "path": "Jondo.Unity.World/Fights/Buff.cs",
+      "line": 564,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.World.Fights.Buffs.Desactivado(int)",
+        "line": 563
+      }
+    },
+    {
+      "path": "Jondo.Unity.World/Fights/Buff.cs",
+      "line": 613,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.World.Fights.Buffs.Acortar(int, int)",
+        "line": 595
+      }
+    },
+    {
+      "path": "Jondo.Unity.World/Fights/Buff.cs",
+      "line": 693,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.World.Fights.Buffs.QuitarLosDesembrujables()",
+        "line": 686
+      }
+    },
+    {
+      "path": "Jondo.Unity.World/Fights/Buff.cs",
+      "line": 730,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.World.Fights.Buffs.Restaurar(Jondo.Unity.World.Fights.Buff)",
+        "line": 725
+      }
+    },
+    {
+      "path": "Jondo.Unity.World/Fights/Buff.cs",
+      "line": 737,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.World.Fights.Buffs.QuitarFila(Jondo.Unity.World.Fights.Buff)",
+        "line": 733
+      }
+    },
+    {
+      "path": "Jondo.Unity.World/Fights/Buff.cs",
+      "line": 756,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.World.Fights.Buffs.QuitarDelHechizoAntesDe(int, int)",
+        "line": 746
+      }
+    },
+    {
+      "path": "Jondo.Unity.World/Fights/Buff.cs",
+      "line": 780,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.World.Fights.Buffs.QuitarDelHechizo(int)",
+        "line": 771
+      }
+    },
+    {
+      "path": "Jondo.Unity.World/Fights/Buff.cs",
+      "line": 799,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.World.Fights.Buffs.QuitarDelEfecto(int)",
+        "line": 791
+      }
+    },
+    {
+      "path": "Jondo.Unity.World/Fights/Buff.cs",
+      "line": 819,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.World.Fights.Buffs.QuitarDelHechizo(int, int)",
+        "line": 809
+      }
+    },
+    {
+      "path": "Jondo.Unity.World/Fights/Buff.cs",
+      "line": 935,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.World.Fights.Buffs.Poner(Jondo.Unity.World.Fights.Buff, System.Func<int>)",
+        "line": 888
+      }
+    },
+    {
+      "path": "Jondo.Unity.World/Fights/Buff.cs",
+      "line": 1121,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.World.Fights.Buffs.Barrer(int, System.Func<Jondo.Unity.World.Fights.Buff, bool>)",
+        "line": 1098
+      }
+    },
+    {
+      "path": "Jondo.Unity.World/Fights/Buff.cs",
+      "line": 1131,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.World.Fights.Buffs.SigueHabiendo(int)",
+        "line": 1128
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ArtandDiceTests.cs",
+      "line": 23,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "952",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ArtandDiceTests.The_dice_strip_the_bear_man_through_their_second_grade_aimed_at_its_summon()",
+        "line": 17
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossMechanicsTests.cs",
+      "line": 85,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BossMechanicsTests.A_disabled_state_does_not_count_while_its_row_lives()",
+        "line": 80
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossMechanicsTests.cs",
+      "line": 85,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BossMechanicsTests.A_disabled_state_does_not_count_while_its_row_lives()",
+        "line": 80
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/DisabledInvulnerabilityTests.cs",
+      "line": 44,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DisabledInvulnerabilityTests.A_disabled_invulnerability_lets_blows_through_and_comes_back_when_the_switch_falls()",
+        "line": 29
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/DisabledInvulnerabilityTests.cs",
+      "line": 44,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DisabledInvulnerabilityTests.A_disabled_invulnerability_lets_blows_through_and_comes_back_when_the_switch_falls()",
+        "line": 29
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/DisabledStateTriggerTests.cs",
+      "line": 25,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DisabledStateTriggerTests.SwitchOff(int)",
+        "line": 24
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/DisabledStateTriggerTests.cs",
+      "line": 25,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DisabledStateTriggerTests.SwitchOff(int)",
+        "line": 24
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EffectSupportTests.cs",
+      "line": 70,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EffectSupportTests.The_effects_with_code_are_reported_as_such(int)",
+        "line": 50
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/FightReconnectionTests.cs",
+      "line": 69,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "952",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.FightReconnectionTests.Reconnect_during_a_turn_sends_the_current_board_and_private_controls_once()",
+        "line": 25
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/KolossoVulnerabilityTests.cs",
+      "line": 39,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.KolossoVulnerabilityTests.The_summoner_can_hit_before_the_invulnerability_returns_on_the_summons_turn()",
+        "line": 11
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/KolossoVulnerabilityTests.cs",
+      "line": 39,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.KolossoVulnerabilityTests.The_summoner_can_hit_before_the_invulnerability_returns_on_the_summons_turn()",
+        "line": 11
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/NamedAllyStepTests.cs",
+      "line": 23,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "952",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.NamedAllyStepTests.The_hamrack_casts_timonel_on_ben_rather_than_on_a_character_beside_it()",
+        "line": 20
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ReactionRowTests.cs",
+      "line": 150,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "952",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ReactionRowTests.A_row_a_summon_puts_in_its_summoners_turn_outlives_its_own_turn_after()",
+        "line": 135
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ReactionRowTests.cs",
+      "line": 164,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "952",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ReactionRowTests.A_row_a_summon_puts_in_its_summoners_turn_outlives_its_own_turn_after()",
+        "line": 135
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SiphonTurretRepairTests.cs",
+      "line": 184,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "952",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SiphonTurretRepairTests.Sea_wave_s_952_on_state_56_is_a_stripping_row_and_a_blow_without_one_is_not()",
+        "line": 179
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SpectatorTests.cs",
+      "line": 291,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "952",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SpectatorTests.Both_admission_paths_send_the_current_public_board_once(bool)",
+        "line": 253
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonDeathDebitTests.cs",
+      "line": 27,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonDeathDebitTests.Arm_damage_sees_the_state_at_the_blow_before_its_own_cleanup(bool)",
+        "line": 11
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonDeathDebitTests.cs",
+      "line": 27,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.DisableState",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonDeathDebitTests.Arm_damage_sees_the_state_at_the_blow_before_its_own_cleanup(bool)",
+        "line": 11
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SuperGuinoTests.cs",
+      "line": 188,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "952",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SuperGuinoTests.A_heal_next_to_him_breaks_his_shell_for_six_rounds()",
+        "line": 172
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SuperGuinoTests.cs",
+      "line": 195,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "952",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SuperGuinoTests.A_heal_next_to_him_breaks_his_shell_for_six_rounds()",
+        "line": 172
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Content/ForestPuppetRestorationTests.cs",
+      "line": 28,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "952",
+      "method": {
+        "name": "Jondo.Unity.Tests.Content.ForestPuppetRestorationTests.Cottage_encounter_uses_real_puppet_and_not_its_summon()",
+        "line": 12
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Quests/ValoniaNascheriteGuardTests.cs",
+      "line": 141,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "952",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.ValoniaNascheriteGuardTests.Incomplete_or_misattributed_phase_cannot_credit_the_duel(string)",
+        "line": 92
+      }
+    }
+  ]
+}

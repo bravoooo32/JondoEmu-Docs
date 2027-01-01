@@ -1,0 +1,111 @@
+{
+  "effectId": 1021,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 36,
+    "criticalRows": 5,
+    "distinctSpellIds": 24,
+    "distinctLevelIds": 26,
+    "sampleSpellIds": [
+      4007,
+      4049,
+      5649,
+      5661,
+      5688,
+      5817,
+      5898,
+      6349
+    ],
+    "allSpellIds": "../spell-ids/1021.json"
+  },
+  "symbols": [
+    {
+      "name": "EmpujeForzado",
+      "expr": "1021",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1899,
+      "id": 1021
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1914,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EmpujeForzado",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.IsForcedMoveOf(Jondo.Unity.Server.Managers.SpellEffect, Jondo.Unity.World.Fights.Fighter)",
+        "line": 1912
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4635,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1021",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7098,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EmpujeForzado",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7152,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EmpujeForzado",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MonsterEffectsTests.cs",
+      "line": 206,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "1021",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MonsterEffectsTests.The_forced_push_moves_the_unmovable()",
+        "line": 194
+      }
+    }
+  ],
+  "fullReferences": "../references/1021.json",
+  "verifiedNotes": []
+}

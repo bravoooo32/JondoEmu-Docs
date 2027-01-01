@@ -1,0 +1,66 @@
+{
+  "effectId": 1099,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightBombs.cs",
+      "line": 108,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "1099",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Meant(System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Dofus2.Dofus2EffectRow>, int, Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Fighter)",
+        "line": 99
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightReactions.cs",
+      "line": 281,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "1099",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.LastEffectsAsync(Jondo.Unity.Server.Dofus2.Dofus2Fighter)",
+        "line": 279
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightReactions.cs",
+      "line": 288,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "1099",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.LastEffectsAsync(Jondo.Unity.Server.Dofus2.Dofus2Fighter)",
+        "line": 279
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2184,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "AlInicioDelTurno",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.EsVueltaAtras(int)",
+        "line": 2183
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/LlamitaPushTests.cs",
+      "line": 81,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1099",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.LlamitaPushTests.The_end_of_the_turn_takes_the_player_back_to_the_middle_and_leaves_the_small_llamas()",
+        "line": 78
+      }
+    }
+  ]
+}

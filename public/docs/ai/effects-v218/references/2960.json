@@ -1,0 +1,114 @@
+{
+  "effectId": 2960,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4367,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "2960",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4434,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "2960",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4437,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "2960",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4854,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "2960",
+      "method": {
+        "name": "Walk(int, int, int)",
+        "line": 4842
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossCellEffectsTests.cs",
+      "line": 106,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "2960",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BossCellEffectsTests.The_dard_manager_s_relative_zones_take_in_its_own_fixed_cells()",
+        "line": 93
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ForgelanceTests.cs",
+      "line": 345,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "2960",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ForgelanceTests.A_child_cast_keeps_its_cell_without_naming_a_target_killed_by_the_parent()",
+        "line": 336
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MoonTotemTests.cs",
+      "line": 38,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "2960",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MoonTotemTests.Each_totem_comes_out_on_its_own_empty_cell()",
+        "line": 35
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ZuhulVTests.cs",
+      "line": 126,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "2960",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ZuhulVTests.The_dard_stands_on_its_left_post_and_is_hit_through_its_body()",
+        "line": 120
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ZuhulVTests.cs",
+      "line": 128,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "2960",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ZuhulVTests.The_dard_stands_on_its_left_post_and_is_hit_through_its_body()",
+        "line": 120
+      }
+    }
+  ]
+}

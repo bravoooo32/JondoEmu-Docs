@@ -1,0 +1,7316 @@
+[
+  {
+    "id": 0,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 4
+  },
+  {
+    "id": 2,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 3,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4,
+    "reportedSupport": "PanelOnly",
+    "spells": 425,
+    "rows": 1202,
+    "symbols": [
+      "Teletransportar",
+      "Teleport"
+    ],
+    "refs": 6
+  },
+  {
+    "id": 5,
+    "reportedSupport": "Direct",
+    "spells": 923,
+    "rows": 2555,
+    "symbols": [
+      "Empujar",
+      "Push"
+    ],
+    "refs": 32
+  },
+  {
+    "id": 6,
+    "reportedSupport": "Direct",
+    "spells": 622,
+    "rows": 1586,
+    "symbols": [
+      "Tirar",
+      "Pull"
+    ],
+    "refs": 23
+  },
+  {
+    "id": 7,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 8,
+    "reportedSupport": "PanelOnly",
+    "spells": 253,
+    "rows": 539,
+    "symbols": [
+      "IntercambiarPosiciones",
+      "SwapPositions"
+    ],
+    "refs": 8
+  },
+  {
+    "id": 9,
+    "reportedSupport": "PanelOnly",
+    "spells": 23,
+    "rows": 65,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 10,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 11,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 12,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 16,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 17,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 29,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 30,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 31,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 32,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 33,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 34,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 2
+  },
+  {
+    "id": 35,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 36,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 37,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 46,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 47,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 48,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 49,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 50,
+    "reportedSupport": "PanelOnly",
+    "spells": 13,
+    "rows": 22,
+    "symbols": [
+      "Carry"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 51,
+    "reportedSupport": "PanelOnly",
+    "spells": 14,
+    "rows": 43,
+    "symbols": [
+      "Throw"
+    ],
+    "refs": 4
+  },
+  {
+    "id": 52,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [
+      "Drop"
+    ],
+    "refs": 0
+  },
+  {
+    "id": 53,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 54,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 55,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 56,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 57,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 58,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 60,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 61,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 62,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 63,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 77,
+    "reportedSupport": "PanelOnly",
+    "spells": 96,
+    "rows": 262,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 78,
+    "reportedSupport": "PanelOnly",
+    "spells": 12,
+    "rows": 34,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 79,
+    "reportedSupport": "PanelOnly",
+    "spells": 13,
+    "rows": 43,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 80,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 81,
+    "reportedSupport": "PanelOnly",
+    "spells": 7,
+    "rows": 24,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 82,
+    "reportedSupport": "PanelOnly",
+    "spells": 2,
+    "rows": 10,
+    "symbols": [
+      "RetiraPA"
+    ],
+    "refs": 4
+  },
+  {
+    "id": 84,
+    "reportedSupport": "PanelOnly",
+    "spells": 38,
+    "rows": 121,
+    "symbols": [],
+    "refs": 4
+  },
+  {
+    "id": 85,
+    "reportedSupport": "PanelOnly",
+    "spells": 11,
+    "rows": 29,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 86,
+    "reportedSupport": "PanelOnly",
+    "spells": 12,
+    "rows": 35,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 87,
+    "reportedSupport": "PanelOnly",
+    "spells": 11,
+    "rows": 31,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 88,
+    "reportedSupport": "PanelOnly",
+    "spells": 17,
+    "rows": 38,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 89,
+    "reportedSupport": "PanelOnly",
+    "spells": 40,
+    "rows": 101,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 90,
+    "reportedSupport": "PanelOnly",
+    "spells": 25,
+    "rows": 62,
+    "symbols": [
+      "TransfiereVida"
+    ],
+    "refs": 1
+  },
+  {
+    "id": 91,
+    "reportedSupport": "Direct",
+    "spells": 267,
+    "rows": 948,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 92,
+    "reportedSupport": "Direct",
+    "spells": 216,
+    "rows": 693,
+    "symbols": [],
+    "refs": 2
+  },
+  {
+    "id": 93,
+    "reportedSupport": "Direct",
+    "spells": 214,
+    "rows": 661,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 94,
+    "reportedSupport": "Direct",
+    "spells": 235,
+    "rows": 710,
+    "symbols": [],
+    "refs": 2
+  },
+  {
+    "id": 95,
+    "reportedSupport": "Direct",
+    "spells": 94,
+    "rows": 310,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 96,
+    "reportedSupport": "Direct",
+    "spells": 1262,
+    "rows": 3928,
+    "symbols": [
+      "ShieldCharacteristic"
+    ],
+    "refs": 11
+  },
+  {
+    "id": 97,
+    "reportedSupport": "Direct",
+    "spells": 1454,
+    "rows": 4616,
+    "symbols": [],
+    "refs": 43
+  },
+  {
+    "id": 98,
+    "reportedSupport": "Direct",
+    "spells": 1381,
+    "rows": 4374,
+    "symbols": [],
+    "refs": 3
+  },
+  {
+    "id": 99,
+    "reportedSupport": "Direct",
+    "spells": 1518,
+    "rows": 5059,
+    "symbols": [],
+    "refs": 9
+  },
+  {
+    "id": 100,
+    "reportedSupport": "Direct",
+    "spells": 808,
+    "rows": 2339,
+    "symbols": [],
+    "refs": 12
+  },
+  {
+    "id": 101,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 8
+  },
+  {
+    "id": 102,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 105,
+    "reportedSupport": "Characteristic",
+    "spells": 34,
+    "rows": 161,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 106,
+    "reportedSupport": "Characteristic",
+    "spells": 19,
+    "rows": 34,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 107,
+    "reportedSupport": "Characteristic",
+    "spells": 37,
+    "rows": 145,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 108,
+    "reportedSupport": "Direct",
+    "spells": 309,
+    "rows": 1197,
+    "symbols": [
+      "FireHeal"
+    ],
+    "refs": 17
+  },
+  {
+    "id": 109,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 110,
+    "reportedSupport": "PanelOnly",
+    "spells": 1,
+    "rows": 1,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 111,
+    "reportedSupport": "Characteristic",
+    "spells": 424,
+    "rows": 1038,
+    "symbols": [],
+    "refs": 9
+  },
+  {
+    "id": 112,
+    "reportedSupport": "Characteristic",
+    "spells": 219,
+    "rows": 767,
+    "symbols": [],
+    "refs": 8
+  },
+  {
+    "id": 115,
+    "reportedSupport": "Characteristic",
+    "spells": 229,
+    "rows": 499,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 116,
+    "reportedSupport": "Characteristic",
+    "spells": 340,
+    "rows": 889,
+    "symbols": [],
+    "refs": 7
+  },
+  {
+    "id": 117,
+    "reportedSupport": "Characteristic",
+    "spells": 177,
+    "rows": 487,
+    "symbols": [],
+    "refs": 5
+  },
+  {
+    "id": 118,
+    "reportedSupport": "Characteristic",
+    "spells": 63,
+    "rows": 169,
+    "symbols": [],
+    "refs": 3
+  },
+  {
+    "id": 119,
+    "reportedSupport": "Characteristic",
+    "spells": 78,
+    "rows": 231,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 120,
+    "reportedSupport": "PanelOnly",
+    "spells": 163,
+    "rows": 400,
+    "symbols": [
+      "DevuelvePA"
+    ],
+    "refs": 5
+  },
+  {
+    "id": 121,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 122,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 123,
+    "reportedSupport": "Characteristic",
+    "spells": 59,
+    "rows": 130,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 124,
+    "reportedSupport": "Characteristic",
+    "spells": 2,
+    "rows": 6,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 125,
+    "reportedSupport": "Characteristic",
+    "spells": 84,
+    "rows": 268,
+    "symbols": [
+      "VitalityFlatBonus"
+    ],
+    "refs": 4
+  },
+  {
+    "id": 126,
+    "reportedSupport": "Characteristic",
+    "spells": 63,
+    "rows": 140,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 127,
+    "reportedSupport": "PanelOnly",
+    "spells": 2,
+    "rows": 3,
+    "symbols": [],
+    "refs": 2
+  },
+  {
+    "id": 128,
+    "reportedSupport": "Characteristic",
+    "spells": 846,
+    "rows": 1675,
+    "symbols": [],
+    "refs": 22
+  },
+  {
+    "id": 129,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 130,
+    "reportedSupport": "PanelOnly",
+    "spells": 2,
+    "rows": 6,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 132,
+    "reportedSupport": "PanelOnly",
+    "spells": 86,
+    "rows": 326,
+    "symbols": [
+      "Desembrujar",
+      "Desembrujo"
+    ],
+    "refs": 3
+  },
+  {
+    "id": 133,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 134,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 136,
+    "reportedSupport": "Characteristic",
+    "spells": 3,
+    "rows": 7,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 137,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 138,
+    "reportedSupport": "Characteristic",
+    "spells": 617,
+    "rows": 1448,
+    "symbols": [],
+    "refs": 7
+  },
+  {
+    "id": 139,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 140,
+    "reportedSupport": "Characteristic",
+    "spells": 69,
+    "rows": 156,
+    "symbols": [
+      "TurnoCancelado"
+    ],
+    "refs": 10
+  },
+  {
+    "id": 141,
+    "reportedSupport": "Direct",
+    "spells": 749,
+    "rows": 1497,
+    "symbols": [
+      "MataAlObjetivo",
+      "Kill"
+    ],
+    "refs": 41
+  },
+  {
+    "id": 142,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 143,
+    "reportedSupport": "PanelOnly",
+    "spells": 8,
+    "rows": 40,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 144,
+    "reportedSupport": "PanelOnly",
+    "spells": 25,
+    "rows": 78,
+    "symbols": [],
+    "refs": 4
+  },
+  {
+    "id": 145,
+    "reportedSupport": "Characteristic",
+    "spells": 47,
+    "rows": 144,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 146,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 147,
+    "reportedSupport": "PanelOnly",
+    "spells": 11,
+    "rows": 16,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 148,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 149,
+    "reportedSupport": "Direct",
+    "spells": 183,
+    "rows": 484,
+    "symbols": [
+      "ChangeAppearance"
+    ],
+    "refs": 9
+  },
+  {
+    "id": 150,
+    "reportedSupport": "Characteristic",
+    "spells": 152,
+    "rows": 273,
+    "symbols": [
+      "TodosLosDanos",
+      "Visibility"
+    ],
+    "refs": 28
+  },
+  {
+    "id": 152,
+    "reportedSupport": "Characteristic",
+    "spells": 31,
+    "rows": 99,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 153,
+    "reportedSupport": "Characteristic",
+    "spells": 48,
+    "rows": 90,
+    "symbols": [
+      "VitalityFlatMalus"
+    ],
+    "refs": 7
+  },
+  {
+    "id": 154,
+    "reportedSupport": "Characteristic",
+    "spells": 40,
+    "rows": 159,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 155,
+    "reportedSupport": "Characteristic",
+    "spells": 41,
+    "rows": 163,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 156,
+    "reportedSupport": "Characteristic",
+    "spells": 3,
+    "rows": 15,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 157,
+    "reportedSupport": "Characteristic",
+    "spells": 33,
+    "rows": 121,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 158,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 159,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 160,
+    "reportedSupport": "Characteristic",
+    "spells": 35,
+    "rows": 88,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 161,
+    "reportedSupport": "Characteristic",
+    "spells": 60,
+    "rows": 117,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 162,
+    "reportedSupport": "Characteristic",
+    "spells": 39,
+    "rows": 113,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 163,
+    "reportedSupport": "Characteristic",
+    "spells": 59,
+    "rows": 147,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 165,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 168,
+    "reportedSupport": "Characteristic",
+    "spells": 157,
+    "rows": 306,
+    "symbols": [],
+    "refs": 3
+  },
+  {
+    "id": 169,
+    "reportedSupport": "Characteristic",
+    "spells": 326,
+    "rows": 557,
+    "symbols": [],
+    "refs": 12
+  },
+  {
+    "id": 170,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 171,
+    "reportedSupport": "Characteristic",
+    "spells": 71,
+    "rows": 220,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 172,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 173,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 174,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 175,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 176,
+    "reportedSupport": "Characteristic",
+    "spells": 2,
+    "rows": 7,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 177,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 178,
+    "reportedSupport": "Characteristic",
+    "spells": 28,
+    "rows": 93,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 179,
+    "reportedSupport": "Characteristic",
+    "spells": 37,
+    "rows": 148,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 180,
+    "reportedSupport": "PanelOnly",
+    "spells": 6,
+    "rows": 10,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 181,
+    "reportedSupport": "Direct",
+    "spells": 807,
+    "rows": 4808,
+    "symbols": [
+      "Summon"
+    ],
+    "refs": 27
+  },
+  {
+    "id": 182,
+    "reportedSupport": "Characteristic",
+    "spells": 9,
+    "rows": 38,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 183,
+    "reportedSupport": "Characteristic",
+    "spells": 4,
+    "rows": 25,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 184,
+    "reportedSupport": "Characteristic",
+    "spells": 4,
+    "rows": 25,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 186,
+    "reportedSupport": "Characteristic",
+    "spells": 203,
+    "rows": 570,
+    "symbols": [],
+    "refs": 2
+  },
+  {
+    "id": 187,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 188,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 189,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 190,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 192,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 2
+  },
+  {
+    "id": 193,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 194,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 195,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 196,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 197,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 201,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 202,
+    "reportedSupport": "PanelOnly",
+    "spells": 138,
+    "rows": 305,
+    "symbols": [
+      "DesvelaLosInvisibles"
+    ],
+    "refs": 1
+  },
+  {
+    "id": 203,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 204,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 206,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 207,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 209,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 5
+  },
+  {
+    "id": 210,
+    "reportedSupport": "Characteristic",
+    "spells": 43,
+    "rows": 87,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 211,
+    "reportedSupport": "Characteristic",
+    "spells": 39,
+    "rows": 74,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 212,
+    "reportedSupport": "Characteristic",
+    "spells": 41,
+    "rows": 79,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 213,
+    "reportedSupport": "Characteristic",
+    "spells": 42,
+    "rows": 82,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 214,
+    "reportedSupport": "Characteristic",
+    "spells": 23,
+    "rows": 37,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 215,
+    "reportedSupport": "Characteristic",
+    "spells": 73,
+    "rows": 148,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 216,
+    "reportedSupport": "Characteristic",
+    "spells": 69,
+    "rows": 130,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 217,
+    "reportedSupport": "Characteristic",
+    "spells": 65,
+    "rows": 112,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 218,
+    "reportedSupport": "Characteristic",
+    "spells": 74,
+    "rows": 163,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 219,
+    "reportedSupport": "Characteristic",
+    "spells": 36,
+    "rows": 66,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 220,
+    "reportedSupport": "Characteristic",
+    "spells": 16,
+    "rows": 60,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 221,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 222,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 225,
+    "reportedSupport": "Characteristic",
+    "spells": 1,
+    "rows": 2,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 226,
+    "reportedSupport": "Characteristic",
+    "spells": 1,
+    "rows": 1,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 229,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 230,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 231,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 237,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 2
+  },
+  {
+    "id": 239,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 240,
+    "reportedSupport": "Characteristic",
+    "spells": 20,
+    "rows": 61,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 241,
+    "reportedSupport": "Characteristic",
+    "spells": 20,
+    "rows": 61,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 242,
+    "reportedSupport": "Characteristic",
+    "spells": 20,
+    "rows": 61,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 243,
+    "reportedSupport": "Characteristic",
+    "spells": 20,
+    "rows": 61,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 244,
+    "reportedSupport": "Characteristic",
+    "spells": 19,
+    "rows": 59,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 245,
+    "reportedSupport": "Characteristic",
+    "spells": 2,
+    "rows": 3,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 246,
+    "reportedSupport": "Characteristic",
+    "spells": 5,
+    "rows": 8,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 247,
+    "reportedSupport": "Characteristic",
+    "spells": 2,
+    "rows": 3,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 248,
+    "reportedSupport": "Characteristic",
+    "spells": 4,
+    "rows": 10,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 249,
+    "reportedSupport": "Characteristic",
+    "spells": 2,
+    "rows": 3,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 265,
+    "reportedSupport": "Characteristic",
+    "spells": 91,
+    "rows": 243,
+    "symbols": [],
+    "refs": 2
+  },
+  {
+    "id": 266,
+    "reportedSupport": "Characteristic",
+    "spells": 28,
+    "rows": 80,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 267,
+    "reportedSupport": "Characteristic",
+    "spells": 9,
+    "rows": 16,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 268,
+    "reportedSupport": "Characteristic",
+    "spells": 46,
+    "rows": 143,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 269,
+    "reportedSupport": "Characteristic",
+    "spells": 36,
+    "rows": 109,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 270,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 271,
+    "reportedSupport": "Characteristic",
+    "spells": 36,
+    "rows": 111,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 275,
+    "reportedSupport": "PanelOnly",
+    "spells": 17,
+    "rows": 34,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 276,
+    "reportedSupport": "PanelOnly",
+    "spells": 14,
+    "rows": 25,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 277,
+    "reportedSupport": "PanelOnly",
+    "spells": 10,
+    "rows": 27,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 278,
+    "reportedSupport": "PanelOnly",
+    "spells": 14,
+    "rows": 35,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 279,
+    "reportedSupport": "PanelOnly",
+    "spells": 15,
+    "rows": 50,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 280,
+    "reportedSupport": "PanelOnly",
+    "spells": 8,
+    "rows": 181,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 281,
+    "reportedSupport": "PanelOnly",
+    "spells": 30,
+    "rows": 177,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 282,
+    "reportedSupport": "PanelOnly",
+    "spells": 2,
+    "rows": 2,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 283,
+    "reportedSupport": "PanelOnly",
+    "spells": 10,
+    "rows": 25,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 284,
+    "reportedSupport": "PanelOnly",
+    "spells": 4,
+    "rows": 6,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 285,
+    "reportedSupport": "PanelOnly",
+    "spells": 20,
+    "rows": 123,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 286,
+    "reportedSupport": "PanelOnly",
+    "spells": 2,
+    "rows": 6,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 287,
+    "reportedSupport": "PanelOnly",
+    "spells": 6,
+    "rows": 28,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 288,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 289,
+    "reportedSupport": "PanelOnly",
+    "spells": 16,
+    "rows": 32,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 290,
+    "reportedSupport": "PanelOnly",
+    "spells": 19,
+    "rows": 33,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 291,
+    "reportedSupport": "PanelOnly",
+    "spells": 6,
+    "rows": 8,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 292,
+    "reportedSupport": "PanelOnly",
+    "spells": 5,
+    "rows": 16,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 293,
+    "reportedSupport": "PanelOnly",
+    "spells": 203,
+    "rows": 653,
+    "symbols": [],
+    "refs": 4
+  },
+  {
+    "id": 294,
+    "reportedSupport": "PanelOnly",
+    "spells": 6,
+    "rows": 10,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 295,
+    "reportedSupport": "PanelOnly",
+    "spells": 2,
+    "rows": 2,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 296,
+    "reportedSupport": "PanelOnly",
+    "spells": 3,
+    "rows": 14,
+    "symbols": [],
+    "refs": 3
+  },
+  {
+    "id": 297,
+    "reportedSupport": "PanelOnly",
+    "spells": 4,
+    "rows": 7,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 298,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 299,
+    "reportedSupport": "PanelOnly",
+    "spells": 6,
+    "rows": 10,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 308,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 309,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 310,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 314,
+    "reportedSupport": "PanelOnly",
+    "spells": 2,
+    "rows": 17,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 320,
+    "reportedSupport": "PanelOnly",
+    "spells": 52,
+    "rows": 138,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 333,
+    "reportedSupport": "Characteristic",
+    "spells": 25,
+    "rows": 120,
+    "symbols": [],
+    "refs": 4
+  },
+  {
+    "id": 335,
+    "reportedSupport": "Direct",
+    "spells": 56,
+    "rows": 133,
+    "symbols": [
+      "CambiarApariencia",
+      "ChangeLook"
+    ],
+    "refs": 7
+  },
+  {
+    "id": 350,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 351,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 400,
+    "reportedSupport": "PanelOnly",
+    "spells": 100,
+    "rows": 386,
+    "symbols": [
+      "Trampa",
+      "ColocaUnaTrampa"
+    ],
+    "refs": 11
+  },
+  {
+    "id": 401,
+    "reportedSupport": "PanelOnly",
+    "spells": 142,
+    "rows": 441,
+    "symbols": [
+      "GlifoDeInicioDeTurno"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 402,
+    "reportedSupport": "PanelOnly",
+    "spells": 97,
+    "rows": 189,
+    "symbols": [
+      "GlifoDeFinDeTurno"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 403,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 404,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 405,
+    "reportedSupport": "PanelOnly",
+    "spells": 59,
+    "rows": 418,
+    "symbols": [
+      "MataYReemplaza"
+    ],
+    "refs": 6
+  },
+  {
+    "id": 406,
+    "reportedSupport": "Direct",
+    "spells": 1022,
+    "rows": 2422,
+    "symbols": [
+      "QuitarEfectosDeHechizo",
+      "RemoveSpellEffects"
+    ],
+    "refs": 20
+  },
+  {
+    "id": 407,
+    "reportedSupport": "Direct",
+    "spells": 10,
+    "rows": 16,
+    "symbols": [
+      "FlatHeal"
+    ],
+    "refs": 3
+  },
+  {
+    "id": 408,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 409,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 410,
+    "reportedSupport": "Characteristic",
+    "spells": 33,
+    "rows": 67,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 411,
+    "reportedSupport": "Characteristic",
+    "spells": 18,
+    "rows": 48,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 412,
+    "reportedSupport": "Characteristic",
+    "spells": 30,
+    "rows": 61,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 413,
+    "reportedSupport": "Characteristic",
+    "spells": 18,
+    "rows": 37,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 414,
+    "reportedSupport": "Characteristic",
+    "spells": 124,
+    "rows": 284,
+    "symbols": [],
+    "refs": 4
+  },
+  {
+    "id": 415,
+    "reportedSupport": "Characteristic",
+    "spells": 3,
+    "rows": 4,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 416,
+    "reportedSupport": "Characteristic",
+    "spells": 15,
+    "rows": 36,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 417,
+    "reportedSupport": "Characteristic",
+    "spells": 56,
+    "rows": 134,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 418,
+    "reportedSupport": "Characteristic",
+    "spells": 48,
+    "rows": 91,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 419,
+    "reportedSupport": "Characteristic",
+    "spells": 12,
+    "rows": 28,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 420,
+    "reportedSupport": "Characteristic",
+    "spells": 24,
+    "rows": 41,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 421,
+    "reportedSupport": "Characteristic",
+    "spells": 6,
+    "rows": 16,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 422,
+    "reportedSupport": "Characteristic",
+    "spells": 9,
+    "rows": 10,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 423,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 424,
+    "reportedSupport": "Characteristic",
+    "spells": 8,
+    "rows": 9,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 425,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 426,
+    "reportedSupport": "Characteristic",
+    "spells": 8,
+    "rows": 9,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 427,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 428,
+    "reportedSupport": "Characteristic",
+    "spells": 8,
+    "rows": 9,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 429,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 430,
+    "reportedSupport": "Characteristic",
+    "spells": 6,
+    "rows": 6,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 431,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 432,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 433,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 440,
+    "reportedSupport": "PanelOnly",
+    "spells": 14,
+    "rows": 37,
+    "symbols": [],
+    "refs": 3
+  },
+  {
+    "id": 441,
+    "reportedSupport": "PanelOnly",
+    "spells": 21,
+    "rows": 36,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 502,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 503,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 505,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 508,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 509,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 510,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 511,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 513,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 515,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 516,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 517,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 600,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 604,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 605,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 606,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 607,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 608,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 609,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 610,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 611,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 612,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 614,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 617,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 618,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 619,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 620,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 621,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 622,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 623,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 626,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 628,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 629,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 630,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 632,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 640,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 642,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 645,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 646,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 647,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 648,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 649,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 650,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 651,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 652,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 653,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 654,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 655,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 657,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 666,
+    "reportedSupport": "PanelOnly",
+    "spells": 1064,
+    "rows": 2482,
+    "symbols": [
+      "SinEfectoAdicional"
+    ],
+    "refs": 4
+  },
+  {
+    "id": 667,
+    "reportedSupport": "Characteristic",
+    "spells": 9,
+    "rows": 13,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 671,
+    "reportedSupport": "PanelOnly",
+    "spells": 1,
+    "rows": 2,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 672,
+    "reportedSupport": "PanelOnly",
+    "spells": 5,
+    "rows": 42,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 699,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 700,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 701,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 705,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 706,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 710,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 720,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 722,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 724,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 725,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 726,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 731,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 732,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 750,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 751,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 752,
+    "reportedSupport": "Characteristic",
+    "spells": 170,
+    "rows": 334,
+    "symbols": [],
+    "refs": 4
+  },
+  {
+    "id": 753,
+    "reportedSupport": "Characteristic",
+    "spells": 155,
+    "rows": 342,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 754,
+    "reportedSupport": "Characteristic",
+    "spells": 225,
+    "rows": 579,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 755,
+    "reportedSupport": "Characteristic",
+    "spells": 95,
+    "rows": 278,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 760,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 765,
+    "reportedSupport": "PanelOnly",
+    "spells": 51,
+    "rows": 87,
+    "symbols": [
+      "InterceptaLosDanos"
+    ],
+    "refs": 9
+  },
+  {
+    "id": 770,
+    "reportedSupport": "Characteristic",
+    "spells": 3,
+    "rows": 9,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 771,
+    "reportedSupport": "Characteristic",
+    "spells": 5,
+    "rows": 12,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 772,
+    "reportedSupport": "Characteristic",
+    "spells": 3,
+    "rows": 9,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 773,
+    "reportedSupport": "Characteristic",
+    "spells": 3,
+    "rows": 9,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 774,
+    "reportedSupport": "Characteristic",
+    "spells": 3,
+    "rows": 9,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 775,
+    "reportedSupport": "Characteristic",
+    "spells": 3,
+    "rows": 9,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 776,
+    "reportedSupport": "Characteristic",
+    "spells": 369,
+    "rows": 910,
+    "symbols": [],
+    "refs": 2
+  },
+  {
+    "id": 777,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 778,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 779,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 780,
+    "reportedSupport": "PanelOnly",
+    "spells": 27,
+    "rows": 48,
+    "symbols": [],
+    "refs": 2
+  },
+  {
+    "id": 781,
+    "reportedSupport": "PanelOnly",
+    "spells": 43,
+    "rows": 88,
+    "symbols": [
+      "MinimizaLosAzares"
+    ],
+    "refs": 4
+  },
+  {
+    "id": 782,
+    "reportedSupport": "PanelOnly",
+    "spells": 18,
+    "rows": 34,
+    "symbols": [
+      "MaximizaLosAzares"
+    ],
+    "refs": 3
+  },
+  {
+    "id": 783,
+    "reportedSupport": "PanelOnly",
+    "spells": 6,
+    "rows": 15,
+    "symbols": [
+      "PushToTargetCell"
+    ],
+    "refs": 6
+  },
+  {
+    "id": 784,
+    "reportedSupport": "PanelOnly",
+    "spells": 18,
+    "rows": 19,
+    "symbols": [
+      "AlInicioDelCombate"
+    ],
+    "refs": 1
+  },
+  {
+    "id": 786,
+    "reportedSupport": "Direct",
+    "spells": 43,
+    "rows": 92,
+    "symbols": [
+      "CuraAlAtacante",
+      "HealsTheAttacker"
+    ],
+    "refs": 3
+  },
+  {
+    "id": 788,
+    "reportedSupport": "PanelOnly",
+    "spells": 16,
+    "rows": 97,
+    "symbols": [
+      "Punishment"
+    ],
+    "refs": 4
+  },
+  {
+    "id": 789,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 791,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 792,
+    "reportedSupport": "Direct",
+    "spells": 3803,
+    "rows": 11682,
+    "symbols": [
+      "EfectoQueLanzaHechizo",
+      "LanzarHechizo",
+      "CastSpell"
+    ],
+    "refs": 37
+  },
+  {
+    "id": 793,
+    "reportedSupport": "PanelOnly",
+    "spells": 119,
+    "rows": 248,
+    "symbols": [
+      "CastsOnTheTurnOnce"
+    ],
+    "refs": 9
+  },
+  {
+    "id": 795,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 796,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 798,
+    "reportedSupport": "PanelOnly",
+    "spells": 3,
+    "rows": 7,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 799,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 805,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 806,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 807,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 808,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 810,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 811,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 812,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 813,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 814,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 815,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 816,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 817,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 818,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 820,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 825,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 826,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 830,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 850,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 851,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 852,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 853,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 854,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 905,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 911,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 916,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 917,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 930,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 931,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 932,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 933,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 939,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 940,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 946,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 947,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 948,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 949,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 2
+  },
+  {
+    "id": 950,
+    "reportedSupport": "Direct",
+    "spells": 3750,
+    "rows": 14755,
+    "symbols": [
+      "PonerEstado",
+      "AddState"
+    ],
+    "refs": 121
+  },
+  {
+    "id": 951,
+    "reportedSupport": "Direct",
+    "spells": 1244,
+    "rows": 5171,
+    "symbols": [
+      "QuitarEstado",
+      "RemoveState"
+    ],
+    "refs": 24
+  },
+  {
+    "id": 952,
+    "reportedSupport": "Direct",
+    "spells": 99,
+    "rows": 161,
+    "symbols": [
+      "DisableState"
+    ],
+    "refs": 51
+  },
+  {
+    "id": 955,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 963,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 964,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 970,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 972,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 973,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 974,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 981,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 982,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 983,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 984,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 985,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 987,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 988,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 990,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 994,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 995,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 999,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1007,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1008,
+    "reportedSupport": "PanelOnly",
+    "spells": 25,
+    "rows": 75,
+    "symbols": [],
+    "refs": 2
+  },
+  {
+    "id": 1009,
+    "reportedSupport": "PanelOnly",
+    "spells": 36,
+    "rows": 126,
+    "symbols": [
+      "ActivarBomba"
+    ],
+    "refs": 5
+  },
+  {
+    "id": 1011,
+    "reportedSupport": "PanelOnly",
+    "spells": 27,
+    "rows": 69,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1012,
+    "reportedSupport": "PanelOnly",
+    "spells": 5,
+    "rows": 8,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1013,
+    "reportedSupport": "PanelOnly",
+    "spells": 3,
+    "rows": 5,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 1014,
+    "reportedSupport": "PanelOnly",
+    "spells": 6,
+    "rows": 11,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1015,
+    "reportedSupport": "PanelOnly",
+    "spells": 8,
+    "rows": 25,
+    "symbols": [],
+    "refs": 2
+  },
+  {
+    "id": 1016,
+    "reportedSupport": "PanelOnly",
+    "spells": 5,
+    "rows": 9,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1017,
+    "reportedSupport": "PanelOnly",
+    "spells": 402,
+    "rows": 724,
+    "symbols": [],
+    "refs": 3
+  },
+  {
+    "id": 1018,
+    "reportedSupport": "PanelOnly",
+    "spells": 78,
+    "rows": 129,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 1019,
+    "reportedSupport": "PanelOnly",
+    "spells": 45,
+    "rows": 82,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1020,
+    "reportedSupport": "PanelOnly",
+    "spells": 234,
+    "rows": 602,
+    "symbols": [
+      "EscudoPorNivel",
+      "ShieldPerLevel"
+    ],
+    "refs": 10
+  },
+  {
+    "id": 1021,
+    "reportedSupport": "PanelOnly",
+    "spells": 24,
+    "rows": 41,
+    "symbols": [
+      "EmpujeForzado"
+    ],
+    "refs": 5
+  },
+  {
+    "id": 1022,
+    "reportedSupport": "PanelOnly",
+    "spells": 32,
+    "rows": 42,
+    "symbols": [
+      "TironForzado"
+    ],
+    "refs": 7
+  },
+  {
+    "id": 1023,
+    "reportedSupport": "PanelOnly",
+    "spells": 55,
+    "rows": 176,
+    "symbols": [
+      "IntercambioForzado"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 1024,
+    "reportedSupport": "PanelOnly",
+    "spells": 6,
+    "rows": 6,
+    "symbols": [
+      "MonsterIllusions"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 1025,
+    "reportedSupport": "PanelOnly",
+    "spells": 4,
+    "rows": 4,
+    "symbols": [
+      "ActivaLasTrampas"
+    ],
+    "refs": 6
+  },
+  {
+    "id": 1026,
+    "reportedSupport": "PanelOnly",
+    "spells": 9,
+    "rows": 40,
+    "symbols": [
+      "ActivaLosGlifos"
+    ],
+    "refs": 4
+  },
+  {
+    "id": 1027,
+    "reportedSupport": "PanelOnly",
+    "spells": 8,
+    "rows": 42,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 1028,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1029,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [
+      "IllusionGone"
+    ],
+    "refs": 1
+  },
+  {
+    "id": 1030,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1031,
+    "reportedSupport": "PanelOnly",
+    "spells": 63,
+    "rows": 94,
+    "symbols": [
+      "EndsTheTurn"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 1032,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1033,
+    "reportedSupport": "Characteristic",
+    "spells": 53,
+    "rows": 70,
+    "symbols": [
+      "VitalityPercentMalus"
+    ],
+    "refs": 4
+  },
+  {
+    "id": 1034,
+    "reportedSupport": "PanelOnly",
+    "spells": 3,
+    "rows": 7,
+    "symbols": [],
+    "refs": 3
+  },
+  {
+    "id": 1035,
+    "reportedSupport": "PanelOnly",
+    "spells": 2,
+    "rows": 2,
+    "symbols": [
+      "RecargaMas"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 1036,
+    "reportedSupport": "PanelOnly",
+    "spells": 21,
+    "rows": 44,
+    "symbols": [
+      "RecargaMenos"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 1037,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1038,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1039,
+    "reportedSupport": "PanelOnly",
+    "spells": 170,
+    "rows": 344,
+    "symbols": [
+      "EscudoPorVida",
+      "ShieldPerLife"
+    ],
+    "refs": 3
+  },
+  {
+    "id": 1040,
+    "reportedSupport": "PanelOnly",
+    "spells": 79,
+    "rows": 99,
+    "symbols": [
+      "ShieldPanelEffect"
+    ],
+    "refs": 26
+  },
+  {
+    "id": 1041,
+    "reportedSupport": "Direct",
+    "spells": 78,
+    "rows": 220,
+    "symbols": [
+      "Retroceder",
+      "StepBack"
+    ],
+    "refs": 6
+  },
+  {
+    "id": 1042,
+    "reportedSupport": "Direct",
+    "spells": 211,
+    "rows": 571,
+    "symbols": [
+      "Avanzar",
+      "StepForward"
+    ],
+    "refs": 10
+  },
+  {
+    "id": 1043,
+    "reportedSupport": "PanelOnly",
+    "spells": 2,
+    "rows": 4,
+    "symbols": [
+      "PullToTargetCell"
+    ],
+    "refs": 8
+  },
+  {
+    "id": 1044,
+    "reportedSupport": "Direct",
+    "spells": 12,
+    "rows": 39,
+    "symbols": [
+      "SpellImmunity"
+    ],
+    "refs": 5
+  },
+  {
+    "id": 1045,
+    "reportedSupport": "PanelOnly",
+    "spells": 98,
+    "rows": 232,
+    "symbols": [
+      "RecargaFijada"
+    ],
+    "refs": 4
+  },
+  {
+    "id": 1047,
+    "reportedSupport": "PanelOnly",
+    "spells": 6,
+    "rows": 7,
+    "symbols": [
+      "QuitaVida"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 1048,
+    "reportedSupport": "PanelOnly",
+    "spells": 54,
+    "rows": 103,
+    "symbols": [
+      "QuitaPorcentajeDeVida"
+    ],
+    "refs": 4
+  },
+  {
+    "id": 1049,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1051,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1052,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1053,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1054,
+    "reportedSupport": "Characteristic",
+    "spells": 11,
+    "rows": 46,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1055,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1057,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1058,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1060,
+    "reportedSupport": "Characteristic",
+    "spells": 79,
+    "rows": 149,
+    "symbols": [],
+    "refs": 3
+  },
+  {
+    "id": 1061,
+    "reportedSupport": "PanelOnly",
+    "spells": 58,
+    "rows": 76,
+    "symbols": [
+      "ComparteLosDanos"
+    ],
+    "refs": 7
+  },
+  {
+    "id": 1063,
+    "reportedSupport": "PanelOnly",
+    "spells": 9,
+    "rows": 13,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1064,
+    "reportedSupport": "PanelOnly",
+    "spells": 5,
+    "rows": 9,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1065,
+    "reportedSupport": "PanelOnly",
+    "spells": 7,
+    "rows": 11,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1066,
+    "reportedSupport": "PanelOnly",
+    "spells": 11,
+    "rows": 16,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1067,
+    "reportedSupport": "PanelOnly",
+    "spells": 33,
+    "rows": 57,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1068,
+    "reportedSupport": "PanelOnly",
+    "spells": 26,
+    "rows": 35,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1069,
+    "reportedSupport": "PanelOnly",
+    "spells": 29,
+    "rows": 55,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1070,
+    "reportedSupport": "PanelOnly",
+    "spells": 27,
+    "rows": 55,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1071,
+    "reportedSupport": "PanelOnly",
+    "spells": 47,
+    "rows": 77,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1072,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1074,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1075,
+    "reportedSupport": "PanelOnly",
+    "spells": 172,
+    "rows": 362,
+    "symbols": [
+      "AcortaLosEfectos"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 1076,
+    "reportedSupport": "Characteristic",
+    "spells": 125,
+    "rows": 284,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1077,
+    "reportedSupport": "Characteristic",
+    "spells": 213,
+    "rows": 444,
+    "symbols": [],
+    "refs": 2
+  },
+  {
+    "id": 1078,
+    "reportedSupport": "Characteristic",
+    "spells": 133,
+    "rows": 279,
+    "symbols": [
+      "VitalityPercentBonus"
+    ],
+    "refs": 9
+  },
+  {
+    "id": 1079,
+    "reportedSupport": "Characteristic",
+    "spells": 442,
+    "rows": 1460,
+    "symbols": [],
+    "refs": 9
+  },
+  {
+    "id": 1080,
+    "reportedSupport": "Characteristic",
+    "spells": 599,
+    "rows": 1765,
+    "symbols": [],
+    "refs": 3
+  },
+  {
+    "id": 1081,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1082,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1083,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1084,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1085,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1086,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1087,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1091,
+    "reportedSupport": "PanelOnly",
+    "spells": 316,
+    "rows": 784,
+    "symbols": [
+      "GlifoDeAura"
+    ],
+    "refs": 5
+  },
+  {
+    "id": 1092,
+    "reportedSupport": "PanelOnly",
+    "spells": 10,
+    "rows": 13,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1093,
+    "reportedSupport": "PanelOnly",
+    "spells": 9,
+    "rows": 26,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 1094,
+    "reportedSupport": "PanelOnly",
+    "spells": 9,
+    "rows": 26,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1095,
+    "reportedSupport": "PanelOnly",
+    "spells": 8,
+    "rows": 11,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1096,
+    "reportedSupport": "PanelOnly",
+    "spells": 6,
+    "rows": 8,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1097,
+    "reportedSupport": "PanelOnly",
+    "spells": 17,
+    "rows": 37,
+    "symbols": [
+      "Illusions"
+    ],
+    "refs": 4
+  },
+  {
+    "id": 1099,
+    "reportedSupport": "PanelOnly",
+    "spells": 30,
+    "rows": 85,
+    "symbols": [
+      "AlInicioDelTurno"
+    ],
+    "refs": 5
+  },
+  {
+    "id": 1100,
+    "reportedSupport": "PanelOnly",
+    "spells": 66,
+    "rows": 173,
+    "symbols": [
+      "ALaPosicionAnterior"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 1101,
+    "reportedSupport": "PanelOnly",
+    "spells": 61,
+    "rows": 83,
+    "symbols": [
+      "TeletransportaOIntercambia"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 1102,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1103,
+    "reportedSupport": "PanelOnly",
+    "spells": 54,
+    "rows": 236,
+    "symbols": [
+      "PushWithoutDamage"
+    ],
+    "refs": 7
+  },
+  {
+    "id": 1104,
+    "reportedSupport": "PanelOnly",
+    "spells": 33,
+    "rows": 95,
+    "symbols": [
+      "SimetricoRespectoAlObjetivo"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 1105,
+    "reportedSupport": "PanelOnly",
+    "spells": 48,
+    "rows": 115,
+    "symbols": [
+      "SimetricoRespectoAlLanzador"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 1106,
+    "reportedSupport": "PanelOnly",
+    "spells": 75,
+    "rows": 162,
+    "symbols": [
+      "Simetrico"
+    ],
+    "refs": 1
+  },
+  {
+    "id": 1107,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1108,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1109,
+    "reportedSupport": "Direct",
+    "spells": 558,
+    "rows": 1169,
+    "symbols": [
+      "CuraPorcentual",
+      "HealPercent"
+    ],
+    "refs": 13
+  },
+  {
+    "id": 1110,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1111,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1118,
+    "reportedSupport": "PanelOnly",
+    "spells": 6,
+    "rows": 11,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1119,
+    "reportedSupport": "PanelOnly",
+    "spells": 4,
+    "rows": 10,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1120,
+    "reportedSupport": "PanelOnly",
+    "spells": 4,
+    "rows": 9,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1121,
+    "reportedSupport": "PanelOnly",
+    "spells": 2,
+    "rows": 3,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1122,
+    "reportedSupport": "PanelOnly",
+    "spells": 2,
+    "rows": 2,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1123,
+    "reportedSupport": "PanelOnly",
+    "spells": 76,
+    "rows": 143,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1124,
+    "reportedSupport": "PanelOnly",
+    "spells": 3,
+    "rows": 8,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1125,
+    "reportedSupport": "PanelOnly",
+    "spells": 5,
+    "rows": 7,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1126,
+    "reportedSupport": "PanelOnly",
+    "spells": 5,
+    "rows": 8,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1127,
+    "reportedSupport": "PanelOnly",
+    "spells": 6,
+    "rows": 10,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1128,
+    "reportedSupport": "PanelOnly",
+    "spells": 6,
+    "rows": 10,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1131,
+    "reportedSupport": "PanelOnly",
+    "spells": 13,
+    "rows": 18,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 1132,
+    "reportedSupport": "PanelOnly",
+    "spells": 10,
+    "rows": 15,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1133,
+    "reportedSupport": "PanelOnly",
+    "spells": 20,
+    "rows": 73,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1134,
+    "reportedSupport": "PanelOnly",
+    "spells": 25,
+    "rows": 73,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1135,
+    "reportedSupport": "PanelOnly",
+    "spells": 8,
+    "rows": 16,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1136,
+    "reportedSupport": "PanelOnly",
+    "spells": 16,
+    "rows": 27,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1137,
+    "reportedSupport": "PanelOnly",
+    "spells": 15,
+    "rows": 28,
+    "symbols": [],
+    "refs": 2
+  },
+  {
+    "id": 1138,
+    "reportedSupport": "PanelOnly",
+    "spells": 19,
+    "rows": 41,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1139,
+    "reportedSupport": "PanelOnly",
+    "spells": 6,
+    "rows": 16,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1140,
+    "reportedSupport": "PanelOnly",
+    "spells": 14,
+    "rows": 26,
+    "symbols": [],
+    "refs": 2
+  },
+  {
+    "id": 1142,
+    "reportedSupport": "PanelOnly",
+    "spells": 4,
+    "rows": 4,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1144,
+    "reportedSupport": "Characteristic",
+    "spells": 3,
+    "rows": 8,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1145,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1146,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1149,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1150,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1151,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1152,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1153,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1154,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1155,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1159,
+    "reportedSupport": "PanelOnly",
+    "spells": 89,
+    "rows": 213,
+    "symbols": [
+      "ReceivedHealingPercent"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 1160,
+    "reportedSupport": "Direct",
+    "spells": 2292,
+    "rows": 8288,
+    "symbols": [
+      "DispararHechizo",
+      "TriggerSpell"
+    ],
+    "refs": 8
+  },
+  {
+    "id": 1161,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1162,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1163,
+    "reportedSupport": "PanelOnly",
+    "spells": 369,
+    "rows": 730,
+    "symbols": [],
+    "refs": 7
+  },
+  {
+    "id": 1164,
+    "reportedSupport": "PanelOnly",
+    "spells": 4,
+    "rows": 4,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1165,
+    "reportedSupport": "PanelOnly",
+    "spells": 61,
+    "rows": 96,
+    "symbols": [
+      "GlifoCorriente"
+    ],
+    "refs": 4
+  },
+  {
+    "id": 1166,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1167,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1168,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1169,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1170,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1171,
+    "reportedSupport": "Characteristic",
+    "spells": 335,
+    "rows": 641,
+    "symbols": [],
+    "refs": 5
+  },
+  {
+    "id": 1172,
+    "reportedSupport": "Characteristic",
+    "spells": 92,
+    "rows": 145,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 1173,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1174,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1175,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1176,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1177,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1178,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1179,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1181,
+    "reportedSupport": "PanelOnly",
+    "spells": 14,
+    "rows": 42,
+    "symbols": [
+      "ColocaUnPortal"
+    ],
+    "refs": 5
+  },
+  {
+    "id": 1182,
+    "reportedSupport": "PanelOnly",
+    "spells": 7,
+    "rows": 10,
+    "symbols": [
+      "AtraviesaLosPortales"
+    ],
+    "refs": 1
+  },
+  {
+    "id": 1183,
+    "reportedSupport": "PanelOnly",
+    "spells": 7,
+    "rows": 12,
+    "symbols": [
+      "DesactivaUnPortal"
+    ],
+    "refs": 4
+  },
+  {
+    "id": 1184,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1185,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1187,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1189,
+    "reportedSupport": "PanelOnly",
+    "spells": 4,
+    "rows": 5,
+    "symbols": [
+      "InvocaUnDobleDelLanzador"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 1223,
+    "reportedSupport": "PanelOnly",
+    "spells": 53,
+    "rows": 69,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1224,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1225,
+    "reportedSupport": "PanelOnly",
+    "spells": 2,
+    "rows": 2,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1226,
+    "reportedSupport": "PanelOnly",
+    "spells": 1,
+    "rows": 2,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1227,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1228,
+    "reportedSupport": "PanelOnly",
+    "spells": 1,
+    "rows": 1,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1406,
+    "reportedSupport": "PanelOnly",
+    "spells": 18,
+    "rows": 32,
+    "symbols": [
+      "QuitaUnGradoDeUnHechizo"
+    ],
+    "refs": 6
+  },
+  {
+    "id": 1700,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 1701,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2010,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2011,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2017,
+    "reportedSupport": "PanelOnly",
+    "spells": 25,
+    "rows": 57,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2018,
+    "reportedSupport": "PanelOnly",
+    "spells": 132,
+    "rows": 198,
+    "symbols": [
+      "DisipaLosGlifos"
+    ],
+    "refs": 4
+  },
+  {
+    "id": 2019,
+    "reportedSupport": "PanelOnly",
+    "spells": 9,
+    "rows": 16,
+    "symbols": [
+      "DisipaLasTrampas"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 2020,
+    "reportedSupport": "PanelOnly",
+    "spells": 37,
+    "rows": 46,
+    "symbols": [
+      "CuraPorElDanoSufrido"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 2022,
+    "reportedSupport": "PanelOnly",
+    "spells": 65,
+    "rows": 336,
+    "symbols": [
+      "Runa"
+    ],
+    "refs": 1
+  },
+  {
+    "id": 2023,
+    "reportedSupport": "PanelOnly",
+    "spells": 41,
+    "rows": 72,
+    "symbols": [
+      "ActivaLasRunas"
+    ],
+    "refs": 4
+  },
+  {
+    "id": 2024,
+    "reportedSupport": "PanelOnly",
+    "spells": 9,
+    "rows": 15,
+    "symbols": [
+      "DisipaLasRunas"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 2025,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2026,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2027,
+    "reportedSupport": "Direct",
+    "spells": 26,
+    "rows": 45,
+    "symbols": [
+      "TakesControl"
+    ],
+    "refs": 5
+  },
+  {
+    "id": 2028,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2031,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2048,
+    "reportedSupport": "Direct",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [
+      "DispelPreviewMarks"
+    ],
+    "refs": 4
+  },
+  {
+    "id": 2118,
+    "reportedSupport": "Direct",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [
+      "DispelGlyphsOnCell"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 2160,
+    "reportedSupport": "Direct",
+    "spells": 291,
+    "rows": 1035,
+    "symbols": [
+      "NearestTargetExecuteSpell",
+      "NearestTargetExecuteSpell"
+    ],
+    "refs": 7
+  },
+  {
+    "id": 2184,
+    "reportedSupport": "PanelOnly",
+    "spells": 9,
+    "rows": 12,
+    "symbols": [
+      "SigueAlLanzador"
+    ],
+    "refs": 1
+  },
+  {
+    "id": 2185,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2186,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2187,
+    "reportedSupport": "Direct",
+    "spells": 2,
+    "rows": 2,
+    "symbols": [
+      "CasterFollowsTarget"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 2188,
+    "reportedSupport": "Direct",
+    "spells": 8,
+    "rows": 9,
+    "symbols": [
+      "MonsterBehaviour"
+    ],
+    "refs": 4
+  },
+  {
+    "id": 2189,
+    "reportedSupport": "PanelOnly",
+    "spells": 14,
+    "rows": 29,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2190,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2191,
+    "reportedSupport": "Direct",
+    "spells": 5,
+    "rows": 5,
+    "symbols": [
+      "CreateHitbox"
+    ],
+    "refs": 9
+  },
+  {
+    "id": 2192,
+    "reportedSupport": "PanelOnly",
+    "spells": 46,
+    "rows": 96,
+    "symbols": [
+      "PlaysStaging"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 2193,
+    "reportedSupport": "Direct",
+    "spells": 2,
+    "rows": 2,
+    "symbols": [
+      "RemoveHitbox"
+    ],
+    "refs": 5
+  },
+  {
+    "id": 2194,
+    "reportedSupport": "PanelOnly",
+    "spells": 11,
+    "rows": 14,
+    "symbols": [
+      "ScenePhase"
+    ],
+    "refs": 1
+  },
+  {
+    "id": 2195,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2196,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2197,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2198,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2200,
+    "reportedSupport": "PanelOnly",
+    "spells": 1,
+    "rows": 6,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2406,
+    "reportedSupport": "PanelOnly",
+    "spells": 1,
+    "rows": 2,
+    "symbols": [
+      "RetiraElEfecto"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 2414,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2415,
+    "reportedSupport": "Characteristic",
+    "spells": 1,
+    "rows": 1,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2792,
+    "reportedSupport": "PanelOnly",
+    "spells": 148,
+    "rows": 388,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2793,
+    "reportedSupport": "PanelOnly",
+    "spells": 12,
+    "rows": 25,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2794,
+    "reportedSupport": "PanelOnly",
+    "spells": 120,
+    "rows": 328,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2795,
+    "reportedSupport": "PanelOnly",
+    "spells": 1,
+    "rows": 2,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2796,
+    "reportedSupport": "PanelOnly",
+    "spells": 2,
+    "rows": 4,
+    "symbols": [
+      "MataYReemplazaPorInvocacion"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 2797,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2800,
+    "reportedSupport": "Characteristic",
+    "spells": 52,
+    "rows": 89,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2801,
+    "reportedSupport": "Characteristic",
+    "spells": 5,
+    "rows": 5,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2802,
+    "reportedSupport": "Characteristic",
+    "spells": 8,
+    "rows": 12,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2803,
+    "reportedSupport": "Characteristic",
+    "spells": 10,
+    "rows": 23,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2804,
+    "reportedSupport": "Characteristic",
+    "spells": 31,
+    "rows": 54,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2805,
+    "reportedSupport": "Characteristic",
+    "spells": 12,
+    "rows": 22,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2806,
+    "reportedSupport": "Characteristic",
+    "spells": 5,
+    "rows": 9,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2807,
+    "reportedSupport": "Characteristic",
+    "spells": 22,
+    "rows": 33,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 2808,
+    "reportedSupport": "Characteristic",
+    "spells": 2,
+    "rows": 13,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2809,
+    "reportedSupport": "Characteristic",
+    "spells": 2,
+    "rows": 4,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2810,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2811,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2812,
+    "reportedSupport": "Characteristic",
+    "spells": 17,
+    "rows": 40,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2813,
+    "reportedSupport": "Characteristic",
+    "spells": 3,
+    "rows": 8,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2814,
+    "reportedSupport": "Characteristic",
+    "spells": 1,
+    "rows": 1,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2815,
+    "reportedSupport": "Characteristic",
+    "spells": 4,
+    "rows": 4,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2817,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2818,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2819,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2820,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2821,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2822,
+    "reportedSupport": "PanelOnly",
+    "spells": 64,
+    "rows": 227,
+    "symbols": [
+      "DanoDelMejorElemento"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 2823,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2825,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2826,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2827,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2828,
+    "reportedSupport": "PanelOnly",
+    "spells": 14,
+    "rows": 57,
+    "symbols": [
+      "RoboDelMejorElemento"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 2829,
+    "reportedSupport": "PanelOnly",
+    "spells": 2,
+    "rows": 3,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2830,
+    "reportedSupport": "PanelOnly",
+    "spells": 2,
+    "rows": 2,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2832,
+    "reportedSupport": "PanelOnly",
+    "spells": 3,
+    "rows": 11,
+    "symbols": [
+      "DanoDelPeorElemento"
+    ],
+    "refs": 1
+  },
+  {
+    "id": 2833,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2834,
+    "reportedSupport": "Characteristic",
+    "spells": 36,
+    "rows": 39,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2835,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2836,
+    "reportedSupport": "Characteristic",
+    "spells": 36,
+    "rows": 39,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2837,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2838,
+    "reportedSupport": "Characteristic",
+    "spells": 36,
+    "rows": 39,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2839,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2840,
+    "reportedSupport": "Characteristic",
+    "spells": 36,
+    "rows": 39,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2841,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2842,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2843,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2844,
+    "reportedSupport": "Characteristic",
+    "spells": 30,
+    "rows": 50,
+    "symbols": [
+      "VitalityPercentBoost"
+    ],
+    "refs": 3
+  },
+  {
+    "id": 2845,
+    "reportedSupport": "Characteristic",
+    "spells": 9,
+    "rows": 12,
+    "symbols": [
+      "VitalityPercentLoss"
+    ],
+    "refs": 5
+  },
+  {
+    "id": 2846,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2847,
+    "reportedSupport": "Characteristic",
+    "spells": 2,
+    "rows": 3,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2848,
+    "reportedSupport": "Characteristic",
+    "spells": 9,
+    "rows": 9,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2849,
+    "reportedSupport": "Characteristic",
+    "spells": 9,
+    "rows": 10,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2850,
+    "reportedSupport": "Characteristic",
+    "spells": 5,
+    "rows": 5,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2851,
+    "reportedSupport": "Characteristic",
+    "spells": 1,
+    "rows": 1,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2852,
+    "reportedSupport": "Characteristic",
+    "spells": 8,
+    "rows": 8,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2853,
+    "reportedSupport": "Characteristic",
+    "spells": 4,
+    "rows": 7,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2854,
+    "reportedSupport": "Characteristic",
+    "spells": 5,
+    "rows": 5,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2855,
+    "reportedSupport": "Characteristic",
+    "spells": 1,
+    "rows": 1,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2856,
+    "reportedSupport": "Characteristic",
+    "spells": 14,
+    "rows": 14,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2857,
+    "reportedSupport": "Characteristic",
+    "spells": 2,
+    "rows": 2,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2858,
+    "reportedSupport": "Characteristic",
+    "spells": 3,
+    "rows": 3,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2859,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2860,
+    "reportedSupport": "Characteristic",
+    "spells": 3,
+    "rows": 3,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2861,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2862,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2864,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2865,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2867,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2868,
+    "reportedSupport": "Characteristic",
+    "spells": 24,
+    "rows": 57,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2869,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2871,
+    "reportedSupport": "Characteristic",
+    "spells": 4,
+    "rows": 4,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2872,
+    "reportedSupport": "PanelOnly",
+    "spells": 92,
+    "rows": 98,
+    "symbols": [
+      "Umbral"
+    ],
+    "refs": 19
+  },
+  {
+    "id": 2873,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2874,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2875,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2876,
+    "reportedSupport": "PanelOnly",
+    "spells": 40,
+    "rows": 42,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2877,
+    "reportedSupport": "PanelOnly",
+    "spells": 173,
+    "rows": 222,
+    "symbols": [
+      "InvalidateChallenge"
+    ],
+    "refs": 13
+  },
+  {
+    "id": 2878,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2879,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2880,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2881,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2882,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2883,
+    "reportedSupport": "Direct",
+    "spells": 16,
+    "rows": 16,
+    "symbols": [
+      "EntityTurnDuration"
+    ],
+    "refs": 5
+  },
+  {
+    "id": 2884,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2885,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2886,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2887,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2889,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2890,
+    "reportedSupport": "PanelOnly",
+    "spells": 1,
+    "rows": 1,
+    "symbols": [
+      "RoboDelPeorElemento"
+    ],
+    "refs": 1
+  },
+  {
+    "id": 2891,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2892,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 2893,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2894,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2895,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2896,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2897,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2900,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2901,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2902,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2903,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2904,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2905,
+    "reportedSupport": "PanelOnly",
+    "spells": 7,
+    "rows": 81,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2906,
+    "reportedSupport": "PanelOnly",
+    "spells": 6,
+    "rows": 19,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2908,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2909,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2910,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2911,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2914,
+    "reportedSupport": "PanelOnly",
+    "spells": 1,
+    "rows": 44,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2932,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2933,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2934,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2935,
+    "reportedSupport": "PanelOnly",
+    "spells": 35,
+    "rows": 39,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 2960,
+    "reportedSupport": "PanelOnly",
+    "spells": 115,
+    "rows": 495,
+    "symbols": [],
+    "refs": 9
+  },
+  {
+    "id": 2971,
+    "reportedSupport": "Characteristic",
+    "spells": 34,
+    "rows": 68,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 2972,
+    "reportedSupport": "Characteristic",
+    "spells": 4,
+    "rows": 5,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2973,
+    "reportedSupport": "PanelOnly",
+    "spells": 21,
+    "rows": 52,
+    "symbols": [
+      "CuraPorElDanoOcasionado"
+    ],
+    "refs": 1
+  },
+  {
+    "id": 2990,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2992,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2993,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2995,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2996,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2997,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 2998,
+    "reportedSupport": "PanelOnly",
+    "spells": 32,
+    "rows": 164,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 2999,
+    "reportedSupport": "PanelOnly",
+    "spells": 30,
+    "rows": 108,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3000,
+    "reportedSupport": "PanelOnly",
+    "spells": 20,
+    "rows": 107,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3001,
+    "reportedSupport": "PanelOnly",
+    "spells": 9,
+    "rows": 15,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3002,
+    "reportedSupport": "PanelOnly",
+    "spells": 12,
+    "rows": 36,
+    "symbols": [
+      "CuraDelMejorElemento"
+    ],
+    "refs": 3
+  },
+  {
+    "id": 3003,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 1
+  },
+  {
+    "id": 3004,
+    "reportedSupport": "PanelOnly",
+    "spells": 11,
+    "rows": 20,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3007,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3008,
+    "reportedSupport": "Direct",
+    "spells": 6,
+    "rows": 6,
+    "symbols": [
+      "ProposesChoice"
+    ],
+    "refs": 3
+  },
+  {
+    "id": 3009,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3010,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3011,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3012,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3105,
+    "reportedSupport": "PanelOnly",
+    "spells": 1,
+    "rows": 3,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3106,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3107,
+    "reportedSupport": "PanelOnly",
+    "spells": 6,
+    "rows": 13,
+    "symbols": [
+      "CambiaDeBando"
+    ],
+    "refs": 1
+  },
+  {
+    "id": 3281,
+    "reportedSupport": "PanelOnly",
+    "spells": 3,
+    "rows": 3,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3282,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3285,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3287,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3289,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3290,
+    "reportedSupport": "PanelOnly",
+    "spells": 1,
+    "rows": 1,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3293,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3296,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3333,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3400,
+    "reportedSupport": "PanelOnly",
+    "spells": 30,
+    "rows": 33,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3401,
+    "reportedSupport": "PanelOnly",
+    "spells": 30,
+    "rows": 43,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3402,
+    "reportedSupport": "PanelOnly",
+    "spells": 29,
+    "rows": 29,
+    "symbols": [
+      "EndsTheFight"
+    ],
+    "refs": 1
+  },
+  {
+    "id": 3403,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3404,
+    "reportedSupport": "PanelOnly",
+    "spells": 3,
+    "rows": 15,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3405,
+    "reportedSupport": "PanelOnly",
+    "spells": 35,
+    "rows": 134,
+    "symbols": [
+      "GivesSpell"
+    ],
+    "refs": 3
+  },
+  {
+    "id": 3406,
+    "reportedSupport": "PanelOnly",
+    "spells": 44,
+    "rows": 45,
+    "symbols": [
+      "TakesSpell"
+    ],
+    "refs": 1
+  },
+  {
+    "id": 3407,
+    "reportedSupport": "PanelOnly",
+    "spells": 2,
+    "rows": 2,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3408,
+    "reportedSupport": "PanelOnly",
+    "spells": 1,
+    "rows": 1,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3409,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3410,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3792,
+    "reportedSupport": "PanelOnly",
+    "spells": 48,
+    "rows": 302,
+    "symbols": [
+      "MarcadorDeGuionInmediato"
+    ],
+    "refs": 7
+  },
+  {
+    "id": 3793,
+    "reportedSupport": "PanelOnly",
+    "spells": 163,
+    "rows": 430,
+    "symbols": [
+      "MarcadorDeGuion"
+    ],
+    "refs": 5
+  },
+  {
+    "id": 3796,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3797,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3798,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3799,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3800,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3801,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3803,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3804,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3805,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3806,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3807,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3808,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3809,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3810,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3811,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3812,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3813,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3814,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3815,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3816,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3817,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3818,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3819,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3820,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3822,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3823,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3824,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3825,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3826,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3827,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3828,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3829,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3830,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3831,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3832,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3833,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3834,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3835,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3836,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3837,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3838,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3839,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3840,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3841,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3842,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3843,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3844,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3845,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 3935,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4000,
+    "reportedSupport": "PanelOnly",
+    "spells": 1,
+    "rows": 1,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4001,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4002,
+    "reportedSupport": "PanelOnly",
+    "spells": 2,
+    "rows": 3,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4003,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4004,
+    "reportedSupport": "PanelOnly",
+    "spells": 4,
+    "rows": 4,
+    "symbols": [
+      "ConsumeDreamResource"
+    ],
+    "refs": 1
+  },
+  {
+    "id": 4005,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4006,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4007,
+    "reportedSupport": "PanelOnly",
+    "spells": 8,
+    "rows": 8,
+    "symbols": [
+      "RetiraLosPortales"
+    ],
+    "refs": 1
+  },
+  {
+    "id": 4008,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4009,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4010,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4011,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4012,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4013,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4014,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4015,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4022,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4023,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4024,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4026,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4027,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4028,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4029,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4030,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4031,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4032,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4033,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4034,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4035,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4036,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4037,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4040,
+    "reportedSupport": "Direct",
+    "spells": 4,
+    "rows": 4,
+    "symbols": [
+      "PrisonGlyph"
+    ],
+    "refs": 4
+  },
+  {
+    "id": 4041,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4042,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4050,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4051,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4052,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4053,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4054,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4055,
+    "reportedSupport": "Characteristic",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4056,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4057,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4058,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4059,
+    "reportedSupport": "PanelOnly",
+    "spells": 4,
+    "rows": 4,
+    "symbols": [
+      "PlaysTwice"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 4060,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4061,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4062,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4063,
+    "reportedSupport": "PanelOnly",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [],
+    "refs": 0
+  },
+  {
+    "id": 4068,
+    "reportedSupport": "NoCatalogueRow",
+    "spells": 1,
+    "rows": 4,
+    "symbols": [
+      "OutOfPrison"
+    ],
+    "refs": 1
+  },
+  {
+    "id": 4074,
+    "reportedSupport": "Direct",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [
+      "PreviewMark"
+    ],
+    "refs": 3
+  },
+  {
+    "id": 4075,
+    "reportedSupport": "Direct",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [
+      "EnableCell"
+    ],
+    "refs": 2
+  },
+  {
+    "id": 4076,
+    "reportedSupport": "Direct",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [
+      "DisableCell"
+    ],
+    "refs": 3
+  },
+  {
+    "id": 4080,
+    "reportedSupport": "Direct",
+    "spells": 0,
+    "rows": 0,
+    "symbols": [
+      "TeleportFacing"
+    ],
+    "refs": 2
+  }
+]

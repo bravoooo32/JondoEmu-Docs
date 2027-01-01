@@ -1,0 +1,94 @@
+{
+  "effectId": 132,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 212,
+    "criticalRows": 114,
+    "distinctSpellIds": 86,
+    "distinctLevelIds": 233,
+    "sampleSpellIds": [
+      270,
+      273,
+      320,
+      411,
+      482,
+      553,
+      580,
+      624
+    ],
+    "allSpellIds": "../spell-ids/132.json"
+  },
+  "symbols": [
+    {
+      "name": "Desembrujar",
+      "expr": "132",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1886,
+      "id": 132
+    },
+    {
+      "name": "Desembrujo",
+      "expr": "Desembrujar",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 3264,
+      "id": 132
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6218,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Desembrujar",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 10675,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Managers.EffectEngine.Desembrujo",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.AplicarEfectosSinMuertesAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, bool, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool, bool, System.Collections.Generic.List<Jondo.Unity.Server.Managers.Outcome>)",
+        "line": 9446
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MonsterEffectsTests.cs",
+      "line": 73,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "132",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MonsterEffectsTests.Dispel_takes_only_what_can_be_dispelled()",
+        "line": 61
+      }
+    }
+  ],
+  "fullReferences": "../references/132.json",
+  "verifiedNotes": []
+}

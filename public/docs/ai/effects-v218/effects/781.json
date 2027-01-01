@@ -1,0 +1,87 @@
+{
+  "effectId": 781,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 59,
+    "criticalRows": 29,
+    "distinctSpellIds": 43,
+    "distinctLevelIds": 56,
+    "sampleSpellIds": [
+      1752,
+      2248,
+      2272,
+      2371,
+      2767,
+      3015,
+      3016,
+      3025
+    ],
+    "allSpellIds": "../spell-ids/781.json"
+  },
+  "symbols": [
+    {
+      "name": "MinimizaLosAzares",
+      "expr": "781",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 654,
+      "id": 781
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 662,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "MinimizaLosAzares",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ConLosAzares(Jondo.Unity.Server.Managers.SpellEffect, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int)",
+        "line": 657
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ClassEffectTests.cs",
+      "line": 114,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectEngine.MinimizaLosAzares",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ClassEffectTests.Rolls_are_maximised_on_a_782_and_minimised_from_a_781()",
+        "line": 100
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ClassEffectTests.cs",
+      "line": 114,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.MinimizaLosAzares",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ClassEffectTests.Rolls_are_maximised_on_a_782_and_minimised_from_a_781()",
+        "line": 100
+      }
+    }
+  ],
+  "fullReferences": "../references/781.json",
+  "verifiedNotes": []
+}

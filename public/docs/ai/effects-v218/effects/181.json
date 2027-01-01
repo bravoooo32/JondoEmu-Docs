@@ -1,0 +1,120 @@
+{
+  "effectId": 181,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 4701,
+    "criticalRows": 107,
+    "distinctSpellIds": 807,
+    "distinctLevelIds": 1884,
+    "sampleSpellIds": [
+      214,
+      218,
+      224,
+      225,
+      226,
+      245,
+      260,
+      264
+    ],
+    "allSpellIds": "../spell-ids/181.json"
+  },
+  "symbols": [
+    {
+      "name": "Summon",
+      "expr": "181",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 343,
+      "id": 181
+    }
+  ],
+  "keywords": {
+    "fr": [
+      "invocation",
+      "invoquer"
+    ],
+    "en": [
+      "summon",
+      "summoning"
+    ],
+    "es": [
+      "invocar",
+      "invocación"
+    ]
+  },
+  "referenceCount": 27,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 10336,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "181",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.AplicarEfectosSinMuertesAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, bool, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool, bool, System.Collections.Generic.List<Jondo.Unity.Server.Managers.Outcome>)",
+        "line": 9446
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Network/ControlApiTest.cs",
+      "line": 1806,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.Summon",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.VerifyEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, int, System.Collections.Generic.Dictionary<long, (int CurrentHP, int CurrentAP, int CurrentMP, int CellId, int Count, bool IsAlive)>, System.Collections.Generic.Dictionary<long, System.Collections.Generic.HashSet<int>>, System.Collections.Generic.List<(Jondo.Unity.World.Fights.Fighter Who, Jondo.Unity.World.Fights.Buff Row)>, System.Collections.Generic.List<Jondo.Unity.World.Fights.Glifo>, System.Func<Jondo.Unity.World.Fights.Fighter, string>, string?, System.Collections.Generic.IReadOnlyList<string>?, int, Jondo.Unity.World.Fights.HalosFound?)",
+        "line": 1556
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/CurseOfCraTests.cs",
+      "line": 29,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "181",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.CurseOfCraTests.BoardAsync()",
+        "line": 27
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EffectSupportTests.cs",
+      "line": 65,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.Summon",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EffectSupportTests.The_effects_with_code_are_reported_as_such(int)",
+        "line": 50
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HyrkulTombTests.cs",
+      "line": 25,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "181",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HyrkulTombTests.The_tomb_still_listens_rounds_later()",
+        "line": 22
+      }
+    }
+  ],
+  "fullReferences": "../references/181.json",
+  "verifiedNotes": []
+}

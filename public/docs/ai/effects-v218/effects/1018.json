@@ -1,0 +1,55 @@
+{
+  "effectId": 1018,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 107,
+    "criticalRows": 22,
+    "distinctSpellIds": 78,
+    "distinctLevelIds": 85,
+    "sampleSpellIds": [
+      3648,
+      5898,
+      6291,
+      6292,
+      6565,
+      8858,
+      9568,
+      11266
+    ],
+    "allSpellIds": "../spell-ids/1018.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 1,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1470,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1018",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.IsAnAlternatingHook(Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect)",
+        "line": 1468
+      }
+    }
+  ],
+  "fullReferences": "../references/1018.json",
+  "verifiedNotes": []
+}

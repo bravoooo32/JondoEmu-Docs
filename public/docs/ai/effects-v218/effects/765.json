@@ -1,0 +1,87 @@
+{
+  "effectId": 765,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 78,
+    "criticalRows": 9,
+    "distinctSpellIds": 51,
+    "distinctLevelIds": 76,
+    "sampleSpellIds": [
+      1792,
+      2315,
+      2369,
+      2492,
+      2503,
+      2531,
+      3308,
+      3605
+    ],
+    "allSpellIds": "../spell-ids/765.json"
+  },
+  "symbols": [
+    {
+      "name": "InterceptaLosDanos",
+      "expr": "765",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2107,
+      "id": 765
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 9,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/KanniboulSneezeTests.cs",
+      "line": 47,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.InterceptaLosDanos",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.KanniboulSneezeTests.The_one_sneezed_on_takes_his_own_blows_on_it()",
+        "line": 27
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/KanniboulSneezeTests.cs",
+      "line": 47,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.InterceptaLosDanos",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.KanniboulSneezeTests.The_one_sneezed_on_takes_his_own_blows_on_it()",
+        "line": 27
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/LinkedDamageTests.cs",
+      "line": 65,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.InterceptaLosDanos",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.LinkedDamageTests.Sacrificio_puts_its_row_on_the_allies_around()",
+        "line": 54
+      }
+    }
+  ],
+  "fullReferences": "../references/765.json",
+  "verifiedNotes": []
+}

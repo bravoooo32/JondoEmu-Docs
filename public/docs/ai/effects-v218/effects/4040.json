@@ -1,0 +1,104 @@
+{
+  "effectId": 4040,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 4,
+    "criticalRows": 0,
+    "distinctSpellIds": 4,
+    "distinctLevelIds": 4,
+    "sampleSpellIds": [
+      31992,
+      32747,
+      32748,
+      32749
+    ],
+    "allSpellIds": "../spell-ids/4040.json"
+  },
+  "symbols": [
+    {
+      "name": "PrisonGlyph",
+      "expr": "4040",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 172,
+      "id": 4040
+    }
+  ],
+  "keywords": {
+    "fr": [
+      "glyphe",
+      "marque au sol"
+    ],
+    "en": [
+      "glyph",
+      "ground mark"
+    ],
+    "es": [
+      "glifo",
+      "marca"
+    ]
+  },
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6252,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.PrisonGlyph",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossCellEffectsTests.cs",
+      "line": 169,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.PrisonGlyph",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BossCellEffectsTests.The_jail_manager_lays_a_prison_glyph_that_fires_nothing()",
+        "line": 164
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossCellEffectsTests.cs",
+      "line": 177,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.PrisonGlyph",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BossCellEffectsTests.The_jail_manager_lays_a_prison_glyph_that_fires_nothing()",
+        "line": 164
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ZuhulPrisonTests.cs",
+      "line": 378,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.PrisonGlyph",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ZuhulPrisonTests.Prison(int, int, int, params int[])",
+        "line": 375
+      }
+    }
+  ],
+  "fullReferences": "../references/4040.json",
+  "verifiedNotes": []
+}

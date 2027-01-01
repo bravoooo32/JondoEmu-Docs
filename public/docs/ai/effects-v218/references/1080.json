@@ -1,0 +1,42 @@
+{
+  "effectId": 1080,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/DelayedRemovalTests.cs",
+      "line": 36,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1080",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DelayedRemovalTests.A_waiting_removal_is_rolled_when_its_round_comes()",
+        "line": 23
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/DelayedRemovalTests.cs",
+      "line": 61,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1080",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DelayedRemovalTests.A_waiting_removal_dodged_whole_when_its_round_comes_leaves_no_row()",
+        "line": 50
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/DelayedRemovalTests.cs",
+      "line": 67,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1080",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DelayedRemovalTests.A_waiting_removal_dodged_whole_when_its_round_comes_leaves_no_row()",
+        "line": 50
+      }
+    }
+  ]
+}

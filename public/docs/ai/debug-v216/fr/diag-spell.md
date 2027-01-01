@@ -1,5 +1,7 @@
 # Sort refusé, dégâts ou effet incorrect
 
+[Effects V218](../../effects-v218/index-fr.md) · [Créer un sort / mod](../../effects-v218/mod-fr.md)
+
 **diag-spell · V216 · 41ae9815** — static documentation; default / Debug / Linux.
 
 ## But

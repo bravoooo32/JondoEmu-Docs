@@ -1,0 +1,100 @@
+{
+  "effectId": 407,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 16,
+    "criticalRows": 0,
+    "distinctSpellIds": 10,
+    "distinctLevelIds": 16,
+    "sampleSpellIds": [
+      2352,
+      3196,
+      4102,
+      5260,
+      5646,
+      8856,
+      21359,
+      21844
+    ],
+    "allSpellIds": "../spell-ids/407.json"
+  },
+  "symbols": [
+    {
+      "name": "FlatHeal",
+      "expr": "407",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 369,
+      "id": 407
+    }
+  ],
+  "keywords": {
+    "fr": [
+      "soin",
+      "soins",
+      "soigner",
+      "guérison"
+    ],
+    "en": [
+      "heal",
+      "healing",
+      "life restoration"
+    ],
+    "es": [
+      "curar",
+      "cura",
+      "curación"
+    ]
+  },
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7621,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.FlatHeal",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EffectSupportTests.cs",
+      "line": 67,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.FlatHeal",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EffectSupportTests.The_effects_with_code_are_reported_as_such(int)",
+        "line": 50
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HealingTests.cs",
+      "line": 26,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "407",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HealingTests.Rivet_heals_for_its_printed_amount_even_with_characteristics(int, int, int)",
+        "line": 11
+      }
+    }
+  ],
+  "fullReferences": "../references/407.json",
+  "verifiedNotes": []
+}

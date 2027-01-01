@@ -1,0 +1,334 @@
+{
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "apiVersion": 2,
+  "contract": "Jondo.Unity.Contract/IServerMod.cs",
+  "serviceRegistry": [
+    {
+      "interface": "ICharacterWorld",
+      "path": "Jondo.Unity.Server/Mods/ServerModLoader.cs",
+      "line": 672
+    },
+    {
+      "interface": "ICompanionWorld",
+      "path": "Jondo.Unity.Server/Mods/ServerModLoader.cs",
+      "line": 673
+    },
+    {
+      "interface": "ICompanionFightAutomation",
+      "path": "Jondo.Unity.Server/Mods/ServerModLoader.cs",
+      "line": 674
+    },
+    {
+      "interface": "IPartyWorld",
+      "path": "Jondo.Unity.Server/Mods/ServerModLoader.cs",
+      "line": 675
+    },
+    {
+      "interface": "IMovementWorld",
+      "path": "Jondo.Unity.Server/Mods/ServerModLoader.cs",
+      "line": 676
+    },
+    {
+      "interface": "IHarvestWorld",
+      "path": "Jondo.Unity.Server/Mods/ServerModLoader.cs",
+      "line": 677
+    },
+    {
+      "interface": "IQuestWorld",
+      "path": "Jondo.Unity.Server/Mods/ServerModLoader.cs",
+      "line": 678
+    },
+    {
+      "interface": "IAlignmentWorld",
+      "path": "Jondo.Unity.Server/Mods/ServerModLoader.cs",
+      "line": 679
+    },
+    {
+      "interface": "IWorldStorage",
+      "path": "Jondo.Unity.Server/Mods/ServerModLoader.cs",
+      "line": 680
+    },
+    {
+      "interface": "ISimulatedPlayerWorld",
+      "path": "Jondo.Unity.Server/Mods/ServerModLoader.cs",
+      "line": 681
+    },
+    {
+      "interface": "IPlayerbotsWorld",
+      "path": "Jondo.Unity.Server/Mods/ServerModLoader.cs",
+      "line": 682
+    },
+    {
+      "interface": "IMarketplaceWorld",
+      "path": "Jondo.Unity.Server/Mods/ServerModLoader.cs",
+      "line": 683
+    },
+    {
+      "interface": "IItemWorld",
+      "path": "Jondo.Unity.Server/Mods/ServerModLoader.cs",
+      "line": 684
+    },
+    {
+      "interface": "IStorageWorld",
+      "path": "Jondo.Unity.Server/Mods/ServerModLoader.cs",
+      "line": 685
+    }
+  ],
+  "consumedHooks": [
+    {
+      "interface": "ICompanionMovement",
+      "sites": [
+        {
+          "path": "Jondo.Unity.Server/Network/CompanionPresence.cs",
+          "line": 15,
+          "access": "Get"
+        },
+        {
+          "path": "Jondo.Unity.Server/Network/CompanionPresence.cs",
+          "line": 31,
+          "access": "Get"
+        },
+        {
+          "path": "Jondo.Unity.Server/Network/CompanionPresence.cs",
+          "line": 36,
+          "access": "Get"
+        }
+      ]
+    },
+    {
+      "interface": "ICompanionSessionPolicy",
+      "sites": [
+        {
+          "path": "Jondo.Unity.Server/Managers/CompanionSessions.cs",
+          "line": 10,
+          "access": "Get"
+        }
+      ]
+    },
+    {
+      "interface": "IDialogueCurrency",
+      "sites": [
+        {
+          "path": "Jondo.Unity.Server/Handlers/NpcHandler.cs",
+          "line": 1386,
+          "access": "All"
+        }
+      ]
+    },
+    {
+      "interface": "IDungeonPartyPolicy",
+      "sites": [
+        {
+          "path": "Jondo.Unity.Server/Handlers/DungeonAdmission.cs",
+          "line": 29,
+          "access": "Get"
+        },
+        {
+          "path": "Jondo.Unity.Server/Handlers/DungeonAdmission.cs",
+          "line": 85,
+          "access": "Get"
+        },
+        {
+          "path": "Jondo.Unity.Server/Handlers/DungeonHandler.cs",
+          "line": 387,
+          "access": "Get"
+        },
+        {
+          "path": "Jondo.Unity.Server/Network/CompanionPresence.cs",
+          "line": 32,
+          "access": "Get"
+        }
+      ]
+    },
+    {
+      "interface": "IFightParticipantPolicy",
+      "sites": [
+        {
+          "path": "Jondo.Unity.Server/Mods/FightParticipants.cs",
+          "line": 7,
+          "access": "Get"
+        }
+      ]
+    },
+    {
+      "interface": "IItemCraftEffects",
+      "sites": [
+        {
+          "path": "Jondo.Unity.Server/Mods/ItemCraftEvents.cs",
+          "line": 10,
+          "access": "All"
+        }
+      ]
+    },
+    {
+      "interface": "IItemEffectPresentation",
+      "sites": [
+        {
+          "path": "Jondo.Unity.Server/Network/ItemEffectMessages.cs",
+          "line": 17,
+          "access": "All"
+        }
+      ]
+    },
+    {
+      "interface": "IMarketplaceEvents",
+      "sites": [
+        {
+          "path": "Jondo.Unity.Server/Mods/MarketplaceEvents.cs",
+          "line": 70,
+          "access": "All"
+        }
+      ]
+    },
+    {
+      "interface": "IMarketplacePurchaseEffects",
+      "sites": [
+        {
+          "path": "Jondo.Unity.Server/Mods/MarketplaceEvents.cs",
+          "line": 20,
+          "access": "All"
+        }
+      ]
+    },
+    {
+      "interface": "IMarketplaceReferencePrices",
+      "sites": [
+        {
+          "path": "Jondo.Unity.Server/Mods/MarketplaceEvents.cs",
+          "line": 42,
+          "access": "All"
+        },
+        {
+          "path": "Jondo.Unity.Server/Mods/MarketplaceEvents.cs",
+          "line": 53,
+          "access": "All"
+        }
+      ]
+    },
+    {
+      "interface": "IPartyMembershipPolicy",
+      "sites": [
+        {
+          "path": "Jondo.Unity.Server/Handlers/PartyHandler.cs",
+          "line": 59,
+          "access": "Get"
+        },
+        {
+          "path": "Jondo.Unity.Server/Handlers/PartyHandler.cs",
+          "line": 158,
+          "access": "Get"
+        },
+        {
+          "path": "Jondo.Unity.Server/Handlers/PartyHandler.cs",
+          "line": 184,
+          "access": "Get"
+        },
+        {
+          "path": "Jondo.Unity.Server/Handlers/PartyHandler.cs",
+          "line": 204,
+          "access": "Get"
+        },
+        {
+          "path": "Jondo.Unity.Server/Handlers/PartyHandler.cs",
+          "line": 277,
+          "access": "Get"
+        },
+        {
+          "path": "Jondo.Unity.Server/Handlers/PartyHandler.cs",
+          "line": 284,
+          "access": "Get"
+        },
+        {
+          "path": "Jondo.Unity.Server/Managers/Parties.cs",
+          "line": 175,
+          "access": "Get"
+        },
+        {
+          "path": "Jondo.Unity.Server/Managers/Parties.cs",
+          "line": 181,
+          "access": "Get"
+        }
+      ]
+    },
+    {
+      "interface": "IPlayerActivityPolicy",
+      "sites": [
+        {
+          "path": "Jondo.Unity.Server/Mods/PlayerPolicies.cs",
+          "line": 10,
+          "access": "All"
+        },
+        {
+          "path": "Jondo.Unity.Server/Mods/PlayerPolicies.cs",
+          "line": 18,
+          "access": "All"
+        },
+        {
+          "path": "Jondo.Unity.Server/Mods/PlayerPolicies.cs",
+          "line": 26,
+          "access": "All"
+        }
+      ]
+    },
+    {
+      "interface": "IPvpEvents",
+      "sites": [
+        {
+          "path": "Jondo.Unity.Server/Mods/PlayerPolicies.cs",
+          "line": 35,
+          "access": "All"
+        },
+        {
+          "path": "Jondo.Unity.Server/Mods/PlayerPolicies.cs",
+          "line": 40,
+          "access": "All"
+        },
+        {
+          "path": "Jondo.Unity.Server/Mods/PlayerPolicies.cs",
+          "line": 45,
+          "access": "All"
+        }
+      ]
+    },
+    {
+      "interface": "IQuestSharingPolicy",
+      "sites": [
+        {
+          "path": "Jondo.Unity.Server/Managers/CompanionSessions.cs",
+          "line": 24,
+          "access": "Get"
+        }
+      ]
+    },
+    {
+      "interface": "ISimulatedPlayerEncounters",
+      "sites": [
+        {
+          "path": "Jondo.Unity.Server/Bots/SimulatedPlayer.War.cs",
+          "line": 208,
+          "access": "Get"
+        },
+        {
+          "path": "Jondo.Unity.Server/Bots/SimulatedPlayer.War.cs",
+          "line": 229,
+          "access": "Get"
+        }
+      ]
+    },
+    {
+      "interface": "ITradeRoutingPolicy",
+      "sites": [
+        {
+          "path": "Jondo.Unity.Server/Handlers/TradeHandler.cs",
+          "line": 111,
+          "access": "Get"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "No dedicated custom spell registry in the public service dictionary.",
+    "No general spell casting or damage interception hook was found in the direct ServerModHooks.Get/All consumption sites.",
+    "These are static capabilities of the pinned host; do not infer a supported hook from RegisterHook<T> alone."
+  ]
+}

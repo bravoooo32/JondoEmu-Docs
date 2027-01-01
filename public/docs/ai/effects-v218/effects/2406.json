@@ -1,0 +1,68 @@
+{
+  "effectId": 2406,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 2,
+    "criticalRows": 0,
+    "distinctSpellIds": 1,
+    "distinctLevelIds": 1,
+    "sampleSpellIds": [
+      32018
+    ],
+    "allSpellIds": "../spell-ids/2406.json"
+  },
+  "symbols": [
+    {
+      "name": "RetiraElEfecto",
+      "expr": "2406",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1673,
+      "id": 2406
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 2,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6100,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "RetiraElEfecto",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHalos.cs",
+      "line": 122,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectEngine.RetiraElEfecto",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.TakeBackAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int)",
+        "line": 109
+      }
+    }
+  ],
+  "fullReferences": "../references/2406.json",
+  "verifiedNotes": []
+}

@@ -1,0 +1,66 @@
+{
+  "effectId": 1009,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4288,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "ActivarBomba",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BombExplosionTests.cs",
+      "line": 67,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.ActivarBomba",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BombExplosionTests.The_detonator_is_built_on_effect_1009()",
+        "line": 63
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BombExplosionTests.cs",
+      "line": 67,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.ActivarBomba",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BombExplosionTests.The_detonator_is_built_on_effect_1009()",
+        "line": 63
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BombExplosionTests.cs",
+      "line": 90,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.ActivarBomba",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BombExplosionTests.Every_bomb_explosion_kills_the_bomb_and_hits_a_circle_of_two()",
+        "line": 78
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BombExplosionTests.cs",
+      "line": 90,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.ActivarBomba",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BombExplosionTests.Every_bomb_explosion_kills_the_bomb_and_hits_a_circle_of_two()",
+        "line": 78
+      }
+    }
+  ]
+}

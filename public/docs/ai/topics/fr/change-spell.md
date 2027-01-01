@@ -1,5 +1,7 @@
 # Modifier un sort ou un effet
 
+[Effects V218](../../effects-v218/index-fr.md) · [Créer un sort / mod](../../effects-v218/mod-fr.md)
+
 Entrée de combat, validation, données d’effet, résolution et événements.
 
 Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5

@@ -1,0 +1,63 @@
+{
+  "effectId": 1075,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 259,
+    "criticalRows": 103,
+    "distinctSpellIds": 172,
+    "distinctLevelIds": 257,
+    "sampleSpellIds": [
+      479,
+      991,
+      2056,
+      2091,
+      2131,
+      2165,
+      2527,
+      3201
+    ],
+    "allSpellIds": "../spell-ids/1075.json"
+  },
+  "symbols": [
+    {
+      "name": "AcortaLosEfectos",
+      "expr": "1075",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1955,
+      "id": 1075
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 2,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6610,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "AcortaLosEfectos",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    }
+  ],
+  "fullReferences": "../references/1075.json",
+  "verifiedNotes": []
+}

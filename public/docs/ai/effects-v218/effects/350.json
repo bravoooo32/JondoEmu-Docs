@@ -1,0 +1,46 @@
+{
+  "effectId": 350,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 0,
+    "criticalRows": 0,
+    "distinctSpellIds": 0,
+    "distinctLevelIds": 0,
+    "sampleSpellIds": [],
+    "allSpellIds": "../spell-ids/350.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 1,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Content/AmaknaProtectorContinuationTests.cs",
+      "line": 94,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "350",
+      "method": {
+        "name": "Jondo.Unity.Tests.Content.AmaknaProtectorContinuationTests.Storm_fairy_gives_its_actual_marker_but_unknown_visual_items_are_not_consumed()",
+        "line": 90
+      }
+    }
+  ],
+  "fullReferences": "../references/350.json",
+  "verifiedNotes": []
+}

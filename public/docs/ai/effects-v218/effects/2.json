@@ -1,0 +1,46 @@
+{
+  "effectId": 2,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 0,
+    "criticalRows": 0,
+    "distinctSpellIds": 0,
+    "distinctLevelIds": 0,
+    "sampleSpellIds": [],
+    "allSpellIds": "../spell-ids/2.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 1,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/HealingTests.cs",
+      "line": 122,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "2",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HealingTests.Fixed_healing_reads_combat_bonuses_and_received_healing()",
+        "line": 102
+      }
+    }
+  ],
+  "fullReferences": "../references/2.json",
+  "verifiedNotes": []
+}

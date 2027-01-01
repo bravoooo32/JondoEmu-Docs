@@ -1,0 +1,46 @@
+{
+  "effectId": 194,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 0,
+    "criticalRows": 0,
+    "distinctSpellIds": 0,
+    "distinctLevelIds": 0,
+    "sampleSpellIds": [],
+    "allSpellIds": "../spell-ids/194.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 1,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/OsatopiaSeason.cs",
+      "line": 466,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "194",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.OsatopiaSeason.ScheduledReward(string, string, System.Func<int, Jondo.Unity.Server.Managers.AlterationCatalogue.Definition?>)",
+        "line": 438
+      }
+    }
+  ],
+  "fullReferences": "../references/194.json",
+  "verifiedNotes": []
+}

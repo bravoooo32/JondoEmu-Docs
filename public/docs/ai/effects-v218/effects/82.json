@@ -1,0 +1,81 @@
+{
+  "effectId": 82,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 2,
+    "elementId": 0
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 10,
+    "criticalRows": 0,
+    "distinctSpellIds": 2,
+    "distinctLevelIds": 10,
+    "sampleSpellIds": [
+      532,
+      886
+    ],
+    "allSpellIds": "../spell-ids/82.json"
+  },
+  "symbols": [
+    {
+      "name": "RetiraPA",
+      "expr": "82",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 8671,
+      "id": 82
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/AdventureScalingTests.cs",
+      "line": 233,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.RetiraPA",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.AdventureScalingTests.The_Source_s_adventure_fights_follow_the_strongest_character()",
+        "line": 212
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/AdventureScalingTests.cs",
+      "line": 388,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.RetiraPA",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.AdventureScalingTests.Sheet(Jondo.Unity.World.Fights.Fighter)",
+        "line": 385
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/PointRemovalTests.cs",
+      "line": 27,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.RetiraPA",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.PointRemovalTests.Person(long, int, int, int)",
+        "line": 23
+      }
+    }
+  ],
+  "fullReferences": "../references/82.json",
+  "verifiedNotes": []
+}

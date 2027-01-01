@@ -1,0 +1,63 @@
+{
+  "effectId": 202,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 223,
+    "criticalRows": 82,
+    "distinctSpellIds": 138,
+    "distinctLevelIds": 209,
+    "sampleSpellIds": [
+      254,
+      1198,
+      2100,
+      2116,
+      3196,
+      3521,
+      3695,
+      3761
+    ],
+    "allSpellIds": "../spell-ids/202.json"
+  },
+  "symbols": [
+    {
+      "name": "DesvelaLosInvisibles",
+      "expr": "202",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1893,
+      "id": 202
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 1,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6231,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "DesvelaLosInvisibles",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    }
+  ],
+  "fullReferences": "../references/202.json",
+  "verifiedNotes": []
+}

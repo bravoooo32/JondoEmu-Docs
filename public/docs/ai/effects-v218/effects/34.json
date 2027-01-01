@@ -1,0 +1,58 @@
+{
+  "effectId": 34,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 7,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 0,
+    "criticalRows": 0,
+    "distinctSpellIds": 0,
+    "distinctLevelIds": 0,
+    "sampleSpellIds": [],
+    "allSpellIds": "../spell-ids/34.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 2,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/World/ReadingItemTests.cs",
+      "line": 39,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "34",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ReadingItemTests.An_item_starts_the_quest_in_its_effect_34()",
+        "line": 36
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/World/ReadingItemTests.cs",
+      "line": 41,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "34",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.ReadingItemTests.An_item_starts_the_quest_in_its_effect_34()",
+        "line": 36
+      }
+    }
+  ],
+  "fullReferences": "../references/34.json",
+  "verifiedNotes": []
+}

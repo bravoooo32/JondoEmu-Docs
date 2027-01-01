@@ -1,5 +1,7 @@
 # Hechizo rechazado / daño erróneo
 
+[Effects V218](../../effects-v218/index-es.md) · [Crear un hechizo / mod](../../effects-v218/mod-es.md)
+
 **spell-cast · V216 · 41ae9815** — static documentation; default / Debug / Linux.
 
 

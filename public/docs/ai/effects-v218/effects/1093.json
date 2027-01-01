@@ -1,0 +1,55 @@
+{
+  "effectId": 1093,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 2,
+    "elementId": 4
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 14,
+    "criticalRows": 12,
+    "distinctSpellIds": 9,
+    "distinctLevelIds": 14,
+    "sampleSpellIds": [
+      2104,
+      3153,
+      3157,
+      3524,
+      3661,
+      3757,
+      3819,
+      3823
+    ],
+    "allSpellIds": "../spell-ids/1093.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 1,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/LifeShareBlowTests.cs",
+      "line": 80,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "1093",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.LifeShareBlowTests.The_eroded_share_is_not_grown_by_the_caster_s_characteristics()",
+        "line": 72
+      }
+    }
+  ],
+  "fullReferences": "../references/1093.json",
+  "verifiedNotes": []
+}

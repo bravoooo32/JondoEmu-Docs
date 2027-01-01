@@ -1,0 +1,55 @@
+{
+  "effectId": 112,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 16,
+    "category": 0,
+    "elementId": 5
+  },
+  "reportedSupport": "Characteristic",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 500,
+    "criticalRows": 267,
+    "distinctSpellIds": 219,
+    "distinctLevelIds": 444,
+    "sampleSpellIds": [
+      242,
+      246,
+      248,
+      345,
+      477,
+      478,
+      520,
+      522
+    ],
+    "allSpellIds": "../spell-ids/112.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 8,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossMechanicsTests.cs",
+      "line": 192,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "112",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BossMechanicsTests.An_even_turn_hit_that_swaps_him_lifts_his_invulnerability()",
+        "line": 172
+      }
+    }
+  ],
+  "fullReferences": "../references/112.json",
+  "verifiedNotes": []
+}

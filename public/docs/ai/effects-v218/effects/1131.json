@@ -1,0 +1,55 @@
+{
+  "effectId": 1131,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 2,
+    "elementId": 4
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 13,
+    "criticalRows": 5,
+    "distinctSpellIds": 13,
+    "distinctLevelIds": 13,
+    "sampleSpellIds": [
+      1136,
+      4069,
+      4456,
+      4740,
+      5049,
+      5220,
+      6825,
+      7184
+    ],
+    "allSpellIds": "../spell-ids/1131.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 1,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/MonsterEffectsTests.cs",
+      "line": 156,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "1131",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MonsterEffectsTests.So_much_per_point_spent()",
+        "line": 152
+      }
+    }
+  ],
+  "fullReferences": "../references/1131.json",
+  "verifiedNotes": []
+}

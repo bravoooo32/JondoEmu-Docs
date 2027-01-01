@@ -1,0 +1,111 @@
+{
+  "effectId": 2883,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 16,
+    "criticalRows": 0,
+    "distinctSpellIds": 16,
+    "distinctLevelIds": 16,
+    "sampleSpellIds": [
+      5704,
+      9571,
+      18585,
+      18587,
+      19777,
+      19870,
+      21050,
+      21742
+    ],
+    "allSpellIds": "../spell-ids/2883.json"
+  },
+  "symbols": [
+    {
+      "name": "EntityTurnDuration",
+      "expr": "2883",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 245,
+      "id": 2883
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7815,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.EntityTurnDuration",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 15614,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.EntityTurnDuration",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.ControlledTurnDeciseconds(Jondo.Unity.World.Fights.Fighter)",
+        "line": 15612
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ControlledEntityTurnTests.cs",
+      "line": 18,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectSupport.EntityTurnDuration",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ControlledEntityTurnTests.A_2883_row_gives_the_controlled_entity_its_turn_length()",
+        "line": 14
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ControlledEntityTurnTests.cs",
+      "line": 18,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.EntityTurnDuration",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ControlledEntityTurnTests.A_2883_row_gives_the_controlled_entity_its_turn_length()",
+        "line": 14
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EffectSupportTests.cs",
+      "line": 54,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.EntityTurnDuration",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EffectSupportTests.The_effects_with_code_are_reported_as_such(int)",
+        "line": 50
+      }
+    }
+  ],
+  "fullReferences": "../references/2883.json",
+  "verifiedNotes": []
+}

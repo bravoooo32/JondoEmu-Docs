@@ -1,0 +1,139 @@
+{
+  "effectId": 2160,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 972,
+    "criticalRows": 63,
+    "distinctSpellIds": 291,
+    "distinctLevelIds": 436,
+    "sampleSpellIds": [
+      3780,
+      4482,
+      4604,
+      5168,
+      5174,
+      5502,
+      5890,
+      5893
+    ],
+    "allSpellIds": "../spell-ids/2160.json"
+  },
+  "symbols": [
+    {
+      "name": "NearestTargetExecuteSpell",
+      "expr": "EffectSupport.NearestTargetExecuteSpell",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2383,
+      "id": 2160
+    },
+    {
+      "name": "NearestTargetExecuteSpell",
+      "expr": "2160",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 320,
+      "id": 2160
+    }
+  ],
+  "keywords": {
+    "fr": [
+      "sort déclenché",
+      "lancer un autre sort"
+    ],
+    "en": [
+      "trigger spell",
+      "cast spell"
+    ],
+    "es": [
+      "lanzar hechizo",
+      "activar hechizo"
+    ]
+  },
+  "referenceCount": 7,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2414,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "NearestTargetExecuteSpell",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.IsOuginakRageChain(Jondo.Unity.Server.Managers.SpellEffect)",
+        "line": 2411
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4249,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "NearestTargetExecuteSpell",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7236,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "NearestTargetExecuteSpell",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/CraFulminatingArrowTests.cs",
+      "line": 20,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.NearestTargetExecuteSpell",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.CraFulminatingArrowTests.Current_catalogue_uses_nearest_target_execution_for_the_rebound()",
+        "line": 16
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/CraFulminatingArrowTests.cs",
+      "line": 20,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.NearestTargetExecuteSpell",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.CraFulminatingArrowTests.Current_catalogue_uses_nearest_target_execution_for_the_rebound()",
+        "line": 16
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/CraFulminatingArrowTests.cs",
+      "line": 27,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.NearestTargetExecuteSpell",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.CraFulminatingArrowTests.Current_catalogue_uses_nearest_target_execution_for_the_rebound()",
+        "line": 16
+      }
+    }
+  ],
+  "fullReferences": "../references/2160.json",
+  "verifiedNotes": []
+}

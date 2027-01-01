@@ -1,0 +1,76 @@
+{
+  "effectId": 118,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 10,
+    "category": 0,
+    "elementId": 1
+  },
+  "reportedSupport": "Characteristic",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 140,
+    "criticalRows": 29,
+    "distinctSpellIds": 63,
+    "distinctLevelIds": 117,
+    "sampleSpellIds": [
+      283,
+      364,
+      502,
+      605,
+      714,
+      773,
+      816,
+      1309
+    ],
+    "allSpellIds": "../spell-ids/118.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/MonsterEffectsTests.cs",
+      "line": 176,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "118",
+      "method": {
+        "name": "Strength()",
+        "line": 176
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SuperGuinoTests.cs",
+      "line": 231,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "118",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SuperGuinoTests.What_is_dispellable_by_death_still_goes_with_the_one_who_put_it()",
+        "line": 215
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/VortexEyeTests.cs",
+      "line": 209,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "118",
+      "method": null
+    }
+  ],
+  "fullReferences": "../references/118.json",
+  "verifiedNotes": []
+}

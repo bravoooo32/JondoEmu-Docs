@@ -1,0 +1,42 @@
+{
+  "effectId": 1017,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/BehaviourDispelChainTests.cs",
+      "line": 77,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1017",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BehaviourDispelChainTests.Close_to_him_he_stays_visible_and_the_flame_lifts_nothing()",
+        "line": 74
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BehaviourDispelChainTests.cs",
+      "line": 91,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1017",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BehaviourDispelChainTests.Far_from_him_he_turns_invisible_and_the_flame_makes_him_vulnerable()",
+        "line": 88
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SumowaSidesTests.cs",
+      "line": 81,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1017",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SumowaSidesTests.A_line_written_eight_or_four_times_runs_one_way_each()",
+        "line": 78
+      }
+    }
+  ]
+}

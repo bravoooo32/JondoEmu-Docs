@@ -1,5 +1,7 @@
 # JondoEmu V216 — FR
 
+[Effects V218](../effects-v218/index-fr.md) · [Créer un sort / mod](../effects-v218/mod-fr.md)
+
 [SQL / SQLite V217](../sql-v217/index-fr.md) — ouvre une seule fiche si les données sont concernées.
 
 Commence ici; choisis une seule fiche proche du symptôme. Si le besoin est ambigu, demande uniquement les informations manquantes.

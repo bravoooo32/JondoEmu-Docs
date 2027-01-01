@@ -1,0 +1,55 @@
+{
+  "effectId": 293,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 3,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 459,
+    "criticalRows": 194,
+    "distinctSpellIds": 203,
+    "distinctLevelIds": 343,
+    "sampleSpellIds": [
+      2105,
+      2110,
+      2119,
+      2952,
+      3901,
+      4013,
+      4021,
+      4112
+    ],
+    "allSpellIds": "../spell-ids/293.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 6653,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "293",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.ParseSpellCombatData(Microsoft.Data.Sqlite.SqliteDataReader)",
+        "line": 6564
+      }
+    }
+  ],
+  "fullReferences": "../references/293.json",
+  "verifiedNotes": []
+}

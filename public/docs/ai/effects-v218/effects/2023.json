@@ -1,0 +1,99 @@
+{
+  "effectId": 2023,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 69,
+    "criticalRows": 3,
+    "distinctSpellIds": 41,
+    "distinctLevelIds": 58,
+    "sampleSpellIds": [
+      6222,
+      6432,
+      6804,
+      6941,
+      6942,
+      6943,
+      7869,
+      8916
+    ],
+    "allSpellIds": "../spell-ids/2023.json"
+  },
+  "symbols": [
+    {
+      "name": "ActivaLasRunas",
+      "expr": "2023",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1677,
+      "id": 2023
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1934,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "ActivaLasRunas",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.SetsOffItsOwnRunes(int)",
+        "line": 1931
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4998,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "ActivaLasRunas",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.NamedByTheMask(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.Server.Managers.SpellEffect, int, System.Collections.Generic.IReadOnlyDictionary<Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<int>>, System.Collections.Generic.IReadOnlyDictionary<Jondo.Unity.World.Fights.Fighter, int>, bool, bool, int)",
+        "line": 4983
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6141,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "ActivaLasRunas",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Network/ControlApiTest.cs",
+      "line": 1821,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Managers.EffectEngine.ActivaLasRunas",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.VerifyEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, int, System.Collections.Generic.Dictionary<long, (int CurrentHP, int CurrentAP, int CurrentMP, int CellId, int Count, bool IsAlive)>, System.Collections.Generic.Dictionary<long, System.Collections.Generic.HashSet<int>>, System.Collections.Generic.List<(Jondo.Unity.World.Fights.Fighter Who, Jondo.Unity.World.Fights.Buff Row)>, System.Collections.Generic.List<Jondo.Unity.World.Fights.Glifo>, System.Func<Jondo.Unity.World.Fights.Fighter, string>, string?, System.Collections.Generic.IReadOnlyList<string>?, int, Jondo.Unity.World.Fights.HalosFound?)",
+        "line": 1556
+      }
+    }
+  ],
+  "fullReferences": "../references/2023.json",
+  "verifiedNotes": []
+}

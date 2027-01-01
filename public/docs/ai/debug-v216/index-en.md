@@ -1,5 +1,7 @@
 # JondoEmu V216 — EN
 
+[Effects V218](../effects-v218/index-en.md) · [Create a spell / mod](../effects-v218/mod-en.md)
+
 [SQL / SQLite V217](../sql-v217/index-en.md) — open one card when storage is involved.
 
 Start here; select one card matching the symptom. If unclear, ask only for missing evidence.

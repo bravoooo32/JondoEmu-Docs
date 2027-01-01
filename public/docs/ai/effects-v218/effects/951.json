@@ -1,0 +1,167 @@
+{
+  "effectId": 951,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 71,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 4896,
+    "criticalRows": 275,
+    "distinctSpellIds": 1244,
+    "distinctLevelIds": 1931,
+    "sampleSpellIds": [
+      852,
+      862,
+      881,
+      1071,
+      1072,
+      1073,
+      1075,
+      1076
+    ],
+    "allSpellIds": "../spell-ids/951.json"
+  },
+  "symbols": [
+    {
+      "name": "QuitarEstado",
+      "expr": "EffectSupport.RemoveState",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2369,
+      "id": 951
+    },
+    {
+      "name": "RemoveState",
+      "expr": "951",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 291,
+      "id": 951
+    }
+  ],
+  "keywords": {
+    "fr": [
+      "état",
+      "ajouter état",
+      "retirer état",
+      "désactiver état"
+    ],
+    "en": [
+      "state",
+      "add state",
+      "remove state"
+    ],
+    "es": [
+      "estado",
+      "añadir estado",
+      "quitar estado"
+    ]
+  },
+  "referenceCount": 24,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 778,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "QuitarEstado",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.StatesOfItsOwnRows(int, int)",
+        "line": 771
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 3886,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "QuitarEstado",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 5793,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.RemoveState",
+      "method": {
+        "name": "IsAMarkOnHimself(Jondo.Unity.Server.Managers.SpellEffect)",
+        "line": 5792
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7291,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "QuitarEstado",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/OsavoraFights.cs",
+      "line": 127,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectSupport.RemoveState",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.OsavoraFights.ServerRows(Jondo.Unity.World.Fights.FightInstance, int, Jondo.Unity.World.Fights.Fighter)",
+        "line": 105
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EffectSupportTests.cs",
+      "line": 59,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.RemoveState",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EffectSupportTests.The_effects_with_code_are_reported_as_such(int)",
+        "line": 50
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/FatherKwismasTests.cs",
+      "line": 22,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "951",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.FatherKwismasTests.His_dichotomy_takes_away_the_cakes_state()",
+        "line": 19
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonDeathDebitTests.cs",
+      "line": 63,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectSupport.RemoveState",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonDeathDebitTests.Scripted_death_debit_uses_full_summon_health_only_during_its_shield_gap(bool, int)",
+        "line": 41
+      }
+    }
+  ],
+  "fullReferences": "../references/951.json",
+  "verifiedNotes": []
+}

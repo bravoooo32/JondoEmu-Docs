@@ -1,0 +1,75 @@
+{
+  "effectId": 1099,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 74,
+    "criticalRows": 11,
+    "distinctSpellIds": 30,
+    "distinctLevelIds": 40,
+    "sampleSpellIds": [
+      3181,
+      3489,
+      3588,
+      3632,
+      3653,
+      4037,
+      4039,
+      4411
+    ],
+    "allSpellIds": "../spell-ids/1099.json"
+  },
+  "symbols": [
+    {
+      "name": "AlInicioDelTurno",
+      "expr": "1099",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2180,
+      "id": 1099
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2184,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "AlInicioDelTurno",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.EsVueltaAtras(int)",
+        "line": 2183
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/LlamitaPushTests.cs",
+      "line": 81,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1099",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.LlamitaPushTests.The_end_of_the_turn_takes_the_player_back_to_the_middle_and_leaves_the_small_llamas()",
+        "line": 78
+      }
+    }
+  ],
+  "fullReferences": "../references/1099.json",
+  "verifiedNotes": []
+}

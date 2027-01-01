@@ -1,0 +1,51 @@
+{
+  "effectId": 333,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 684,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "333",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Set(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Fighter, int, Jondo.Unity.Server.Dofus2.Dofus2EffectRow, string?, int, int, int, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>)",
+        "line": 648
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 722,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "333",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Dispel(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Buff, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>)",
+        "line": 717
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 738,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "333",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.CountDown(Jondo.Unity.Server.Dofus2.Dofus2Fighter)",
+        "line": 729
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightReactions.cs",
+      "line": 10,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "333",
+      "method": null
+    }
+  ]
+}

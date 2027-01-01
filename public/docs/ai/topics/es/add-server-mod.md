@@ -1,5 +1,7 @@
 # Crear una extensión de servidor
 
+[Effects V218](../../effects-v218/index-es.md) · [Crear un hechizo / mod](../../effects-v218/mod-es.md)
+
 Contrato público, activación, aislamiento, hooks y limpieza.
 
 Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5

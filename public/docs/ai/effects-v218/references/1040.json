@@ -1,0 +1,318 @@
+{
+  "effectId": 1040,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 4036,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Managers.EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.ConfirmAsync(System.Net.Sockets.NetworkStream, bool)",
+        "line": 3884
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 10094,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Managers.EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.AplicarEfectosSinMuertesAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, bool, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool, bool, System.Collections.Generic.List<Jondo.Unity.Server.Managers.Outcome>)",
+        "line": 9446
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 10652,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Managers.EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.AplicarEfectosSinMuertesAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, bool, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool, bool, System.Collections.Generic.List<Jondo.Unity.Server.Managers.Outcome>)",
+        "line": 9446
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 12956,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Managers.EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.CaenSusInvocadosAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter)",
+        "line": 12902
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6935,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6948,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6967,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ShieldTests.cs",
+      "line": 176,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1040",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ShieldTests.A_written_1040_is_a_flat_shield(int, int)",
+        "line": 171
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonerMaskTests.cs",
+      "line": 58,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonerMaskTests.P_is_the_casters_own_summons()",
+        "line": 37
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonerMaskTests.cs",
+      "line": 58,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonerMaskTests.P_is_the_casters_own_summons()",
+        "line": 37
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonerMaskTests.cs",
+      "line": 103,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonerMaskTests.The_shield_is_a_percentage_of_the_casters_level_and_stacks()",
+        "line": 84
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonerMaskTests.cs",
+      "line": 103,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonerMaskTests.The_shield_is_a_percentage_of_the_casters_level_and_stacks()",
+        "line": 84
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonSheetTests.cs",
+      "line": 114,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonSheetTests.A_summons_shield_goes_by_its_summoners_level(int, int, int)",
+        "line": 94
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonSheetTests.cs",
+      "line": 114,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonSheetTests.A_summons_shield_goes_by_its_summoners_level(int, int, int)",
+        "line": 94
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/WaWabbitCastleTests.cs",
+      "line": 83,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.WaWabbitCastleTests.The_boss_shield_lives_as_long_as_its_row()",
+        "line": 77
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/WaWabbitCastleTests.cs",
+      "line": 83,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.WaWabbitCastleTests.The_boss_shield_lives_as_long_as_its_row()",
+        "line": 77
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/WaWabbitCastleTests.cs",
+      "line": 108,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.WaWabbitCastleTests.A_recast_over_a_spent_shield_gives_its_points()",
+        "line": 98
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/WaWabbitCastleTests.cs",
+      "line": 108,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.WaWabbitCastleTests.A_recast_over_a_spent_shield_gives_its_points()",
+        "line": 98
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YopukaTests.cs",
+      "line": 192,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YopukaTests.A_spell_that_does_not_stack_replaces_its_row()",
+        "line": 182
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YopukaTests.cs",
+      "line": 192,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YopukaTests.A_spell_that_does_not_stack_replaces_its_row()",
+        "line": 182
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YopukaTests.cs",
+      "line": 196,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YopukaTests.A_spell_that_does_not_stack_replaces_its_row()",
+        "line": 182
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YopukaTests.cs",
+      "line": 196,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YopukaTests.A_spell_that_does_not_stack_replaces_its_row()",
+        "line": 182
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YopukaTests.cs",
+      "line": 199,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YopukaTests.A_spell_that_does_not_stack_replaces_its_row()",
+        "line": 182
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YopukaTests.cs",
+      "line": 199,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YopukaTests.A_spell_that_does_not_stack_replaces_its_row()",
+        "line": 182
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YopukaTests.cs",
+      "line": 496,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YopukaTests.Virtud_shields_the_allies_around_and_costs_power_per_ally()",
+        "line": 479
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YopukaTests.cs",
+      "line": 496,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YopukaTests.Virtud_shields_the_allies_around_and_costs_power_per_ally()",
+        "line": 479
+      }
+    }
+  ]
+}

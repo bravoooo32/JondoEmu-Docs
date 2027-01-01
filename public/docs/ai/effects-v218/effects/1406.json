@@ -1,0 +1,123 @@
+{
+  "effectId": 1406,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 29,
+    "criticalRows": 3,
+    "distinctSpellIds": 18,
+    "distinctLevelIds": 28,
+    "sampleSpellIds": [
+      4604,
+      13244,
+      14948,
+      15984,
+      17006,
+      17307,
+      23153,
+      30843
+    ],
+    "allSpellIds": "../spell-ids/1406.json"
+  },
+  "symbols": [
+    {
+      "name": "QuitaUnGradoDeUnHechizo",
+      "expr": "1406",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1971,
+      "id": 1406
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 6,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7454,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "QuitaUnGradoDeUnHechizo",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 10688,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Managers.EffectEngine.QuitaUnGradoDeUnHechizo",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.AplicarEfectosSinMuertesAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, bool, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool, bool, System.Collections.Generic.List<Jondo.Unity.Server.Managers.Outcome>)",
+        "line": 9446
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 11475,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1406",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.SeVaAlCruzarlo(Jondo.Unity.World.Fights.Buff)",
+        "line": 11445
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ClassEffectTests.cs",
+      "line": 66,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.QuitaUnGradoDeUnHechizo",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ClassEffectTests.Aguja_takes_one_grade_of_its_poison_off()",
+        "line": 54
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ClassEffectTests.cs",
+      "line": 66,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.QuitaUnGradoDeUnHechizo",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ClassEffectTests.Aguja_takes_one_grade_of_its_poison_off()",
+        "line": 54
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ClassEffectTests.cs",
+      "line": 74,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.QuitaUnGradoDeUnHechizo",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ClassEffectTests.Aguja_takes_one_grade_of_its_poison_off()",
+        "line": 54
+      }
+    }
+  ],
+  "fullReferences": "../references/1406.json",
+  "verifiedNotes": []
+}

@@ -1,0 +1,79 @@
+{
+  "effectId": 752,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 78,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Characteristic",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 257,
+    "criticalRows": 77,
+    "distinctSpellIds": 170,
+    "distinctLevelIds": 252,
+    "sampleSpellIds": [
+      524,
+      681,
+      836,
+      1389,
+      2083,
+      2772,
+      2905,
+      2947
+    ],
+    "allSpellIds": "../spell-ids/752.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/YopukaTests.cs",
+      "line": 76,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "752",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YopukaTests.The_sheets_copies_are_not_read()",
+        "line": 69
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YopukaTests.cs",
+      "line": 172,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "752",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YopukaTests.Manticolmillo_gives_dodge_per_enemy_hit()",
+        "line": 161
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YopukaTests.cs",
+      "line": 174,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "752",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YopukaTests.Manticolmillo_gives_dodge_per_enemy_hit()",
+        "line": 161
+      }
+    }
+  ],
+  "fullReferences": "../references/752.json",
+  "verifiedNotes": []
+}

@@ -1,0 +1,293 @@
+{
+  "version": "V218",
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "exactEffectId": {
+    "markdown": "effects/{id}.md",
+    "json": "effects/{id}.json",
+    "references": "references/{id}.json",
+    "allSpellIds": "spell-ids/{id}.json"
+  },
+  "intentAliases": "aliases.json",
+  "symbolLookup": {
+    "index": "symbols/index.md",
+    "shard": "symbols/{first-two-lowercase-characters}.json"
+  },
+  "index": {
+    "fr": "index-fr.md",
+    "en": "index-en.md",
+    "es": "index-es.md"
+  },
+  "customSpellMod": {
+    "fr": "mod-fr.md",
+    "en": "mod-en.md",
+    "es": "mod-es.md",
+    "capabilities": "mod-capabilities.json",
+    "keywords": {
+      "fr": [
+        "créer un sort",
+        "nouveau sort",
+        "mod de sort",
+        "corps à corps",
+        "cac"
+      ],
+      "en": [
+        "create spell",
+        "new spell",
+        "spell mod",
+        "melee"
+      ],
+      "es": [
+        "crear hechizo",
+        "nuevo hechizo",
+        "mod de hechizo",
+        "cuerpo a cuerpo"
+      ]
+    }
+  },
+  "intents": [
+    {
+      "ids": [
+        141
+      ],
+      "fr": [
+        "mort instantanée",
+        "one shot",
+        "one-shot",
+        "tuer directement",
+        "exécution",
+        "sort qui tue"
+      ],
+      "en": [
+        "instant kill",
+        "one shot",
+        "execution",
+        "kill target"
+      ],
+      "es": [
+        "muerte instantánea",
+        "matar objetivo",
+        "ejecución"
+      ]
+    },
+    {
+      "ids": [
+        5,
+        1103,
+        783
+      ],
+      "fr": [
+        "pousser",
+        "repoussement",
+        "poussée"
+      ],
+      "en": [
+        "push",
+        "knockback"
+      ],
+      "es": [
+        "empujar",
+        "empuje"
+      ]
+    },
+    {
+      "ids": [
+        6,
+        1043
+      ],
+      "fr": [
+        "attirer",
+        "traction"
+      ],
+      "en": [
+        "pull",
+        "attract"
+      ],
+      "es": [
+        "atraer",
+        "tirar"
+      ]
+    },
+    {
+      "ids": [
+        108,
+        407,
+        1109,
+        786
+      ],
+      "fr": [
+        "soin",
+        "soins",
+        "soigner",
+        "guérison"
+      ],
+      "en": [
+        "heal",
+        "healing",
+        "life restoration"
+      ],
+      "es": [
+        "curar",
+        "cura",
+        "curación"
+      ]
+    },
+    {
+      "ids": [
+        181
+      ],
+      "fr": [
+        "invocation",
+        "invoquer"
+      ],
+      "en": [
+        "summon",
+        "summoning"
+      ],
+      "es": [
+        "invocar",
+        "invocación"
+      ]
+    },
+    {
+      "ids": [
+        950,
+        951,
+        952
+      ],
+      "fr": [
+        "état",
+        "ajouter état",
+        "retirer état",
+        "désactiver état"
+      ],
+      "en": [
+        "state",
+        "add state",
+        "remove state"
+      ],
+      "es": [
+        "estado",
+        "añadir estado",
+        "quitar estado"
+      ]
+    },
+    {
+      "ids": [
+        4,
+        8,
+        4080
+      ],
+      "fr": [
+        "téléportation",
+        "échange de position"
+      ],
+      "en": [
+        "teleport",
+        "swap position"
+      ],
+      "es": [
+        "teletransporte",
+        "intercambio de posición"
+      ]
+    },
+    {
+      "ids": [
+        792,
+        1160,
+        2160
+      ],
+      "fr": [
+        "sort déclenché",
+        "lancer un autre sort"
+      ],
+      "en": [
+        "trigger spell",
+        "cast spell"
+      ],
+      "es": [
+        "lanzar hechizo",
+        "activar hechizo"
+      ]
+    },
+    {
+      "ids": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "fr": [
+        "dégâts",
+        "dommages",
+        "vol de vie"
+      ],
+      "en": [
+        "damage",
+        "life steal"
+      ],
+      "es": [
+        "daño",
+        "robo de vida"
+      ]
+    },
+    {
+      "ids": [
+        3405,
+        3406
+      ],
+      "fr": [
+        "donner un sort",
+        "retirer un sort"
+      ],
+      "en": [
+        "grant spell",
+        "take spell"
+      ],
+      "es": [
+        "dar hechizo",
+        "quitar hechizo"
+      ]
+    },
+    {
+      "ids": [
+        4040,
+        4074,
+        2048,
+        2118
+      ],
+      "fr": [
+        "glyphe",
+        "marque au sol"
+      ],
+      "en": [
+        "glyph",
+        "ground mark"
+      ],
+      "es": [
+        "glifo",
+        "marca"
+      ]
+    },
+    {
+      "ids": [
+        406
+      ],
+      "fr": [
+        "désenvoûter",
+        "retirer effets d’un sort"
+      ],
+      "en": [
+        "remove spell effects"
+      ],
+      "es": [
+        "retirar efectos de hechizo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "effectId": 141,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 1417,
+    "criticalRows": 80,
+    "distinctSpellIds": 749,
+    "distinctLevelIds": 1045,
+    "sampleSpellIds": [
+      233,
+      265,
+      294,
+      295,
+      296,
+      297,
+      315,
+      348
+    ],
+    "allSpellIds": "../spell-ids/141.json"
+  },
+  "symbols": [
+    {
+      "name": "MataAlObjetivo",
+      "expr": "141",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2946,
+      "id": 141
+    },
+    {
+      "name": "Kill",
+      "expr": "141",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 385,
+      "id": 141
+    }
+  ],
+  "keywords": {
+    "fr": [
+      "mort instantanée",
+      "one shot",
+      "one-shot",
+      "tuer directement",
+      "exécution",
+      "sort qui tue"
+    ],
+    "en": [
+      "instant kill",
+      "one shot",
+      "execution",
+      "kill target"
+    ],
+    "es": [
+      "muerte instantánea",
+      "matar objetivo",
+      "ejecución"
+    ]
+  },
+  "referenceCount": 41,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 442,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.MataAlObjetivo",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 5943,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "MataAlObjetivo",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 8228,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "MataAlObjetivo",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.Activate(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Buff, int)",
+        "line": 8193
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 12936,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Managers.EffectEngine.MataAlObjetivo",
+      "method": {
+        "name": "ejecucion(Jondo.Unity.World.Fights.Buff)",
+        "line": 12935
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/AdminSpellTests.cs",
+      "line": 40,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "141",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.AdminSpellTests.Mata_a_los_de_enfrente_y_a_nadie_mas()",
+        "line": 34
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BethelMechanicsTests.cs",
+      "line": 37,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "141",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BethelMechanicsTests.Bethel_death_wipes_the_party_only_without_necronyx(bool)",
+        "line": 32
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BombExplosionTests.cs",
+      "line": 85,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "141",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BombExplosionTests.Every_bomb_explosion_kills_the_bomb_and_hits_a_circle_of_two()",
+        "line": 78
+      }
+    }
+  ],
+  "fullReferences": "../references/141.json",
+  "verifiedNotes": [
+    {
+      "text": "EffectSupport names effect 141 Kill. Its classifier reports Direct.",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 385,
+      "kind": "verified-note"
+    },
+    {
+      "text": "EffectEngine names 141 MataAlObjetivo; delayed rows become pending. An immediate row adds the target to StruckDownThisCast and returns an Outcome with Fulmina=true.",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 5943,
+      "kind": "verified-note"
+    },
+    {
+      "text": "The fight handler processes the Fulmina outcome through UnGolpeAsync rather than merely changing the UI.",
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 10003,
+      "kind": "verified-note"
+    },
+    {
+      "text": "Inside the normal hit pipeline, fulmina sets damage to target.CurrentHP. Test special boss/life-state rules and combat settlement; do not assume every target can be bypassed.",
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 12395,
+      "kind": "verified-note"
+    },
+    {
+      "text": "The existing admin spell list contains a single-target use of the effect (ID 30043). It is a useful diagnostic precedent, not a new custom spell; admin grants are account-role based.",
+      "path": "Jondo.Unity.Server/Managers/AdminSpells.cs",
+      "line": 48,
+      "kind": "verified-note"
+    },
+    {
+      "text": "AdminSpellTests checks the existing death-effect target mask and the administrative role; follow with an actual adjacent-target combat test for a new spell.",
+      "path": "Jondo.Unity.Tests/Combat/AdminSpellTests.cs",
+      "line": 35,
+      "kind": "test-candidate"
+    },
+    {
+      "text": "The public mod host accepts only interfaces defined in the shared server contract; there is no dedicated spell registration service in this commit.",
+      "path": "Jondo.Unity.Server/Mods/ServerModLoader.cs",
+      "line": 700,
+      "kind": "verified-note"
+    }
+  ]
+}

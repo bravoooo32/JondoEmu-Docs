@@ -1,0 +1,54 @@
+{
+  "effectId": 293,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 642,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "293",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Add(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2SpellLevel, Jondo.Unity.Server.Dofus2.Dofus2EffectRow, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>)",
+        "line": 641
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 655,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "293",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Set(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Fighter, int, Jondo.Unity.Server.Dofus2.Dofus2EffectRow, string?, int, int, int, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>)",
+        "line": 648
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 663,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "293",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Set(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Fighter, int, Jondo.Unity.Server.Dofus2.Dofus2EffectRow, string?, int, int, int, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>)",
+        "line": 648
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/DatabaseManager.cs",
+      "line": 6653,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "293",
+      "method": {
+        "name": "Jondo.Unity.Server.DatabaseManager.ParseSpellCombatData(Microsoft.Data.Sqlite.SqliteDataReader)",
+        "line": 6564
+      }
+    }
+  ]
+}

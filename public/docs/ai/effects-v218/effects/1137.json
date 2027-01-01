@@ -1,0 +1,67 @@
+{
+  "effectId": 1137,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 2,
+    "elementId": 3
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 17,
+    "criticalRows": 11,
+    "distinctSpellIds": 15,
+    "distinctLevelIds": 16,
+    "sampleSpellIds": [
+      3483,
+      3554,
+      3842,
+      4698,
+      4795,
+      6679,
+      6692,
+      7259
+    ],
+    "allSpellIds": "../spell-ids/1137.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 2,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/ToxoliatToxmosisTests.cs",
+      "line": 23,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1137",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ToxoliatToxmosisTests.A_blow_on_him_leaves_the_per_MP_poison_on_the_attacker()",
+        "line": 20
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ToxoliatToxmosisTests.cs",
+      "line": 47,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1137",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ToxoliatToxmosisTests.A_blow_on_him_leaves_the_per_MP_poison_on_the_attacker()",
+        "line": 20
+      }
+    }
+  ],
+  "fullReferences": "../references/1137.json",
+  "verifiedNotes": []
+}

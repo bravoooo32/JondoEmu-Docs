@@ -1,0 +1,87 @@
+{
+  "effectId": 3002,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 2,
+    "elementId": 5
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 30,
+    "criticalRows": 6,
+    "distinctSpellIds": 12,
+    "distinctLevelIds": 27,
+    "sampleSpellIds": [
+      12858,
+      13525,
+      13532,
+      13544,
+      13546,
+      13836,
+      25770,
+      25784
+    ],
+    "allSpellIds": "../spell-ids/3002.json"
+  },
+  "symbols": [
+    {
+      "name": "CuraDelMejorElemento",
+      "expr": "3002",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2739,
+      "id": 3002
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2754,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "CuraDelMejorElemento",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.FixedHealPoints(Jondo.Unity.Server.Managers.SpellEffect, Jondo.Unity.World.Fights.Fighter, int)",
+        "line": 2751
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7651,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "CuraDelMejorElemento",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ClassEffectTests.cs",
+      "line": 43,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "3002",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ClassEffectTests.A_best_element_heal_scales_with_the_best_characteristic()",
+        "line": 33
+      }
+    }
+  ],
+  "fullReferences": "../references/3002.json",
+  "verifiedNotes": []
+}

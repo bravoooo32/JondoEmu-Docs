@@ -1,5 +1,7 @@
 # Server extensions and mods
 
+[Effects V218](../../effects-v218/index-en.md) · [Create a spell / mod](../../effects-v218/mod-en.md)
+
 Shared contract, packaging and extension lifecycle.
 
 Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5

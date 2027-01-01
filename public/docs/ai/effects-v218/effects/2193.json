@@ -1,0 +1,93 @@
+{
+  "effectId": 2193,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 2,
+    "criticalRows": 0,
+    "distinctSpellIds": 2,
+    "distinctLevelIds": 2,
+    "sampleSpellIds": [
+      31309,
+      31362
+    ],
+    "allSpellIds": "../spell-ids/2193.json"
+  },
+  "symbols": [
+    {
+      "name": "RemoveHitbox",
+      "expr": "2193",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 215,
+      "id": 2193
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6374,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.RemoveHitbox",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossCellEffectsTests.cs",
+      "line": 299,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.RemoveHitbox",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BossCellEffectsTests.A_hitbox_row_gives_the_caster_its_cell_and_takes_it_back()",
+        "line": 295
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossCellEffectsTests.cs",
+      "line": 301,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.RemoveHitbox",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BossCellEffectsTests.A_hitbox_row_gives_the_caster_its_cell_and_takes_it_back()",
+        "line": 295
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossCellEffectsTests.cs",
+      "line": 303,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.RemoveHitbox",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BossCellEffectsTests.A_hitbox_row_gives_the_caster_its_cell_and_takes_it_back()",
+        "line": 295
+      }
+    }
+  ],
+  "fullReferences": "../references/2193.json",
+  "verifiedNotes": []
+}

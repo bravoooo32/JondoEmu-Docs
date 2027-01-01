@@ -1,0 +1,54 @@
+{
+  "effectId": 788,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 488,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "788",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Punish(Jondo.Unity.Server.Dofus2.Dofus2Fighter, int, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>)",
+        "line": 486
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7476,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Punishment",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MonsterEffectsTests.cs",
+      "line": 173,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectEngine.Punishment",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MonsterEffectsTests.Punishment_gives_the_blow_s_damage_up_to_its_cap_each_round()",
+        "line": 165
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MonsterEffectsTests.cs",
+      "line": 173,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.Punishment",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MonsterEffectsTests.Punishment_gives_the_blow_s_damage_up_to_its_cap_each_round()",
+        "line": 165
+      }
+    }
+  ]
+}

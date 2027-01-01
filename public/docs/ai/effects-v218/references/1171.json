@@ -1,0 +1,66 @@
+{
+  "effectId": 1171,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Network/ControlApiScenarios.cs",
+      "line": 271,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1171",
+      "method": {
+        "name": "Boosts(Jondo.Unity.World.Fights.Fighter)",
+        "line": 271
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ClassTriggerTests.cs",
+      "line": 123,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1171",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ClassTriggerTests.A_cast_through_a_portal_sets_off_PST()",
+        "line": 113
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/GrohlumBravuraTests.cs",
+      "line": 64,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1171",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.GrohlumBravuraTests.A_fallen_ally_takes_the_enemies_lined_up_with_it()",
+        "line": 35
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SectarianDeathTests.cs",
+      "line": 131,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "1171",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SectarianDeathTests.The_boost_of_the_death_spell_outlives_the_one_who_died_and_the_others_do_not()",
+        "line": 120
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SectarianDeathTests.cs",
+      "line": 136,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "1171",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SectarianDeathTests.The_boost_of_the_death_spell_outlives_the_one_who_died_and_the_others_do_not()",
+        "line": 120
+      }
+    }
+  ]
+}

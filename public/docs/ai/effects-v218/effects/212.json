@@ -1,0 +1,55 @@
+{
+  "effectId": 212,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 36,
+    "category": 1,
+    "elementId": -1
+  },
+  "reportedSupport": "Characteristic",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 74,
+    "criticalRows": 5,
+    "distinctSpellIds": 41,
+    "distinctLevelIds": 68,
+    "sampleSpellIds": [
+      967,
+      1010,
+      1031,
+      1039,
+      1078,
+      1171,
+      1328,
+      1376
+    ],
+    "allSpellIds": "../spell-ids/212.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 1,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/SectarianDeathTests.cs",
+      "line": 93,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "212",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SectarianDeathTests.A_dead_casters_resistance_buff_refreshes_the_target_sheet()",
+        "line": 64
+      }
+    }
+  ],
+  "fullReferences": "../references/212.json",
+  "verifiedNotes": []
+}

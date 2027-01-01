@@ -1,0 +1,75 @@
+{
+  "effectId": 2822,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 2,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 149,
+    "criticalRows": 78,
+    "distinctSpellIds": 64,
+    "distinctLevelIds": 112,
+    "sampleSpellIds": [
+      350,
+      11352,
+      12460,
+      12463,
+      12505,
+      12741,
+      12826,
+      12853
+    ],
+    "allSpellIds": "../spell-ids/2822.json"
+  },
+  "symbols": [
+    {
+      "name": "DanoDelMejorElemento",
+      "expr": "2822",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2062,
+      "id": 2822
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 2,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 820,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "DanoDelMejorElemento",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ElementOfTheBlow(Jondo.Unity.Server.Managers.SpellEffect, Jondo.Unity.World.Fights.Fighter, int)",
+        "line": 815
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BlowRowTests.cs",
+      "line": 30,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "2822",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BlowRowTests.Latigo_leaves_no_row_of_its_blow_and_no_points_on_the_foe(bool)",
+        "line": 16
+      }
+    }
+  ],
+  "fullReferences": "../references/2822.json",
+  "verifiedNotes": []
+}

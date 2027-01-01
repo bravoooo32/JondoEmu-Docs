@@ -1,0 +1,162 @@
+{
+  "effectId": 2877,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 5978,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.InvalidateChallenge",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ChallengeInvalidationTests.cs",
+      "line": 62,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectSupport.InvalidateChallenge",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ChallengeInvalidationTests.Invalidates(int, string, int)",
+        "line": 60
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ChallengeInvalidationTests.cs",
+      "line": 62,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.InvalidateChallenge",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ChallengeInvalidationTests.Invalidates(int, string, int)",
+        "line": 60
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ChallengeInvalidationTests.cs",
+      "line": 83,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.InvalidateChallenge",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ChallengeInvalidationTests.A_2877_row_fails_the_challenge_in_its_value_and_leaves_no_row()",
+        "line": 71
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ChallengeInvalidationTests.cs",
+      "line": 83,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.InvalidateChallenge",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ChallengeInvalidationTests.A_2877_row_fails_the_challenge_in_its_value_and_leaves_no_row()",
+        "line": 71
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ChallengeInvalidationTests.cs",
+      "line": 84,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.InvalidateChallenge",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ChallengeInvalidationTests.A_2877_row_fails_the_challenge_in_its_value_and_leaves_no_row()",
+        "line": 71
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ChallengeInvalidationTests.cs",
+      "line": 84,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.InvalidateChallenge",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ChallengeInvalidationTests.A_2877_row_fails_the_challenge_in_its_value_and_leaves_no_row()",
+        "line": 71
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ChallengeInvalidationTests.cs",
+      "line": 162,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.InvalidateChallenge",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ChallengeInvalidationTests.A_2877_cast_in_a_fight_breaks_its_challenge()",
+        "line": 148
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ChallengeInvalidationTests.cs",
+      "line": 162,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.InvalidateChallenge",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ChallengeInvalidationTests.A_2877_cast_in_a_fight_breaks_its_challenge()",
+        "line": 148
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ChallengeInvalidationTests.cs",
+      "line": 214,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.InvalidateChallenge",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ChallengeInvalidationTests.Every_2877_row_of_the_data_fails_the_challenge_it_names()",
+        "line": 191
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ChallengeInvalidationTests.cs",
+      "line": 214,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.InvalidateChallenge",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ChallengeInvalidationTests.Every_2877_row_of_the_data_fails_the_challenge_it_names()",
+        "line": 191
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ChallengeInvalidationTests.cs",
+      "line": 233,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.InvalidateChallenge",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ChallengeInvalidationTests.Every_2877_row_of_the_data_fails_the_challenge_it_names()",
+        "line": 191
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ChallengeInvalidationTests.cs",
+      "line": 233,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.InvalidateChallenge",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ChallengeInvalidationTests.Every_2877_row_of_the_data_fails_the_challenge_it_names()",
+        "line": 191
+      }
+    }
+  ]
+}

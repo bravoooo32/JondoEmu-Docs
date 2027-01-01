@@ -1,0 +1,150 @@
+{
+  "effectId": 169,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 135,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "169",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Apply(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2SpellLevel, int, bool, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>, Jondo.Unity.Server.Dofus2.Dofus2Mark?)",
+        "line": 102
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 586,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "169",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Change(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2SpellLevel, Jondo.Unity.Server.Dofus2.Dofus2EffectRow, int, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>)",
+        "line": 582
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 605,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "169",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Changed(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2SpellLevel, Jondo.Unity.Server.Dofus2.Dofus2EffectRow, int, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>)",
+        "line": 591
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ChienchienSkirmishTests.cs",
+      "line": 21,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "169",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ChienchienSkirmishTests.Next_to_an_enemy_the_chienchien_casts_escaramuza()",
+        "line": 18
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/JondoBotTacticsTests.cs",
+      "line": 187,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "169",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.JondoBotTacticsTests.Taking_points_takes_only_the_ones_he_has()",
+        "line": 183
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/JondoBotTacticsTests.cs",
+      "line": 188,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "169",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.JondoBotTacticsTests.Taking_points_takes_only_the_ones_he_has()",
+        "line": 183
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/KrobeSelfKillTests.cs",
+      "line": 195,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "169",
+      "method": {
+        "name": "Play(int)",
+        "line": 188
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MalteregoDeathTests.cs",
+      "line": 70,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "169",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MalteregoDeathTests.The_summoner_pays_when_its_copy_falls_rounds_after_the_summoning()",
+        "line": 57
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/VortexEyeTests.cs",
+      "line": 196,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "169",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.VortexEyeTests.Vortex_starts_without_MP_unmovable_and_invulnerable()",
+        "line": 188
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/VortexEyeTests.cs",
+      "line": 388,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "169",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.VortexEyeTests.With_no_monster_left_the_characters_go_back_and_Vortex_loses_his_invulnerability()",
+        "line": 360
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YokaidoDoTests.cs",
+      "line": 51,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "169",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YokaidoDoTests.Each_cast_takes_one_more_MP_for_the_whole_fight()",
+        "line": 20
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2MonsterEffectTests.cs",
+      "line": 202,
+      "test": true,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "169",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2MonsterEffectTests.APulseTakesOnlyThePointsThatAreLeft()",
+        "line": 193
+      }
+    }
+  ]
+}

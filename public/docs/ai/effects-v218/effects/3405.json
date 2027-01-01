@@ -1,0 +1,96 @@
+{
+  "effectId": 3405,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": 5
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 134,
+    "criticalRows": 0,
+    "distinctSpellIds": 35,
+    "distinctLevelIds": 52,
+    "sampleSpellIds": [
+      30345,
+      30469,
+      30471,
+      30472,
+      30473,
+      30474,
+      30475,
+      30476
+    ],
+    "allSpellIds": "../spell-ids/3405.json"
+  },
+  "symbols": [
+    {
+      "name": "GivesSpell",
+      "expr": "3405",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 229,
+      "id": 3405
+    }
+  ],
+  "keywords": {
+    "fr": [
+      "donner un sort",
+      "retirer un sort"
+    ],
+    "en": [
+      "grant spell",
+      "take spell"
+    ],
+    "es": [
+      "dar hechizo",
+      "quitar hechizo"
+    ]
+  },
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6778,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.GivesSpell",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6785,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.GivesSpell",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightIncarnation.cs",
+      "line": 254,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.GivesSpell",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.LookOfTheSpells(int, int)",
+        "line": 251
+      }
+    }
+  ],
+  "fullReferences": "../references/3405.json",
+  "verifiedNotes": []
+}

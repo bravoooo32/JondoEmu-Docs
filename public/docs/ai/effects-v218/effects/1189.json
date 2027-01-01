@@ -1,0 +1,71 @@
+{
+  "effectId": 1189,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 5,
+    "criticalRows": 0,
+    "distinctSpellIds": 4,
+    "distinctLevelIds": 5,
+    "sampleSpellIds": [
+      6735,
+      21047,
+      21243,
+      31090
+    ],
+    "allSpellIds": "../spell-ids/1189.json"
+  },
+  "symbols": [
+    {
+      "name": "InvocaUnDobleDelLanzador",
+      "expr": "1189",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2452,
+      "id": 1189
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 2,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/ShorrokhDoubleTests.cs",
+      "line": 45,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.InvocaUnDobleDelLanzador",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ShorrokhDoubleTests.His_hit_brings_out_a_double_of_the_victim()",
+        "line": 21
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ShorrokhDoubleTests.cs",
+      "line": 45,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.InvocaUnDobleDelLanzador",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ShorrokhDoubleTests.His_hit_brings_out_a_double_of_the_victim()",
+        "line": 21
+      }
+    }
+  ],
+  "fullReferences": "../references/1189.json",
+  "verifiedNotes": []
+}

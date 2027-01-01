@@ -1,0 +1,79 @@
+{
+  "effectId": 144,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 2,
+    "elementId": 0
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 58,
+    "criticalRows": 20,
+    "distinctSpellIds": 25,
+    "distinctLevelIds": 54,
+    "sampleSpellIds": [
+      536,
+      1130,
+      2350,
+      5376,
+      5378,
+      8865,
+      9045,
+      9119
+    ],
+    "allSpellIds": "../spell-ids/144.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/GlassCracklerTests.cs",
+      "line": 54,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "144",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.GlassCracklerTests.Strike(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int)",
+        "line": 51
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonDeathDebitTests.cs",
+      "line": 78,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "144",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonDeathDebitTests.Scripted_death_debit_uses_full_summon_health_only_during_its_shield_gap(bool, int)",
+        "line": 41
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/VolcanoFurnaceTests.cs",
+      "line": 17,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "144",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.VolcanoFurnaceTests.Native_furnace_loses_life_only_when_player_ends_turn_near_it()",
+        "line": 14
+      }
+    }
+  ],
+  "fullReferences": "../references/144.json",
+  "verifiedNotes": []
+}

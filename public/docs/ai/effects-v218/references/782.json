@@ -1,0 +1,42 @@
+{
+  "effectId": 782,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 663,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "MaximizaLosAzares",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ConLosAzares(Jondo.Unity.Server.Managers.SpellEffect, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int)",
+        "line": 657
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ClassEffectTests.cs",
+      "line": 109,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectEngine.MaximizaLosAzares",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ClassEffectTests.Rolls_are_maximised_on_a_782_and_minimised_from_a_781()",
+        "line": 100
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ClassEffectTests.cs",
+      "line": 109,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.MaximizaLosAzares",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ClassEffectTests.Rolls_are_maximised_on_a_782_and_minimised_from_a_781()",
+        "line": 100
+      }
+    }
+  ]
+}

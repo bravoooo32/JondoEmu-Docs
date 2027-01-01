@@ -1,0 +1,63 @@
+{
+  "effectId": 784,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 19,
+    "criticalRows": 0,
+    "distinctSpellIds": 18,
+    "distinctLevelIds": 19,
+    "sampleSpellIds": [
+      2426,
+      2698,
+      4805,
+      5060,
+      5103,
+      5262,
+      6201,
+      11262
+    ],
+    "allSpellIds": "../spell-ids/784.json"
+  },
+  "symbols": [
+    {
+      "name": "AlInicioDelCombate",
+      "expr": "784",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2187,
+      "id": 784
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 1,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2184,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "AlInicioDelCombate",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.EsVueltaAtras(int)",
+        "line": 2183
+      }
+    }
+  ],
+  "fullReferences": "../references/784.json",
+  "verifiedNotes": []
+}

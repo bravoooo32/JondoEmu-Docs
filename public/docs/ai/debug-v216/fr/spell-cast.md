@@ -1,5 +1,7 @@
 # Sort refusé / dégâts incorrects
 
+[Effects V218](../../effects-v218/index-fr.md) · [Créer un sort / mod](../../effects-v218/mod-fr.md)
+
 **spell-cast · V216 · 41ae9815** — static documentation; default / Debug / Linux.
 
 

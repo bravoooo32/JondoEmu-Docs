@@ -1,5 +1,7 @@
 # Spell refused, wrong damage or effect
 
+[Effects V218](../../effects-v218/index-en.md) · [Create a spell / mod](../../effects-v218/mod-en.md)
+
 **diag-spell · V216 · 41ae9815** — static documentation; default / Debug / Linux.
 
 ## Purpose

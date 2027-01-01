@@ -1,0 +1,162 @@
+{
+  "effectId": 1109,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightAi.cs",
+      "line": 307,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "1109",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.WorthOn(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2SpellLevel, Jondo.Unity.Server.Dofus2.Dofus2EffectRow)",
+        "line": 271
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13435,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.HealPercent",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.TacticsFor(Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.IEnumerable<(int Spell, int Grade)>)",
+        "line": 13366
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13499,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.HealPercent",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.TacticsFor(Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.IEnumerable<(int Spell, int Grade)>)",
+        "line": 13366
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13839,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.HealPercent",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.HealsWithMoreThanItsHeal(int, int)",
+        "line": 13836
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13862,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.HealPercent",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.BlowAndHelpInOneZone(int, int)",
+        "line": 13857
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7670,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "CuraPorcentual",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Network/ControlApiTest.cs",
+      "line": 1921,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.HealPercent",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.VerifyEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, int, System.Collections.Generic.Dictionary<long, (int CurrentHP, int CurrentAP, int CurrentMP, int CellId, int Count, bool IsAlive)>, System.Collections.Generic.Dictionary<long, System.Collections.Generic.HashSet<int>>, System.Collections.Generic.List<(Jondo.Unity.World.Fights.Fighter Who, Jondo.Unity.World.Fights.Buff Row)>, System.Collections.Generic.List<Jondo.Unity.World.Fights.Glifo>, System.Func<Jondo.Unity.World.Fights.Fighter, string>, string?, System.Collections.Generic.IReadOnlyList<string>?, int, Jondo.Unity.World.Fights.HalosFound?)",
+        "line": 1556
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EffectSupportTests.cs",
+      "line": 68,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.HealPercent",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EffectSupportTests.The_effects_with_code_are_reported_as_such(int)",
+        "line": 50
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HealingTests.cs",
+      "line": 163,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectSupport.HealPercent",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HealingTests.Percentage_healing_keeps_its_minimum_and_has_no_point_falloff()",
+        "line": 151
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HealingTests.cs",
+      "line": 163,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.HealPercent",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HealingTests.Percentage_healing_keeps_its_minimum_and_has_no_point_falloff()",
+        "line": 151
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HealingTests.cs",
+      "line": 184,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.HealPercent",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HealingTests.Delayed_healing_waits_then_activates_once(int, int, int, int)",
+        "line": 182
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HealingTests.cs",
+      "line": 234,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectSupport.HealPercent",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HealingTests.Healing_never_resurrects_a_dead_target()",
+        "line": 218
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HealingTests.cs",
+      "line": 234,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.HealPercent",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HealingTests.Healing_never_resurrects_a_dead_target()",
+        "line": 218
+      }
+    }
+  ]
+}

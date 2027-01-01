@@ -1,0 +1,139 @@
+{
+  "effectId": 150,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 24,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Characteristic",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 242,
+    "criticalRows": 31,
+    "distinctSpellIds": 152,
+    "distinctLevelIds": 241,
+    "sampleSpellIds": [
+      309,
+      472,
+      525,
+      546,
+      547,
+      580,
+      608,
+      650
+    ],
+    "allSpellIds": "../spell-ids/150.json"
+  },
+  "symbols": [
+    {
+      "name": "TodosLosDanos",
+      "expr": "150",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 914,
+      "id": 150
+    },
+    {
+      "name": "Visibility",
+      "expr": "150",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 128,
+      "id": 150
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 28,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6235,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7715,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 4023,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.ConfirmAsync(System.Net.Sockets.NetworkStream, bool)",
+        "line": 3884
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 9325,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.VisibleOtraVezAsync(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter)",
+        "line": 9322
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ChallengeRulesTests.cs",
+      "line": 1537,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ChallengeRulesTests.Hide(Jondo.Unity.World.Fights.Fighter)",
+        "line": 1536
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ChallengeRulesTests.cs",
+      "line": 1537,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.Visibility",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ChallengeRulesTests.Hide(Jondo.Unity.World.Fights.Fighter)",
+        "line": 1536
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HiddenTrapTests.cs",
+      "line": 25,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.Visibility",
+      "method": null
+    }
+  ],
+  "fullReferences": "../references/150.json",
+  "verifiedNotes": []
+}

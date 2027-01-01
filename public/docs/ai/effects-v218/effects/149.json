@@ -1,0 +1,108 @@
+{
+  "effectId": 149,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 38,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 456,
+    "criticalRows": 28,
+    "distinctSpellIds": 183,
+    "distinctLevelIds": 297,
+    "sampleSpellIds": [
+      542,
+      552,
+      578,
+      579,
+      605,
+      607,
+      630,
+      721
+    ],
+    "allSpellIds": "../spell-ids/149.json"
+  },
+  "symbols": [
+    {
+      "name": "ChangeAppearance",
+      "expr": "149",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 333,
+      "id": 149
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 9,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 464,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.ChangeAppearance",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7523,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.ChangeAppearance",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossCellEffectsTests.cs",
+      "line": 665,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.ChangeAppearance",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BossCellEffectsTests.A_look_row_under_c_f_changes_the_caster_unless_he_is_the_named_monster()",
+        "line": 662
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ChallengeRulesTests.cs",
+      "line": 1397,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "149",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ChallengeRulesTests.Trankitronko_breaks_when_its_spell_transforms_an_ally()",
+        "line": 1382
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/World/TreasureQuestTests.cs",
+      "line": 65,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "149",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.TreasureQuestTests.The_chest_wearing_the_legs_is_the_right_one()",
+        "line": 57
+      }
+    }
+  ],
+  "fullReferences": "../references/149.json",
+  "verifiedNotes": []
+}

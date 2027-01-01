@@ -1,5 +1,7 @@
 # Cambiar un hechizo o efecto
 
+[Effects V218](../../effects-v218/index-es.md) · [Crear un hechizo / mod](../../effects-v218/mod-es.md)
+
 Entrada de combate, validación, datos de efecto, resolución y eventos.
 
 Commit: 41ae9815d52d44d9ccd346810010acb5da96aea5

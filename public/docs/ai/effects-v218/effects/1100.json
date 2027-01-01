@@ -1,0 +1,75 @@
+{
+  "effectId": 1100,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 7,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 140,
+    "criticalRows": 33,
+    "distinctSpellIds": 66,
+    "distinctLevelIds": 108,
+    "sampleSpellIds": [
+      3161,
+      3182,
+      3192,
+      3590,
+      4108,
+      4802,
+      5070,
+      5172
+    ],
+    "allSpellIds": "../spell-ids/1100.json"
+  },
+  "symbols": [
+    {
+      "name": "ALaPosicionAnterior",
+      "expr": "1100",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2177,
+      "id": 1100
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 2,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2184,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "ALaPosicionAnterior",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.EsVueltaAtras(int)",
+        "line": 2183
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2213,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "ALaPosicionAnterior",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.TeletransportarConTelefrag(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, int, Jondo.Unity.Server.Managers.SpellEffect)",
+        "line": 2207
+      }
+    }
+  ],
+  "fullReferences": "../references/1100.json",
+  "verifiedNotes": []
+}

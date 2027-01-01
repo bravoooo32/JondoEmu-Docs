@@ -1,0 +1,63 @@
+{
+  "effectId": 2027,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 4381,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.TakesControl",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.SeizeWhatAFoeTookAsync(Jondo.Unity.World.Fights.FightInstance)",
+        "line": 4375
+      }
+    },
+    {
+      "path": "Jondo.Unity.World/Fights/Fighter.cs",
+      "line": 491,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.TakesControl",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Server.Tests/PlayerbotCombatControlTests.cs",
+      "line": 42,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectSupport.TakesControl",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.PlayerbotCombatControlTests.Turn_claim_waits_for_control_buff_mutation_and_uses_the_final_owner(bool)",
+        "line": 30
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server.Tests/PlayerbotCombatControlTests.cs",
+      "line": 42,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.TakesControl",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.PlayerbotCombatControlTests.Turn_claim_waits_for_control_buff_mutation_and_uses_the_final_owner(bool)",
+        "line": 30
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EffectSupportTests.cs",
+      "line": 52,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.TakesControl",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EffectSupportTests.The_effects_with_code_are_reported_as_such(int)",
+        "line": 50
+      }
+    }
+  ]
+}

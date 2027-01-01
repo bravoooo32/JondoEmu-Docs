@@ -1,0 +1,90 @@
+{
+  "effectId": 116,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 6994,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "116",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.IvoryRangeAsync(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter)",
+        "line": 6982
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ShieldRowTests.cs",
+      "line": 76,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "116",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ShieldRowTests.A_critical_row_replaces_the_normal_one_under_a_cap_of_one()",
+        "line": 72
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ShieldRowTests.cs",
+      "line": 77,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "116",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ShieldRowTests.A_critical_row_replaces_the_normal_one_under_a_cap_of_one()",
+        "line": 72
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ShieldRowTests.cs",
+      "line": 80,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "116",
+      "method": {
+        "name": "Row(int)",
+        "line": 80
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ShieldRowTests.cs",
+      "line": 84,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "116",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ShieldRowTests.A_critical_row_replaces_the_normal_one_under_a_cap_of_one()",
+        "line": 72
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SolarNadirAuraTests.cs",
+      "line": 23,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "116",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SolarNadirAuraTests.Walking_inside_the_aura_takes_the_range_once()",
+        "line": 20
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SolarNadirAuraTests.cs",
+      "line": 67,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "116",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SolarNadirAuraTests.Turn_starts_and_overlapping_copies_take_the_range_once()",
+        "line": 64
+      }
+    }
+  ]
+}

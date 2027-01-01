@@ -1,0 +1,63 @@
+{
+  "effectId": 4007,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 8,
+    "criticalRows": 0,
+    "distinctSpellIds": 8,
+    "distinctLevelIds": 8,
+    "sampleSpellIds": [
+      31456,
+      31829,
+      31830,
+      31831,
+      31832,
+      31983,
+      32118,
+      32121
+    ],
+    "allSpellIds": "../spell-ids/4007.json"
+  },
+  "symbols": [
+    {
+      "name": "RetiraLosPortales",
+      "expr": "4007",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2466,
+      "id": 4007
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 1,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6018,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "RetiraLosPortales",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    }
+  ],
+  "fullReferences": "../references/4007.json",
+  "verifiedNotes": []
+}

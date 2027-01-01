@@ -1,0 +1,111 @@
+{
+  "effectId": 1061,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 2,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 73,
+    "criticalRows": 3,
+    "distinctSpellIds": 58,
+    "distinctLevelIds": 73,
+    "sampleSpellIds": [
+      1178,
+      1201,
+      2981,
+      4228,
+      4776,
+      4821,
+      4833,
+      5902
+    ],
+    "allSpellIds": "../spell-ids/1061.json"
+  },
+  "symbols": [
+    {
+      "name": "ComparteLosDanos",
+      "expr": "1061",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2118,
+      "id": 1061
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 7,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 12701,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Managers.EffectEngine.ComparteLosDanos",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.Enlazados(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.IReadOnlyCollection<string>)",
+        "line": 12692
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/GuildRaidReina.cs",
+      "line": 235,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectEngine.ComparteLosDanos",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidReina.Share(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.Server.Managers.GuildRaidReina.Jail, Jondo.Unity.World.Fights.Fighter)",
+        "line": 231
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/LinkedDamageTests.cs",
+      "line": 132,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.ComparteLosDanos",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.LinkedDamageTests.A_shared_blow_is_cut_in_equal_shares()",
+        "line": 120
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/LinkedDamageTests.cs",
+      "line": 133,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.ComparteLosDanos",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.LinkedDamageTests.A_shared_blow_is_cut_in_equal_shares()",
+        "line": 120
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/LinkedDamageTests.cs",
+      "line": 168,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.ComparteLosDanos",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.LinkedDamageTests.Don_natural_links_the_ones_around_the_tree()",
+        "line": 152
+      }
+    }
+  ],
+  "fullReferences": "../references/1061.json",
+  "verifiedNotes": []
+}

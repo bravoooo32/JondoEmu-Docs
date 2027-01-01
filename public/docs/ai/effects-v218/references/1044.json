@@ -1,0 +1,66 @@
+{
+  "effectId": 1044,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 5929,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.SpellImmunity",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ImmuneToTheSpell(Jondo.Unity.World.Fights.Fighter, int, int)",
+        "line": 5927
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7816,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.SpellImmunity",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossCellEffectsTests.cs",
+      "line": 469,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.SpellImmunity",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BossCellEffectsTests.Immunity_to_a_spell_keeps_its_rows_off_the_bearer()",
+        "line": 464
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2MonsterEffectTests.cs",
+      "line": 175,
+      "test": true,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "1044",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2MonsterEffectTests.ASpellDoesNothingToWhoIsImmuneToIt()",
+        "line": 166
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2MonsterEffectTests.cs",
+      "line": 177,
+      "test": true,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "1044",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2MonsterEffectTests.ASpellDoesNothingToWhoIsImmuneToIt()",
+        "line": 166
+      }
+    }
+  ]
+}

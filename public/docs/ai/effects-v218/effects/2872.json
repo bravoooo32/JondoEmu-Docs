@@ -1,0 +1,123 @@
+{
+  "effectId": 2872,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 98,
+    "criticalRows": 0,
+    "distinctSpellIds": 92,
+    "distinctLevelIds": 98,
+    "sampleSpellIds": [
+      4604,
+      15278,
+      15280,
+      15281,
+      15282,
+      15283,
+      15353,
+      15445
+    ],
+    "allSpellIds": "../spell-ids/2872.json"
+  },
+  "symbols": [
+    {
+      "name": "Umbral",
+      "expr": "2872",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1651,
+      "id": 2872
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 19,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6160,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Umbral",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 11520,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Managers.EffectEngine.Umbral",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.UmbralQueFrena(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, ref int)",
+        "line": 11516
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6170,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "Umbral",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/DreamSpellTests.cs",
+      "line": 123,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "2872",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DreamSpellTests.Palma_Ancestral_lays_a_threshold_and_does_not_kill()",
+        "line": 113
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/DreamSpellTests.cs",
+      "line": 142,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.Umbral",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DreamSpellTests.A_threshold_stops_a_percent_life_loss()",
+        "line": 131
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/DreamSpellTests.cs",
+      "line": 142,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.Umbral",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DreamSpellTests.A_threshold_stops_a_percent_life_loss()",
+        "line": 131
+      }
+    }
+  ],
+  "fullReferences": "../references/2872.json",
+  "verifiedNotes": []
+}

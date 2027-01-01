@@ -1,0 +1,55 @@
+{
+  "effectId": 290,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 3,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 29,
+    "criticalRows": 4,
+    "distinctSpellIds": 19,
+    "distinctLevelIds": 21,
+    "sampleSpellIds": [
+      4092,
+      6515,
+      6576,
+      9561,
+      10070,
+      12031,
+      12813,
+      13248
+    ],
+    "allSpellIds": "../spell-ids/290.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 1,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/XelorVariantTests.cs",
+      "line": 154,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "290",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.XelorVariantTests.Regulador_leaves_the_rows_a_dispel_cannot_take()",
+        "line": 146
+      }
+    }
+  ],
+  "fullReferences": "../references/290.json",
+  "verifiedNotes": []
+}

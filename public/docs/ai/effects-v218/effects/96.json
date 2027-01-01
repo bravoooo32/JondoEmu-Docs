@@ -1,0 +1,97 @@
+{
+  "effectId": 96,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 2,
+    "elementId": 3
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 2374,
+    "criticalRows": 1554,
+    "distinctSpellIds": 1262,
+    "distinctLevelIds": 2059,
+    "sampleSpellIds": [
+      212,
+      233,
+      262,
+      263,
+      315,
+      317,
+      338,
+      343
+    ],
+    "allSpellIds": "../spell-ids/96.json"
+  },
+  "symbols": [
+    {
+      "name": "ShieldCharacteristic",
+      "expr": "96",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2022,
+      "id": 96
+    }
+  ],
+  "keywords": {
+    "fr": [
+      "dégâts",
+      "dommages",
+      "vol de vie"
+    ],
+    "en": [
+      "damage",
+      "life steal"
+    ],
+    "es": [
+      "daño",
+      "robo de vida"
+    ]
+  },
+  "referenceCount": 11,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/BethelRepositionAiTests.cs",
+      "line": 120,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "96",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BethelRepositionAiTests.A_wide_or_inverted_self_centred_aoe_does_not_classify_a_ranged_monster_as_melee()",
+        "line": 102
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BethelRepositionAiTests.cs",
+      "line": 125,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "96",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BethelRepositionAiTests.A_wide_or_inverted_self_centred_aoe_does_not_classify_a_ranged_monster_as_melee()",
+        "line": 102
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ClassEffectTests.cs",
+      "line": 105,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "96",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ClassEffectTests.Rolls_are_maximised_on_a_782_and_minimised_from_a_781()",
+        "line": 100
+      }
+    }
+  ],
+  "fullReferences": "../references/96.json",
+  "verifiedNotes": []
+}

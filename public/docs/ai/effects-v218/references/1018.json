@@ -1,0 +1,18 @@
+{
+  "effectId": 1018,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1470,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1018",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.IsAnAlternatingHook(Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect)",
+        "line": 1468
+      }
+    }
+  ]
+}

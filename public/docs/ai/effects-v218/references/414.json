@@ -1,0 +1,54 @@
+{
+  "effectId": 414,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightAi.cs",
+      "line": 263,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "414",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Worth(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2SpellLevel, Jondo.Unity.Server.Dofus2.Dofus2EffectRow, int, int)",
+        "line": 244
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 136,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "414",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Apply(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2SpellLevel, int, bool, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>, Jondo.Unity.Server.Dofus2.Dofus2Mark?)",
+        "line": 102
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2MonsterEffectTests.cs",
+      "line": 226,
+      "test": true,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "414",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2MonsterEffectTests.AChargeStrengthensWhoeverMakesIt(int)",
+        "line": 216
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2MonsterEffectTests.cs",
+      "line": 227,
+      "test": true,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "414",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2MonsterEffectTests.AChargeStrengthensWhoeverMakesIt(int)",
+        "line": 216
+      }
+    }
+  ]
+}

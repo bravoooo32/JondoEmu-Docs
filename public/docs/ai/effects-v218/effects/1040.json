@@ -1,0 +1,147 @@
+{
+  "effectId": 1040,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 90,
+    "criticalRows": 9,
+    "distinctSpellIds": 79,
+    "distinctLevelIds": 85,
+    "sampleSpellIds": [
+      2948,
+      3535,
+      3536,
+      3831,
+      4047,
+      4331,
+      4481,
+      4495
+    ],
+    "allSpellIds": "../spell-ids/1040.json"
+  },
+  "symbols": [
+    {
+      "name": "ShieldPanelEffect",
+      "expr": "1040",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2019,
+      "id": 1040
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 26,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6935,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6948,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 4036,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Managers.EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.ConfirmAsync(System.Net.Sockets.NetworkStream, bool)",
+        "line": 3884
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 10094,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Managers.EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.AplicarEfectosSinMuertesAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, bool, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool, bool, System.Collections.Generic.List<Jondo.Unity.Server.Managers.Outcome>)",
+        "line": 9446
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6967,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ShieldTests.cs",
+      "line": 176,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1040",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ShieldTests.A_written_1040_is_a_flat_shield(int, int)",
+        "line": 171
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonerMaskTests.cs",
+      "line": 58,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonerMaskTests.P_is_the_casters_own_summons()",
+        "line": 37
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonerMaskTests.cs",
+      "line": 58,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.ShieldPanelEffect",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonerMaskTests.P_is_the_casters_own_summons()",
+        "line": 37
+      }
+    }
+  ],
+  "fullReferences": "../references/1040.json",
+  "verifiedNotes": []
+}

@@ -1,0 +1,89 @@
+{
+  "effectId": 97,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 2,
+    "elementId": 1
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 2754,
+    "criticalRows": 1862,
+    "distinctSpellIds": 1454,
+    "distinctLevelIds": 2420,
+    "sampleSpellIds": [
+      206,
+      207,
+      213,
+      219,
+      221,
+      222,
+      223,
+      239
+    ],
+    "allSpellIds": "../spell-ids/97.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [
+      "dégâts",
+      "dommages",
+      "vol de vie"
+    ],
+    "en": [
+      "damage",
+      "life steal"
+    ],
+    "es": [
+      "daño",
+      "robo de vida"
+    ]
+  },
+  "referenceCount": 43,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/AnomalyGuardianTests.cs",
+      "line": 50,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.AnomalyGuardianTests.A_melee_blow_on_a_Proto_Noxine_takes_its_toll_once()",
+        "line": 35
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/AnomalyGuardianTests.cs",
+      "line": 110,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.AnomalyGuardianTests.A_melee_blow_on_a_sleeping_Agony_moves_her_radiation_on()",
+        "line": 93
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/AnomalyGuardianTests.cs",
+      "line": 186,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "97",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.AnomalyGuardianTests.The_Champions_chronomorphs_lose_their_invulnerability_in_line_or_in_diagonal()",
+        "line": 152
+      }
+    }
+  ],
+  "fullReferences": "../references/97.json",
+  "verifiedNotes": []
+}

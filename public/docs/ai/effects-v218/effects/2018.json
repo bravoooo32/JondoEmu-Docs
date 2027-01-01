@@ -1,0 +1,99 @@
+{
+  "effectId": 2018,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 189,
+    "criticalRows": 9,
+    "distinctSpellIds": 132,
+    "distinctLevelIds": 172,
+    "sampleSpellIds": [
+      1514,
+      5704,
+      5892,
+      6203,
+      6317,
+      6318,
+      6319,
+      6320
+    ],
+    "allSpellIds": "../spell-ids/2018.json"
+  },
+  "symbols": [
+    {
+      "name": "DisipaLosGlifos",
+      "expr": "2018",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1880,
+      "id": 2018
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6197,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "DisipaLosGlifos",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossCellEffectsTests.cs",
+      "line": 208,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "2018",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BossCellEffectsTests.A_preview_mark_shows_and_the_named_dispel_takes_it()",
+        "line": 191
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MonsterEffectsTests.cs",
+      "line": 52,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "2018",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MonsterEffectsTests.Dispel_glyphs_takes_the_caster_s_glyphs_of_the_named_spell()",
+        "line": 41
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/RainikronTacticalTests.cs",
+      "line": 138,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "2018",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.RainikronTacticalTests.A_yellow_step_keeps_the_board()",
+        "line": 134
+      }
+    }
+  ],
+  "fullReferences": "../references/2018.json",
+  "verifiedNotes": []
+}

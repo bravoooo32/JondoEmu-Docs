@@ -1,0 +1,91 @@
+{
+  "effectId": 335,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 115,
+    "criticalRows": 18,
+    "distinctSpellIds": 56,
+    "distinctLevelIds": 82,
+    "sampleSpellIds": [
+      823,
+      3288,
+      4291,
+      4301,
+      5174,
+      5438,
+      6173,
+      6215
+    ],
+    "allSpellIds": "../spell-ids/335.json"
+  },
+  "symbols": [
+    {
+      "name": "CambiarApariencia",
+      "expr": "EffectSupport.ChangeLook",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2419,
+      "id": 335
+    },
+    {
+      "name": "ChangeLook",
+      "expr": "335",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 326,
+      "id": 335
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 7,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 464,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.ChangeLook",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7523,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "CambiarApariencia",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EffectSupportTests.cs",
+      "line": 64,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.ChangeLook",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EffectSupportTests.The_effects_with_code_are_reported_as_such(int)",
+        "line": 50
+      }
+    }
+  ],
+  "fullReferences": "../references/335.json",
+  "verifiedNotes": []
+}

@@ -1,0 +1,246 @@
+{
+  "effectId": 406,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 7489,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.RemoveSpellEffects",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.TakesTheSpellAway(Jondo.Unity.Server.Managers.Outcome, int)",
+        "line": 7488
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 10681,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.RemoveSpellEffects",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.AplicarEfectosSinMuertesAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, bool, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool, bool, System.Collections.Generic.List<Jondo.Unity.Server.Managers.Outcome>)",
+        "line": 9446
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 11475,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "406",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.SeVaAlCruzarlo(Jondo.Unity.World.Fights.Buff)",
+        "line": 11445
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 779,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "QuitarEfectosDeHechizo",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.StatesOfItsOwnRows(int, int)",
+        "line": 771
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1546,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "QuitarEfectosDeHechizo",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.TakesItsOwnSpellOff(Jondo.Unity.Server.Managers.SpellEffect, int)",
+        "line": 1545
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1619,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "QuitarEfectosDeHechizo",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.CierraUnEngancheDelLanzamiento(int, int, Jondo.Unity.Server.Managers.SpellEffect, bool)",
+        "line": 1617
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7418,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "QuitarEfectosDeHechizo",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Network/ControlApiTest.cs",
+      "line": 1458,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.RemoveSpellEffects",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.TakenOffWithin(int, int)",
+        "line": 1444
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Network/ControlApiTest.cs",
+      "line": 1632,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.RemoveSpellEffects",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.VerifyEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, int, System.Collections.Generic.Dictionary<long, (int CurrentHP, int CurrentAP, int CurrentMP, int CellId, int Count, bool IsAlive)>, System.Collections.Generic.Dictionary<long, System.Collections.Generic.HashSet<int>>, System.Collections.Generic.List<(Jondo.Unity.World.Fights.Fighter Who, Jondo.Unity.World.Fights.Buff Row)>, System.Collections.Generic.List<Jondo.Unity.World.Fights.Glifo>, System.Func<Jondo.Unity.World.Fights.Fighter, string>, string?, System.Collections.Generic.IReadOnlyList<string>?, int, Jondo.Unity.World.Fights.HalosFound?)",
+        "line": 1556
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossCellEffectsTests.cs",
+      "line": 410,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.RemoveSpellEffects",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BossCellEffectsTests.Joris_s_precision_frees_the_one_zuhul_shut_in()",
+        "line": 407
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EffectSupportTests.cs",
+      "line": 63,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.RemoveSpellEffects",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EffectSupportTests.The_effects_with_code_are_reported_as_such(int)",
+        "line": 50
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonDeathDebitTests.cs",
+      "line": 29,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectSupport.RemoveSpellEffects",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonDeathDebitTests.Arm_damage_sees_the_state_at_the_blow_before_its_own_cleanup(bool)",
+        "line": 11
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonDeathDebitTests.cs",
+      "line": 29,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.RemoveSpellEffects",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonDeathDebitTests.Arm_damage_sees_the_state_at_the_blow_before_its_own_cleanup(bool)",
+        "line": 11
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SupplementaryRefreshTests.cs",
+      "line": 40,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "406",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SupplementaryRefreshTests.Refresh_keeps_the_existing_contribution_when_a_buff_lands_and_leaves(int, int, int, int)",
+        "line": 13
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YopukaTests.cs",
+      "line": 253,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.RemoveSpellEffects",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YopukaTests.Furor_climbs_from_I_to_II_and_takes_its_old_rows_off()",
+        "line": 235
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YopukaTests.cs",
+      "line": 253,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.RemoveSpellEffects",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YopukaTests.Furor_climbs_from_I_to_II_and_takes_its_old_rows_off()",
+        "line": 235
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YopukaTests.cs",
+      "line": 279,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.RemoveSpellEffects",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YopukaTests.Furor_decays_at_the_end_of_the_turn_after_the_cast()",
+        "line": 262
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YopukaTests.cs",
+      "line": 279,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.RemoveSpellEffects",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YopukaTests.Furor_decays_at_the_end_of_the_turn_after_the_cast()",
+        "line": 262
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YopukaTests.cs",
+      "line": 584,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.RemoveSpellEffects",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YopukaTests.The_decay_hooks_the_grade_it_falls_to()",
+        "line": 555
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YopukaTests.cs",
+      "line": 584,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.RemoveSpellEffects",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YopukaTests.The_decay_hooks_the_grade_it_falls_to()",
+        "line": 555
+      }
+    }
+  ]
+}

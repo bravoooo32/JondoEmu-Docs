@@ -1,0 +1,30 @@
+{
+  "effectId": 192,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Tests/World/DragonTransformationTests.cs",
+      "line": 25,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "192",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.DragonTransformationTests.The_dragon_matches_its_potion_and_the_map_model(int, int, int)",
+        "line": 11
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/World/TravelItemTests.cs",
+      "line": 127,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "192",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.TravelItemTests.The_Kipu_biscuit_spends_only_itself_and_points_back_to_Ecaflipus()",
+        "line": 122
+      }
+    }
+  ]
+}

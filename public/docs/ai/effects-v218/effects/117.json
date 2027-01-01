@@ -1,0 +1,79 @@
+{
+  "effectId": 117,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 19,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Characteristic",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 360,
+    "criticalRows": 127,
+    "distinctSpellIds": 177,
+    "distinctLevelIds": 343,
+    "sampleSpellIds": [
+      345,
+      354,
+      748,
+      810,
+      831,
+      952,
+      961,
+      976
+    ],
+    "allSpellIds": "../spell-ids/117.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Tests/Combat/MaskLetterTests.cs",
+      "line": 134,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "117",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MaskLetterTests.R_is_a_cast_through_a_portal()",
+        "line": 126
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MaskLetterTests.cs",
+      "line": 135,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "117",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MaskLetterTests.R_is_a_cast_through_a_portal()",
+        "line": 126
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SelfRemovalTests.cs",
+      "line": 26,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "117",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SelfRemovalTests.Centinela_keeps_its_buff_and_a_recast_replaces_it()",
+        "line": 17
+      }
+    }
+  ],
+  "fullReferences": "../references/117.json",
+  "verifiedNotes": []
+}

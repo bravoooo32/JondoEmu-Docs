@@ -1,0 +1,114 @@
+{
+  "effectId": 1079,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 9958,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1079",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.AplicarEfectosSinMuertesAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, bool, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool, bool, System.Collections.Generic.List<Jondo.Unity.Server.Managers.Outcome>)",
+        "line": 9446
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 9967,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1079",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.AplicarEfectosSinMuertesAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, bool, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool, bool, System.Collections.Generic.List<Jondo.Unity.Server.Managers.Outcome>)",
+        "line": 9446
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 9980,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1079",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.AplicarEfectosSinMuertesAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, bool, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool, bool, System.Collections.Generic.List<Jondo.Unity.Server.Managers.Outcome>)",
+        "line": 9446
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/DelayedEffectsTests.cs",
+      "line": 167,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "1079",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DelayedEffectsTests.A_turn_start_carries_the_live_point_buffs()",
+        "line": 160
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/DelayedEffectsTests.cs",
+      "line": 190,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "1079",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DelayedEffectsTests.An_expired_row_falls_at_its_casters_turn_and_still_counts_until_then()",
+        "line": 185
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/DelayedEffectsTests.cs",
+      "line": 193,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "1079",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DelayedEffectsTests.An_expired_row_falls_at_its_casters_turn_and_still_counts_until_then()",
+        "line": 185
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HarnessStageAndVerdictTests.cs",
+      "line": 134,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "1079",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HarnessStageAndVerdictTests.A_spell_whose_rows_ask_for_the_belaura_puts_its_target_inside()",
+        "line": 126
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HarnessStageAndVerdictTests.cs",
+      "line": 163,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "1079",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HarnessStageAndVerdictTests.Only_a_row_asking_for_a_halo_the_caster_has_on_moves_the_stage()",
+        "line": 159
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ReactionRowTests.cs",
+      "line": 71,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "1079",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ReactionRowTests.A_glyph_row_put_before_its_casters_turn_falls_once_that_turn_is_over()",
+        "line": 60
+      }
+    }
+  ]
+}

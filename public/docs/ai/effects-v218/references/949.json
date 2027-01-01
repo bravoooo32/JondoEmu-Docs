@@ -1,0 +1,30 @@
+{
+  "effectId": 949,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Managers/DragonTransformations.cs",
+      "line": 25,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "949",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.DragonTransformations.IsPotion(int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.DatabaseManager.ItemEffectData>)",
+        "line": 22
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/World/DragonTransformationTests.cs",
+      "line": 21,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "949",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.DragonTransformationTests.The_dragon_matches_its_potion_and_the_map_model(int, int, int)",
+        "line": 11
+      }
+    }
+  ]
+}

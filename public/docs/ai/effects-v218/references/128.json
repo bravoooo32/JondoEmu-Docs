@@ -1,0 +1,267 @@
+{
+  "effectId": 128,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightBombs.cs",
+      "line": 121,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "128",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Meant(System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Dofus2.Dofus2EffectRow>, int, Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Fighter)",
+        "line": 99
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Network/ControlApiScenarios.cs",
+      "line": 1240,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "128",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.HuppermageRunes(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.Server.Network.ControlApi.Scenario)",
+        "line": 1195
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Network/ControlApiScenarios.cs",
+      "line": 1243,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "128",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.HuppermageRunes(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.Server.Network.ControlApi.Scenario)",
+        "line": 1195
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Network/ControlApiScenarios.cs",
+      "line": 1244,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "128",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.HuppermageRunes(Jondo.Unity.Server.Network.GameSession, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.Server.Network.ControlApi.Scenario)",
+        "line": 1195
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BlowRowTests.cs",
+      "line": 31,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "128",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BlowRowTests.Latigo_leaves_no_row_of_its_blow_and_no_points_on_the_foe(bool)",
+        "line": 16
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ClassEffectTests.cs",
+      "line": 64,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "128",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ClassEffectTests.Aguja_takes_one_grade_of_its_poison_off()",
+        "line": 54
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/DelayedEffectsTests.cs",
+      "line": 83,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "128",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DelayedEffectsTests.Paso_de_Caceria_carries_the_caster_and_keeps_the_movement_point_for_next_turn()",
+        "line": 62
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/DelayedEffectsTests.cs",
+      "line": 102,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "128",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DelayedEffectsTests.Next_round_the_waiting_movement_point_goes_live_and_the_turn_carries_it()",
+        "line": 93
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/DelayedEffectsTests.cs",
+      "line": 169,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "128",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DelayedEffectsTests.A_turn_start_carries_the_live_point_buffs()",
+        "line": 160
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/GrohlumBravuraTests.cs",
+      "line": 63,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "128",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.GrohlumBravuraTests.A_fallen_ally_takes_the_enemies_lined_up_with_it()",
+        "line": 35
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/IdolRulesTests.cs",
+      "line": 136,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "128",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.IdolRulesTests.Genkyatto_gives_a_monster_a_movement_point_when_hit()",
+        "line": 124
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/IdolRulesTests.cs",
+      "line": 236,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "128",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.IdolRulesTests.Foluk_dorado_gives_the_monsters_two_movement_points_for_allies_side_by_side()",
+        "line": 225
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/IdolRulesTests.cs",
+      "line": 243,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "128",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.IdolRulesTests.Foluk_dorado_gives_the_monsters_two_movement_points_for_allies_side_by_side()",
+        "line": 225
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/JalamutInimouthTests.cs",
+      "line": 67,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "128",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.JalamutInimouthTests.A_push_lifts_the_invulnerability_and_gives_him_four_movement_points()",
+        "line": 60
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MonsterEffectsTests.cs",
+      "line": 71,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "128",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MonsterEffectsTests.Dispel_takes_only_what_can_be_dispelled()",
+        "line": 61
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/OsavoraSeasonFightTests.cs",
+      "line": 63,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "128",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.OsavoraSeasonFightTests.The_birth_season_gives_its_monsters_a_movement_point()",
+        "line": 55
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/OsavoraSeasonFightTests.cs",
+      "line": 64,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "128",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.OsavoraSeasonFightTests.The_birth_season_gives_its_monsters_a_movement_point()",
+        "line": 55
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/RuneActivationTests.cs",
+      "line": 136,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "128",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.RuneActivationTests.Contribucion_gives_movement_for_a_foe_in_the_earth_state()",
+        "line": 128
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/VortexEyeTests.cs",
+      "line": 182,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "128",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.VortexEyeTests.Walking_into_a_monster_glyph_swaps_with_it_advances_the_clock_and_boosts_both()",
+        "line": 155
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/VortexEyeTests.cs",
+      "line": 184,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "128",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.VortexEyeTests.Walking_into_a_monster_glyph_swaps_with_it_advances_the_clock_and_boosts_both()",
+        "line": 155
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/VortexEyeTests.cs",
+      "line": 204,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "128",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Tests/World/GuildRaidDarknessTests.cs",
+      "line": 87,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "128",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildRaidDarknessTests.The_darkest_tier_triples_a_monster_s_life()",
+        "line": 70
+      }
+    }
+  ]
+}

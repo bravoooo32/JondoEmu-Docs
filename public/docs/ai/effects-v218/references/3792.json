@@ -1,0 +1,90 @@
+{
+  "effectId": 3792,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 9584,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "3792",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.AplicarEfectosSinMuertesAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, bool, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool, bool, System.Collections.Generic.List<Jondo.Unity.Server.Managers.Outcome>)",
+        "line": 9446
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 9586,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "3792",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.AplicarEfectosSinMuertesAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, bool, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool, bool, System.Collections.Generic.List<Jondo.Unity.Server.Managers.Outcome>)",
+        "line": 9446
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 9992,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "3792",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.AplicarEfectosSinMuertesAsync(System.Net.Sockets.NetworkStream, Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, bool, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, bool, bool, bool, bool, bool, System.Collections.Generic.List<Jondo.Unity.Server.Managers.Outcome>)",
+        "line": 9446
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6066,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "MarcadorDeGuionInmediato",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ForgelanceTests.cs",
+      "line": 101,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "3792",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ForgelanceTests.Base_spells_produce_scripts_before_damage_and_never_fake_buffs(int, int, int)",
+        "line": 90
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ForgelanceTests.cs",
+      "line": 104,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "3792",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ForgelanceTests.Base_spells_produce_scripts_before_damage_and_never_fake_buffs(int, int, int)",
+        "line": 90
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ForgelanceTests.cs",
+      "line": 244,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "3792",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ForgelanceTests.Another_players_lance_and_other_classes_do_not_activate_the_forgelance_path()",
+        "line": 235
+      }
+    }
+  ]
+}

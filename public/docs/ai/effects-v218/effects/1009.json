@@ -1,0 +1,99 @@
+{
+  "effectId": 1009,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 120,
+    "criticalRows": 6,
+    "distinctSpellIds": 36,
+    "distinctLevelIds": 93,
+    "sampleSpellIds": [
+      2852,
+      3883,
+      3885,
+      4281,
+      4282,
+      4844,
+      4849,
+      5182
+    ],
+    "allSpellIds": "../spell-ids/1009.json"
+  },
+  "symbols": [
+    {
+      "name": "ActivarBomba",
+      "expr": "1009",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2679,
+      "id": 1009
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4288,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "ActivarBomba",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.ResolveEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.World.Fights.Fighter, string, int, System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, int, int, System.Func<Jondo.Unity.Server.Managers.SpellEffect, int>, bool, int, Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.HashSet<long>, bool, int, bool, bool, bool)",
+        "line": 3383
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BombExplosionTests.cs",
+      "line": 67,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.ActivarBomba",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BombExplosionTests.The_detonator_is_built_on_effect_1009()",
+        "line": 63
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BombExplosionTests.cs",
+      "line": 67,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.ActivarBomba",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BombExplosionTests.The_detonator_is_built_on_effect_1009()",
+        "line": 63
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BombExplosionTests.cs",
+      "line": 90,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.ActivarBomba",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BombExplosionTests.Every_bomb_explosion_kills_the_bomb_and_hits_a_circle_of_two()",
+        "line": 78
+      }
+    }
+  ],
+  "fullReferences": "../references/1009.json",
+  "verifiedNotes": []
+}

@@ -1,0 +1,149 @@
+{
+  "effectId": 406,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 2284,
+    "criticalRows": 138,
+    "distinctSpellIds": 1022,
+    "distinctLevelIds": 1501,
+    "sampleSpellIds": [
+      305,
+      780,
+      790,
+      1944,
+      1959,
+      1980,
+      2030,
+      2039
+    ],
+    "allSpellIds": "../spell-ids/406.json"
+  },
+  "symbols": [
+    {
+      "name": "QuitarEfectosDeHechizo",
+      "expr": "EffectSupport.RemoveSpellEffects",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2418,
+      "id": 406
+    },
+    {
+      "name": "RemoveSpellEffects",
+      "expr": "406",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 323,
+      "id": 406
+    }
+  ],
+  "keywords": {
+    "fr": [
+      "désenvoûter",
+      "retirer effets d’un sort"
+    ],
+    "en": [
+      "remove spell effects"
+    ],
+    "es": [
+      "retirar efectos de hechizo"
+    ]
+  },
+  "referenceCount": 20,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 779,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "QuitarEfectosDeHechizo",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.StatesOfItsOwnRows(int, int)",
+        "line": 771
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1546,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "QuitarEfectosDeHechizo",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.TakesItsOwnSpellOff(Jondo.Unity.Server.Managers.SpellEffect, int)",
+        "line": 1545
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1619,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "QuitarEfectosDeHechizo",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.CierraUnEngancheDelLanzamiento(int, int, Jondo.Unity.Server.Managers.SpellEffect, bool)",
+        "line": 1617
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7418,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "QuitarEfectosDeHechizo",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BossCellEffectsTests.cs",
+      "line": 410,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.RemoveSpellEffects",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BossCellEffectsTests.Joris_s_precision_frees_the_one_zuhul_shut_in()",
+        "line": 407
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EffectSupportTests.cs",
+      "line": 63,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.RemoveSpellEffects",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EffectSupportTests.The_effects_with_code_are_reported_as_such(int)",
+        "line": 50
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SummonDeathDebitTests.cs",
+      "line": 29,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectSupport.RemoveSpellEffects",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SummonDeathDebitTests.Arm_damage_sees_the_state_at_the_blow_before_its_own_cleanup(bool)",
+        "line": 11
+      }
+    }
+  ],
+  "fullReferences": "../references/406.json",
+  "verifiedNotes": []
+}

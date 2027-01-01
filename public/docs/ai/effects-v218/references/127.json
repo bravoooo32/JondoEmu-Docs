@@ -1,0 +1,30 @@
+{
+  "effectId": 127,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 586,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "127",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Change(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2SpellLevel, Jondo.Unity.Server.Dofus2.Dofus2EffectRow, int, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>)",
+        "line": 582
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Dofus2/Dofus2FightEffects.cs",
+      "line": 593,
+      "test": false,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "127",
+      "method": {
+        "name": "Jondo.Unity.Server.Dofus2.Dofus2Fight.Changed(Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2Fighter, Jondo.Unity.Server.Dofus2.Dofus2SpellLevel, Jondo.Unity.Server.Dofus2.Dofus2EffectRow, int, System.Collections.Generic.List<Jondo.Dofus2.Protocol.NetworkMessage>)",
+        "line": 591
+      }
+    }
+  ]
+}

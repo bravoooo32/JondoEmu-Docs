@@ -1,0 +1,99 @@
+{
+  "effectId": 125,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 11,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "Characteristic",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 207,
+    "criticalRows": 61,
+    "distinctSpellIds": 84,
+    "distinctLevelIds": 190,
+    "sampleSpellIds": [
+      246,
+      345,
+      524,
+      542,
+      544,
+      572,
+      573,
+      579
+    ],
+    "allSpellIds": "../spell-ids/125.json"
+  },
+  "symbols": [
+    {
+      "name": "VitalityFlatBonus",
+      "expr": "125",
+      "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+      "line": 279,
+      "id": 125
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 4,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.World/Fights/Fighter.cs",
+      "line": 581,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Combat.EffectSupport.VitalityFlatBonus",
+      "method": {
+        "name": "Jondo.Unity.World.Fights.Fighter.IsVitalityRow(Jondo.Unity.World.Fights.Buff)",
+        "line": 579
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/VitalityLossTests.cs",
+      "line": 94,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.VitalityFlatBonus",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.VitalityLossTests.A_vitality_row_running_out_takes_its_life_back_once()",
+        "line": 90
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/VitalityLossTests.cs",
+      "line": 94,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.VitalityFlatBonus",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.VitalityLossTests.A_vitality_row_running_out_takes_its_life_back_once()",
+        "line": 90
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/YopukaTests.cs",
+      "line": 390,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.VitalityFlatBonus",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.YopukaTests.Vitalidad_on_oneself_is_twenty_percent_of_the_maximum_life()",
+        "line": 379
+      }
+    }
+  ],
+  "fullReferences": "../references/125.json",
+  "verifiedNotes": []
+}

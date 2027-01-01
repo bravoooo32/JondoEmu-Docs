@@ -1,0 +1,216 @@
+{
+  "effectId": 2872,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 11520,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Managers.EffectEngine.Umbral",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.UmbralQueFrena(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, ref int)",
+        "line": 11516
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6160,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Umbral",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6170,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "Umbral",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/DreamSpellTests.cs",
+      "line": 123,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "2872",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DreamSpellTests.Palma_Ancestral_lays_a_threshold_and_does_not_kill()",
+        "line": 113
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/DreamSpellTests.cs",
+      "line": 142,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.Umbral",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DreamSpellTests.A_threshold_stops_a_percent_life_loss()",
+        "line": 131
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/DreamSpellTests.cs",
+      "line": 142,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.Umbral",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DreamSpellTests.A_threshold_stops_a_percent_life_loss()",
+        "line": 131
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MonsterEffectsTests.cs",
+      "line": 89,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectEngine.Umbral",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MonsterEffectsTests.A_threshold_is_held_on_the_bearer()",
+        "line": 81
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MonsterEffectsTests.cs",
+      "line": 89,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.Umbral",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MonsterEffectsTests.A_threshold_is_held_on_the_bearer()",
+        "line": 81
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MonsterEffectsTests.cs",
+      "line": 93,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.Umbral",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MonsterEffectsTests.A_threshold_is_held_on_the_bearer()",
+        "line": 81
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SourceSistersEndingTests.cs",
+      "line": 40,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.Umbral",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SourceSistersEndingTests.cs",
+      "line": 40,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.Umbral",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SourceSistersEndingTests.cs",
+      "line": 61,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.Umbral",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SourceSistersEndingTests.cs",
+      "line": 61,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.Umbral",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SourceSistersEndingTests.cs",
+      "line": 107,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.Umbral",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SourceSistersEndingTests.cs",
+      "line": 107,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.Umbral",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Tests/World/GuildRaidPrincesaTests.cs",
+      "line": 154,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.Umbral",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildRaidPrincesaTests.The_flor_goes_over_to_the_players_for_two_rounds()",
+        "line": 146
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/World/GuildRaidPrincesaTests.cs",
+      "line": 154,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.Umbral",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildRaidPrincesaTests.The_flor_goes_over_to_the_players_for_two_rounds()",
+        "line": 146
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/World/GuildRaidReinaTests.cs",
+      "line": 249,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.Umbral",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildRaidReinaTests.Her_second_phase_brings_the_volonte_and_the_swords()",
+        "line": 239
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/World/GuildRaidReinaTests.cs",
+      "line": 249,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.Umbral",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildRaidReinaTests.Her_second_phase_brings_the_volonte_and_the_swords()",
+        "line": 239
+      }
+    }
+  ]
+}

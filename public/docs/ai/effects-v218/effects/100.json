@@ -1,0 +1,101 @@
+{
+  "effectId": 100,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 2,
+    "elementId": 0
+  },
+  "reportedSupport": "Direct",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 1463,
+    "criticalRows": 876,
+    "distinctSpellIds": 808,
+    "distinctLevelIds": 1257,
+    "sampleSpellIds": [
+      0,
+      204,
+      220,
+      222,
+      229,
+      231,
+      234,
+      238
+    ],
+    "allSpellIds": "../spell-ids/100.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [
+      "dégâts",
+      "dommages",
+      "vol de vie"
+    ],
+    "en": [
+      "damage",
+      "life steal"
+    ],
+    "es": [
+      "daño",
+      "robo de vida"
+    ]
+  },
+  "referenceCount": 12,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 4170,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "100",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.ConfirmAsync(System.Net.Sockets.NetworkStream, bool)",
+        "line": 3884
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server.Tests/PlayerbotCompanionTests.cs",
+      "line": 140,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "100",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.PlayerbotCompanionTests.A_multi_hit_zone_that_would_drop_a_party_member_is_rejected()",
+        "line": 133
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/CrujidorDeHieloTests.cs",
+      "line": 123,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "100",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.CrujidorDeHieloTests.Blow(int)",
+        "line": 121
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/JondoBotTacticsTests.cs",
+      "line": 168,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "100",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.JondoBotTacticsTests.Rows_require_the_casters_state_before_their_targets_are_weighed(bool)",
+        "line": 153
+      }
+    }
+  ],
+  "fullReferences": "../references/100.json",
+  "verifiedNotes": []
+}

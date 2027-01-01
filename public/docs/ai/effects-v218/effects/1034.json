@@ -1,0 +1,74 @@
+{
+  "effectId": 1034,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 7,
+    "criticalRows": 0,
+    "distinctSpellIds": 3,
+    "distinctLevelIds": 7,
+    "sampleSpellIds": [
+      2403,
+      2421,
+      3607
+    ],
+    "allSpellIds": "../spell-ids/1034.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 3,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13659,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1034",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.RevivesOrOnlyPulls(int, int)",
+        "line": 13656
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MonsterEffectsTests.cs",
+      "line": 108,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "1034",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MonsterEffectsTests.Reviving_is_asked_of_the_fight()",
+        "line": 100
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MonsterReviveAndPullTests.cs",
+      "line": 75,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "1034",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MonsterReviveAndPullTests.A_monster_brings_back_its_fallen_ally()",
+        "line": 71
+      }
+    }
+  ],
+  "fullReferences": "../references/1034.json",
+  "verifiedNotes": []
+}

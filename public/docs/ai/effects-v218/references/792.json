@@ -1,0 +1,450 @@
+{
+  "effectId": 792,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 7506,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.CastSpell",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.WithinTheTurnCap(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Buffs.ActiveSpell, System.Collections.Generic.List<Jondo.Unity.Server.Managers.SpellEffect>)",
+        "line": 7499
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13384,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "792",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.TacticsFor(Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.IEnumerable<(int Spell, int Grade)>)",
+        "line": 13366
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13645,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.CastSpell",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.StrippingRowsThroughChild(int, int)",
+        "line": 13643
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2412,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "LanzarHechizo",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.IsOuginakRageChain(Jondo.Unity.Server.Managers.SpellEffect)",
+        "line": 2411
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 4852,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectSupport.CastSpell",
+      "method": {
+        "name": "Walk(int, int, int)",
+        "line": 4842
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7235,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "LanzarHechizo",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 7242,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "LanzarHechizo",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/GuildRaidDarkness.cs",
+      "line": 57,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.EfectoQueLanzaHechizo",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidDarkness.ReadTiers()",
+        "line": 48
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/GuildRaidDarkness.cs",
+      "line": 83,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.EfectoQueLanzaHechizo",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidDarkness.CastsDarkThoughts(int, int)",
+        "line": 80
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/GuildRaidExecrabe.cs",
+      "line": 107,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.EfectoQueLanzaHechizo",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidExecrabe.Choose(Jondo.Unity.World.Fights.FightInstance, int, System.Random)",
+        "line": 103
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/GuildRaidGuardians.cs",
+      "line": 461,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.EfectoQueLanzaHechizo",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidGuardians.CompanionByMob()",
+        "line": 455
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/GuildRaidGuardians.cs",
+      "line": 467,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.EfectoQueLanzaHechizo",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.GuildRaidGuardians.CompanionByMob()",
+        "line": 455
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/HeirTrial.cs",
+      "line": 43,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "792",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.HeirTrial.IsProjection(Jondo.Unity.Server.Managers.SpellEffect)",
+        "line": 43
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/BlopSpellsTests.cs",
+      "line": 111,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "792",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.BlopSpellsTests.A_trigger_duration_row_lasts_to_the_casters_turn_only_on_the_caster()",
+        "line": 105
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EffectSupportTests.cs",
+      "line": 60,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.CastSpell",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EffectSupportTests.The_effects_with_code_are_reported_as_such(int)",
+        "line": 50
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EsmigolZombieTests.cs",
+      "line": 57,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "792",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EsmigolZombieTests.A_zombie_dying_next_to_the_boss_lifts_his_invulnerability()",
+        "line": 54
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EsmigolZombieTests.cs",
+      "line": 66,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "792",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EsmigolZombieTests.A_zombie_marked_afar_that_dies_next_to_him_lifts_it()",
+        "line": 63
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EsmigolZombieTests.cs",
+      "line": 74,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "792",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EsmigolZombieTests.A_revived_zombie_dying_next_to_him_lifts_it()",
+        "line": 71
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EsmigolZombieTests.cs",
+      "line": 118,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "792",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EsmigolZombieTests.A_zombie_dying_two_cells_off_leaves_it()",
+        "line": 115
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/GolosorakFonsoTests.cs",
+      "line": 29,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "792",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.GolosorakFonsoTests.A_player_with_Fonso_ending_his_turn_beside_him_lifts_his_invulnerability()",
+        "line": 26
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HyrkulTombTests.cs",
+      "line": 26,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "792",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HyrkulTombTests.The_tomb_still_listens_rounds_later()",
+        "line": 22
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ItemAttitudeChainTests.cs",
+      "line": 102,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.EfectoQueLanzaHechizo",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ItemAttitudeChainTests.A_marker_ends_the_stretch_before_it()",
+        "line": 98
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/ItemAttitudeChainTests.cs",
+      "line": 102,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.EfectoQueLanzaHechizo",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.ItemAttitudeChainTests.A_marker_ends_the_stretch_before_it()",
+        "line": 98
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/JondoBotTacticsTests.cs",
+      "line": 38,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "792",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.JondoBotTacticsTests.StartOfFight(Jondo.Unity.World.Fights.Fighter)",
+        "line": 32
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/KlimBravuraTests.cs",
+      "line": 30,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "792",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.KlimBravuraTests.An_enemy_put_in_Pacifista_dies()",
+        "line": 27
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/KlimBravuraTests.cs",
+      "line": 59,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "792",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.KlimBravuraTests.Another_state_sets_nothing_off()",
+        "line": 56
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/KrobeDisjunctionTests.cs",
+      "line": 26,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "792",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.KrobeDisjunctionTests.A_blow_on_an_invulnerable_Krobe_hurts_the_Malamibe()",
+        "line": 23
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MalteregoDeathTests.cs",
+      "line": 81,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "792",
+      "method": {
+        "name": "Row(string, int, int)",
+        "line": 80
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MalteregoDeathTests.cs",
+      "line": 95,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "792",
+      "method": {
+        "name": "Row(int, int)",
+        "line": 94
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/MerkatorMerCureTests.cs",
+      "line": 23,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "792",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.MerkatorMerCureTests.A_melee_blow_on_his_ally_next_to_him_pushes_him()",
+        "line": 20
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/PlacedCompanionTests.cs",
+      "line": 67,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "792",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.PlacedCompanionTests.A_placed_doble_does_not_make_another_placed_doble_cast_sutileza()",
+        "line": 64
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SadidaLifecycleTests.cs",
+      "line": 68,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "792",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SadidaLifecycleTests.Arbre_waits_one_round_before_becoming_leafy()",
+        "line": 60
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/TalKashaResurrectionTests.cs",
+      "line": 74,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "792",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.TalKashaResurrectionTests.Native_resurrection_state_fires_the_preserved_hook_as_the_revived_monster()",
+        "line": 68
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2CarryAndReactionTests.cs",
+      "line": 199,
+      "test": true,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "792",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2CarryAndReactionTests.ABlowFromTheNextCellPushesTheAttackerAway()",
+        "line": 191
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Dofus2/Dofus2SpellTriggerTests.cs",
+      "line": 245,
+      "test": true,
+      "scope": "dofus2",
+      "kind": "comparison",
+      "token": "792",
+      "method": {
+        "name": "Jondo.Unity.Tests.Dofus2.Dofus2SpellTriggerTests.A_ray_spreads_at_the_start_of_the_turn()",
+        "line": 235
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/World/GuildRaidExecrabeTests.cs",
+      "line": 80,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.EfectoQueLanzaHechizo",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildRaidExecrabeTests.Each_threshold_takes_one_new_form()",
+        "line": 70
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/World/GuildRaidExecrabeTests.cs",
+      "line": 80,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectEngine.EfectoQueLanzaHechizo",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.GuildRaidExecrabeTests.Each_threshold_takes_one_new_form()",
+        "line": 70
+      }
+    }
+  ]
+}

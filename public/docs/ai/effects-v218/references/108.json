@@ -1,0 +1,210 @@
+{
+  "effectId": 108,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13429,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.FireHeal",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.TacticsFor(Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.IEnumerable<(int Spell, int Grade)>)",
+        "line": 13366
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13499,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.FireHeal",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.TacticsFor(Jondo.Unity.World.Fights.Fighter, System.Collections.Generic.IEnumerable<(int Spell, int Grade)>)",
+        "line": 13366
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13839,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.FireHeal",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.HealsWithMoreThanItsHeal(int, int)",
+        "line": 13836
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13844,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.FireHeal",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.HealsWithMoreThanItsHeal(int, int)",
+        "line": 13836
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Handlers/FightHandler.cs",
+      "line": 13862,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.FireHeal",
+      "method": {
+        "name": "Jondo.Unity.Server.Handlers.FightHandler.BlowAndHelpInOneZone(int, int)",
+        "line": 13857
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Network/ControlApiTest.cs",
+      "line": 1921,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.FireHeal",
+      "method": {
+        "name": "Jondo.Unity.Server.Network.ControlApi.VerifyEffects(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, int, int, int, System.Collections.Generic.Dictionary<long, (int CurrentHP, int CurrentAP, int CurrentMP, int CellId, int Count, bool IsAlive)>, System.Collections.Generic.Dictionary<long, System.Collections.Generic.HashSet<int>>, System.Collections.Generic.List<(Jondo.Unity.World.Fights.Fighter Who, Jondo.Unity.World.Fights.Buff Row)>, System.Collections.Generic.List<Jondo.Unity.World.Fights.Glifo>, System.Func<Jondo.Unity.World.Fights.Fighter, string>, string?, System.Collections.Generic.IReadOnlyList<string>?, int, Jondo.Unity.World.Fights.HalosFound?)",
+        "line": 1556
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server.Tests/PlayerbotCompanionTests.cs",
+      "line": 124,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "Jondo.Unity.World.Combat.EffectSupport.FireHeal",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.PlayerbotCompanionTests.Effect_rows_use_effective_heal_and_do_not_spend_points_on_overheal()",
+        "line": 115
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server.Tests/PlayerbotCompanionTests.cs",
+      "line": 124,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.FireHeal",
+      "method": {
+        "name": "Jondo.Unity.Server.Tests.PlayerbotCompanionTests.Effect_rows_use_effective_heal_and_do_not_spend_points_on_overheal()",
+        "line": 115
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EffectSupportTests.cs",
+      "line": 34,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.FireHeal",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EffectSupportTests.Fixed_healing_is_implemented_despite_its_catalogue_row()",
+        "line": 30
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EffectSupportTests.cs",
+      "line": 35,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.FireHeal",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EffectSupportTests.Fixed_healing_is_implemented_despite_its_catalogue_row()",
+        "line": 30
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/EffectSupportTests.cs",
+      "line": 66,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.FireHeal",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.EffectSupportTests.The_effects_with_code_are_reported_as_such(int)",
+        "line": 50
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HealingTests.cs",
+      "line": 183,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.FireHeal",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HealingTests.Delayed_healing_waits_then_activates_once(int, int, int, int)",
+        "line": 182
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HealingTests.cs",
+      "line": 268,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectSupport.FireHeal",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HealingTests.An_incurable_target_is_not_healed()",
+        "line": 249
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HealingTests.cs",
+      "line": 268,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.FireHeal",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HealingTests.An_incurable_target_is_not_healed()",
+        "line": 249
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HealingTests.cs",
+      "line": 296,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "EffectSupport.FireHeal",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HealingTests.FixedHeal(int, int, string)",
+        "line": 293
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/HealingTests.cs",
+      "line": 296,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "test-symbol",
+      "token": "EffectSupport.FireHeal",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.HealingTests.FixedHeal(int, int, string)",
+        "line": 293
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/SpellModifierTests.cs",
+      "line": 176,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "108",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.SpellModifierTests.Basic_healing_adds_to_the_heal_of_its_spell()",
+        "line": 165
+      }
+    }
+  ]
+}

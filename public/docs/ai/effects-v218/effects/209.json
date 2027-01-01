@@ -1,0 +1,82 @@
+{
+  "effectId": 209,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 7,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 0,
+    "criticalRows": 0,
+    "distinctSpellIds": 0,
+    "distinctLevelIds": 0,
+    "sampleSpellIds": [],
+    "allSpellIds": "../spell-ids/209.json"
+  },
+  "symbols": [],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/LootBoxes.cs",
+      "line": 111,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "209",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.LootBoxes.BoxOf(int)",
+        "line": 104
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Content/AmaknaProtectorContinuationTests.cs",
+      "line": 94,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "209",
+      "method": {
+        "name": "Jondo.Unity.Tests.Content.AmaknaProtectorContinuationTests.Storm_fairy_gives_its_actual_marker_but_unknown_visual_items_are_not_consumed()",
+        "line": 90
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Quests/TebesFungusQuestTests.cs",
+      "line": 229,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "209",
+      "method": {
+        "name": "Jondo.Unity.Tests.Quests.TebesFungusQuestTests.Stew_is_the_client_item_that_transforms_into_first_hallucination()",
+        "line": 224
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/World/TravelItemTests.cs",
+      "line": 141,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "assignment",
+      "token": "209",
+      "method": {
+        "name": "Jondo.Unity.Tests.World.TravelItemTests.A_direct_travel_item_can_return_one_copy_of_itself()",
+        "line": 136
+      }
+    }
+  ],
+  "fullReferences": "../references/209.json",
+  "verifiedNotes": []
+}

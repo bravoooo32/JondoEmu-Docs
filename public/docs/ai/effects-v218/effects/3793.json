@@ -1,0 +1,108 @@
+{
+  "effectId": 3793,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "catalogue": {
+    "characteristic": 0,
+    "category": 0,
+    "elementId": -1
+  },
+  "reportedSupport": "PanelOnly",
+  "reportedSupportSource": {
+    "path": "Jondo.Unity.World/Combat/EffectSupport.cs",
+    "line": 434,
+    "buildLine": 406
+  },
+  "usage": {
+    "normalRows": 336,
+    "criticalRows": 94,
+    "distinctSpellIds": 163,
+    "distinctLevelIds": 293,
+    "sampleSpellIds": [
+      2617,
+      4411,
+      4417,
+      4418,
+      12344,
+      12501,
+      12769,
+      12815
+    ],
+    "allSpellIds": "../spell-ids/3793.json"
+  },
+  "symbols": [
+    {
+      "name": "MarcadorDeGuion",
+      "expr": "3793",
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 1824,
+      "id": 3793
+    }
+  ],
+  "keywords": {
+    "fr": [],
+    "en": [],
+    "es": []
+  },
+  "referenceCount": 5,
+  "sampleReferences": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 443,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "EffectEngine.MarcadorDeGuion",
+      "method": null
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2403,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "MarcadorDeGuion",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.EndOfItsStretch(System.Collections.Generic.IReadOnlyList<Jondo.Unity.Server.Managers.SpellEffect>, Jondo.Unity.Server.Managers.SpellEffect)",
+        "line": 2397
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 6065,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "MarcadorDeGuion",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.AplicarSinRelevo(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Fighter, int, int, Jondo.Unity.Server.Managers.SpellEffect, int, int, int)",
+        "line": 5932
+      }
+    },
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 8228,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "MarcadorDeGuion",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.Activate(Jondo.Unity.World.Fights.FightInstance, Jondo.Unity.World.Fights.Fighter, Jondo.Unity.World.Fights.Buff, int)",
+        "line": 8193
+      }
+    },
+    {
+      "path": "Jondo.Unity.Tests/Combat/DelayedEffectsTests.cs",
+      "line": 82,
+      "test": true,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "3793",
+      "method": {
+        "name": "Jondo.Unity.Tests.Combat.DelayedEffectsTests.Paso_de_Caceria_carries_the_caster_and_keeps_the_movement_point_for_next_turn()",
+        "line": 62
+      }
+    }
+  ],
+  "fullReferences": "../references/3793.json",
+  "verifiedNotes": []
+}

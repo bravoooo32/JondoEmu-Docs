@@ -1,0 +1,18 @@
+{
+  "effectId": 784,
+  "sourceCommit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "staticCandidates": [
+    {
+      "path": "Jondo.Unity.Server/Managers/EffectEngine.cs",
+      "line": 2184,
+      "test": false,
+      "scope": "unity-or-shared",
+      "kind": "comparison",
+      "token": "AlInicioDelCombate",
+      "method": {
+        "name": "Jondo.Unity.Server.Managers.EffectEngine.EsVueltaAtras(int)",
+        "line": 2183
+      }
+    }
+  ]
+}
