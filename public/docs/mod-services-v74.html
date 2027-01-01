@@ -1,0 +1,218 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Services des mods V74</title><style>body{font:16px system-ui;max-width:1000px;margin:2rem auto;padding:1rem}pre{white-space:pre-wrap;background:#eee;padding:1rem;color:#222}</style><a href="index.html">Accueil</a><h1>Services des mods V74</h1><p>Contrats sources, analyse statique.</p><h2>ICharacterWorld</h2><p>Implémentation enregistrée : Characters</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/CharacterWorld.cs#L4-L20">Contrat source</a><pre>public interface ICharacterWorld
+{
+    ICharacterSession? FindSelectedSession(long accountId);
+    IReadOnlyList&lt;CharacterSummary&gt; CharactersOf(ICharacterSession master);
+    int CharacterSlotsLeft(ICharacterSession master);
+    (long Id, string Error) CreateCharacter(ICharacterSession master, string name, int breed, int sex, int head, IReadOnlyList&lt;long&gt; colors);
+    string SuggestName();
+    bool CharacterNameTaken(string name);
+    bool AccountOwnsCharacter(long accountId, long characterId);
+    string PreviewLook(int breed, int sex, int head);
+    string? PortraitLook(long id);
+    void WarmPortraits(IEnumerable&lt;string&gt; looks);
+    byte[]? RenderPortrait(string look);
+    int CharacterLevel(ICharacterSession session);
+    CharacterVitals CharacterVitals(ICharacterSession session);
+    CharacterSheet ReadCharacterSheet(ICharacterSession session);
+}</pre><h2>ICompanionWorld</h2><p>Implémentation enregistrée : Characters</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/CharacterWorld.cs#L35-L44">Contrat source</a><pre>public interface ICompanionWorld
+{
+    bool OwnsCharacter(ICharacterSession master, long characterId);
+    bool IsClientOnline(long characterId);
+    ICharacterSession? LoadFollower(ICharacterSession master, long characterId);
+    void SaveFollower(ICharacterSession follower);
+    void NotifyPresence(long characterId);
+    Task SaveAndRemoveActorAsync(ICharacterSession master, bool reloadMap);
+    Task&lt;bool&gt; SwitchCharacterAsync(ICharacterSession master, long characterId, CharacterPosition position, bool reloadMap);
+}</pre><h2>ICompanionFightAutomation</h2><p>Implémentation enregistrée : Characters</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/FightParticipantPolicy.cs#L29-L32">Contrat source</a><pre>public interface ICompanionFightAutomation
+{
+    void Refresh(ICharacterSession controller);
+}</pre><h2>IPartyWorld</h2><p>Implémentation enregistrée : Characters</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/CharacterWorld.cs#L46-L55">Contrat source</a><pre>public interface IPartyWorld
+{
+    int? PartyOf(long characterId);
+    bool IsInParty(long characterId);
+    Task AddPartyMemberAsync(ICharacterSession master, long followerId, int? partyId);
+    Task RemovePartyMemberAsync(long characterId);
+    (int Id, long Leader)? JoinedParty(long characterId);
+    Task PromotePartyLeaderAsync(ICharacterSession session, int partyId);
+    Task SendPartyAsync(ICharacterSession session, int partyId);
+}</pre><h2>IMovementWorld</h2><p>Implémentation enregistrée : Characters</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/CharacterWorld.cs#L68-L92">Contrat source</a><pre>public interface IMovementWorld
+{
+    GroupPlace PlaceOf(long mapId) =&gt; GroupPlace.Open;
+    /// &lt;summary&gt;Where a character comes out of the private place he is in; his own position anywhere else.&lt;/summary&gt;
+    CharacterPosition WayOut(ICharacterSession character) =&gt; character.Position;
+    IReadOnlyCollection&lt;int&gt;? WalkableCells(long mapId);
+    int CellDistance(int from, int to);
+    IReadOnlyList&lt;int&gt; FindPath(int from, int to, HashSet&lt;int&gt; walkable);
+    Task DrawFollowerAsync(ICharacterSession master, ICharacterSession follower);
+    Task RemoveActorAsync(long mapId, long characterId);
+    /// &lt;summary&gt;
+    /// The cell a follower steps on next: where it really is, when it is still walking to its position. A path from anywhere
+    /// else would put it there at once.
+    /// &lt;/summary&gt;
+    int FollowerCell(ICharacterSession follower);
+    /// &lt;summary&gt;How long a follower still takes to get to its position.&lt;/summary&gt;
+    TimeSpan FollowerArrivesIn(ICharacterSession follower);
+    /// &lt;summary&gt;
+    /// Has a follower go along a path and gives it the last cell of it for its position. It sets off from the first one when it
+    /// gets there, if it is walking; a path of one cell stops it there. It does not wait for the follower.
+    /// &lt;/summary&gt;
+    Task WalkFollowerAsync(ICharacterSession master, ICharacterSession follower, IReadOnlyList&lt;int&gt; path);
+    void DiscoverZaap(long characterId, long mapId);
+    Task UpdateAchievementsAsync(ICharacterSession master, ICharacterSession follower);
+}</pre><h2>IHarvestWorld</h2><p>Implémentation enregistrée : Characters</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/CharacterWorld.cs#L98-L117">Contrat source</a><pre>public interface IHarvestWorld
+{
+    /// &lt;summary&gt;
+    /// The resource of this element of the controller&#x27;s map, or null when it cannot be gathered now by a
+    /// plain harvest: taken, not a resource, or an element a quest or a scripted fight answers first.
+    /// &lt;/summary&gt;
+    HarvestSpot? FindHarvest(ICharacterSession controller, int elementId);
+
+    /// &lt;summary&gt;Whether the character&#x27;s own job level is enough.&lt;/summary&gt;
+    bool CanHarvest(ICharacterSession follower, HarvestSpot spot);
+
+    bool InReach(HarvestSpot spot, int cell);
+
+    /// &lt;summary&gt;
+    /// The follower gathers from where he stands, start to end. Takes the controller&#x27;s turn itself, at the start
+    /// and at the end, so it must not be called with that turn held. His controller&#x27;s client sees the gesture;
+    /// the items, the experience and the quests are the follower&#x27;s alone. A resource&#x27;s protector attacks the controller.
+    /// &lt;/summary&gt;
+    Task&lt;HarvestResult&gt; HarvestAsync(ICharacterSession controller, ICharacterSession follower, int elementId, CancellationToken stop);
+}</pre><h2>IQuestWorld</h2><p>Implémentation enregistrée : Characters</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/CharacterWorld.cs#L22-L33">Contrat source</a><pre>public interface IQuestWorld
+{
+    bool NpcPresent(int npcId);
+    int QuestProgress(ICharacterSession session, int questId);
+    int QuestStep(ICharacterSession session, int questId);
+    string LanguageOf(ICharacterSession session);
+    Task DeliverQuestAchievementsAsync(ICharacterSession master, ICharacterSession follower);
+    Task SendQuestNoticeAsync(ICharacterSession recipient, string text);
+    int QuestItemCount(ICharacterSession session, int item);
+    int SpareQuestItems(ICharacterSession session, int item, int keeps);
+    Task&lt;int&gt; MoveQuestItemsAsync(ICharacterSession source, ICharacterSession destination, int item, int count);
+}</pre><h2>IAlignmentWorld</h2><p>Implémentation enregistrée : Alignment</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/AlignmentWorld.cs#L5-L19">Contrat source</a><pre>public interface IAlignmentWorld
+{
+    SelectedCharacter? FindSelectedCharacter(long accountId);
+    WorldCharacter? FindCharacter(long characterId);
+    IEnumerable&lt;PvpCharacter&gt; FindPvpCharacters(int side, int minimumLevel);
+    CharacterPresence? FindPresence(long characterId);
+    WorldLocation Locate(long mapId);
+    PvpAlignment AlignmentOf(long characterId);
+
+    void AddHonour(long characterId, int amount);
+    Task RaisePvpWingsAsync(long characterId);
+    Task LeaveArenaQueueAsync(long characterId);
+    Task SendNoticeAsync(long characterId, string text);
+    Task SendSystemMessageAsync(long characterId, int message, params string[] arguments);
+}</pre><h2>IWorldStorage</h2><p>Implémentation enregistrée : Alignment</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/AlignmentWorld.cs#L32-L36">Contrat source</a><pre>public interface IWorldStorage
+{
+    /// &lt;summary&gt;Opens the world database. The caller disposes the connection.&lt;/summary&gt;
+    DbConnection OpenWorldDatabase();
+}</pre><h2>ISimulatedPlayerWorld</h2><p>Implémentation enregistrée : Alignment</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/AlignmentWorld.cs#L38-L41">Contrat source</a><pre>public interface ISimulatedPlayerWorld
+{
+    IDisposable QuietForBots(long first, long second);
+}</pre><h2>IPlayerbotsWorld</h2><p>Implémentation enregistrée : new PlayerbotsWorld()</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/Playerbots.cs#L4-L10">Contrat source</a><pre>public interface IPlayerbotsWorld
+{
+    IDisposable StartPopulation(PlayerbotPopulationOptions options, IPlayerbotDirector director);
+    void UpdatePopulation(PlayerbotPopulationOptions options);
+    PlayerbotPopulationStatus ReadStatus(int maximumDetails = 30);
+    bool IsAdministrator(long accountId);
+}</pre><h2>IMarketplaceWorld</h2><p>Implémentation enregistrée : Marketplace</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/MarketplaceWorld.cs#L8-L47">Contrat source</a><pre>public interface IMarketplaceWorld
+{
+    /// &lt;summary&gt;The marketplaces of the world, with the item types and lot sizes each one accepts.&lt;/summary&gt;
+    IReadOnlyList&lt;MarketplaceHouse&gt; Houses();
+
+    /// &lt;summary&gt;
+    /// The account and character a mod sells and buys under, created on first use. The same login and name give the
+    /// same seller on every start. The character never enters the world.
+    /// &lt;/summary&gt;
+    MarketplaceSeller EnsureSystemSeller(string login, string characterName);
+
+    /// &lt;summary&gt;Every listing of one marketplace, all sellers included.&lt;/summary&gt;
+    IReadOnlyList&lt;MarketplaceListing&gt; Listings(int houseId);
+
+    /// &lt;summary&gt;Every listing of one seller account, in all marketplaces.&lt;/summary&gt;
+    IReadOnlyList&lt;MarketplaceListing&gt; ListingsOf(long sellerAccountId);
+
+    /// &lt;summary&gt;
+    /// Puts lots on sale for a seller, in one storage transaction. A null &lt;see cref=&quot;MarketplaceNewListing.Effects&quot;/&gt;
+    /// takes the item&#x27;s own effects: a fresh natural roll for equipment and pets, the template&#x27;s fixed effects otherwise.
+    /// One result per lot, in order: the new listing id, or the reason the marketplace refused it.
+    /// &lt;/summary&gt;
+    IReadOnlyList&lt;MarketplacePublishResult&gt; Publish(MarketplaceSeller seller, IReadOnlyList&lt;MarketplaceNewListing&gt; listings);
+
+    /// &lt;summary&gt;
+    /// Takes listings of the seller off sale, in one storage transaction. The items are destroyed, not sent back to the
+    /// seller. Ids that are gone or belong to another account are skipped. Returns the ids actually removed.
+    /// &lt;/summary&gt;
+    IReadOnlyList&lt;int&gt; Withdraw(MarketplaceSeller seller, IReadOnlyList&lt;int&gt; listingIds);
+
+    /// &lt;summary&gt;A new price for one of the seller&#x27;s listings, keeping its id and time on sale. False when it is gone or not the seller&#x27;s.&lt;/summary&gt;
+    bool ChangePrice(MarketplaceSeller seller, int listingId, long price);
+
+    /// &lt;summary&gt;
+    /// Buys one listing for the market, at its current price. The sale is recorded, the seller is paid into the bank and
+    /// told as for any sale; the item goes to nobody and the buyer is not charged. Null when the listing is gone, its
+    /// price is no longer &lt;paramref name=&quot;price&quot;/&gt;, or it belongs to the buyer.
+    /// &lt;/summary&gt;
+    MarketplaceListing? BuyForMarket(int listingId, long price, MarketplaceSeller buyer);
+}</pre><h2>IItemWorld</h2><p>Implémentation enregistrée : Items</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/ItemWorld.cs#L8-L65">Contrat source</a><pre>public interface IItemWorld
+{
+    /// &lt;summary&gt;An item template: type, level, whether it stacks, and its effect lines with what the server knows of each effect. Null when unknown.&lt;/summary&gt;
+    ItemTemplate? Template(int itemId);
+
+    /// &lt;summary&gt;
+    /// Whether a copy of the item can be listed in a marketplace: no character or account link and no exchange delay on its
+    /// template (the marketplace&#x27;s own binding rule). Reads the world base: ask it only when needed.
+    /// &lt;/summary&gt;
+    bool Tradable(int itemId) =&gt; true;
+
+    /// &lt;summary&gt;A natural roll of the item, as a drop would get it, from &lt;paramref name=&quot;seed&quot;/&gt; (same seed, same roll).&lt;/summary&gt;
+    string Roll(int itemId, int seed);
+
+    /// &lt;summary&gt;
+    /// The natural roll of &lt;paramref name=&quot;seed&quot;/&gt; with chosen values, checked against the server&#x27;s forgemagic limits:
+    /// &lt;paramref name=&quot;values&quot;/&gt; sets single, simple characteristic lines of the template, at most their natural maximum
+    /// unless the line is listed in &lt;paramref name=&quot;overEffects&quot;/&gt; (then strictly above it); &lt;paramref name=&quot;addedEffects&quot;/&gt;
+    /// adds positive characteristics the item does not carry (no malus, no weapon damage). Throws when a rule is broken.
+    /// &lt;/summary&gt;
+    string Forge(int itemId, int seed, IReadOnlyDictionary&lt;int, int&gt; values, IReadOnlySet&lt;int&gt; overEffects, IReadOnlyDictionary&lt;int, int&gt; addedEffects);
+
+    /// &lt;summary&gt;
+    /// The effects with a crafter&#x27;s signature (&quot;Crafted by&quot;, effect 988) in place of any previous one, as a signature rune gives
+    /// it at craft. &lt;paramref name=&quot;name&quot;/&gt; is 1 to 40 characters.
+    /// &lt;/summary&gt;
+    string Signed(string effects, string name) =&gt; throw new NotSupportedException(&quot;This server cannot sign items.&quot;);
+
+    /// &lt;summary&gt;
+    /// The effects of a weapon made a hunting weapon (effect 795, &quot;Hunting weapon&quot;). Throws for an item that deals no weapon
+    /// damage; an item that already is one is returned unchanged.
+    /// &lt;/summary&gt;
+    string Hunting(int itemId, string effects) =&gt; throw new NotSupportedException(&quot;This server cannot make hunting weapons.&quot;);
+
+    /// &lt;summary&gt;
+    /// The effects of a weapon whose neutral damage (effect 100) is turned into another element&#x27;s, as a smithmagic potion does it:
+    /// &lt;paramref name=&quot;damageEffect&quot;/&gt; is 96 (water), 97 (earth), 98 (air) or 99 (fire), and the damage keeps
+    /// &lt;paramref name=&quot;percent&quot;/&gt; % of its range (the game&#x27;s potions give 50 or 85), rounded down, never under 1. Throws for an
+    /// item without a neutral weapon damage line.
+    /// &lt;/summary&gt;
+    string ElementChanged(int itemId, string effects, int damageEffect, int percent) =&gt; throw new NotSupportedException(&quot;This server cannot change a weapon&#x27;s element.&quot;);
+
+    /// &lt;summary&gt;The levels a pet or a ride can have (a fresh one&#x27;s, then the top a feeding or breeding reaches); null for any other item.&lt;/summary&gt;
+    ItemGrowth? Growth(int itemId) =&gt; null;
+
+    /// &lt;summary&gt;
+    /// The effects of a pet or a ride at &lt;paramref name=&quot;level&quot;/&gt;, as the game makes it: fresh, then grown by the experience of
+    /// that level, its characteristics with it. &lt;paramref name=&quot;seed&quot;/&gt; draws what a fresh ride draws (gender, serenity).
+    /// Throws for an item that does not grow or a level outside &lt;see cref=&quot;Growth&quot;/&gt;.
+    /// &lt;/summary&gt;
+    string Grown(int itemId, int level, int seed) =&gt; throw new NotSupportedException(&quot;This server cannot grow pets or rides.&quot;);
+
+    /// &lt;summary&gt;Every craft recipe: the item made and its ingredients.&lt;/summary&gt;
+    IReadOnlyList&lt;ItemRecipe&gt; Recipes();
+
+    /// &lt;summary&gt;Every forgemagic rune: the characteristic it adds, how many points, and its weight.&lt;/summary&gt;
+    IReadOnlyList&lt;RuneInfo&gt; Runes();
+}</pre><h2>IStorageWorld</h2><p>Implémentation enregistrée : new StorageWorld()</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/StorageWorld.cs#L4-L7">Contrat source</a><pre>public interface IStorageWorld
+{
+    CharacterStorages ReadStorages(ICharacterSession character);
+}</pre><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Mods/ServerModLoader.cs#L700-L702">Service inconnu : InvalidOperationException</a></p><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Mods/ServerModLoader.cs#L704-L714">Hook : interface du contrat partagé et refus pendant arrêt</a></p><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Mods/ServerModLoader.cs#L726-L739">Nettoyage : arrêt puis dépilement et journalisation des exceptions</a></p></html>

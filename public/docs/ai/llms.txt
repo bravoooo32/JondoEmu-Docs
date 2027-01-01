@@ -1,0 +1,4 @@
+# JondoEmu method index V207
+Pinned commit: 41ae9815d52d44d9ccd346810010acb5da96aea5
+- [Manifest and shard directory](manifest.json)
+Read only relevant shards. Each entry contains source path, line range and reference status. Reference overlap is not functional validation. Local API: GET /v1/method-coverage?q=respawn&limit=10.

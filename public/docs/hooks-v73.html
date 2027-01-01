@@ -1,0 +1,106 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Hooks V73</title><style>body{font:16px system-ui;max-width:1000px;margin:2rem auto;padding:1rem}pre{white-space:pre-wrap}details{margin:1rem 0}</style><a href="index.html">Accueil</a><h1>Hooks V73</h1><p>16 types, 34 occurrences directes, 16 interfaces retrouvées dans le contrat. Get sélectionne le premier hook enregistré, All renvoie un instantané de tous les hooks. Inventaire lexical, non exhaustif des chemins indirects. Aucun test C# exécuté. API et MCP inchangés.
+</p><details><summary>ICompanionMovement — 3</summary><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/CompanionPolicies.cs#L53-L60">Contrat</a><pre>public interface ICompanionMovement
+{
+    IEnumerable&lt;ICompanion&gt; VisibleFollowers(ICharacterSession controller, long mapId);
+    /// &lt;summary&gt;The companions left standing on a map their controller is not on.&lt;/summary&gt;
+    IEnumerable&lt;ICompanion&gt; LeftOn(long mapId) =&gt; [];
+    Task MasterMovedAsync(ICharacterSession controller, long mapLeft);
+    Task MasterWalkedAsync(ICharacterSession controller, IReadOnlyList&lt;int&gt; cells);
+}</pre><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/CompanionPresence.cs#L15">Jondo.Unity.Server/Network/CompanionPresence.cs:15</a> <code>var movement = ServerModHooks.Get&lt;ICompanionMovement&gt;();</code></p><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/CompanionPresence.cs#L31">Jondo.Unity.Server/Network/CompanionPresence.cs:31</a> <code>? ServerModHooks.Get&lt;ICompanionMovement&gt;()?.MasterMovedAsync(master, mapLeft) ?? Task.CompletedTask</code></p><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/CompanionPresence.cs#L36">Jondo.Unity.Server/Network/CompanionPresence.cs:36</a> <code>=&gt; ServerModHooks.Get&lt;ICompanionMovement&gt;()?.MasterWalkedAsync(master, cells) ?? Task.CompletedTask;</code></p></details><details><summary>ICompanionSessionPolicy — 1</summary><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/CompanionPolicies.cs#L25-L34">Contrat</a><pre>public interface ICompanionSessionPolicy
+{
+    IReadOnlyList&lt;ICompanion&gt; Of(long controllerId);
+    ICompanion? Find(long characterId);
+    void MasterLeft(ICharacterSession controller);
+    bool SelectCharacter(long characterId, Func&lt;bool&gt; load);
+    bool SwitchPending(long accountId);
+    long TakeSwitch(long accountId);
+    void Regroup(ICharacterSession controller);
+}</pre><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/CompanionSessions.cs#L10">Jondo.Unity.Server/Managers/CompanionSessions.cs:10</a> <code>internal static ICompanionSessionPolicy? Policy =&gt; ServerModHooks.Get&lt;ICompanionSessionPolicy&gt;();</code></p></details><details><summary>IDialogueCurrency — 1</summary><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/GameplayPolicies.cs#L23-L27">Contrat</a><pre>public interface IDialogueCurrency
+{
+    int Cost(IReadOnlyDictionary&lt;string, JsonElement&gt; fields);
+    bool AdjustBalance(long characterId, int amount);
+}</pre><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/NpcHandler.cs#L1386">Jondo.Unity.Server/Handlers/NpcHandler.cs:1386</a> <code>=&gt; ServerModHooks.All&lt;IDialogueCurrency&gt;()</code></p></details><details><summary>IDungeonPartyPolicy — 4</summary><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/DungeonPartyPolicy.cs#L4-L11">Contrat</a><pre>public interface IDungeonPartyPolicy
+{
+    IReadOnlyList&lt;ICompanion&gt; DungeonFollowers(ICharacterSession master);
+    DungeonAdmissionPlan PlanDungeonAdmission(DungeonAdmissionRequest request);
+    bool ContainsFollower(ICompanion follower);
+    bool CanResumeDungeon(IReadOnlyList&lt;ICompanion&gt; followers, long room, Func&lt;long, long&gt; savedRoom);
+    Task MoveDungeonFollowersAsync(ICharacterSession master, long mapLeft, IReadOnlyList&lt;ICompanion&gt; admitted);
+}</pre><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/DungeonAdmission.cs#L29">Jondo.Unity.Server/Handlers/DungeonAdmission.cs:29</a> <code>var gameplay = ServerModHooks.Get&lt;IDungeonPartyPolicy&gt;();</code></p><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/DungeonAdmission.cs#L85">Jondo.Unity.Server/Handlers/DungeonAdmission.cs:85</a> <code>&amp;&amp; ServerModHooks.Get&lt;IDungeonPartyPolicy&gt;() == gameplay</code></p><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/DungeonHandler.cs#L387">Jondo.Unity.Server/Handlers/DungeonHandler.cs:387</a> <code>var gameplay = ServerModHooks.Get&lt;IDungeonPartyPolicy&gt;();</code></p><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/CompanionPresence.cs#L32">Jondo.Unity.Server/Network/CompanionPresence.cs:32</a> <code>: ServerModHooks.Get&lt;IDungeonPartyPolicy&gt;()?.MoveDungeonFollowersAsync(master, mapLeft, admitted)</code></p></details><details><summary>IFightParticipantPolicy — 1</summary><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/FightParticipantPolicy.cs#L6-L25">Contrat</a><pre>public interface IFightParticipantPolicy
+{
+    /// &lt;summary&gt;Select ordered participants within the available places before the fight is committed.&lt;/summary&gt;
+    IReadOnlyList&lt;ControlledFightParticipant&gt; SelectOpeningParticipants(long openerId, int places);
+
+    /// &lt;summary&gt;Resolve the active session the host can use for reward planning and settlement.&lt;/summary&gt;
+    ControlledFightParticipant? FindParticipant(long characterId);
+
+    bool ShouldPassTurn(long characterId);
+
+    /// &lt;summary&gt;Opt-in automation for a currently attached character. The host still checks its controller.&lt;/summary&gt;
+    bool ShouldPlayAutomatically(long characterId) =&gt; false;
+    IReadOnlyList&lt;(int Slot, int Spell)&gt; ArrangeControlledBar(int weaponSpell, bool withWeapon,
+        IReadOnlyList&lt;(int Slot, int Spell)&gt; bar, IReadOnlyList&lt;(int Spell, int Grade)&gt; spells);
+
+    /// &lt;summary&gt;Choose transfers of shared loot between winners before the host applies rewards.&lt;/summary&gt;
+    IReadOnlyList&lt;(long Giver, long Recipient)&gt; SelectLootRecipients(IReadOnlyList&lt;long&gt; winners);
+
+    Task RestoreFollowerPresenceAsync(ICharacterSession controller);
+}</pre><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Mods/FightParticipants.cs#L7">Jondo.Unity.Server/Mods/FightParticipants.cs:7</a> <code>internal static IFightParticipantPolicy? Policy =&gt; ServerModHooks.Get&lt;IFightParticipantPolicy&gt;();</code></p></details><details><summary>IItemCraftEffects — 1</summary><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/ItemCraftEffects.cs#L4-L7">Contrat</a><pre>public interface IItemCraftEffects
+{
+    string? CraftedEffects(int itemId, int itemType, string effects);
+}</pre><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Mods/ItemCraftEvents.cs#L10">Jondo.Unity.Server/Mods/ItemCraftEvents.cs:10</a> <code>var hooks = ServerModHooks.All&lt;IItemCraftEffects&gt;();</code></p></details><details><summary>IItemEffectPresentation — 1</summary><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/ItemEffectPresentation.cs#L4-L8">Contrat</a><pre>public interface IItemEffectPresentation
+{
+    /// &lt;summary&gt;Returns null for the native presentation, or uses action zero to hide the original effect.&lt;/summary&gt;
+    ItemEffectPresentation? Present(int action, long value, string? text, string language);
+}</pre><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/ItemEffectMessages.cs#L17">Jondo.Unity.Server/Network/ItemEffectMessages.cs:17</a> <code>var hooks = ServerModHooks.All&lt;IItemEffectPresentation&gt;();</code></p></details><details><summary>IMarketplaceEvents — 1</summary><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/MarketplaceWorld.cs#L54-L64">Contrat</a><pre>public interface IMarketplaceEvents
+{
+    /// &lt;summary&gt;A player bought a listing and received the item.&lt;/summary&gt;
+    void ListingBought(MarketplaceListing listing, long buyerCharacterId) { }
+
+    /// &lt;summary&gt;A player put a lot on sale.&lt;/summary&gt;
+    void ListingAdded(MarketplaceListing listing) { }
+
+    /// &lt;summary&gt;A player changed the price of one of their listings.&lt;/summary&gt;
+    void ListingPriceChanged(MarketplaceListing listing, long previousPrice) { }
+}</pre><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Mods/MarketplaceEvents.cs#L70">Jondo.Unity.Server/Mods/MarketplaceEvents.cs:70</a> <code>var hooks = ServerModHooks.All&lt;IMarketplaceEvents&gt;();</code></p></details><details><summary>IMarketplacePurchaseEffects — 1</summary><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/MarketplaceWorld.cs#L67-L70">Contrat</a><pre>public interface IMarketplacePurchaseEffects
+{
+    string? PurchasedEffects(MarketplaceListing listing, string effects);
+}</pre><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Mods/MarketplaceEvents.cs#L20">Jondo.Unity.Server/Mods/MarketplaceEvents.cs:20</a> <code>var hooks = ServerModHooks.All&lt;IMarketplacePurchaseEffects&gt;();</code></p></details><details><summary>IMarketplaceReferencePrices — 2</summary><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/ItemWorld.cs#L89-L92">Contrat</a><pre>public interface IMarketplaceReferencePrices
+{
+    IReadOnlyDictionary&lt;int, long&gt; ReferencePrices();
+}</pre><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Mods/MarketplaceEvents.cs#L42">Jondo.Unity.Server/Mods/MarketplaceEvents.cs:42</a> <code>foreach (var hook in ServerModHooks.All&lt;IMarketplaceReferencePrices&gt;())</code></p><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Mods/MarketplaceEvents.cs#L53">Jondo.Unity.Server/Mods/MarketplaceEvents.cs:53</a> <code>var hooks = ServerModHooks.All&lt;IMarketplaceReferencePrices&gt;();</code></p></details><details><summary>IPartyMembershipPolicy — 8</summary><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/CompanionPolicies.cs#L36-L46">Contrat</a><pre>public interface IPartyMembershipPolicy
+{
+    long PartyInviteRecipient(string characterName);
+    bool OwnsParty(long characterId, IReadOnlyList&lt;long&gt; members);
+    bool ReleaseKickedFollower(long leaderId, long memberId);
+    bool CanLeadParty(long characterId);
+    long ChoosePartyLeader(IReadOnlyList&lt;long&gt; members);
+    bool HasPartyLeader(IReadOnlyList&lt;long&gt; members);
+    Task LeavePartyAsync(int partyId, long controllerId);
+    Task JoinPartyAsync(ICharacterSession controller);
+}</pre><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/PartyHandler.cs#L59">Jondo.Unity.Server/Handlers/PartyHandler.cs:59</a> <code>if (guest == null &amp;&amp; ServerModHooks.Get&lt;IPartyMembershipPolicy&gt;()?.PartyInviteRecipient(target) is &gt; 0 and var recipient)</code></p><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/PartyHandler.cs#L158">Jondo.Unity.Server/Handlers/PartyHandler.cs:158</a> <code>if (ServerModHooks.Get&lt;IPartyMembershipPolicy&gt;()?.CanLeadParty(next) == false) return;</code></p><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/PartyHandler.cs#L184">Jondo.Unity.Server/Handlers/PartyHandler.cs:184</a> <code>if (ServerModHooks.Get&lt;IPartyMembershipPolicy&gt;()?.ReleaseKickedFollower(actor.CharacterId, target) == true) return;</code></p><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/PartyHandler.cs#L204">Jondo.Unity.Server/Handlers/PartyHandler.cs:204</a> <code>await (ServerModHooks.Get&lt;IPartyMembershipPolicy&gt;()?.LeavePartyAsync(party.Id, who) ?? Task.CompletedTask);</code></p><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/PartyHandler.cs#L277">Jondo.Unity.Server/Handlers/PartyHandler.cs:277</a> <code>=&gt; ServerModHooks.Get&lt;IPartyMembershipPolicy&gt;()?.JoinPartyAsync(master) ?? Task.CompletedTask;</code></p><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/PartyHandler.cs#L284">Jondo.Unity.Server/Handlers/PartyHandler.cs:284</a> <code>return ServerModHooks.Get&lt;IPartyMembershipPolicy&gt;()?.OwnsParty(characterId, members) ?? members.All(member =&gt; member == characterId);</code></p><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Parties.cs#L175">Jondo.Unity.Server/Managers/Parties.cs:175</a> <code>party.LeaderId = ServerModHooks.Get&lt;IPartyMembershipPolicy&gt;()?.ChoosePartyLeader(party.Members) ?? party.Members[0];</code></p><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Parties.cs#L181">Jondo.Unity.Server/Managers/Parties.cs:181</a> <code>dissolved = party.Members.Count &lt;= 1 || ServerModHooks.Get&lt;IPartyMembershipPolicy&gt;()?.HasPartyLeader(party.Members) == false;</code></p></details><details><summary>IPlayerActivityPolicy — 3</summary><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/GameplayPolicies.cs#L9-L14">Contrat</a><pre>public interface IPlayerActivityPolicy
+{
+    bool BlocksAutomaticEncounter(long characterId, AutomaticEncounter encounter);
+    Task&lt;bool&gt; BlocksActivityAsync(long characterId, PlayerActivity activity, string language, Func&lt;string, Task&gt;? notify);
+    Task&lt;bool&gt; BlocksDuelAsync(long characterId, long otherId, string language, Func&lt;string, Task&gt; notify);
+}</pre><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Mods/PlayerPolicies.cs#L10">Jondo.Unity.Server/Mods/PlayerPolicies.cs:10</a> <code>=&gt; ServerModHooks.All&lt;IPlayerActivityPolicy&gt;().Any(policy =&gt; policy.BlocksAutomaticEncounter(characterId, encounter));</code></p><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Mods/PlayerPolicies.cs#L18">Jondo.Unity.Server/Mods/PlayerPolicies.cs:18</a> <code>foreach (var policy in ServerModHooks.All&lt;IPlayerActivityPolicy&gt;())</code></p><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Mods/PlayerPolicies.cs#L26">Jondo.Unity.Server/Mods/PlayerPolicies.cs:26</a> <code>foreach (var policy in ServerModHooks.All&lt;IPlayerActivityPolicy&gt;())</code></p></details><details><summary>IPvpEvents — 3</summary><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/GameplayPolicies.cs#L16-L21">Contrat</a><pre>public interface IPvpEvents
+{
+    void AlignmentChanged(long characterId);
+    void CharacterDeleted(long characterId);
+    Task AggressionEndedAsync(IReadOnlyList&lt;PvpCombatant&gt; winners, IReadOnlyList&lt;PvpCombatant&gt; losers);
+}</pre><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Mods/PlayerPolicies.cs#L35">Jondo.Unity.Server/Mods/PlayerPolicies.cs:35</a> <code>foreach (var hook in ServerModHooks.All&lt;IPvpEvents&gt;()) hook.AlignmentChanged(characterId);</code></p><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Mods/PlayerPolicies.cs#L40">Jondo.Unity.Server/Mods/PlayerPolicies.cs:40</a> <code>foreach (var hook in ServerModHooks.All&lt;IPvpEvents&gt;()) hook.CharacterDeleted(characterId);</code></p><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Mods/PlayerPolicies.cs#L45">Jondo.Unity.Server/Mods/PlayerPolicies.cs:45</a> <code>var hooks = ServerModHooks.All&lt;IPvpEvents&gt;();</code></p></details><details><summary>IQuestSharingPolicy — 1</summary><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/CompanionPolicies.cs#L62-L70">Contrat</a><pre>public interface IQuestSharingPolicy
+{
+    bool CanShareNpc(int npcId);
+    bool CanShareQuestReply(int npcId, QuestReplyEffects effects, Func&lt;bool&gt; isAvailable);
+    Task ShareQuestActionAsync(ICharacterSession controller, Func&lt;ICharacterSession, Task&gt; apply,
+        Func&lt;ICompanion, bool&gt;? participates, IReadOnlyCollection&lt;int&gt;? quests, Func&lt;ICharacterSession, LagCause?&gt;? explain);
+    Task&lt;bool&gt; PoolQuestItemsAsync(ICharacterSession controller, IEnumerable&lt;(int Item, int Count)&gt; asked,
+        Func&lt;ICharacterSession, bool&gt; follows);
+}</pre><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/CompanionSessions.cs#L24">Jondo.Unity.Server/Managers/CompanionSessions.cs:24</a> <code>internal static IQuestSharingPolicy? Policy =&gt; ServerModHooks.Get&lt;IQuestSharingPolicy&gt;();</code></p></details><details><summary>ISimulatedPlayerEncounters — 2</summary><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/GameplayPolicies.cs#L29-L33">Contrat</a><pre>public interface ISimulatedPlayerEncounters
+{
+    Task&lt;bool&gt; TryFindEncounterAsync(long characterId, int level, bool inWorld, Func&lt;int, int&gt; choose);
+    long? EncounterTarget(long characterId);
+}</pre><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/SimulatedPlayer.War.cs#L208">Jondo.Unity.Server/Bots/SimulatedPlayer.War.cs:208</a> <code>var encounter = ServerModHooks.Get&lt;ISimulatedPlayerEncounters&gt;();</code></p><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/SimulatedPlayer.War.cs#L229">Jondo.Unity.Server/Bots/SimulatedPlayer.War.cs:229</a> <code>if (ServerModHooks.Get&lt;ISimulatedPlayerEncounters&gt;()?.EncounterTarget(_characterId) is not { } target) return false;</code></p></details><details><summary>ITradeRoutingPolicy — 1</summary><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Contract/CompanionPolicies.cs#L48-L51">Contrat</a><pre>public interface ITradeRoutingPolicy
+{
+    (long Target, ICharacterSession? AutoAcceptingSession) ResolveTradeTarget(long requester, long target);
+}</pre><p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/TradeHandler.cs#L111">Jondo.Unity.Server/Handlers/TradeHandler.cs:111</a> <code>var route = ServerModHooks.Get&lt;ITradeRoutingPolicy&gt;()?.ResolveTradeTarget(me.CharacterId, target) ?? (Target: target, AutoAcceptingSession: null);</code></p></details></html>

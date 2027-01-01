@@ -1,0 +1,1048 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Schémas SQL V33</title><style>body{font:16px system-ui;max-width:1000px;margin:2rem auto}li{margin:1rem}</style><h1>Schémas SQL V33</h1><p>Déclarations lexicales, non garanties en production.</p><input placeholder="Filtrer" oninput="for(const e of document.querySelectorAll('li'))e.hidden=!e.textContent.toLowerCase().includes(this.value.toLowerCase())"><ul><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/PlayerbotNameMigration.cs#L48-L53">PlayerbotNameMigration</a> — Jondo.Unity.Server/Bots/PlayerbotNameMigration.cs<pre>CREATE TABLE IF NOT EXISTS PlayerbotNameMigration(
+                    CharacterId INTEGER PRIMARY KEY,
+                    OriginalName TEXT NOT NULL,
+                    DisplayName TEXT NOT NULL,
+                    MigratedAtUtc TEXT NOT NULL
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/PlayerbotStarterKit.cs#L37-L40">PlayerbotStarterKit</a> — Jondo.Unity.Server/Bots/PlayerbotStarterKit.cs<pre>CREATE TABLE IF NOT EXISTS PlayerbotStarterKit(
+                    CharacterId INTEGER PRIMARY KEY,
+                    GrantedAtUtc TEXT NOT NULL
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/PlayerbotStarterKit.cs#L41-L44">PlayerbotStarterKitItems</a> — Jondo.Unity.Server/Bots/PlayerbotStarterKit.cs<pre>CREATE TABLE IF NOT EXISTS PlayerbotStarterKitItems(
+                    ItemUid INTEGER PRIMARY KEY,
+                    CharacterId INTEGER NOT NULL
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Database/Migrations/20261112-character-colors.sql#L53-L56">JondoMigrations</a> — Jondo.Unity.Server/Database/Migrations/20261112-character-colors.sql<pre>CREATE TABLE IF NOT EXISTS JondoMigrations (
+    Name TEXT PRIMARY KEY,
+    AppliedAt TEXT NOT NULL
+)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Database/Migrations/AccountJobsPerServerMigration.cs#L26-L26">JondoMigrations</a> — Jondo.Unity.Server/Database/Migrations/AccountJobsPerServerMigration.cs<pre>CREATE TABLE IF NOT EXISTS JondoMigrations (Name TEXT PRIMARY KEY, AppliedAt TEXT NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Database/Migrations/AccountJobsPerServerMigration.cs#L27-L33">AccountJobs</a> — Jondo.Unity.Server/Database/Migrations/AccountJobsPerServerMigration.cs<pre>CREATE TABLE IF NOT EXISTS AccountJobs (
+                AccountId INTEGER NOT NULL,
+                ServerId INTEGER NOT NULL,
+                JobId INTEGER NOT NULL,
+                Experience INTEGER NOT NULL DEFAULT 0,
+                PRIMARY KEY (AccountId, ServerId, JobId)
+            )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Database/Migrations/ColorPalettePalettesMigration.cs#L26-L26">JondoMigrations</a> — Jondo.Unity.Server/Database/Migrations/ColorPalettePalettesMigration.cs<pre>CREATE TABLE IF NOT EXISTS JondoMigrations (Name TEXT PRIMARY KEY, AppliedAt TEXT NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Database/Migrations/ColorPalettePalettesMigration.cs#L36-L39">CharacterColorSlots</a> — Jondo.Unity.Server/Database/Migrations/ColorPalettePalettesMigration.cs<pre>CREATE TABLE IF NOT EXISTS CharacterColorSlots (
+                CharacterId INTEGER PRIMARY KEY,
+                SlotsUnlocked INTEGER NOT NULL DEFAULT 1
+            )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Database/Migrations/ColorPalettePalettesMigration.cs#L40-L45">CharacterColorPalettes</a> — Jondo.Unity.Server/Database/Migrations/ColorPalettePalettesMigration.cs<pre>CREATE TABLE IF NOT EXISTS CharacterColorPalettes (
+                CharacterId INTEGER NOT NULL,
+                PaletteIndex INTEGER NOT NULL,
+                ColorsJson TEXT NOT NULL,
+                PRIMARY KEY (CharacterId, PaletteIndex)
+            )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Database/Migrations/InventoryBoxesMigration.cs#L23-L23">JondoMigrations</a> — Jondo.Unity.Server/Database/Migrations/InventoryBoxesMigration.cs<pre>CREATE TABLE IF NOT EXISTS JondoMigrations (Name TEXT PRIMARY KEY, AppliedAt TEXT NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Database/Migrations/InventoryBoxesMigration.cs#L32-L38">CharacterInventoryBoxes</a> — Jondo.Unity.Server/Database/Migrations/InventoryBoxesMigration.cs<pre>CREATE TABLE CharacterInventoryBoxes (
+                Uuid        TEXT    NOT NULL PRIMARY KEY,
+                CharacterId INTEGER NOT NULL,
+                Place       INTEGER NOT NULL,
+                Name        TEXT    NOT NULL,
+                Picto       INTEGER NOT NULL,
+                UNIQUE (CharacterId, Place))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Database/Migrations/InventoryBoxesMigration.cs#L39-L43">CharacterInventoryBoxItems</a> — Jondo.Unity.Server/Database/Migrations/InventoryBoxesMigration.cs<pre>CREATE TABLE CharacterInventoryBoxItems (
+                ItemUid     INTEGER NOT NULL,
+                BoxUuid     TEXT    NOT NULL,
+                CharacterId INTEGER NOT NULL,
+                PRIMARY KEY (ItemUid, BoxUuid))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Database/Migrations/ShortcutRowsMigration.cs#L15-L15">JondoMigrations</a> — Jondo.Unity.Server/Database/Migrations/ShortcutRowsMigration.cs<pre>CREATE TABLE IF NOT EXISTS JondoMigrations (Name TEXT PRIMARY KEY, AppliedAt TEXT NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Database/Migrations/WeaponOnSpellBarMigration.cs#L28-L28">JondoMigrations</a> — Jondo.Unity.Server/Database/Migrations/WeaponOnSpellBarMigration.cs<pre>CREATE TABLE IF NOT EXISTS JondoMigrations (Name TEXT PRIMARY KEY, AppliedAt TEXT NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Database/ShortcutRows.cs#L10-L23">CharacterItemShortcuts</a> — Jondo.Unity.Server/Database/ShortcutRows.cs<pre>CREATE TABLE CharacterItemShortcuts (
+            CharacterId INTEGER NOT NULL, Slot INTEGER NOT NULL CHECK (Slot BETWEEN 0 AND 2147483647),
+            Kind TEXT NOT NULL CHECK (Kind IN (&#x27;item&#x27;,&#x27;preset&#x27;,&#x27;spell&#x27;,&#x27;smiley&#x27;,&#x27;emote&#x27;,&#x27;cosmetic&#x27;,&#x27;outfit&#x27;)),
+            ItemGid INTEGER, ItemUid INTEGER, PresetUuid TEXT, SpellId INTEGER, SmileyId INTEGER,
+            EmoteId INTEGER, Enable INTEGER CHECK (Enable IN (0,1)), ObjectGid INTEGER, OutfitUuid TEXT,
+            PRIMARY KEY (CharacterId, Slot),
+            CHECK ((ItemGid IS NOT NULL) = (Kind = &#x27;item&#x27;) AND (ItemUid IS NOT NULL) = (Kind = &#x27;item&#x27;)),
+            CHECK ((PresetUuid IS NOT NULL) = (Kind = &#x27;preset&#x27;)),
+            CHECK ((SpellId IS NOT NULL) = (Kind = &#x27;spell&#x27;)),
+            CHECK ((SmileyId IS NOT NULL) = (Kind = &#x27;smiley&#x27;)),
+            CHECK ((EmoteId IS NOT NULL) = (Kind = &#x27;emote&#x27;)),
+            CHECK ((Enable IS NOT NULL) = (Kind = &#x27;cosmetic&#x27;) AND (ObjectGid IS NOT NULL) = (Kind = &#x27;cosmetic&#x27;)),
+            CHECK ((OutfitUuid IS NOT NULL) = (Kind = &#x27;outfit&#x27;))
+        )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2AlignOrders.cs#L48-L48">Dofus2OrdersLeft</a> — Jondo.Unity.Server/Dofus2/Dofus2AlignOrders.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2OrdersLeft (CharacterId INTEGER PRIMARY KEY, LeftAt INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Arena.cs#L388-L390">Dofus2Arena</a> — Jondo.Unity.Server/Dofus2/Dofus2Arena.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Arena (CharacterId INTEGER PRIMARY KEY, Rating INTEGER NOT NULL, &quot; +
+                                 &quot;Best INTEGER NOT NULL, BestToday INTEGER NOT NULL, Day TEXT NOT NULL, &quot; +
+                                 &quot;FightsToday INTEGER NOT NULL, WinsToday INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2CharacterChanges.cs#L59-L59">Dofus2CharacterChanges</a> — Jondo.Unity.Server/Dofus2/Dofus2CharacterChanges.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2CharacterChanges (CharacterId INTEGER PRIMARY KEY, Changes INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2CharacterExtras.cs#L30-L31">Dofus2Extras</a> — Jondo.Unity.Server/Dofus2/Dofus2CharacterExtras.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Extras (CharacterId INTEGER PRIMARY KEY, &quot; +
+                             &quot;BarLevel INTEGER NOT NULL, Scrolled TEXT NOT NULL, Learnt TEXT NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2ChatChannels.cs#L46-L46">Dofus2ChatChannels</a> — Jondo.Unity.Server/Dofus2/Dofus2ChatChannels.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2ChatChannels (CharacterId INTEGER PRIMARY KEY, Off TEXT NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs#L221-L221">Dofus2BankKamas</a> — Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2BankKamas (AccountId INTEGER PRIMARY KEY, Kamas INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs#L222-L223">Dofus2BidLots</a> — Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2BidLots (Uid INTEGER PRIMARY KEY, House INTEGER NOT NULL, SellerAccount INTEGER NOT NULL, &quot; +
+            &quot;Price INTEGER NOT NULL, ListedAt INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs#L224-L224">Dofus2BidPrices</a> — Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2BidPrices (Gid INTEGER PRIMARY KEY, Quantity INTEGER NOT NULL, Kamas INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs#L225-L225">Dofus2MerchantStock</a> — Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2MerchantStock (Uid INTEGER PRIMARY KEY, CharacterId INTEGER NOT NULL, Price INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs#L226-L228">Dofus2Merchants</a> — Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Merchants (CharacterId INTEGER PRIMARY KEY, AccountId INTEGER NOT NULL, MapId INTEGER NOT NULL, &quot; +
+            &quot;Cell INTEGER NOT NULL, Direction INTEGER NOT NULL, Name TEXT NOT NULL, Breed INTEGER NOT NULL, Sex INTEGER NOT NULL, &quot; +
+            &quot;Colors TEXT NOT NULL, Skins TEXT NOT NULL, Kamas INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs#L229-L230">Dofus2CommerceNews</a> — Jondo.Unity.Server/Dofus2/Dofus2Commerce.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2CommerceNews (Id INTEGER PRIMARY KEY AUTOINCREMENT, AccountId INTEGER NOT NULL, &quot; +
+            &quot;CharacterId INTEGER NOT NULL, MsgId INTEGER NOT NULL, Parameters TEXT NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Dopeuls.cs#L115-L116">Dofus2Dopeuls</a> — Jondo.Unity.Server/Dofus2/Dofus2Dopeuls.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Dopeuls (CharacterId INTEGER NOT NULL, Monster INTEGER NOT NULL, &quot; +
+                             &quot;Fought INTEGER NOT NULL, Won INTEGER NOT NULL, PRIMARY KEY (CharacterId, Monster))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs#L154-L156">Dofus2Houses</a> — Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Houses (HouseId INTEGER PRIMARY KEY, AccountId INTEGER NOT NULL,
+            CharacterId INTEGER NOT NULL, Owner TEXT NOT NULL, Price INTEGER NOT NULL DEFAULT 0, Code TEXT NOT NULL DEFAULT &#x27;&#x27;,
+            GuildId INTEGER NOT NULL DEFAULT 0, GuildRights INTEGER NOT NULL DEFAULT 0)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs#L157-L158">Dofus2HouseChests</a> — Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2HouseChests (Id INTEGER PRIMARY KEY AUTOINCREMENT, HouseId INTEGER NOT NULL,
+            Element INTEGER NOT NULL, Code TEXT NOT NULL DEFAULT &#x27;&#x27;, Kamas INTEGER NOT NULL DEFAULT 0, UNIQUE (HouseId, Element))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs#L159-L159">Dofus2HouseVisits</a> — Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2HouseVisits (CharacterId INTEGER PRIMARY KEY, HouseId INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs#L160-L160">Dofus2Paddocks</a> — Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Paddocks (MapId INTEGER PRIMARY KEY, GuildId INTEGER NOT NULL, Price INTEGER NOT NULL DEFAULT 0)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs#L161-L162">Dofus2PaddockObjects</a> — Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2PaddockObjects (MapId INTEGER NOT NULL, Cell INTEGER NOT NULL, Gid INTEGER NOT NULL,
+            Durability INTEGER NOT NULL, DurabilityMax INTEGER NOT NULL, PRIMARY KEY (MapId, Cell))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs#L163-L164">Dofus2Mounts</a> — Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Mounts (Id INTEGER PRIMARY KEY AUTOINCREMENT, Model INTEGER NOT NULL,
+            OwnerId INTEGER NOT NULL, Place INTEGER NOT NULL, Map INTEGER NOT NULL DEFAULT 0, Data TEXT NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs#L166-L167">Dofus2Riders</a> — Jondo.Unity.Server/Dofus2/Dofus2EstateData.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Riders (CharacterId INTEGER PRIMARY KEY, Riding INTEGER NOT NULL DEFAULT 0,
+            XpRatio INTEGER NOT NULL DEFAULT 0)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Gifts.cs#L19-L20">Dofus2Gifts</a> — Jondo.Unity.Server/Dofus2/Dofus2Gifts.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Gifts (Id INTEGER PRIMARY KEY AUTOINCREMENT, AccountId INTEGER NOT NULL, &quot; +
+        &quot;Title TEXT NOT NULL, Text TEXT NOT NULL, Items TEXT NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs#L127-L131">Dofus2Guilds</a> — Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Guilds (Id INTEGER PRIMARY KEY AUTOINCREMENT, ServerId INTEGER NOT NULL, &quot; +
+        &quot;Name TEXT NOT NULL COLLATE NOCASE, SymbolShape INTEGER NOT NULL, SymbolColor INTEGER NOT NULL, &quot; +
+        &quot;BackgroundShape INTEGER NOT NULL, BackgroundColor INTEGER NOT NULL, Experience INTEGER NOT NULL DEFAULT 0, &quot; +
+        &quot;BoostPoints INTEGER NOT NULL DEFAULT 0, Pods INTEGER NOT NULL, Prospecting INTEGER NOT NULL, Wisdom INTEGER NOT NULL, &quot; +
+        &quot;MaxCollectors INTEGER NOT NULL, Spells TEXT NOT NULL DEFAULT &#x27;&#x27;, UNIQUE (ServerId, Name))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs#L132-L134">Dofus2GuildMembers</a> — Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2GuildMembers (CharacterId INTEGER PRIMARY KEY, GuildId INTEGER NOT NULL, &quot; +
+        &quot;Rank INTEGER NOT NULL, Rights INTEGER NOT NULL, GivenExperience INTEGER NOT NULL, ExperiencePercent INTEGER NOT NULL, &quot; +
+        &quot;Warned INTEGER NOT NULL, LastSeen TEXT NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs#L135-L138">Dofus2GuildCollectors</a> — Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2GuildCollectors (Id INTEGER PRIMARY KEY AUTOINCREMENT, GuildId INTEGER NOT NULL, &quot; +
+        &quot;MapId INTEGER NOT NULL, CellId INTEGER NOT NULL, SubArea INTEGER NOT NULL, FirstName INTEGER NOT NULL, LastName INTEGER NOT NULL, &quot; +
+        &quot;HiredBy INTEGER NOT NULL, HirerName TEXT NOT NULL, HiredAt TEXT NOT NULL, SafeUntil TEXT NOT NULL, &quot; +
+        &quot;Kamas INTEGER NOT NULL DEFAULT 0, Experience INTEGER NOT NULL DEFAULT 0)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs#L139-L139">Dofus2GuildHires</a> — Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2GuildHires (GuildId INTEGER NOT NULL, SubArea INTEGER NOT NULL, At TEXT NOT NULL, PRIMARY KEY (GuildId, SubArea))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs#L140-L141">Dofus2Prisms</a> — Jondo.Unity.Server/Dofus2/Dofus2GuildStore.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Prisms (ServerId INTEGER NOT NULL, SubArea INTEGER NOT NULL, MapId INTEGER NOT NULL, &quot; +
+        &quot;CellId INTEGER NOT NULL, Side INTEGER NOT NULL, PlacedAt TEXT NOT NULL, PlacedBy INTEGER NOT NULL, PRIMARY KEY (ServerId, SubArea))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Ids.cs#L25-L26">Dofus2Characters</a> — Jondo.Unity.Server/Dofus2/Dofus2Ids.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Characters (&quot; +
+                                 &quot;WireId INTEGER PRIMARY KEY AUTOINCREMENT, CharacterId INTEGER NOT NULL UNIQUE)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Interactives.cs#L429-L429">Dofus2SavePoints</a> — Jondo.Unity.Server/Dofus2/Dofus2Interactives.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2SavePoints (CharacterId INTEGER PRIMARY KEY, MapId INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Items.cs#L185-L187">Dofus2Items</a> — Jondo.Unity.Server/Dofus2/Dofus2Items.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Items (Uid INTEGER PRIMARY KEY AUTOINCREMENT, &quot; +
+        &quot;CharacterId INTEGER NOT NULL, Gid INTEGER NOT NULL, Quantity INTEGER NOT NULL, &quot; +
+        &quot;Position INTEGER NOT NULL, Effects TEXT NOT NULL DEFAULT &#x27;&#x27;)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2JobStore.cs#L25-L27">Dofus2Jobs</a> — Jondo.Unity.Server/Dofus2/Dofus2JobStore.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Jobs (CharacterId INTEGER NOT NULL, JobId INTEGER NOT NULL, &quot; +
+        &quot;Experience INTEGER NOT NULL DEFAULT 0, Params INTEGER NOT NULL DEFAULT 0, MinSlots INTEGER NOT NULL DEFAULT 1, &quot; +
+        &quot;PRIMARY KEY (CharacterId, JobId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2JobStore.cs#L28-L28">Dofus2Signatures</a> — Jondo.Unity.Server/Dofus2/Dofus2JobStore.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Signatures (Id INTEGER PRIMARY KEY AUTOINCREMENT, Name TEXT NOT NULL UNIQUE)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2MarriageStore.cs#L15-L17">Dofus2Marriages</a> — Jondo.Unity.Server/Dofus2/Dofus2MarriageStore.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Marriages (CharacterId INTEGER PRIMARY KEY, SpouseId INTEGER NOT NULL, &quot; +
+                           &quot;AccountId INTEGER NOT NULL, Name TEXT NOT NULL, Level INTEGER NOT NULL, Breed INTEGER NOT NULL, Sex INTEGER NOT NULL, &quot; +
+                           &quot;LastSeen INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2MarriageStore.cs#L18-L18">Dofus2MarriageNotices</a> — Jondo.Unity.Server/Dofus2/Dofus2MarriageStore.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2MarriageNotices (CharacterId INTEGER PRIMARY KEY, Name TEXT NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Notices.cs#L47-L47">Dofus2Notices</a> — Jondo.Unity.Server/Dofus2/Dofus2Notices.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Notices (CharacterId INTEGER PRIMARY KEY, Flags TEXT NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Presets.cs#L38-L39">Dofus2Presets</a> — Jondo.Unity.Server/Dofus2/Dofus2Presets.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Presets (CharacterId INTEGER NOT NULL, PresetId INTEGER NOT NULL, &quot; +
+                             &quot;SymbolId INTEGER NOT NULL, Items TEXT NOT NULL, PRIMARY KEY (CharacterId, PresetId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Progress.cs#L42-L48">Dofus2Progress</a> — Jondo.Unity.Server/Dofus2/Dofus2Progress.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Progress (&quot; +
+        &quot;CharacterId INTEGER PRIMARY KEY, Experience INTEGER NOT NULL DEFAULT 0, &quot; +
+        &quot;Kamas INTEGER NOT NULL DEFAULT 0, StatsPoints INTEGER NOT NULL DEFAULT 0, &quot; +
+        &quot;SpellsPoints INTEGER NOT NULL DEFAULT 0, Vitality INTEGER NOT NULL DEFAULT 0, &quot; +
+        &quot;Wisdom INTEGER NOT NULL DEFAULT 0, Strength INTEGER NOT NULL DEFAULT 0, &quot; +
+        &quot;Intelligence INTEGER NOT NULL DEFAULT 0, Chance INTEGER NOT NULL DEFAULT 0, &quot; +
+        &quot;Agility INTEGER NOT NULL DEFAULT 0, Spells TEXT NOT NULL DEFAULT &#x27;&#x27;)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2QuestMemory.cs#L117-L118">Dofus2QuestMemory</a> — Jondo.Unity.Server/Dofus2/Dofus2QuestMemory.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2QuestMemory (CharacterId INTEGER NOT NULL, Kind TEXT NOT NULL, &quot; +
+                             &quot;Key INTEGER NOT NULL, Count INTEGER NOT NULL, PRIMARY KEY (CharacterId, Kind, Key))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Quests.cs#L329-L331">Dofus2Quests</a> — Jondo.Unity.Server/Dofus2/Dofus2Quests.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Quests (CharacterId INTEGER NOT NULL, QuestId INTEGER NOT NULL, &quot; +
+                          &quot;StepId INTEGER NOT NULL, Done TEXT NOT NULL DEFAULT &#x27;&#x27;, Finished INTEGER NOT NULL DEFAULT 0, &quot; +
+                          &quot;PRIMARY KEY (CharacterId, QuestId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Reports.cs#L139-L141">Dofus2Reports</a> — Jondo.Unity.Server/Dofus2/Dofus2Reports.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Reports (Id INTEGER PRIMARY KEY AUTOINCREMENT, At TEXT NOT NULL, ReporterId INTEGER NOT NULL, &quot; +
+            &quot;ReportedId INTEGER NOT NULL, ReportedName TEXT NOT NULL, Line TEXT NOT NULL, Reason INTEGER NOT NULL, &quot; +
+            &quot;Channel INTEGER NOT NULL DEFAULT -1, Said INTEGER NOT NULL DEFAULT 0, ClosedBy INTEGER NOT NULL DEFAULT 0)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Roster.cs#L26-L26">Dofus2Roster</a> — Jondo.Unity.Server/Dofus2/Dofus2Roster.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Roster (Id INTEGER PRIMARY KEY, &quot; + string.Format(Columns, &quot; UNIQUE&quot;) + &quot;)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Roster.cs#L28-L28">Dofus2Deleted</a> — Jondo.Unity.Server/Dofus2/Dofus2Roster.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Deleted (Id INTEGER PRIMARY KEY, &quot; + string.Format(Columns, &quot;&quot;) + &quot;, DeletedAt TEXT NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Roster.cs#L29-L29">CharacterEmotes</a> — Jondo.Unity.Server/Dofus2/Dofus2Roster.cs<pre>CREATE TABLE IF NOT EXISTS CharacterEmotes (CharacterId INTEGER NOT NULL, EmoteId INTEGER NOT NULL, PRIMARY KEY (CharacterId, EmoteId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2ShortcutBars.cs#L32-L34">Dofus2Shortcuts</a> — Jondo.Unity.Server/Dofus2/Dofus2ShortcutBars.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Shortcuts (CharacterId INTEGER NOT NULL, Bar INTEGER NOT NULL, &quot; +
+                          &quot;Slot INTEGER NOT NULL, Kind INTEGER NOT NULL, Value INTEGER NOT NULL, Gid INTEGER NOT NULL, &quot; +
+                          &quot;PRIMARY KEY (CharacterId, Bar, Slot))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2SocialFriends.cs#L156-L156">Dofus2LevelWarnings</a> — Jondo.Unity.Server/Dofus2/Dofus2SocialFriends.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2LevelWarnings (AccountId INTEGER NOT NULL PRIMARY KEY)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Souls.cs#L147-L147">Dofus2Souls</a> — Jondo.Unity.Server/Dofus2/Dofus2Souls.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Souls (CharacterId INTEGER PRIMARY KEY, Energy INTEGER NOT NULL, State INTEGER NOT NULL, LeftAt TEXT)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Wraps.cs#L27-L27">Dofus2Presents</a> — Jondo.Unity.Server/Dofus2/Dofus2Wraps.cs<pre>CREATE TABLE IF NOT EXISTS Dofus2Presents (Id INTEGER PRIMARY KEY AUTOINCREMENT, Content TEXT NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/AccountPublicIdentity.cs#L27-L30">AccountPublicIdentities</a> — Jondo.Unity.Server/Managers/AccountPublicIdentity.cs<pre>CREATE TABLE IF NOT EXISTS AccountPublicIdentities(
+                AccountId INTEGER PRIMARY KEY, Nickname TEXT NOT NULL,
+                NormalizedName TEXT NOT NULL UNIQUE, Tag TEXT NOT NULL,
+                ChangedUtc INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/AccountServicesStore.cs#L66-L68">AccountShopWallets</a> — Jondo.Unity.Server/Managers/AccountServicesStore.cs<pre>CREATE TABLE IF NOT EXISTS AccountShopWallets(
+                    AccountId INTEGER PRIMARY KEY,Ogrines INTEGER NOT NULL DEFAULT 0
+                    CHECK(Ogrines&gt;=0 AND Ogrines&lt;=1000000000000))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/AccountServicesStore.cs#L69-L73">AccountServiceQuotes</a> — Jondo.Unity.Server/Managers/AccountServicesStore.cs<pre>CREATE TABLE IF NOT EXISTS AccountServiceQuotes(
+                    Id TEXT PRIMARY KEY,AccountId INTEGER NOT NULL,Kind TEXT NOT NULL,ArticleId TEXT NOT NULL,
+                    Currency TEXT NOT NULL,Amount INTEGER NOT NULL,CreatedUtc INTEGER NOT NULL,ExpiresUtc INTEGER NOT NULL,
+                    PayerCharacterId INTEGER NOT NULL,Parameters TEXT NOT NULL,Fingerprint TEXT NOT NULL,
+                    ReservedName TEXT,ReceiptId TEXT)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/AccountServicesStore.cs#L76-L78">AccountServiceReceipts</a> — Jondo.Unity.Server/Managers/AccountServicesStore.cs<pre>CREATE TABLE IF NOT EXISTS AccountServiceReceipts(
+                    Id TEXT PRIMARY KEY,QuoteId TEXT NOT NULL UNIQUE,AccountId INTEGER NOT NULL,
+                    CreatedUtc INTEGER NOT NULL,Body TEXT NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/ActivitySuggestions.cs#L163-L164">CharacterLockedActivities</a> — Jondo.Unity.Server/Managers/ActivitySuggestions.cs<pre>CREATE TABLE IF NOT EXISTS CharacterLockedActivities (&quot; +
+                                     &quot;CharacterId INTEGER NOT NULL, ActivityId INTEGER NOT NULL, PRIMARY KEY (CharacterId, ActivityId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/AlignmentBook.cs#L93-L98">CharacterAlignments</a> — Jondo.Unity.Server/Managers/AlignmentBook.cs<pre>CREATE TABLE IF NOT EXISTS CharacterAlignments (
+                    CharacterId INTEGER PRIMARY KEY,
+                    Side        INTEGER NOT NULL,
+                    Grade       INTEGER NOT NULL DEFAULT 0,
+                    ChangedMs   INTEGER NOT NULL DEFAULT 0,
+                    Pvp         INTEGER NOT NULL DEFAULT 0)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/AllianceNuggets.cs#L218-L220">AllianceNuggetPots</a> — Jondo.Unity.Server/Managers/AllianceNuggets.cs<pre>CREATE TABLE IF NOT EXISTS AllianceNuggetPots (
+                        AllianceId INTEGER PRIMARY KEY,
+                        Pot        INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/AllianceNuggets.cs#L221-L224">PrismNuggets</a> — Jondo.Unity.Server/Managers/AllianceNuggets.cs<pre>CREATE TABLE IF NOT EXISTS PrismNuggets (
+                        PrismId    INTEGER PRIMARY KEY,
+                        AllianceId INTEGER NOT NULL,
+                        Nuggets    INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/AllianceStore.cs#L103-L114">Alliances</a> — Jondo.Unity.Server/Managers/AllianceStore.cs<pre>CREATE TABLE IF NOT EXISTS Alliances (
+                    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    Uuid TEXT NOT NULL,
+                    Name TEXT NOT NULL,
+                    Tag TEXT NOT NULL,
+                    EmblemSymbol INTEGER NOT NULL DEFAULT 0,
+                    EmblemSymbolColor INTEGER NOT NULL DEFAULT 0,
+                    EmblemBackground INTEGER NOT NULL DEFAULT 0,
+                    EmblemBackgroundShape INTEGER NOT NULL DEFAULT 0,
+                    EmblemSymbolRgb INTEGER NOT NULL DEFAULT 0,
+                    CreatedUtcS INTEGER NOT NULL DEFAULT 0
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/AllianceStore.cs#L116-L121">AllianceMembers</a> — Jondo.Unity.Server/Managers/AllianceStore.cs<pre>CREATE TABLE IF NOT EXISTS AllianceMembers (
+                    CharacterId INTEGER PRIMARY KEY,
+                    AllianceId INTEGER NOT NULL,
+                    Rank INTEGER NOT NULL DEFAULT 4,
+                    JoinedUtcMs INTEGER NOT NULL DEFAULT 0
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/AllianceStore.cs#L123-L132">AllianceRanks</a> — Jondo.Unity.Server/Managers/AllianceStore.cs<pre>CREATE TABLE IF NOT EXISTS AllianceRanks (
+                    AllianceId INTEGER NOT NULL,
+                    RankId INTEGER NOT NULL,
+                    Name TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                    Rights TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                    Flag INTEGER NOT NULL DEFAULT 0,
+                    Icon INTEGER NOT NULL DEFAULT 0,
+                    Ord INTEGER NOT NULL DEFAULT 0,
+                    PRIMARY KEY (AllianceId, RankId)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/AllianceStore.cs#L133-L142">AllianceProfiles</a> — Jondo.Unity.Server/Managers/AllianceStore.cs<pre>CREATE TABLE IF NOT EXISTS AllianceProfiles (
+                    AllianceId INTEGER PRIMARY KEY,
+                    WhenMs INTEGER NOT NULL DEFAULT 0,
+                    Description TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                    Title TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                    MinLevel INTEGER NOT NULL DEFAULT 50,
+                    Recruitment INTEGER NOT NULL DEFAULT 1,
+                    Tags TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                    Languages TEXT NOT NULL DEFAULT &#x27;&#x27;
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/AllianceStore.cs#L143-L151">AllianceNotices</a> — Jondo.Unity.Server/Managers/AllianceStore.cs<pre>CREATE TABLE IF NOT EXISTS AllianceNotices (
+                    AllianceId INTEGER NOT NULL,
+                    Kind INTEGER NOT NULL,
+                    Text TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                    WhenS INTEGER NOT NULL DEFAULT 0,
+                    AuthorName TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                    AuthorId INTEGER NOT NULL DEFAULT 0,
+                    PRIMARY KEY (AllianceId, Kind)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/AllianceStore.cs#L152-L157">AllianceApplications</a> — Jondo.Unity.Server/Managers/AllianceStore.cs<pre>CREATE TABLE IF NOT EXISTS AllianceApplications (
+                    CharacterId INTEGER PRIMARY KEY,
+                    AllianceId INTEGER NOT NULL,
+                    Message TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                    WhenMs INTEGER NOT NULL DEFAULT 0
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/AllianceStore.cs#L159-L161">AllianceConnectionWarnings</a> — Jondo.Unity.Server/Managers/AllianceStore.cs<pre>CREATE TABLE IF NOT EXISTS AllianceConnectionWarnings (
+                    CharacterId INTEGER PRIMARY KEY
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/AllianceStore.cs#L162-L164">AllianceAvaFighters</a> — Jondo.Unity.Server/Managers/AllianceStore.cs<pre>CREATE TABLE IF NOT EXISTS AllianceAvaFighters (
+                    CharacterId INTEGER PRIMARY KEY
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Alterations.cs#L373-L381">CharacterAlterations</a> — Jondo.Unity.Server/Managers/Alterations.cs<pre>CREATE TABLE IF NOT EXISTS CharacterAlterations (
+                        CharacterId  INTEGER NOT NULL,
+                        AlterationId INTEGER NOT NULL,
+                        FromMs       INTEGER NOT NULL,
+                        Kind         INTEGER NOT NULL,
+                        LeftCount    INTEGER NOT NULL DEFAULT 0,
+                        Total        INTEGER NOT NULL DEFAULT 0,
+                        UntilMs      INTEGER NOT NULL DEFAULT 0,
+                        PRIMARY KEY (CharacterId, AlterationId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/AnkamaFriends.cs#L132-L135">AnkamaFriendships</a> — Jondo.Unity.Server/Managers/AnkamaFriends.cs<pre>CREATE TABLE IF NOT EXISTS AnkamaFriendships (
+                        AccountId INTEGER NOT NULL,
+                        FriendId  INTEGER NOT NULL,
+                        PRIMARY KEY (AccountId, FriendId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/AnkamaFriends.cs#L136-L139">AnkamaFriendInvites</a> — Jondo.Unity.Server/Managers/AnkamaFriends.cs<pre>CREATE TABLE IF NOT EXISTS AnkamaFriendInvites (
+                        InviterId   INTEGER NOT NULL,
+                        RecipientId INTEGER NOT NULL,
+                        PRIMARY KEY (InviterId, RecipientId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/AppearanceUnlocks.cs#L119-L121">AccountAppearanceUnlocks</a> — Jondo.Unity.Server/Managers/AppearanceUnlocks.cs<pre>CREATE TABLE IF NOT EXISTS AccountAppearanceUnlocks (&quot; +
+                                     &quot;AccountId INTEGER NOT NULL, Kind INTEGER NOT NULL, Id INTEGER NOT NULL, &quot; +
+                                     &quot;PRIMARY KEY (AccountId, Kind, Id))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/BakExchangeStore.cs#L92-L96">BakKamaBuffers</a> — Jondo.Unity.Server/Managers/BakExchangeStore.cs<pre>CREATE TABLE IF NOT EXISTS BakKamaBuffers(
+                    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    AccountId INTEGER NOT NULL, ServerId INTEGER NOT NULL,
+                    Amount INTEGER NOT NULL DEFAULT 0 CHECK(Amount&gt;=0 AND Amount&lt;=1000000000000),
+                    UNIQUE(AccountId,ServerId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/BakExchangeStore.cs#L97-L105">BakBids</a> — Jondo.Unity.Server/Managers/BakExchangeStore.cs<pre>CREATE TABLE IF NOT EXISTS BakBids(
+                    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    AccountId INTEGER NOT NULL, ServerId INTEGER NOT NULL,
+                    SellOgrines INTEGER NOT NULL CHECK(SellOgrines IN (0,1)),
+                    OriginalOgrines INTEGER NOT NULL CHECK(OriginalOgrines&gt;0),
+                    RemainingOgrines INTEGER NOT NULL CHECK(RemainingOgrines&gt;=0),
+                    Rate INTEGER NOT NULL CHECK(Rate&gt;0),
+                    Status TEXT NOT NULL CHECK(Status IN (&#x27;ACTIVE&#x27;,&#x27;SOLD&#x27;,&#x27;CANCELED&#x27;)),
+                    CreatedUtc INTEGER NOT NULL, UpdatedUtc INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/BakExchangeStore.cs#L110-L116">BakSales</a> — Jondo.Unity.Server/Managers/BakExchangeStore.cs<pre>CREATE TABLE IF NOT EXISTS BakSales(
+                    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    BidId INTEGER NOT NULL, AccountId INTEGER NOT NULL,
+                    SellerAccountId INTEGER NOT NULL, ServerId INTEGER NOT NULL,
+                    Ogrines INTEGER NOT NULL CHECK(Ogrines&gt;0),
+                    Kamas INTEGER NOT NULL CHECK(Kamas&gt;0),
+                    CreatedUtc INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/BakExchangeStore.cs#L119-L123">BakBuyReceipts</a> — Jondo.Unity.Server/Managers/BakExchangeStore.cs<pre>CREATE TABLE IF NOT EXISTS BakBuyReceipts(
+                    AccountId INTEGER NOT NULL, ServerId INTEGER NOT NULL, Side INTEGER NOT NULL,
+                    Ogrines INTEGER NOT NULL, Kamas INTEGER NOT NULL, Rate INTEGER NOT NULL,
+                    CreatedUtc INTEGER NOT NULL, Receipt TEXT NOT NULL,
+                    PRIMARY KEY(AccountId,ServerId,Side,Ogrines,Kamas,Rate))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/BakOgrineLedger.cs#L20-L22">AccountShopWallets</a> — Jondo.Unity.Server/Managers/BakOgrineLedger.cs<pre>CREATE TABLE IF NOT EXISTS AccountShopWallets(
+                AccountId INTEGER PRIMARY KEY,
+                Ogrines INTEGER NOT NULL DEFAULT 0 CHECK(Ogrines&gt;=0 AND Ogrines&lt;=1000000000000))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/BakOgrineLedger.cs#L23-L26">BakLinkedOgrineLots</a> — Jondo.Unity.Server/Managers/BakOgrineLedger.cs<pre>CREATE TABLE IF NOT EXISTS BakLinkedOgrineLots(
+                Id INTEGER PRIMARY KEY AUTOINCREMENT, AccountId INTEGER NOT NULL,
+                Remaining INTEGER NOT NULL CHECK(Remaining&gt;=0),
+                CreatedUtc INTEGER NOT NULL, ExpiresUtc INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Bank.cs#L137-L141">BankAccounts</a> — Jondo.Unity.Server/Managers/Bank.cs<pre>CREATE TABLE IF NOT EXISTS BankAccounts (
+                                AccountId INTEGER NOT NULL,
+                                ServerId  INTEGER NOT NULL,
+                                Kamas     INTEGER NOT NULL DEFAULT 0,
+                                PRIMARY KEY (AccountId, ServerId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Bank.cs#L143-L149">BankItems</a> — Jondo.Unity.Server/Managers/Bank.cs<pre>CREATE TABLE IF NOT EXISTS BankItems (
+                                Uid       INTEGER PRIMARY KEY,
+                                AccountId INTEGER NOT NULL,
+                                ServerId  INTEGER NOT NULL DEFAULT 0,
+                                Gid       INTEGER NOT NULL,
+                                Quantity  INTEGER NOT NULL DEFAULT 1,
+                                Effects   TEXT)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Bank.cs#L203-L207">BankAccountsByServer</a> — Jondo.Unity.Server/Managers/Bank.cs<pre>CREATE TABLE BankAccountsByServer (
+                        AccountId INTEGER NOT NULL,
+                        ServerId  INTEGER NOT NULL,
+                        Kamas     INTEGER NOT NULL DEFAULT 0,
+                        PRIMARY KEY (AccountId, ServerId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Breaking.cs#L208-L209">BreakingCoefficients</a> — Jondo.Unity.Server/Managers/Breaking.cs<pre>CREATE TABLE IF NOT EXISTS BreakingCoefficients (&quot; +
+                                 &quot;Template INTEGER PRIMARY KEY, Coefficient REAL NOT NULL, UpdatedAt TEXT NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/CharacterArchives.cs#L30-L34">DeletedCharacterArchives</a> — Jondo.Unity.Server/Managers/CharacterArchives.cs<pre>CREATE TABLE IF NOT EXISTS DeletedCharacterArchives(
+                CharacterId INTEGER PRIMARY KEY,AccountId INTEGER NOT NULL,ServerId INTEGER NOT NULL,
+                Generation TEXT NOT NULL,Name TEXT NOT NULL,Level INTEGER NOT NULL,Breed INTEGER NOT NULL,Sex INTEGER NOT NULL,
+                DeletedUtc INTEGER NOT NULL,Hash TEXT NOT NULL,Payload TEXT NOT NULL,
+                MaximumItemUid INTEGER NOT NULL DEFAULT 0,RestoredUtc INTEGER,RestorationReceiptId TEXT)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/CharacterPresets.cs#L243-L245">CharacterPresets</a> — Jondo.Unity.Server/Managers/CharacterPresets.cs<pre>CREATE TABLE IF NOT EXISTS CharacterPresets (&quot; +
+                                     &quot;CharacterId INTEGER NOT NULL, Uuid TEXT NOT NULL, Position INTEGER NOT NULL, &quot; +
+                                     &quot;Data TEXT NOT NULL, PRIMARY KEY (CharacterId, Uuid))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/CharacterRemodel.cs#L317-L317">CharacterPendingChanges</a> — Jondo.Unity.Server/Managers/CharacterRemodel.cs<pre>CREATE TABLE IF NOT EXISTS CharacterPendingChanges(CharacterId INTEGER PRIMARY KEY, Change INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/CharacterSlotEntitlements.cs#L26-L29">AccountCharacterSlots</a> — Jondo.Unity.Server/Managers/CharacterSlotEntitlements.cs<pre>CREATE TABLE IF NOT EXISTS AccountCharacterSlots (
+                AccountId INTEGER PRIMARY KEY,
+                ExtraSlots INTEGER NOT NULL CHECK(ExtraSlots &gt;= 0 AND ExtraSlots &lt;= 31)
+            )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/CharacterStatistics.cs#L176-L182">CharacterStatistics</a> — Jondo.Unity.Server/Managers/CharacterStatistics.cs<pre>CREATE TABLE IF NOT EXISTS CharacterStatistics (
+                        CharacterId INTEGER NOT NULL,
+                        Kind        TEXT    NOT NULL,
+                        Key         INTEGER NOT NULL,
+                        Value       INTEGER NOT NULL,
+                        PRIMARY KEY (CharacterId, Kind, Key)
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/ContactBook.cs#L236-L240">AccountContacts</a> — Jondo.Unity.Server/Managers/ContactBook.cs<pre>CREATE TABLE IF NOT EXISTS AccountContacts (
+                    AccountId INTEGER NOT NULL,
+                    OtherId   INTEGER NOT NULL,
+                    Kind      INTEGER NOT NULL,
+                    PRIMARY KEY (AccountId, OtherId, Kind))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/ContactBook.cs#L241-L242">AccountConnectionWarnings</a> — Jondo.Unity.Server/Managers/ContactBook.cs<pre>CREATE TABLE IF NOT EXISTS AccountConnectionWarnings (
+                    AccountId INTEGER NOT NULL PRIMARY KEY)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/ContactBook.cs#L243-L244">AccountAchievementWarnings</a> — Jondo.Unity.Server/Managers/ContactBook.cs<pre>CREATE TABLE IF NOT EXISTS AccountAchievementWarnings (
+                    AccountId INTEGER NOT NULL PRIMARY KEY)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/ContactBook.cs#L245-L246">AccountPermanentDeathWarnings</a> — Jondo.Unity.Server/Managers/ContactBook.cs<pre>CREATE TABLE IF NOT EXISTS AccountPermanentDeathWarnings (
+                    AccountId INTEGER NOT NULL PRIMARY KEY)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/CosmeticCollection.cs#L149-L151">AccountCosmetics</a> — Jondo.Unity.Server/Managers/CosmeticCollection.cs<pre>CREATE TABLE IF NOT EXISTS AccountCosmetics (&quot; +
+                                     &quot;AccountId INTEGER NOT NULL, Uid INTEGER NOT NULL PRIMARY KEY, Gid INTEGER NOT NULL, &quot; +
+                                     &quot;Quantity INTEGER NOT NULL, Effects TEXT)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L100-L124">Characters</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS Characters (
+                        Id INTEGER PRIMARY KEY,
+                        AccountId INTEGER NOT NULL,
+                        Name TEXT NOT NULL,
+                        Breed INTEGER NOT NULL,
+                        Sex INTEGER NOT NULL,
+                        Level INTEGER NOT NULL DEFAULT 1,
+                        MapId INTEGER NOT NULL DEFAULT 154010884,
+                        CellId INTEGER NOT NULL DEFAULT 315,
+                        RemainingPoints INTEGER NOT NULL DEFAULT 0,
+                        Vitality INTEGER NOT NULL DEFAULT 0,
+                        Wisdom INTEGER NOT NULL DEFAULT 0,
+                        Strength INTEGER NOT NULL DEFAULT 0,
+                        Intelligence INTEGER NOT NULL DEFAULT 0,
+                        Chance INTEGER NOT NULL DEFAULT 0,
+                        Agility INTEGER NOT NULL DEFAULT 0,
+                        Color1 INTEGER CHECK (Color1 IS NULL OR (typeof(Color1) = &#x27;integer&#x27; AND Color1 BETWEEN 0 AND 16777215)),
+                        Color2 INTEGER CHECK (Color2 IS NULL OR (typeof(Color2) = &#x27;integer&#x27; AND Color2 BETWEEN 0 AND 16777215)),
+                        Color3 INTEGER CHECK (Color3 IS NULL OR (typeof(Color3) = &#x27;integer&#x27; AND Color3 BETWEEN 0 AND 16777215)),
+                        Color4 INTEGER CHECK (Color4 IS NULL OR (typeof(Color4) = &#x27;integer&#x27; AND Color4 BETWEEN 0 AND 16777215)),
+                        Color5 INTEGER CHECK (Color5 IS NULL OR (typeof(Color5) = &#x27;integer&#x27; AND Color5 BETWEEN 0 AND 16777215)),
+                        Color6 INTEGER CHECK (Color6 IS NULL OR (typeof(Color6) = &#x27;integer&#x27; AND Color6 BETWEEN 0 AND 16777215)),
+                        Orientation INTEGER NOT NULL DEFAULT 1,
+                        Kamas INTEGER NOT NULL DEFAULT 0
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L180-L187">Servers</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS Servers (
+                        Id INTEGER PRIMARY KEY,
+                        Name TEXT NOT NULL,
+                        Type INTEGER NOT NULL DEFAULT 1,
+                        Status INTEGER NOT NULL DEFAULT 3,
+                        Joinable INTEGER NOT NULL DEFAULT 0,
+                        IsDefault INTEGER NOT NULL DEFAULT 0
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L304-L312">CharacterItems</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS CharacterItems (
+                        Id INTEGER PRIMARY KEY AUTOINCREMENT,
+                        CharacterId INTEGER NOT NULL,
+                        Uid INTEGER NOT NULL,
+                        Gid INTEGER NOT NULL,
+                        Quantity INTEGER NOT NULL DEFAULT 1,
+                        Position INTEGER NOT NULL DEFAULT 63,
+                        Effects TEXT
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L358-L363">CharacterSpellChoices</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS CharacterSpellChoices (
+                        CharacterId INTEGER NOT NULL,
+                        PairId INTEGER NOT NULL,
+                        SpellId INTEGER NOT NULL,
+                        PRIMARY KEY (CharacterId, PairId)
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L371-L376">CharacterJobs</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS CharacterJobs (
+                        CharacterId INTEGER NOT NULL,
+                        JobId INTEGER NOT NULL,
+                        Experience INTEGER NOT NULL DEFAULT 0,
+                        PRIMARY KEY (CharacterId, JobId)
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L377-L383">AccountJobs</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS AccountJobs (
+                        AccountId INTEGER NOT NULL,
+                        ServerId INTEGER NOT NULL,
+                        JobId INTEGER NOT NULL,
+                        Experience INTEGER NOT NULL DEFAULT 0,
+                        PRIMARY KEY (AccountId, ServerId, JobId)
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L391-L398">CharacterCrafterSettings</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS CharacterCrafterSettings (
+                        CharacterId INTEGER NOT NULL,
+                        JobId INTEGER NOT NULL,
+                        MinLevel INTEGER NOT NULL DEFAULT 1,
+                        Free INTEGER NOT NULL DEFAULT 1,
+                        Listed INTEGER NOT NULL DEFAULT 0,
+                        PRIMARY KEY (CharacterId, JobId)
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L406-L410">CharacterDreams</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS CharacterDreams (
+                        CharacterId INTEGER PRIMARY KEY,
+                        Json TEXT NOT NULL,
+                        UpdatedAt TEXT NOT NULL
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L421-L425">CharacterChallenges</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS CharacterChallenges (
+                        CharacterId INTEGER NOT NULL,
+                        ChallengeId INTEGER NOT NULL,
+                        PRIMARY KEY (CharacterId, ChallengeId)
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L435-L443">CharacterQuests</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS CharacterQuests (
+                        CharacterId INTEGER NOT NULL,
+                        QuestId INTEGER NOT NULL,
+                        StepId INTEGER NOT NULL DEFAULT 0,
+                        Objectives TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                        Completed INTEGER NOT NULL DEFAULT 0,
+                        CompletedAt INTEGER NOT NULL DEFAULT 0,
+                        PRIMARY KEY (CharacterId, QuestId)
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L453-L459">CharacterAchievements</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS CharacterAchievements (
+                        CharacterId INTEGER NOT NULL,
+                        AchievementId INTEGER NOT NULL,
+                        Claimed INTEGER NOT NULL DEFAULT 0,
+                        Level INTEGER NOT NULL DEFAULT 0,
+                        PRIMARY KEY (CharacterId, AchievementId)
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L491-L495">CharacterElements</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS CharacterElements (
+                        CharacterId INTEGER NOT NULL,
+                        ElementId INTEGER NOT NULL,
+                        PRIMARY KEY (CharacterId, ElementId)
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L513-L518">CharacterSpellBar</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS CharacterSpellBar (
+                        CharacterId INTEGER NOT NULL,
+                        Slot INTEGER NOT NULL,
+                        SpellId INTEGER NOT NULL,
+                        PRIMARY KEY (CharacterId, Slot)
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L526-L529">CharacterSpellBarLevel</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS CharacterSpellBarLevel (
+                        CharacterId INTEGER PRIMARY KEY,
+                        Level INTEGER NOT NULL
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L583-L591">NpcSpawns</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS NpcSpawns (
+                        Id INTEGER PRIMARY KEY AUTOINCREMENT,
+                        MapId INTEGER NOT NULL,
+                        NpcId INTEGER NOT NULL,
+                        CellId INTEGER NOT NULL,
+                        Orientation INTEGER NOT NULL,
+                        BoneId INTEGER NOT NULL,
+                        Look TEXT
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L592-L599">MapPositions</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS MapPositions (
+                        MapId INTEGER PRIMARY KEY,
+                        PosX INTEGER NOT NULL DEFAULT 0,
+                        PosY INTEGER NOT NULL DEFAULT 0,
+                        SubAreaId INTEGER NOT NULL DEFAULT 1,
+                        Outdoor INTEGER NOT NULL DEFAULT 1,
+                        Name TEXT
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L600-L606">MapScrolls</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS MapScrolls (
+                        MapId INTEGER PRIMARY KEY,
+                        RightMapId INTEGER NOT NULL DEFAULT 0,
+                        BottomMapId INTEGER NOT NULL DEFAULT 0,
+                        LeftMapId INTEGER NOT NULL DEFAULT 0,
+                        TopMapId INTEGER NOT NULL DEFAULT 0
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L607-L616">Dungeons</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS Dungeons (
+                        Id INTEGER PRIMARY KEY,
+                        Name TEXT,
+                        MinLevel INTEGER NOT NULL DEFAULT 1,
+                        OptimalLevel INTEGER NOT NULL DEFAULT 1,
+                        Difficulty INTEGER NOT NULL DEFAULT 0,
+                        EntranceMapId INTEGER NOT NULL DEFAULT 0,
+                        ExitMapId INTEGER NOT NULL DEFAULT 0,
+                        Bosses TEXT
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L617-L622">DungeonRooms</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS DungeonRooms (
+                        DungeonId INTEGER NOT NULL,
+                        Position INTEGER NOT NULL,
+                        MapId INTEGER NOT NULL,
+                        PRIMARY KEY (DungeonId, Position)
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L652-L658">Monsters</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS Monsters (
+                        Id INTEGER PRIMARY KEY,
+                        NameId INTEGER,
+                        Look TEXT,
+                        Grades TEXT,
+                        Spells TEXT DEFAULT &#x27;[]&#x27;
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L659-L662">Subareas</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS Subareas (
+                        Id INTEGER PRIMARY KEY,
+                        Monsters TEXT
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L663-L666">MapSubareas</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS MapSubareas (
+                        MapId INTEGER PRIMARY KEY,
+                        SubAreaId INTEGER
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L670-L676">MapMobs</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS MapMobs (
+                        Id INTEGER PRIMARY KEY AUTOINCREMENT,
+                        MapId INTEGER NOT NULL,
+                        MobId INTEGER NOT NULL,
+                        CellId INTEGER NOT NULL,
+                        MembersJson TEXT NOT NULL
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L677-L683">Spells</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS Spells (
+                        Id INTEGER PRIMARY KEY,
+                        NameId INTEGER,
+                        DescriptionId INTEGER,
+                        IconId INTEGER,
+                        TypeId INTEGER
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L684-L696">SpellLevels</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS SpellLevels (
+                        Id INTEGER PRIMARY KEY,
+                        SpellId INTEGER,
+                        Grade INTEGER,
+                        MinPlayerLevel INTEGER,
+                        APCost INTEGER,
+                        MinRange INTEGER,
+                        MaxRange INTEGER,
+                        CastInLine INTEGER,
+                        MaxCastPerTurn INTEGER,
+                        MaxCastPerTarget INTEGER,
+                        EffectsJson TEXT
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L697-L700">SpellVariants</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS SpellVariants (
+                        BreedId INTEGER PRIMARY KEY,
+                        SpellIdsJson TEXT
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L807-L814">Accounts</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS Accounts (
+                        Id INTEGER PRIMARY KEY AUTOINCREMENT,
+                        Login TEXT NOT NULL UNIQUE,
+                        Password TEXT NOT NULL,
+                        Nickname TEXT NOT NULL,
+                        GameToken TEXT,
+                        Role INTEGER NOT NULL DEFAULT 1
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L858-L861">JondoMigrations</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS JondoMigrations (
+                        Name TEXT PRIMARY KEY,
+                        AppliedAt TEXT NOT NULL
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L1023-L1028">Jobs</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS Jobs (
+                    Id INTEGER PRIMARY KEY,
+                    NameId INTEGER NOT NULL,
+                    IconId INTEGER NOT NULL,
+                    HasLegendaryCraft INTEGER NOT NULL DEFAULT 0
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L1030-L1046">Skills</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS Skills (
+                    Id INTEGER PRIMARY KEY,
+                    NameId INTEGER NOT NULL,
+                    ParentJobId INTEGER NOT NULL,
+                    ElementActionId INTEGER NOT NULL,
+                    LevelMin INTEGER NOT NULL,
+                    GatheredResourceItem INTEGER NOT NULL,
+                    Cursor INTEGER NOT NULL,
+                    Range INTEGER NOT NULL,
+                    UseAnimation TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                    UseRangeInClient INTEGER NOT NULL DEFAULT 0,
+                    ClientDisplay INTEGER NOT NULL DEFAULT 0,
+                    AvailableInHouse INTEGER NOT NULL DEFAULT 0,
+                    AllowMarking INTEGER NOT NULL DEFAULT 0,
+                    IsForgemagus INTEGER NOT NULL DEFAULT 0,
+                    FOREIGN KEY (ParentJobId) REFERENCES Jobs(Id)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L1048-L1054">SkillCraftableItems</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS SkillCraftableItems (
+                    SkillId INTEGER NOT NULL,
+                    ItemId INTEGER NOT NULL,
+                    Position INTEGER NOT NULL,
+                    PRIMARY KEY (SkillId, Position),
+                    FOREIGN KEY (SkillId) REFERENCES Skills(Id) ON DELETE CASCADE
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L1056-L1062">SkillModifiableItemTypes</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS SkillModifiableItemTypes (
+                    SkillId INTEGER NOT NULL,
+                    ItemTypeId INTEGER NOT NULL,
+                    Position INTEGER NOT NULL,
+                    PRIMARY KEY (SkillId, Position),
+                    FOREIGN KEY (SkillId) REFERENCES Skills(Id) ON DELETE CASCADE
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L1064-L1073">Recipes</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS Recipes (
+                    ResultId INTEGER PRIMARY KEY,
+                    ResultNameId INTEGER NOT NULL,
+                    ResultTypeId INTEGER NOT NULL,
+                    ResultLevel INTEGER NOT NULL,
+                    JobId INTEGER NOT NULL,
+                    SkillId INTEGER NOT NULL,
+                    FOREIGN KEY (JobId) REFERENCES Jobs(Id),
+                    FOREIGN KEY (SkillId) REFERENCES Skills(Id)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L1075-L1082">RecipeIngredients</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS RecipeIngredients (
+                    ResultId INTEGER NOT NULL,
+                    Position INTEGER NOT NULL,
+                    IngredientId INTEGER NOT NULL,
+                    Quantity INTEGER NOT NULL,
+                    PRIMARY KEY (ResultId, Position),
+                    FOREIGN KEY (ResultId) REFERENCES Recipes(ResultId) ON DELETE CASCADE
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L1110-L1125">InteractiveTeleports</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS InteractiveTeleports (
+                    SourceMapId INTEGER NOT NULL,
+                    ElementId INTEGER NOT NULL,
+                    SourceCellId INTEGER NOT NULL,
+                    GfxId INTEGER NOT NULL,
+                    InteractiveType INTEGER NOT NULL,
+                    SkillId INTEGER NOT NULL,
+                    DestinationMapId INTEGER NOT NULL,
+                    DestinationCellId INTEGER NOT NULL,
+                    SourceVersion TEXT NOT NULL,
+                    Confidence TEXT NOT NULL,
+                    ValidationStatus TEXT NOT NULL,
+                    Enabled INTEGER NOT NULL DEFAULT 0,
+                    Criterion TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                    PRIMARY KEY (SourceMapId, ElementId, DestinationMapId, DestinationCellId)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L5707-L5713">CharacterAchievements</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS CharacterAchievements (
+                        CharacterId INTEGER NOT NULL,
+                        AchievementId INTEGER NOT NULL,
+                        Claimed INTEGER NOT NULL DEFAULT 0,
+                        Level INTEGER NOT NULL DEFAULT 0,
+                        PRIMARY KEY (CharacterId, AchievementId)
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L5714-L5720">CharacterAchievementCounters</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS CharacterAchievementCounters (
+                        CharacterId INTEGER NOT NULL,
+                        Kind TEXT NOT NULL,
+                        Key INTEGER NOT NULL,
+                        Count INTEGER NOT NULL DEFAULT 0,
+                        PRIMARY KEY (CharacterId, Kind, Key)
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L5721-L5725">CharacterEmotes</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS CharacterEmotes (
+                        CharacterId INTEGER NOT NULL,
+                        EmoteId INTEGER NOT NULL,
+                        PRIMARY KEY (CharacterId, EmoteId)
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L5726-L5732">AccountJobs</a> — Jondo.Unity.Server/Managers/DatabaseManager.cs<pre>CREATE TABLE IF NOT EXISTS AccountJobs (
+                        AccountId INTEGER NOT NULL,
+                        ServerId INTEGER NOT NULL,
+                        JobId INTEGER NOT NULL,
+                        Experience INTEGER NOT NULL DEFAULT 0,
+                        PRIMARY KEY (AccountId, ServerId, JobId)
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DungeonKeyring.cs#L45-L50">CharacterKeyring</a> — Jondo.Unity.Server/Managers/DungeonKeyring.cs<pre>CREATE TABLE IF NOT EXISTS CharacterKeyring (
+                    CharacterId INTEGER NOT NULL,
+                    DungeonId INTEGER NOT NULL,
+                    Week TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                    PRIMARY KEY (CharacterId, DungeonId)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DungeonProgress.cs#L13-L18">CharacterDungeonProgress</a> — Jondo.Unity.Server/Managers/DungeonProgress.cs<pre>CREATE TABLE IF NOT EXISTS CharacterDungeonProgress (
+                    CharacterId INTEGER NOT NULL,
+                    DungeonId INTEGER NOT NULL,
+                    RoomMapId INTEGER NOT NULL,
+                    PRIMARY KEY (CharacterId, DungeonId)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DungeonProgress.cs#L19-L24">CharacterDungeonHubWins</a> — Jondo.Unity.Server/Managers/DungeonProgress.cs<pre>CREATE TABLE IF NOT EXISTS CharacterDungeonHubWins (
+                    CharacterId INTEGER NOT NULL,
+                    DungeonId INTEGER NOT NULL,
+                    RoomMapId INTEGER NOT NULL,
+                    PRIMARY KEY (CharacterId, DungeonId, RoomMapId)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DungeonPuddles.cs#L29-L35">CharacterDungeonPuddles</a> — Jondo.Unity.Server/Managers/DungeonPuddles.cs<pre>CREATE TABLE IF NOT EXISTS CharacterDungeonPuddles (
+                    CharacterId INTEGER NOT NULL,
+                    DungeonId INTEGER NOT NULL,
+                    RoomMapId INTEGER NOT NULL,
+                    Colour INTEGER NOT NULL,
+                    PRIMARY KEY (CharacterId, DungeonId, RoomMapId)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/EarnedWardrobe.cs#L34-L35">CharacterOrnaments36</a> — Jondo.Unity.Server/Managers/EarnedWardrobe.cs<pre>CREATE TABLE IF NOT EXISTS CharacterOrnaments36(
+                CharacterId INTEGER, Ornament INTEGER, PRIMARY KEY(CharacterId,Ornament))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Energy.cs#L120-L123">CharacterEnergy</a> — Jondo.Unity.Server/Managers/Energy.cs<pre>CREATE TABLE IF NOT EXISTS CharacterEnergy (
+                            CharacterId INTEGER PRIMARY KEY,
+                            Energy      INTEGER NOT NULL,
+                            UpdatedUtc  INTEGER)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/EpicMode.cs#L309-L310">CharacterEpicDeaths</a> — Jondo.Unity.Server/Managers/EpicMode.cs<pre>CREATE TABLE IF NOT EXISTS CharacterEpicDeaths (CharacterId INTEGER PRIMARY KEY, &quot; +
+                             &quot;Deaths INTEGER NOT NULL, MaxLevel INTEGER NOT NULL, Dead INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Expeditions.cs#L340-L346">CharacterExpeditionLoot</a> — Jondo.Unity.Server/Managers/Expeditions.cs<pre>CREATE TABLE IF NOT EXISTS CharacterExpeditionLoot (
+                    CharacterId INTEGER NOT NULL,
+                    DungeonId INTEGER NOT NULL,
+                    MapId INTEGER NOT NULL,
+                    Week TEXT NOT NULL,
+                    PRIMARY KEY (CharacterId, DungeonId, MapId)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Expeditions.cs#L347-L350">CharacterExpeditionHall</a> — Jondo.Unity.Server/Managers/Expeditions.cs<pre>CREATE TABLE IF NOT EXISTS CharacterExpeditionHall (
+                    CharacterId INTEGER NOT NULL PRIMARY KEY,
+                    MapId INTEGER NOT NULL
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/ExperienceLimit.cs#L108-L110">CharacterExperienceLimit</a> — Jondo.Unity.Server/Managers/ExperienceLimit.cs<pre>CREATE TABLE IF NOT EXISTS CharacterExperienceLimit (
+                        CharacterId INTEGER PRIMARY KEY,
+                        Percent     INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/FollowedQuests.cs#L127-L130">CharacterFollowedQuests</a> — Jondo.Unity.Server/Managers/FollowedQuests.cs<pre>CREATE TABLE IF NOT EXISTS CharacterFollowedQuests (
+                        CharacterId INTEGER NOT NULL,
+                        QuestId     INTEGER NOT NULL,
+                        PRIMARY KEY (CharacterId, QuestId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GargandiasWeek.cs#L72-L73">TitanTeams</a> — Jondo.Unity.Server/Managers/GargandiasWeek.cs<pre>CREATE TABLE IF NOT EXISTS TitanTeams(World INTEGER, Week INTEGER, Team TEXT, Score INTEGER,
+                PRIMARY KEY(World, Week, Team))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GargandiasWeek.cs#L74-L75">TitanMembers</a> — Jondo.Unity.Server/Managers/GargandiasWeek.cs<pre>CREATE TABLE IF NOT EXISTS TitanMembers(World INTEGER, Week INTEGER, Team TEXT, Player INTEGER,
+                PRIMARY KEY(Player, Week, World, Team))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GargandiasWeek.cs#L76-L77">TitanPrizes</a> — Jondo.Unity.Server/Managers/GargandiasWeek.cs<pre>CREATE TABLE IF NOT EXISTS TitanPrizes(Player INTEGER, Week INTEGER, Place INTEGER, Ornament INTEGER,
+                PRIMARY KEY(Player, Week))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Gifts.cs#L364-L371">AccountGifts</a> — Jondo.Unity.Server/Managers/Gifts.cs<pre>CREATE TABLE IF NOT EXISTS AccountGifts (
+                        Id          INTEGER PRIMARY KEY AUTOINCREMENT,
+                        AccountId   INTEGER NOT NULL,
+                        Gid         INTEGER NOT NULL,
+                        Quantity    INTEGER NOT NULL,
+                        Title       TEXT NOT NULL,
+                        Description TEXT NOT NULL,
+                        Created     INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Gifts.cs#L372-L374">AccountHavenBagLottery</a> — Jondo.Unity.Server/Managers/Gifts.cs<pre>CREATE TABLE IF NOT EXISTS AccountHavenBagLottery (
+                        AccountId   INTEGER PRIMARY KEY,
+                        DrawDay     TEXT NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Gifts.cs#L375-L380">AccountGiftClaims</a> — Jondo.Unity.Server/Managers/Gifts.cs<pre>CREATE TABLE IF NOT EXISTS AccountGiftClaims (
+                        GiftId      INTEGER PRIMARY KEY,
+                        AccountId   INTEGER NOT NULL,
+                        CharacterId INTEGER NOT NULL,
+                        Receipt     TEXT NOT NULL,
+                        Claimed     INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildRaidBoard.cs#L620-L633">GuildRaids</a> — Jondo.Unity.Server/Managers/GuildRaidBoard.cs<pre>CREATE TABLE IF NOT EXISTS GuildRaids (
+                    Uuid TEXT PRIMARY KEY,
+                    GuildId INTEGER NOT NULL,
+                    RaidId INTEGER NOT NULL,
+                    BuyerId INTEGER NOT NULL,
+                    BoughtUtcMs INTEGER NOT NULL,
+                    State INTEGER NOT NULL,
+                    NoteText TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                    NoteAuthorId INTEGER NOT NULL DEFAULT 0,
+                    NoteAuthorName TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                    NoteUtcMs INTEGER NOT NULL DEFAULT 0,
+                    Score INTEGER NOT NULL DEFAULT 0,
+                    FinishedUtcMs INTEGER NOT NULL DEFAULT 0
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildRaidBoard.cs#L634-L641">GuildRaidParticipants</a> — Jondo.Unity.Server/Managers/GuildRaidBoard.cs<pre>CREATE TABLE IF NOT EXISTS GuildRaidParticipants (
+                    Uuid TEXT NOT NULL,
+                    CharacterId INTEGER NOT NULL,
+                    GroupId INTEGER NOT NULL,
+                    IsCaptain INTEGER NOT NULL DEFAULT 0,
+                    Ord INTEGER NOT NULL DEFAULT 0,
+                    PRIMARY KEY (Uuid, CharacterId)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildRaidBoard.cs#L642-L646">GuildRaidBlocked</a> — Jondo.Unity.Server/Managers/GuildRaidBoard.cs<pre>CREATE TABLE IF NOT EXISTS GuildRaidBlocked (
+                    Uuid TEXT NOT NULL,
+                    CharacterId INTEGER NOT NULL,
+                    PRIMARY KEY (Uuid, CharacterId)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildRaidLadder.cs#L47-L48">RaidBestTeam36</a> — Jondo.Unity.Server/Managers/GuildRaidLadder.cs<pre>CREATE TABLE IF NOT EXISTS RaidBestTeam36(
+            GuildId INTEGER, RaidId INTEGER, Week TEXT, Members TEXT NOT NULL, PRIMARY KEY(GuildId,RaidId,Week))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildRaidLadder.cs#L69-L70">RaidPodium36</a> — Jondo.Unity.Server/Managers/GuildRaidLadder.cs<pre>CREATE TABLE IF NOT EXISTS RaidPodium36(Player INTEGER,Week TEXT,RaidId INTEGER,Title INTEGER,Ornament INTEGER,
+                    PRIMARY KEY(Player,Week,RaidId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildRaidLadder.cs#L71-L77">GuildRaidLadderPaid</a> — Jondo.Unity.Server/Managers/GuildRaidLadder.cs<pre>CREATE TABLE IF NOT EXISTS GuildRaidLadderPaid (
+                    Who INTEGER NOT NULL,
+                    IsGuild INTEGER NOT NULL,
+                    Week TEXT NOT NULL,
+                    RaidId INTEGER NOT NULL,
+                    PRIMARY KEY (Who, IsGuild, Week, RaidId)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildRaidRewards.cs#L42-L48">GuildRaidPlayerScores</a> — Jondo.Unity.Server/Managers/GuildRaidRewards.cs<pre>CREATE TABLE IF NOT EXISTS GuildRaidPlayerScores (
+                    CharacterId INTEGER NOT NULL,
+                    Week TEXT NOT NULL,
+                    RaidId INTEGER NOT NULL,
+                    Best INTEGER NOT NULL DEFAULT 0,
+                    PRIMARY KEY (CharacterId, Week, RaidId)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildRaidRewards.cs#L49-L55">GuildRaidClaims</a> — Jondo.Unity.Server/Managers/GuildRaidRewards.cs<pre>CREATE TABLE IF NOT EXISTS GuildRaidClaims (
+                    CharacterId INTEGER NOT NULL,
+                    Week TEXT NOT NULL,
+                    RaidId INTEGER NOT NULL,
+                    RewardId INTEGER NOT NULL,
+                    PRIMARY KEY (CharacterId, Week, RewardId)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L143-L154">Guilds</a> — Jondo.Unity.Server/Managers/GuildStore.cs<pre>CREATE TABLE IF NOT EXISTS Guilds (
+                    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    Name TEXT NOT NULL,
+                    Level INTEGER NOT NULL DEFAULT 1,
+                    Experience INTEGER NOT NULL DEFAULT 0,
+                    EmblemSymbol INTEGER NOT NULL DEFAULT 0,
+                    EmblemSymbolColor INTEGER NOT NULL DEFAULT 0,
+                    EmblemBackground INTEGER NOT NULL DEFAULT 0,
+                    EmblemSymbolRgb INTEGER NOT NULL DEFAULT 0,
+                    FoundedUtc TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                    GuildKamas INTEGER NOT NULL DEFAULT 0
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L155-L161">GuildMembers</a> — Jondo.Unity.Server/Managers/GuildStore.cs<pre>CREATE TABLE IF NOT EXISTS GuildMembers (
+                    CharacterId INTEGER PRIMARY KEY,
+                    GuildId INTEGER NOT NULL,
+                    Rank INTEGER NOT NULL DEFAULT 1,
+                    JoinedUtcMs INTEGER NOT NULL DEFAULT 0,
+                    Experience INTEGER NOT NULL DEFAULT 0
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L163-L169">GuildApplications</a> — Jondo.Unity.Server/Managers/GuildStore.cs<pre>CREATE TABLE IF NOT EXISTS GuildApplications (
+                    GuildId INTEGER NOT NULL,
+                    CharacterId INTEGER NOT NULL,
+                    Message TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                    WhenMs INTEGER NOT NULL DEFAULT 0,
+                    PRIMARY KEY (GuildId, CharacterId)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L170-L175">GuildOracles</a> — Jondo.Unity.Server/Managers/GuildStore.cs<pre>CREATE TABLE IF NOT EXISTS GuildOracles (
+                    GuildId INTEGER NOT NULL,
+                    Oracle INTEGER NOT NULL,
+                    DeadlineUtc TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                    PRIMARY KEY (GuildId, Oracle)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L176-L185">GuildActivityWeeks</a> — Jondo.Unity.Server/Managers/GuildStore.cs<pre>CREATE TABLE IF NOT EXISTS GuildActivityWeeks (
+                    GuildId INTEGER NOT NULL,
+                    Week TEXT NOT NULL,
+                    ActivityId INTEGER NOT NULL DEFAULT 0,
+                    NextActivityId INTEGER NOT NULL DEFAULT 0,
+                    Points INTEGER NOT NULL DEFAULT 0,
+                    Preferences BLOB,
+                    NextPreferences BLOB,
+                    PRIMARY KEY (GuildId, Week)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L186-L194">GuildMissionDraws</a> — Jondo.Unity.Server/Managers/GuildStore.cs<pre>CREATE TABLE IF NOT EXISTS GuildMissionDraws (
+                    GuildId INTEGER NOT NULL,
+                    Week TEXT NOT NULL,
+                    Slot INTEGER NOT NULL,
+                    MissionId INTEGER NOT NULL,
+                    Uuid TEXT NOT NULL,
+                    ObjectiveId INTEGER NOT NULL DEFAULT 0,
+                    PRIMARY KEY (GuildId, Week, Slot)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L195-L201">GuildMissionInterest</a> — Jondo.Unity.Server/Managers/GuildStore.cs<pre>CREATE TABLE IF NOT EXISTS GuildMissionInterest (
+                    GuildId INTEGER NOT NULL,
+                    Week TEXT NOT NULL,
+                    Slot INTEGER NOT NULL,
+                    CharacterId INTEGER NOT NULL,
+                    PRIMARY KEY (GuildId, Week, Slot, CharacterId)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L202-L207">GuildMissionRerolls</a> — Jondo.Unity.Server/Managers/GuildStore.cs<pre>CREATE TABLE IF NOT EXISTS GuildMissionRerolls (
+                    GuildId INTEGER NOT NULL,
+                    Week TEXT NOT NULL,
+                    MissionId INTEGER NOT NULL,
+                    PRIMARY KEY (GuildId, Week, MissionId)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L208-L216">GuildMissionProgress</a> — Jondo.Unity.Server/Managers/GuildStore.cs<pre>CREATE TABLE IF NOT EXISTS GuildMissionProgress (
+                    GuildId INTEGER NOT NULL,
+                    Week TEXT NOT NULL,
+                    Slot INTEGER NOT NULL,
+                    CharacterId INTEGER NOT NULL,
+                    Count INTEGER NOT NULL DEFAULT 0,
+                    Done INTEGER NOT NULL DEFAULT 0,
+                    PRIMARY KEY (GuildId, Week, Slot, CharacterId)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L217-L222">GuildTokenWeeks</a> — Jondo.Unity.Server/Managers/GuildStore.cs<pre>CREATE TABLE IF NOT EXISTS GuildTokenWeeks (
+                    CharacterId INTEGER NOT NULL,
+                    Week TEXT NOT NULL,
+                    Tokens INTEGER NOT NULL DEFAULT 0,
+                    PRIMARY KEY (CharacterId, Week)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L223-L226">GuildAcknowledgments</a> — Jondo.Unity.Server/Managers/GuildStore.cs<pre>CREATE TABLE IF NOT EXISTS GuildAcknowledgments (
+                    CharacterId INTEGER PRIMARY KEY,
+                    Pending INTEGER NOT NULL DEFAULT 0
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L227-L232">GuildHallChoices</a> — Jondo.Unity.Server/Managers/GuildStore.cs<pre>CREATE TABLE IF NOT EXISTS GuildHallChoices (
+                    GuildId INTEGER PRIMARY KEY,
+                    HallId INTEGER NOT NULL,
+                    Theme INTEGER NOT NULL,
+                    ChangedMs INTEGER NOT NULL DEFAULT 0
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L233-L238">GuildContributions</a> — Jondo.Unity.Server/Managers/GuildStore.cs<pre>CREATE TABLE IF NOT EXISTS GuildContributions (
+                    CharacterId INTEGER NOT NULL,
+                    Week TEXT NOT NULL,
+                    Done INTEGER NOT NULL DEFAULT 0,
+                    PRIMARY KEY (CharacterId, Week)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L239-L247">GuildRaidScores</a> — Jondo.Unity.Server/Managers/GuildStore.cs<pre>CREATE TABLE IF NOT EXISTS GuildRaidScores (
+                    GuildId INTEGER NOT NULL,
+                    RaidId INTEGER NOT NULL,
+                    Week TEXT NOT NULL,
+                    Score INTEGER NOT NULL DEFAULT 0,
+                    Runs INTEGER NOT NULL DEFAULT 0,
+                    BestUtcMs INTEGER NOT NULL DEFAULT 0,
+                    PRIMARY KEY (GuildId, RaidId, Week)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L248-L257">GuildRanks</a> — Jondo.Unity.Server/Managers/GuildStore.cs<pre>CREATE TABLE IF NOT EXISTS GuildRanks (
+                    GuildId INTEGER NOT NULL,
+                    RankId INTEGER NOT NULL,
+                    Name TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                    Rights BLOB,
+                    Flag INTEGER NOT NULL DEFAULT 0,
+                    Icon INTEGER NOT NULL DEFAULT 0,
+                    Ord INTEGER NOT NULL DEFAULT 0,
+                    PRIMARY KEY (GuildId, RankId)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L258-L265">GuildLog</a> — Jondo.Unity.Server/Managers/GuildStore.cs<pre>CREATE TABLE IF NOT EXISTS GuildLog (
+                    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    GuildId INTEGER NOT NULL,
+                    WhenMs INTEGER NOT NULL,
+                    Kind INTEGER NOT NULL,
+                    CharacterId INTEGER NOT NULL DEFAULT 0,
+                    Name TEXT NOT NULL DEFAULT &#x27;&#x27;
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L266-L276">GuildProfiles</a> — Jondo.Unity.Server/Managers/GuildStore.cs<pre>CREATE TABLE IF NOT EXISTS GuildProfiles (
+                    GuildId INTEGER PRIMARY KEY,
+                    WhenMs INTEGER NOT NULL DEFAULT 0,
+                    Description TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                    MinLevel INTEGER NOT NULL DEFAULT 0,
+                    MaxLevel INTEGER NOT NULL DEFAULT 0,
+                    Tags BLOB,
+                    F5 INTEGER NOT NULL DEFAULT 0,
+                    F6 BLOB,
+                    Title TEXT NOT NULL DEFAULT &#x27;&#x27;
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildStore.cs#L309-L316">GuildNotices</a> — Jondo.Unity.Server/Managers/GuildStore.cs<pre>CREATE TABLE IF NOT EXISTS GuildNotices (
+                    GuildId    INTEGER NOT NULL,
+                    Kind       INTEGER NOT NULL,
+                    Text       TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                    WhenMs     INTEGER NOT NULL DEFAULT 0,
+                    AuthorId   INTEGER NOT NULL DEFAULT 0,
+                    AuthorName TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                    PRIMARY KEY (GuildId, Kind))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/HavenBagAccess.cs#L19-L21">AccountHavenBagAccess</a> — Jondo.Unity.Server/Managers/HavenBagAccess.cs<pre>CREATE TABLE IF NOT EXISTS AccountHavenBagAccess(
+                AccountId INTEGER PRIMARY KEY,
+                Rooms INTEGER NOT NULL CHECK(Rooms &gt;= 2 AND Rooms &lt;= 20))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/HavenBagAccess.cs#L22-L24">AccountHavenBagThemes</a> — Jondo.Unity.Server/Managers/HavenBagAccess.cs<pre>CREATE TABLE IF NOT EXISTS AccountHavenBagThemes(
+                AccountId INTEGER NOT NULL, ThemeId INTEGER NOT NULL,
+                PRIMARY KEY(AccountId,ThemeId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/HavenBagStore.cs#L49-L51">HavenBag</a> — Jondo.Unity.Server/Managers/HavenBagStore.cs<pre>CREATE TABLE IF NOT EXISTS HavenBag (
+                        CharacterId INTEGER PRIMARY KEY,
+                        ThemeId     INTEGER NOT NULL DEFAULT 1)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/HavenBagStore.cs#L53-L59">HavenBagFurniture</a> — Jondo.Unity.Server/Managers/HavenBagStore.cs<pre>CREATE TABLE IF NOT EXISTS HavenBagFurniture (
+                        CharacterId INTEGER NOT NULL,
+                        ThemeId     INTEGER NOT NULL,
+                        Cell        INTEGER NOT NULL,
+                        TypeId      INTEGER NOT NULL,
+                        Orientation INTEGER NOT NULL DEFAULT 0,
+                        PRIMARY KEY (CharacterId, ThemeId, Cell))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/HavenBagStore.cs#L61-L66">HavenBagChest</a> — Jondo.Unity.Server/Managers/HavenBagStore.cs<pre>CREATE TABLE IF NOT EXISTS HavenBagChest (
+                        Uid         INTEGER PRIMARY KEY,
+                        CharacterId INTEGER NOT NULL,
+                        Gid         INTEGER NOT NULL,
+                        Quantity    INTEGER NOT NULL DEFAULT 1,
+                        Effects     TEXT)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/HavenBagStore.cs#L68-L72">HavenBagRooms</a> — Jondo.Unity.Server/Managers/HavenBagStore.cs<pre>CREATE TABLE IF NOT EXISTS HavenBagRooms (
+                        CharacterId INTEGER NOT NULL,
+                        RoomId      INTEGER NOT NULL,
+                        ThemeId     INTEGER NOT NULL,
+                        PRIMARY KEY (CharacterId, RoomId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/HouseStore.cs#L184-L194">Houses</a> — Jondo.Unity.Server/Managers/HouseStore.cs<pre>CREATE TABLE IF NOT EXISTS Houses (
+                            MapId       INTEGER NOT NULL,
+                            ElementId   INTEGER NOT NULL,
+                            Instance    INTEGER NOT NULL DEFAULT 1,
+                            AccountId   INTEGER NOT NULL DEFAULT 0,
+                            Price       INTEGER NOT NULL DEFAULT 0,
+                            AccessCode  TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                            GuildId     INTEGER NOT NULL DEFAULT 0,
+                            GuildRights INTEGER NOT NULL DEFAULT 0,
+                            StreetMapId INTEGER NOT NULL DEFAULT 0,
+                            PRIMARY KEY (MapId, ElementId, Instance))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/HouseStore.cs#L196-L202">HouseChestCodes</a> — Jondo.Unity.Server/Managers/HouseStore.cs<pre>CREATE TABLE IF NOT EXISTS HouseChestCodes (
+                            MapId          INTEGER NOT NULL,
+                            ElementId      INTEGER NOT NULL,
+                            Instance       INTEGER NOT NULL DEFAULT 1,
+                            ChestElementId INTEGER NOT NULL,
+                            Code           TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                            PRIMARY KEY (MapId, ElementId, Instance, ChestElementId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/HouseStore.cs#L217-L227">HousesByCopy</a> — Jondo.Unity.Server/Managers/HouseStore.cs<pre>CREATE TABLE HousesByCopy (
+                                MapId       INTEGER NOT NULL,
+                                ElementId   INTEGER NOT NULL,
+                                Instance    INTEGER NOT NULL DEFAULT 1,
+                                AccountId   INTEGER NOT NULL DEFAULT 0,
+                                Price       INTEGER NOT NULL DEFAULT 0,
+                                AccessCode  TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                                GuildId     INTEGER NOT NULL DEFAULT 0,
+                                GuildRights INTEGER NOT NULL DEFAULT 0,
+                                StreetMapId INTEGER NOT NULL DEFAULT 0,
+                                PRIMARY KEY (MapId, ElementId, Instance))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/HouseStore.cs#L236-L242">HouseChestCodesByCopy</a> — Jondo.Unity.Server/Managers/HouseStore.cs<pre>CREATE TABLE HouseChestCodesByCopy (
+                                MapId          INTEGER NOT NULL,
+                                ElementId      INTEGER NOT NULL,
+                                Instance       INTEGER NOT NULL DEFAULT 1,
+                                ChestElementId INTEGER NOT NULL,
+                                Code           TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                                PRIMARY KEY (MapId, ElementId, Instance, ChestElementId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Jail.cs#L81-L88">Jail</a> — Jondo.Unity.Server/Managers/Jail.cs<pre>CREATE TABLE IF NOT EXISTS Jail (
+                        CharacterId INTEGER PRIMARY KEY,
+                        Name TEXT NOT NULL,
+                        UntilMs INTEGER NOT NULL,
+                        ReturnMapId INTEGER NOT NULL,
+                        ReturnCellId INTEGER NOT NULL,
+                        JailedBy INTEGER NOT NULL
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/KoliseoLadder.cs#L274-L277">KoliseoSeasons</a> — Jondo.Unity.Server/Managers/KoliseoLadder.cs<pre>CREATE TABLE IF NOT EXISTS KoliseoSeasons (
+                    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    StartedAt INTEGER NOT NULL
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/KoliseoLadder.cs#L278-L292">KoliseoRatings</a> — Jondo.Unity.Server/Managers/KoliseoLadder.cs<pre>CREATE TABLE IF NOT EXISTS KoliseoRatings (
+                    CharacterId INTEGER NOT NULL,
+                    Mode INTEGER NOT NULL,
+                    Season INTEGER NOT NULL,
+                    Rating INTEGER NOT NULL,
+                    League INTEGER NOT NULL,
+                    BestLeague INTEGER NOT NULL,
+                    PlacementLeft INTEGER NOT NULL,
+                    SeasonWins INTEGER NOT NULL,
+                    SeasonFights INTEGER NOT NULL,
+                    DayWins INTEGER NOT NULL,
+                    DayFights INTEGER NOT NULL,
+                    Day TEXT NOT NULL,
+                    PRIMARY KEY (CharacterId, Mode)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/KoliseoLadder.cs#L295-L298">KoliseoPodiums</a> — Jondo.Unity.Server/Managers/KoliseoLadder.cs<pre>CREATE TABLE IF NOT EXISTS KoliseoPodiums (
+                    Season INTEGER NOT NULL, Mode INTEGER NOT NULL, Place INTEGER NOT NULL,
+                    CharacterId INTEGER NOT NULL, PRIMARY KEY (Season, Mode, Place)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Ladders.cs#L236-L243">DreamRecords</a> — Jondo.Unity.Server/Managers/Ladders.cs<pre>CREATE TABLE IF NOT EXISTS DreamRecords (
+                    CharacterId INTEGER PRIMARY KEY,
+                    Dreamer INTEGER NOT NULL,
+                    Intensity INTEGER NOT NULL,
+                    Waves INTEGER NOT NULL,
+                    Turn INTEGER NOT NULL,
+                    DoneMs INTEGER NOT NULL
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/LearnedSpells.cs#L217-L220">CharacterLearnedSpells</a> — Jondo.Unity.Server/Managers/LearnedSpells.cs<pre>CREATE TABLE IF NOT EXISTS CharacterLearnedSpells (
+                        CharacterId INTEGER NOT NULL,
+                        SpellId     INTEGER NOT NULL,
+                        PRIMARY KEY (CharacterId, SpellId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Lineages.cs#L249-L251">CharacterLineages</a> — Jondo.Unity.Server/Managers/Lineages.cs<pre>CREATE TABLE IF NOT EXISTS CharacterLineages (CharacterId INTEGER NOT NULL, &quot; +
+                &quot;LineageId INTEGER NOT NULL, Experience INTEGER NOT NULL DEFAULT 0, Followed INTEGER NOT NULL DEFAULT 0, &quot; +
+                &quot;PRIMARY KEY (CharacterId, LineageId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MarketplaceListings.cs#L201-L213">MarketplaceListings</a> — Jondo.Unity.Server/Managers/MarketplaceListings.cs<pre>CREATE TABLE IF NOT EXISTS MarketplaceListings (
+                    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    House INTEGER NOT NULL,
+                    SellerCharacterId INTEGER NOT NULL,
+                    SellerAccountId INTEGER NOT NULL,
+                    Gid INTEGER NOT NULL,
+                    ItemType INTEGER NOT NULL,
+                    Quantity INTEGER NOT NULL,
+                    Effects TEXT,
+                    Price INTEGER NOT NULL,
+                    ListedAt INTEGER NOT NULL,
+                    ExpiresAt INTEGER NOT NULL
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MarketplaceListings.cs#L216-L225">MarketplaceSales</a> — Jondo.Unity.Server/Managers/MarketplaceListings.cs<pre>CREATE TABLE IF NOT EXISTS MarketplaceSales (
+                    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    House INTEGER NOT NULL,
+                    Gid INTEGER NOT NULL,
+                    Quantity INTEGER NOT NULL,
+                    Price INTEGER NOT NULL,
+                    SellerAccountId INTEGER NOT NULL,
+                    BuyerCharacterId INTEGER NOT NULL,
+                    SoldAt INTEGER NOT NULL
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MarketplaceListings.cs#L227-L234">MarketplaceSystemPurchaseQuota</a> — Jondo.Unity.Server/Managers/MarketplaceListings.cs<pre>CREATE TABLE IF NOT EXISTS MarketplaceSystemPurchaseQuota (
+                    ListingId INTEGER PRIMARY KEY,
+                    BuyerCharacterId INTEGER NOT NULL,
+                    House INTEGER NOT NULL,
+                    SellerAccountId INTEGER NOT NULL,
+                    Purpose TEXT NOT NULL,
+                    At INTEGER NOT NULL
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MarketplaceListings.cs#L237-L247">MarketplaceHistory</a> — Jondo.Unity.Server/Managers/MarketplaceListings.cs<pre>CREATE TABLE IF NOT EXISTS MarketplaceHistory (
+                    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    SellerAccountId INTEGER NOT NULL,
+                    House INTEGER NOT NULL,
+                    Gid INTEGER NOT NULL,
+                    Quantity INTEGER NOT NULL,
+                    Effects TEXT,
+                    Kamas INTEGER NOT NULL,
+                    Sold INTEGER NOT NULL,
+                    At INTEGER NOT NULL
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Marriages.cs#L14-L18">Marriages</a> — Jondo.Unity.Server/Managers/Marriages.cs<pre>CREATE TABLE IF NOT EXISTS Marriages (
+                FirstId INTEGER PRIMARY KEY,
+                SecondId INTEGER NOT NULL UNIQUE,
+                CHECK (FirstId &lt; SecondId)
+            )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MercenaryRewards.cs#L79-L80">CharacterMercenaryWeeks</a> — Jondo.Unity.Server/Managers/MercenaryRewards.cs<pre>CREATE TABLE IF NOT EXISTS CharacterMercenaryWeeks (
+                CharacterId INTEGER PRIMARY KEY, Week INTEGER NOT NULL, Spent INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Outfits.cs#L54-L62">CharacterOutfits</a> — Jondo.Unity.Server/Managers/Outfits.cs<pre>CREATE TABLE IF NOT EXISTS CharacterOutfits (
+                        Uuid        TEXT PRIMARY KEY,
+                        CharacterId INTEGER NOT NULL,
+                        Number      INTEGER NOT NULL,
+                        Name        TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                        Icon        INTEGER NOT NULL DEFAULT -1,
+                        Favorite    INTEGER NOT NULL DEFAULT 0,
+                        Created     TEXT NOT NULL,
+                        Look        TEXT NOT NULL DEFAULT &#x27;&#x27;)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/PlayerCardPrivacy.cs#L15-L18">CharacterCardSettings</a> — Jondo.Unity.Server/Managers/PlayerCardPrivacy.cs<pre>CREATE TABLE IF NOT EXISTS CharacterCardSettings (
+                CharacterId INTEGER PRIMARY KEY,
+                Visibility INTEGER NOT NULL CHECK(Visibility BETWEEN 0 AND 7)
+            )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/PrismStore.cs#L72-L84">Prisms</a> — Jondo.Unity.Server/Managers/PrismStore.cs<pre>CREATE TABLE IF NOT EXISTS Prisms (
+                    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    AllianceId INTEGER NOT NULL,
+                    SubAreaId INTEGER NOT NULL,
+                    MapId INTEGER NOT NULL,
+                    CellId INTEGER NOT NULL DEFAULT 0,
+                    Direction INTEGER NOT NULL DEFAULT 1,
+                    PlacedUtcMs INTEGER NOT NULL DEFAULT 0,
+                    State INTEGER NOT NULL DEFAULT 0,
+                    NextChangeUtcMs INTEGER NOT NULL DEFAULT 0,
+                    CrystalsUsed INTEGER NOT NULL DEFAULT 0,
+                    CrystalGid INTEGER NOT NULL DEFAULT 0
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/PrismStore.cs#L152-L153">PrismPriorities36</a> — Jondo.Unity.Server/Managers/PrismStore.cs<pre>CREATE TABLE IF NOT EXISTS PrismPriorities36 (
+                    SubAreaId INTEGER PRIMARY KEY, AllianceId INTEGER NOT NULL, UntilUtcMs INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/ResourceAges.cs#L92-L93">ResourceAges</a> — Jondo.Unity.Server/Managers/ResourceAges.cs<pre>CREATE TABLE IF NOT EXISTS ResourceAges (MapId INTEGER NOT NULL, ElementId INTEGER NOT NULL, &quot; +
+                             &quot;Since INTEGER NOT NULL, PRIMARY KEY (MapId, ElementId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Sanctions.cs#L56-L61">Bans</a> — Jondo.Unity.Server/Managers/Sanctions.cs<pre>CREATE TABLE IF NOT EXISTS Bans (
+                        AccountId INTEGER PRIMARY KEY,
+                        Name TEXT NOT NULL,
+                        UntilMs INTEGER,
+                        BannedBy INTEGER NOT NULL
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/SavedPositions.cs#L100-L101">CharacterSavedPositions</a> — Jondo.Unity.Server/Managers/SavedPositions.cs<pre>CREATE TABLE IF NOT EXISTS CharacterSavedPositions (&quot; +
+                                     &quot;CharacterId INTEGER PRIMARY KEY, MapId INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs#L52-L56">AccountGifts</a> — Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs<pre>CREATE TABLE IF NOT EXISTS AccountGifts(
+                    Id INTEGER PRIMARY KEY AUTOINCREMENT, AccountId INTEGER NOT NULL,
+                    Gid INTEGER NOT NULL, Quantity INTEGER NOT NULL,
+                    Title TEXT NOT NULL, Description TEXT NOT NULL, Created INTEGER NOT NULL,
+                    BindingDays INTEGER, AccountBound INTEGER NOT NULL DEFAULT 0)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs#L57-L64">ShopGiftCodes</a> — Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs<pre>CREATE TABLE IF NOT EXISTS ShopGiftCodes(
+                    Digest TEXT PRIMARY KEY, Gid INTEGER NOT NULL, Quantity INTEGER NOT NULL,
+                    Title TEXT NOT NULL, ExpiresUtc INTEGER NOT NULL,
+                    MaxRedemptions INTEGER NOT NULL, RedeemedCount INTEGER NOT NULL DEFAULT 0,
+                    CreatedUtc INTEGER NOT NULL,
+                    CHECK(Quantity BETWEEN 1 AND 10000),
+                    CHECK(MaxRedemptions BETWEEN 1 AND 100000),
+                    CHECK(RedeemedCount BETWEEN 0 AND MaxRedemptions))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs#L65-L68">ShopGiftCodeClaims</a> — Jondo.Unity.Server/Managers/ShopGiftCodeStore.cs<pre>CREATE TABLE IF NOT EXISTS ShopGiftCodeClaims(
+                    Digest TEXT NOT NULL, AccountId INTEGER NOT NULL,
+                    GiftId INTEGER NOT NULL, ClaimedUtc INTEGER NOT NULL,
+                    PRIMARY KEY(Digest,AccountId), FOREIGN KEY(Digest) REFERENCES ShopGiftCodes(Digest))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/ShopStore.cs#L53-L55">AccountShopWallets</a> — Jondo.Unity.Server/Managers/ShopStore.cs<pre>CREATE TABLE IF NOT EXISTS AccountShopWallets(
+                    AccountId INTEGER PRIMARY KEY,
+                    Ogrines INTEGER NOT NULL DEFAULT 0 CHECK(Ogrines &gt;= 0 AND Ogrines &lt;= 1000000000000))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/ShopStore.cs#L56-L57">AccountShopSubscriptions</a> — Jondo.Unity.Server/Managers/ShopStore.cs<pre>CREATE TABLE IF NOT EXISTS AccountShopSubscriptions(
+                    AccountId INTEGER PRIMARY KEY, EndUtc INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/ShopStore.cs#L58-L61">ShopCarts</a> — Jondo.Unity.Server/Managers/ShopStore.cs<pre>CREATE TABLE IF NOT EXISTS ShopCarts(
+                    Id TEXT PRIMARY KEY, AccountId INTEGER NOT NULL, CharacterId INTEGER NOT NULL,
+                    CatalogVersion TEXT NOT NULL, Lines TEXT NOT NULL,
+                    CreatedUtc INTEGER NOT NULL, ExpiresUtc INTEGER NOT NULL, OrderId TEXT)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/ShopStore.cs#L63-L67">ShopOrders</a> — Jondo.Unity.Server/Managers/ShopStore.cs<pre>CREATE TABLE IF NOT EXISTS ShopOrders(
+                    Id TEXT PRIMARY KEY, AccountId INTEGER NOT NULL, CharacterId INTEGER NOT NULL,
+                    CartId TEXT NOT NULL, Currency INTEGER NOT NULL, Amount INTEGER NOT NULL CHECK(Amount &gt;= 0),
+                    CatalogVersion TEXT NOT NULL, Receipt TEXT NOT NULL, CreatedUtc INTEGER NOT NULL,
+                    UNIQUE(AccountId,CartId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/ShopStore.cs#L68-L71">ShopOrderLines</a> — Jondo.Unity.Server/Managers/ShopStore.cs<pre>CREATE TABLE IF NOT EXISTS ShopOrderLines(
+                    OrderId TEXT NOT NULL, AccountId INTEGER NOT NULL, ArticleId TEXT NOT NULL,
+                    Quantity INTEGER NOT NULL CHECK(Quantity &gt; 0), UnitPrice INTEGER NOT NULL CHECK(UnitPrice &gt;= 0),
+                    PRIMARY KEY(OrderId,ArticleId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/ShopStore.cs#L73-L76">AccountGifts</a> — Jondo.Unity.Server/Managers/ShopStore.cs<pre>CREATE TABLE IF NOT EXISTS AccountGifts(
+                    Id INTEGER PRIMARY KEY AUTOINCREMENT, AccountId INTEGER NOT NULL,
+                    Gid INTEGER NOT NULL, Quantity INTEGER NOT NULL,
+                    Title TEXT NOT NULL, Description TEXT NOT NULL, Created INTEGER NOT NULL)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Stable.cs#L336-L341">CharacterRides</a> — Jondo.Unity.Server/Managers/Stable.cs<pre>CREATE TABLE IF NOT EXISTS CharacterRides (
+                                Uid         INTEGER NOT NULL PRIMARY KEY,
+                                CharacterId INTEGER NOT NULL,
+                                Place       INTEGER NOT NULL,
+                                Gid         INTEGER NOT NULL,
+                                Effects     TEXT)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Stable.cs#L343-L349">CharacterPaddocks</a> — Jondo.Unity.Server/Managers/Stable.cs<pre>CREATE TABLE IF NOT EXISTS CharacterPaddocks (
+                                CharacterId INTEGER NOT NULL,
+                                Paddock     INTEGER NOT NULL,
+                                Gauges      TEXT NOT NULL,
+                                Active      TEXT NOT NULL,
+                                TickedMs    INTEGER NOT NULL DEFAULT 0,
+                                PRIMARY KEY (CharacterId, Paddock))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/StorageStacks.cs#L167-L172">StorageItems</a> — Jondo.Unity.Server/Managers/StorageStacks.cs<pre>CREATE TABLE IF NOT EXISTS StorageItems (
+                                Uid      INTEGER PRIMARY KEY,
+                                Storage  TEXT NOT NULL,
+                                Gid      INTEGER NOT NULL,
+                                Quantity INTEGER NOT NULL DEFAULT 1,
+                                Effects  TEXT)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/StorageStacks.cs#L176-L181">HavenBagChest</a> — Jondo.Unity.Server/Managers/StorageStacks.cs<pre>CREATE TABLE IF NOT EXISTS HavenBagChest (
+                                Uid         INTEGER PRIMARY KEY,
+                                CharacterId INTEGER NOT NULL,
+                                Gid         INTEGER NOT NULL,
+                                Quantity    INTEGER NOT NULL DEFAULT 1,
+                                Effects     TEXT)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/TaxCollectorStore.cs#L62-L75">TaxCollectors</a> — Jondo.Unity.Server/Managers/TaxCollectorStore.cs<pre>CREATE TABLE IF NOT EXISTS TaxCollectors (
+                    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    Uuid TEXT NOT NULL,
+                    AllianceId INTEGER NOT NULL,
+                    OwnerId INTEGER NOT NULL,
+                    OwnerName TEXT NOT NULL DEFAULT &#x27;&#x27;,
+                    MapId INTEGER NOT NULL,
+                    SubAreaId INTEGER NOT NULL DEFAULT 0,
+                    CellId INTEGER NOT NULL DEFAULT 0,
+                    Direction INTEGER NOT NULL DEFAULT 1,
+                    FirstNameId INTEGER NOT NULL DEFAULT 0,
+                    LastNameId INTEGER NOT NULL DEFAULT 0,
+                    PlacedUtcS INTEGER NOT NULL DEFAULT 0
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/TaxCollectorStore.cs#L78-L83">TaxCollectorItems</a> — Jondo.Unity.Server/Managers/TaxCollectorStore.cs<pre>CREATE TABLE IF NOT EXISTS TaxCollectorItems (
+                    TaxCollectorId INTEGER NOT NULL,
+                    ItemId INTEGER NOT NULL,
+                    Quantity INTEGER NOT NULL DEFAULT 0,
+                    PRIMARY KEY (TaxCollectorId, ItemId)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/TaxCollectorStore.cs#L84-L89">TaxCollectorSpells</a> — Jondo.Unity.Server/Managers/TaxCollectorStore.cs<pre>CREATE TABLE IF NOT EXISTS TaxCollectorSpells (
+                    TaxCollectorId INTEGER NOT NULL,
+                    Slot INTEGER NOT NULL,
+                    SpellLevelId INTEGER NOT NULL,
+                    PRIMARY KEY (TaxCollectorId, Slot)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/TaxCollectorStore.cs#L90-L95">AllianceTaxCollectorSpells</a> — Jondo.Unity.Server/Managers/TaxCollectorStore.cs<pre>CREATE TABLE IF NOT EXISTS AllianceTaxCollectorSpells (
+                    AllianceId INTEGER NOT NULL,
+                    Slot INTEGER NOT NULL,
+                    SpellLevelId INTEGER NOT NULL,
+                    PRIMARY KEY (AllianceId, Slot)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/TaxCollectorStore.cs#L96-L106">TaxCollectorAbsences</a> — Jondo.Unity.Server/Managers/TaxCollectorStore.cs<pre>CREATE TABLE IF NOT EXISTS TaxCollectorAbsences (
+                    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    OwnerId INTEGER NOT NULL,
+                    Kind INTEGER NOT NULL,
+                    FirstNameId INTEGER NOT NULL DEFAULT 0,
+                    LastNameId INTEGER NOT NULL DEFAULT 0,
+                    MapId INTEGER NOT NULL DEFAULT 0,
+                    SubAreaId INTEGER NOT NULL DEFAULT 0,
+                    WhoId INTEGER NOT NULL DEFAULT 0,
+                    WhoName TEXT NOT NULL DEFAULT &#x27;&#x27;
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Titles.cs#L62-L65">CharacterTitles</a> — Jondo.Unity.Server/Managers/Titles.cs<pre>CREATE TABLE IF NOT EXISTS CharacterTitles (
+                        CharacterId INTEGER NOT NULL,
+                        TitleId INTEGER NOT NULL,
+                        PRIMARY KEY (CharacterId, TitleId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/TreasureHunts.cs#L592-L603">CharacterTreasureHunts</a> — Jondo.Unity.Server/Managers/TreasureHunts.cs<pre>CREATE TABLE IF NOT EXISTS CharacterTreasureHunts (
+                        CharacterId INTEGER NOT NULL,
+                        QuestType   INTEGER NOT NULL,
+                        Legendary   INTEGER NOT NULL DEFAULT 0,
+                        Checkpoint  INTEGER NOT NULL DEFAULT 0,
+                        Retries     INTEGER NOT NULL,
+                        StartMap    INTEGER NOT NULL,
+                        Steps       TEXT    NOT NULL,
+                        Flags       TEXT    NOT NULL DEFAULT &#x27;&#x27;,
+                        Unchanged   INTEGER NOT NULL DEFAULT 0,
+                        StartedMs   INTEGER NOT NULL,
+                        PRIMARY KEY (CharacterId, QuestType))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/TreasureQuests.cs#L197-L201">CharacterTreasureDays</a> — Jondo.Unity.Server/Managers/TreasureQuests.cs<pre>CREATE TABLE IF NOT EXISTS CharacterTreasureDays (
+                    CharacterId INTEGER NOT NULL,
+                    QuestId     INTEGER NOT NULL,
+                    Day         TEXT    NOT NULL,
+                    PRIMARY KEY (CharacterId, QuestId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/VeteranRewards.cs#L146-L147">AccountVeteranRewards</a> — Jondo.Unity.Server/Managers/VeteranRewards.cs<pre>CREATE TABLE IF NOT EXISTS AccountVeteranRewards (&quot; +
+                                     &quot;AccountId INTEGER NOT NULL, RewardId INTEGER NOT NULL, PRIMARY KEY (AccountId, RewardId))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Wardrobe.cs#L36-L39">CharacterWardrobe</a> — Jondo.Unity.Server/Managers/Wardrobe.cs<pre>CREATE TABLE IF NOT EXISTS CharacterWardrobe (
+                        CharacterId INTEGER PRIMARY KEY,
+                        TitleId     INTEGER NOT NULL DEFAULT 0,
+                        OrnamentId  INTEGER NOT NULL DEFAULT 0)</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Wardrobe.cs#L41-L46">CharacterAppearance</a> — Jondo.Unity.Server/Managers/Wardrobe.cs<pre>CREATE TABLE IF NOT EXISTS CharacterAppearance (
+                        CharacterId INTEGER NOT NULL,
+                        Slot        INTEGER NOT NULL,
+                        Uid         INTEGER NOT NULL,
+                        Gid         INTEGER NOT NULL,
+                        PRIMARY KEY (CharacterId, Slot))</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/WebSessionStore.cs#L107-L112">WebSessions</a> — Jondo.Unity.Server/Managers/WebSessionStore.cs<pre>CREATE TABLE IF NOT EXISTS WebSessions (
+                        TokenHash TEXT PRIMARY KEY,
+                        AccountId INTEGER NOT NULL,
+                        CreatedAt INTEGER NOT NULL,
+                        LastSeen INTEGER NOT NULL
+                    )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/ZaapDiscoveries.cs#L15-L19">CharacterZaapDiscoveries</a> — Jondo.Unity.Server/Managers/ZaapDiscoveries.cs<pre>CREATE TABLE IF NOT EXISTS CharacterZaapDiscoveries (
+                    CharacterId INTEGER NOT NULL,
+                    MapId INTEGER NOT NULL,
+                    PRIMARY KEY (CharacterId, MapId)
+                )</pre></li><li><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/UnknownPackets.cs#L268-L282">PaquetesSinAtender</a> — Jondo.Unity.Server/Network/UnknownPackets.cs<pre>CREATE TABLE IF NOT EXISTS PaquetesSinAtender (
+                    Id            INTEGER PRIMARY KEY AUTOINCREMENT,
+                    Opcode        TEXT    NOT NULL,
+                    RootField     INTEGER NOT NULL,
+                    Kind          INTEGER NOT NULL,
+                    Signature     TEXT    NOT NULL,
+                    Occurrences   INTEGER NOT NULL,
+                    FirstSeen     TEXT    NOT NULL,
+                    LastSeen      TEXT    NOT NULL,
+                    MapId         INTEGER NOT NULL,
+                    PayloadBytes  INTEGER NOT NULL,
+                    SampleHex     TEXT    NOT NULL,
+                    Status        TEXT    NOT NULL DEFAULT &#x27;nuevo&#x27;,
+                    Notes         TEXT
+                )</pre></li></ul></html>

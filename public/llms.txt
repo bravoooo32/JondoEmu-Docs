@@ -1,0 +1,10 @@
+# JondoEmu documentation (independent alpha)
+
+- [Method manifest](docs/ai/manifest.json): choose relevant shards; do not load all by default.
+- [Method search](docs/search-v206.html)
+- [Portal](docs/portal-v98.html)
+- [Upstream](https://github.com/Keka-Bron/JondoEmu)
+
+Verify source at commit 41ae9815d52d44d9ccd346810010acb5da96aea5. References are not functional coverage.
+
+Exact method lookup: docs/ai/method-routes-v211.json maps lowercase method names to JSON shards in docs/ai/.

@@ -1,0 +1,318 @@
+{
+  "commit": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "metric": "Overlap of AST method declaration and explicit path/start/end references; not functional coverage",
+  "total": 12638,
+  "referenced": 1531,
+  "shards": [
+    {
+      "group": "Bots",
+      "file": "methods-00-00.json",
+      "count": 250
+    },
+    {
+      "group": "Bots",
+      "file": "methods-00-01.json",
+      "count": 78
+    },
+    {
+      "group": "Characters",
+      "file": "methods-01-00.json",
+      "count": 19
+    },
+    {
+      "group": "Database",
+      "file": "methods-02-00.json",
+      "count": 14
+    },
+    {
+      "group": "Diagnostics",
+      "file": "methods-03-00.json",
+      "count": 29
+    },
+    {
+      "group": "Dofus2",
+      "file": "methods-04-00.json",
+      "count": 250
+    },
+    {
+      "group": "Dofus2",
+      "file": "methods-04-01.json",
+      "count": 250
+    },
+    {
+      "group": "Dofus2",
+      "file": "methods-04-02.json",
+      "count": 250
+    },
+    {
+      "group": "Dofus2",
+      "file": "methods-04-03.json",
+      "count": 250
+    },
+    {
+      "group": "Dofus2",
+      "file": "methods-04-04.json",
+      "count": 250
+    },
+    {
+      "group": "Dofus2",
+      "file": "methods-04-05.json",
+      "count": 250
+    },
+    {
+      "group": "Dofus2",
+      "file": "methods-04-06.json",
+      "count": 250
+    },
+    {
+      "group": "Dofus2",
+      "file": "methods-04-07.json",
+      "count": 250
+    },
+    {
+      "group": "Dofus2",
+      "file": "methods-04-08.json",
+      "count": 250
+    },
+    {
+      "group": "Dofus2",
+      "file": "methods-04-09.json",
+      "count": 121
+    },
+    {
+      "group": "Guards",
+      "file": "methods-05-00.json",
+      "count": 25
+    },
+    {
+      "group": "Handlers",
+      "file": "methods-06-00.json",
+      "count": 250
+    },
+    {
+      "group": "Handlers",
+      "file": "methods-06-01.json",
+      "count": 250
+    },
+    {
+      "group": "Handlers",
+      "file": "methods-06-02.json",
+      "count": 250
+    },
+    {
+      "group": "Handlers",
+      "file": "methods-06-03.json",
+      "count": 250
+    },
+    {
+      "group": "Handlers",
+      "file": "methods-06-04.json",
+      "count": 250
+    },
+    {
+      "group": "Handlers",
+      "file": "methods-06-05.json",
+      "count": 250
+    },
+    {
+      "group": "Handlers",
+      "file": "methods-06-06.json",
+      "count": 250
+    },
+    {
+      "group": "Handlers",
+      "file": "methods-06-07.json",
+      "count": 250
+    },
+    {
+      "group": "Handlers",
+      "file": "methods-06-08.json",
+      "count": 250
+    },
+    {
+      "group": "Handlers",
+      "file": "methods-06-09.json",
+      "count": 250
+    },
+    {
+      "group": "Handlers",
+      "file": "methods-06-10.json",
+      "count": 47
+    },
+    {
+      "group": "Managers",
+      "file": "methods-07-00.json",
+      "count": 250
+    },
+    {
+      "group": "Managers",
+      "file": "methods-07-01.json",
+      "count": 250
+    },
+    {
+      "group": "Managers",
+      "file": "methods-07-02.json",
+      "count": 250
+    },
+    {
+      "group": "Managers",
+      "file": "methods-07-03.json",
+      "count": 250
+    },
+    {
+      "group": "Managers",
+      "file": "methods-07-04.json",
+      "count": 250
+    },
+    {
+      "group": "Managers",
+      "file": "methods-07-05.json",
+      "count": 250
+    },
+    {
+      "group": "Managers",
+      "file": "methods-07-06.json",
+      "count": 250
+    },
+    {
+      "group": "Managers",
+      "file": "methods-07-07.json",
+      "count": 250
+    },
+    {
+      "group": "Managers",
+      "file": "methods-07-08.json",
+      "count": 250
+    },
+    {
+      "group": "Managers",
+      "file": "methods-07-09.json",
+      "count": 250
+    },
+    {
+      "group": "Managers",
+      "file": "methods-07-10.json",
+      "count": 250
+    },
+    {
+      "group": "Managers",
+      "file": "methods-07-11.json",
+      "count": 250
+    },
+    {
+      "group": "Managers",
+      "file": "methods-07-12.json",
+      "count": 250
+    },
+    {
+      "group": "Managers",
+      "file": "methods-07-13.json",
+      "count": 250
+    },
+    {
+      "group": "Managers",
+      "file": "methods-07-14.json",
+      "count": 250
+    },
+    {
+      "group": "Managers",
+      "file": "methods-07-15.json",
+      "count": 250
+    },
+    {
+      "group": "Managers",
+      "file": "methods-07-16.json",
+      "count": 250
+    },
+    {
+      "group": "Managers",
+      "file": "methods-07-17.json",
+      "count": 250
+    },
+    {
+      "group": "Managers",
+      "file": "methods-07-18.json",
+      "count": 250
+    },
+    {
+      "group": "Managers",
+      "file": "methods-07-19.json",
+      "count": 197
+    },
+    {
+      "group": "Mods",
+      "file": "methods-08-00.json",
+      "count": 201
+    },
+    {
+      "group": "Network",
+      "file": "methods-09-00.json",
+      "count": 250
+    },
+    {
+      "group": "Network",
+      "file": "methods-09-01.json",
+      "count": 250
+    },
+    {
+      "group": "Network",
+      "file": "methods-09-02.json",
+      "count": 250
+    },
+    {
+      "group": "Network",
+      "file": "methods-09-03.json",
+      "count": 250
+    },
+    {
+      "group": "Network",
+      "file": "methods-09-04.json",
+      "count": 250
+    },
+    {
+      "group": "Network",
+      "file": "methods-09-05.json",
+      "count": 250
+    },
+    {
+      "group": "Network",
+      "file": "methods-09-06.json",
+      "count": 250
+    },
+    {
+      "group": "Network",
+      "file": "methods-09-07.json",
+      "count": 16
+    },
+    {
+      "group": "Protocol",
+      "file": "methods-10-00.json",
+      "count": 9
+    },
+    {
+      "group": "Sessions",
+      "file": "methods-11-00.json",
+      "count": 19
+    },
+    {
+      "group": "UI",
+      "file": "methods-12-00.json",
+      "count": 195
+    },
+    {
+      "group": "Wakfu",
+      "file": "methods-13-00.json",
+      "count": 12
+    },
+    {
+      "group": "Zaap",
+      "file": "methods-14-00.json",
+      "count": 89
+    },
+    {
+      "group": "root",
+      "file": "methods-15-00.json",
+      "count": 67
+    }
+  ]
+}

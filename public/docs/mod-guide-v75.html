@@ -1,0 +1,23 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Guide mods V75</title><body><a href="index.html">Accueil</a><h1>Guide mods V75</h1><pre style="white-space:pre-wrap"># Guide de développement des mods (V75)
+
+1. Vérifier si un service ou hook existant suffit avant de modifier le cœur.
+2. Implémenter IServerMod.Initialize ; acquérir les services via GetService&lt;T&gt;(). Enregistrer le nettoyage dès l’acquisition des ressources.
+3. Démarrer les tâches de gameplay dans StartGameplay ; arrêter et attendre les tâches dans Shutdown. Éviter les travaux longs sur les threads réseau ou interface.
+4. Vérifier les usages Get&lt;T&gt; (premier enregistré) et All&lt;T&gt; (instantané de tous). Un hook retiré peut encore figurer dans un instantané déjà acquis : tester le déchargement concurrent.
+5. Tester deux mods sur la même interface, ordre inversé, échec d’initialisation, rechargement et arrêt avec tâche active. Vérifier absence de doublons et de ressources résiduelles.
+6. Pour les commandes, vérifier les permissions et collisions de noms ; pour les routes, vérifier les droits métier en plus de l’authentification.
+
+Exemple minimal illustratif (non compilé) :
+```csharp
+using Jondo.Unity.ServerMods;
+public sealed class ExampleMod : IServerMod
+{
+    public void Initialize(IServerModHost host)
+    {
+        var world = host.GetService&lt;ICharacterWorld&gt;();
+        host.Log(&quot;Character service available&quot;);
+    }
+}
+```
+Sources : Jondo.Unity.Contract/IServerMod.cs ; Jondo.Unity.Server/Mods/ServerModHooks.cs. Voir les catalogues V73/V74 pour les signatures et emplacements. Aucun test C# exécuté.
+</pre></body></html>

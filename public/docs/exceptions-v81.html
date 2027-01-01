@@ -1,0 +1,1222 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>V81 Exceptions</title><h1>Audit des catch vides</h1><p>Candidats lexicaux, pas des bugs confirmés.</p><a href="index.html">Accueil</a><input id="q" placeholder="Filtrer"><main id="items"><article><h3>Jondo.Unity.Server/Bots/HeadlessClient.cs:128</h3><p>annulation_ou_fermeture</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/HeadlessClient.cs#L128-L128">Source</a><pre>        }
+
+        private void Close()
+        {
+            _closed = true;
+            try { _stop.Cancel(); } catch (ObjectDisposedException) { }
+            try { _tcp?.Close(); } catch { }
+        }
+
+        // ─── The way in ──────────────────────────────────────────────────────────────────────
+</pre></article><article><h3>Jondo.Unity.Server/Bots/HeadlessClient.cs:129</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/HeadlessClient.cs#L129-L129">Source</a><pre>
+        private void Close()
+        {
+            _closed = true;
+            try { _stop.Cancel(); } catch (ObjectDisposedException) { }
+            try { _tcp?.Close(); } catch { }
+        }
+
+        // ─── The way in ──────────────────────────────────────────────────────────────────────
+
+        private async Task&lt;string?&gt; EnterAsync()</pre></article><article><h3>Jondo.Unity.Server/Bots/HeadlessClient.cs:250</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/HeadlessClient.cs#L250-L250">Source</a><pre>                        else await _game.HandleAsync(content);
+                    }
+                    catch (Exception ex) { Program.LogDebug($&quot;[Headless] Slot {_slot} frame: {ex.GetType().Name}&quot;); }
+                }
+            }
+            catch (Exception) { }
+            finally
+            {
+                if (!_closed) Console.WriteLine($&quot;[Headless] Slot {_slot}: the server closed the connection.&quot;);
+                _closed = true;
+                _game.Close();</pre></article><article><h3>Jondo.Unity.Server/Bots/HeadlessClient.cs:273</h3><p>annulation_ou_fermeture</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/HeadlessClient.cs#L273-L273">Source</a><pre>            try
+            {
+                await Task.Delay(500, _stop.Token);
+                if (!_closed &amp;&amp; AutoReady) await _game.SendAsync(new Game.FightReadyRequest(true));
+            }
+            catch (Exception ex) when (_closed || ex is System.IO.IOException or SocketException) { }
+        }
+
+        private async Task HeartbeatAsync()
+        {
+            try</pre></article><article><h3>Jondo.Unity.Server/Bots/HeadlessClient.cs:286</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/HeadlessClient.cs#L286-L286">Source</a><pre>                {
+                    await Task.Delay(TimeSpan.FromSeconds(5), _stop.Token);
+                    await _game.SendAsync(new Game.PingRequest(Quiet: true));
+                }
+            }
+            catch (Exception) { }
+        }
+
+        private async Task&lt;T?&gt; WithinAsync&lt;T&gt;(Task&lt;T&gt; task)
+            =&gt; await Task.WhenAny(task, Task.Delay(Patience, _stop.Token)) == task ? await task : default;
+    }</pre></article><article><h3>Jondo.Unity.Server/Bots/SimulatedPlayer.Fight.cs:62</h3><p>annulation_ou_fermeture</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/SimulatedPlayer.Fight.cs#L62-L62">Source</a><pre>                claimed = await TryClaimFightTurnAsync(fight, whose);
+                if (!claimed) return;
+                if (fight.KoliseoMode &gt;= 0) _koliseoFight = true;
+                await PlayAsync(fight, whose);
+            }
+            catch (OperationCanceledException) when (_closed || _playerbotLifetime.IsCancellationRequested) { }
+            catch (Exception ex)
+            {
+                if (IsPlayerbotManaged)
+                {
+                    SimulatedPlayers.ManagedActivityFailed();</pre></article><article><h3>Jondo.Unity.Server/Bots/SimulatedPlayer.Gear.cs:256</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/SimulatedPlayer.Gear.cs#L256-L256">Source</a><pre>        private static List&lt;Equipment.Item&gt; Items(GameSession session)
+        {
+            for (int tries = 0; tries &lt; 3; tries++)
+            {
+                try { return session.State.EquipmentItems.Values.ToList(); }
+                catch (InvalidOperationException) { }
+            }
+            return new List&lt;Equipment.Item&gt;();
+        }
+
+        private static IEnumerable&lt;Equipment.Item&gt; Bag(GameSession session)</pre></article><article><h3>Jondo.Unity.Server/Bots/SimulatedPlayer.Playerbots.cs:90</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/SimulatedPlayer.Playerbots.cs#L90-L90">Source</a><pre>        return places[(number - 1) % places.Length];
+    }
+
+    internal void WakePlayerbot()
+    {
+        try { _playerbotWake.Release(); } catch (SemaphoreFullException) { }
+    }
+
+    private async Task WaitManagedThinkAsync(int milliseconds, CancellationToken stop)
+        =&gt; await _playerbotWake.WaitAsync(Math.Clamp(milliseconds, 1_000, 300_000), stop);
+</pre></article><article><h3>Jondo.Unity.Server/Bots/SimulatedPlayer.StarterGear.cs:69</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/SimulatedPlayer.StarterGear.cs#L69-L69">Source</a><pre>                PlayerbotStarterKit.Finish(_characterId);
+                _starterKitComplete = true;
+                SimulatedPlayers.Journal($&quot;Playerbot {_number}: initial level {session.State.CharacterLevel} outfit equipped ({plan.Slots.Count} slots).&quot;);
+            }
+        }
+        catch (PlayerbotActivityPreemptedException) { }
+        catch (OperationCanceledException) when (stop.IsCancellationRequested) { throw; }
+        catch (Exception ex)
+        {
+            SimulatedPlayers.Journal($&quot;Playerbot {_number}: kit deferred: {ex.GetType().Name}: {ex.Message}&quot;);
+        }</pre></article><article><h3>Jondo.Unity.Server/Bots/SimulatedPlayer.cs:114</h3><p>annulation_ou_fermeture</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/SimulatedPlayer.cs#L114-L114">Source</a><pre>                _leaveAt = IsLobbyBot ? DateTime.MaxValue : DateTime.UtcNow + TimeSpan.FromMinutes(_dice.Next(15, 91));
+                Console.WriteLine($&quot;[Bots] {_name} is in the world.&quot;);
+                _ = Task.Run(() =&gt; HeartbeatAsync(stop));
+                await LiveAsync(stop);
+            }
+            catch (OperationCanceledException) { }
+            catch (Exception ex) when (ex is SocketException or System.IO.IOException or ObjectDisposedException)
+            {
+                Program.LogDebug($&quot;[Bots] {_name} lost its connection: {ex.Message}&quot;);
+            }
+            catch (Exception ex)</pre></article><article><h3>Jondo.Unity.Server/Bots/SimulatedPlayer.cs:430</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/SimulatedPlayer.cs#L430-L430">Source</a><pre>                {
+                    await Task.Delay(TimeSpan.FromSeconds(5), stop);
+                    await SendAsync(new Game.PingRequest(Quiet: true));
+                }
+            }
+            catch (Exception) { }
+        }
+
+        /// &lt;summary&gt;Waits for what the reader hands over, as long as the server takes to answer.&lt;/summary&gt;
+        private static async Task&lt;T?&gt; WithinAsync&lt;T&gt;(Task&lt;T&gt; task, T? otherwise = default)
+            =&gt; await Task.WhenAny(task, Task.Delay(Patience)) == task ? await task : otherwise;</pre></article><article><h3>Jondo.Unity.Server/Bots/SimulatedPlayers.LobbyBots.cs:139</h3><p>annulation_ou_fermeture</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/SimulatedPlayers.LobbyBots.cs#L139-L139">Source</a><pre>                        await AddLobbyBotAsync(room, owner, stop);
+                }
+                await Task.Delay(900, stop);
+            }
+        }
+        catch (OperationCanceledException) when (stop.IsCancellationRequested) { }
+        catch (Exception ex) { Journal(&quot;[LobbyBots] Room &quot; + room.Lobby.Uid + &quot;: &quot; + ex); }
+        finally
+        {
+            room.Stop.Cancel();
+            foreach (var lease in room.Leases.Values.ToArray())</pre></article><article><h3>Jondo.Unity.Server/Bots/SimulatedPlayers.LobbyBots.cs:232</h3><p>annulation_ou_fermeture</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/SimulatedPlayers.LobbyBots.cs#L232-L232">Source</a><pre>                    return;
+                }
+            }
+            finally { room.Gate.Release(); }
+        }
+        catch (OperationCanceledException) when (stop.IsCancellationRequested) { }
+        catch (Exception ex) { Journal(&quot;[LobbyBots] Admission: &quot; + ex.Message); }
+        room.RetryAfter = DateTime.UtcNow.AddSeconds(8);
+        await ReleaseLobbyBotAsync(room, lease, CancellationToken.None);
+    }
+</pre></article><article><h3>Jondo.Unity.Server/Bots/SimulatedPlayers.LobbyBots.cs:318</h3><p>annulation_ou_fermeture</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/SimulatedPlayers.LobbyBots.cs#L318-L318">Source</a><pre>        catch (Exception ex) { Journal(&quot;[LobbyBots] Exit: &quot; + ex.Message); }
+        finally
+        {
+            lease.Bot.Disconnect();
+            try { await lease.Running.WaitAsync(TimeSpan.FromSeconds(5), stop); }
+            catch (Exception ex) when (ex is TimeoutException or OperationCanceledException) { }
+            room.Leases.TryRemove(lease.Number, out _);
+            // Do not lease a number for another room while its old socket might still be alive.
+            if (lease.Running.IsCompleted) _lobbyLeases.TryRemove(lease.Number, out _);
+            else _ = lease.Running.ContinueWith(completed =&gt; _lobbyLeases.TryRemove(lease.Number, out var ignored),
+                CancellationToken.None, TaskContinuationOptions.ExecuteSynchronously, TaskScheduler.Default);</pre></article><article><h3>Jondo.Unity.Server/Bots/SimulatedPlayers.Playerbots.cs:220</h3><p>annulation_ou_fermeture</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/SimulatedPlayers.Playerbots.cs#L220-L220">Source</a><pre>                        await Task.Delay(1_000, stop);
+                    }
+                    await Task.Delay(o.SpawnIntervalMilliseconds, stop);
+                }
+            }
+            catch (OperationCanceledException) when (stop.IsCancellationRequested) { }
+            catch (Exception ex) { Journal(&quot;Playerbots population stopped: &quot; + ex); Interlocked.Increment(ref _failures); }
+        }
+
+        internal PlayerbotPopulationStatus Status(int maximumDetails)
+        {</pre></article><article><h3>Jondo.Unity.Server/Bots/SimulatedPlayers.Playerbots.cs:261</h3><p>annulation_ou_fermeture</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/SimulatedPlayers.Playerbots.cs#L261-L261">Source</a><pre>        private async Task DrainAsync()
+        {
+            try
+            {
+                try { if (_loop != null) await _loop.ConfigureAwait(false); }
+                catch (OperationCanceledException) { }
+                catch (Exception ex) { Journal(&quot;Playerbots population drain: &quot; + ex); }
+
+                // The loop can have added a last actor just as cancellation arrived.
+                foreach (var bot in _actors.Keys) bot.Disconnect();
+                try { await Task.WhenAll(_actors.Values).ConfigureAwait(false); }</pre></article><article><h3>Jondo.Unity.Server/Bots/SimulatedPlayers.cs:147</h3><p>annulation_ou_fermeture</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/SimulatedPlayers.cs#L147-L147">Source</a><pre>        {
+            try
+            {
+                if (port == 0 &amp;&amp; tcp?.Client?.LocalEndPoint is IPEndPoint local) port = local.Port;
+            }
+            catch (ObjectDisposedException) { }
+            try { tcp?.Close(); } catch { }
+            if (port != 0) _ports.TryRemove(port, out _);
+        }
+
+        private static readonly object JournalLock = new();</pre></article><article><h3>Jondo.Unity.Server/Bots/SimulatedPlayers.cs:148</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/SimulatedPlayers.cs#L148-L148">Source</a><pre>            try
+            {
+                if (port == 0 &amp;&amp; tcp?.Client?.LocalEndPoint is IPEndPoint local) port = local.Port;
+            }
+            catch (ObjectDisposedException) { }
+            try { tcp?.Close(); } catch { }
+            if (port != 0) _ports.TryRemove(port, out _);
+        }
+
+        private static readonly object JournalLock = new();
+</pre></article><article><h3>Jondo.Unity.Server/Bots/SimulatedPlayers.cs:167</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/SimulatedPlayers.cs#L167-L167">Source</a><pre>                try
+                {
+                    System.IO.File.AppendAllText(System.IO.Path.Combine(Jondo.Unity.Launcher.Paths.LogsDir, &quot;simulated_players.log&quot;),
+                                                 $&quot;[{DateTime.Now:yyyy-MM-dd HH:mm:ss}] {text}{Environment.NewLine}&quot;);
+                }
+                catch { }
+            }
+        }
+
+        /// &lt;summary&gt;Whether these characters are all bots: what happens among them alone is not logged.&lt;/summary&gt;
+        internal static bool OnlyBots(IEnumerable&lt;long&gt; characters)</pre></article><article><h3>Jondo.Unity.Server/Bots/SimulatedPlayers.cs:226</h3><p>annulation_ou_fermeture</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/SimulatedPlayers.cs#L226-L226">Source</a><pre>        {
+            var stop = _stop;
+            stop?.Cancel();
+            foreach (var bot in _legacyActors.Keys) bot.Disconnect();
+            try { _legacyLoop?.WaitAsync(TimeSpan.FromSeconds(10)).GetAwaiter().GetResult(); }
+            catch (OperationCanceledException) { }
+            catch (TimeoutException) { throw; }
+            catch (Exception ex) { Journal(&quot;Legacy population drain: &quot; + ex); }
+            foreach (var bot in _legacyActors.Keys) bot.Disconnect();
+            try { Task.WhenAll(_legacyActors.Values).WaitAsync(TimeSpan.FromSeconds(10)).GetAwaiter().GetResult(); }
+            catch (TimeoutException) { throw; }</pre></article><article><h3>Jondo.Unity.Server/Database/Migrations/CharacterColorsMigration.cs:118</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Database/Migrations/CharacterColorsMigration.cs#L118-L118">Source</a><pre>            // Only recognize that historical layout; arbitrary field 4 data is not a palette.
+            if (look.Fields.Any(field =&gt; field.FieldNumber == 1 &amp;&amp; field.WireType == 0 &amp;&amp; field.VarIntValue == 1)
+                &amp;&amp; look.Fields.Any(field =&gt; field.FieldNumber == 3 &amp;&amp; field.WireType == 0 &amp;&amp; field.VarIntValue == 3))
+                return ReadPalette(look.Fields, 4) ?? default;
+        }
+        catch (FormatException) { }
+        catch (InvalidProtocolBufferException) { }
+        return default;
+    }
+
+    private static CharacterColors? ReadPalette(IEnumerable&lt;ProtoField&gt; fields, int fieldNumber)</pre></article><article><h3>Jondo.Unity.Server/Database/Migrations/CharacterColorsMigration.cs:119</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Database/Migrations/CharacterColorsMigration.cs#L119-L119">Source</a><pre>            if (look.Fields.Any(field =&gt; field.FieldNumber == 1 &amp;&amp; field.WireType == 0 &amp;&amp; field.VarIntValue == 1)
+                &amp;&amp; look.Fields.Any(field =&gt; field.FieldNumber == 3 &amp;&amp; field.WireType == 0 &amp;&amp; field.VarIntValue == 3))
+                return ReadPalette(look.Fields, 4) ?? default;
+        }
+        catch (FormatException) { }
+        catch (InvalidProtocolBufferException) { }
+        return default;
+    }
+
+    private static CharacterColors? ReadPalette(IEnumerable&lt;ProtoField&gt; fields, int fieldNumber)
+    {</pre></article><article><h3>Jondo.Unity.Server/Diagnostics/ConsoleLogBuffer.cs:118</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Diagnostics/ConsoleLogBuffer.cs#L118-L118">Source</a><pre>                try
+                {
+                    File.AppendAllText(Path.Combine(Paths.LogsDir, &quot;emulator_console.log&quot;),
+                                       $&quot;[{DateTime.Now:HH:mm:ss.fff}] {text}{Environment.NewLine}&quot;);
+                }
+                catch { }
+            }
+        }
+
+        public static void AddLog(string text)
+        {</pre></article><article><h3>Jondo.Unity.Server/Diagnostics/LogFile.cs:87</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Diagnostics/LogFile.cs#L87-L87">Source</a><pre>                    Cuenta(texto.Length + Environment.NewLine.Length);
+                }
+                catch (Exception)
+                {
+                    _seRindio = true;
+                    try { _escritor?.Dispose(); } catch { }
+                    _escritor = null;
+                }
+            }
+        }
+</pre></article><article><h3>Jondo.Unity.Server/Diagnostics/LogFile.cs:110</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Diagnostics/LogFile.cs#L110-L110">Source</a><pre>                    Cuenta(texto.Length);
+                }
+                catch (Exception)
+                {
+                    _seRindio = true;
+                    try { _escritor?.Dispose(); } catch { }
+                    _escritor = null;
+                }
+            }
+        }
+</pre></article><article><h3>Jondo.Unity.Server/Dofus2/Dofus2Bot.cs:70</h3><p>annulation_ou_fermeture</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Bot.cs#L70-L70">Source</a><pre>                    await PlayAsync();
+                }
+                catch (OperationCanceledException) { await WithdrawAsync(); }
+            }
+        }
+        catch (OperationCanceledException) { }
+        // Hung up on: another login of the account, a kick, or the server going down.
+        catch (Exception ex) when (ex is IOException or System.Net.Sockets.SocketException or ObjectDisposedException) { return me is not null; }
+        // The next visit waits until the server has saved this one.
+        finally { if (me is not null) await Task.WhenAny(me.Gone, Task.Delay(TimeSpan.FromSeconds(5), CancellationToken.None)); }
+        return true;</pre></article><article><h3>Jondo.Unity.Server/Dofus2/Dofus2Bot.cs:323</h3><p>annulation_ou_fermeture</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Dofus2/Dofus2Bot.cs#L323-L323">Source</a><pre>        {
+            await _wire.SendAsync(new GameContextQuitMessage());
+            using var limit = new CancellationTokenSource(TimeSpan.FromSeconds(3));
+            while (me.Fight is not null) await _wire.NextAsync(TimeSpan.FromSeconds(1), limit.Token);
+        }
+        catch (Exception ex) when (ex is IOException or OperationCanceledException or ObjectDisposedException) { }
+    }
+}</pre></article><article><h3>Jondo.Unity.Server/Handlers/AlmanaxOfferingHandler.cs:422</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/AlmanaxOfferingHandler.cs#L422-L422">Source</a><pre>                    command.CommandText = $&quot;SELECT Key, Text FROM Translations WHERE Key IN ({string.Join(&quot;,&quot;, chunk)});&quot;;
+                    using var reader = command.ExecuteReader();
+                    while (reader.Read()) texts[reader.GetInt64(0)] = reader.GetString(1);
+                }
+            }
+            catch (SqliteException) { }
+            return texts;
+        }
+
+        /// &lt;summary&gt;Forgets what was read, for a test that swaps the calendar or the templates.&lt;/summary&gt;
+        internal static void Reset()</pre></article><article><h3>Jondo.Unity.Server/Handlers/CommandHandler.Admin.cs:587</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/CommandHandler.Admin.cs#L587-L587">Source</a><pre>                return;
+            }
+            if (!await OutranksAsync(session, player)) return;
+            // The socket is closed as the second connection of an account closes the first one: the
+            // session&#x27;s own way out saves the character.
+            try { player.Stream?.Dispose(); } catch { }
+            await ReplyAsync(session, &quot;kick.done&quot;, name);
+            ActivityJournal.Current.Write(&quot;admin.kicked&quot;, session.AccountId, GameState.CharacterId,
+                new { target = player.CharacterId, name });
+        }
+</pre></article><article><h3>Jondo.Unity.Server/Handlers/CommandHandler.Admin.cs:704</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/CommandHandler.Admin.cs#L704-L704">Source</a><pre>                return;
+            }
+
+            string who = player.State.CharacterName ?? &quot;&quot;;
+            var ban = Sanctions.Add(player.AccountId, who, time, session.AccountId);
+            try { player.Stream?.Dispose(); } catch { }
+            string until = ban.UntilUtc == null ? Text(session, &quot;ban.forever&quot;)
+                : Text(session, &quot;ban.minutes&quot;, (int)Math.Ceiling((ban.UntilUtc.Value - DateTime.UtcNow).TotalMinutes));
+            await ReplyAsync(session, &quot;ban.done&quot;, who, player.AccountId, until);
+            ActivityJournal.Current.Write(&quot;admin.banned&quot;, session.AccountId, GameState.CharacterId,
+                new { account = player.AccountId, name = who, until = ban.UntilUtc });</pre></article><article><h3>Jondo.Unity.Server/Handlers/CommandHandler.Admin.cs:860</h3><p>annulation_ou_fermeture</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/CommandHandler.Admin.cs#L860-L860">Source</a><pre>                    }
+                    await Task.Delay(TimeSpan.FromMinutes(1), countdown.Token);
+                    if (!ReferenceEquals(Interlocked.CompareExchange(ref _shutdownCountdown, null, countdown), countdown)) return;
+                    Program.RequestShutdown($&quot;the staff&#x27;s countdown ({who})&quot;);
+                }
+                catch (OperationCanceledException) { }
+            });
+        }
+
+        // ─── The character ──────────────────────────────────────────────────────
+</pre></article><article><h3>Jondo.Unity.Server/Handlers/KoliseoSurrender.cs:186</h3><p>annulation_ou_fermeture</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/KoliseoSurrender.cs#L186-L188">Source</a><pre>                        if (!_surrenderVotes.TryGetValue(key, out var open) || open != vote) return;
+                        await CloseSurrenderVoteAsync(fight, key, vote, gaveUp: false);
+                        Program.LogDebug($&quot;[Koliseo] The give-up vote of fight #{fight.FightId}, team {key.Team}, runs out.&quot;);
+                    });
+                }
+                catch (OperationCanceledException)
+                {
+                }
+                catch (Exception ex)
+                {
+                    Program.LogDebug($&quot;[Koliseo] The give-up vote&#x27;s clock choked: {ex.Message}&quot;);
+                }
+            });</pre></article><article><h3>Jondo.Unity.Server/Managers/AccountServicesStore.cs:128</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/AccountServicesStore.cs#L128-L128">Source</a><pre>                    var prices = new List&lt;AccountServicePrice&gt;();
+                    if (article.Price(ShopCurrency.JondoCoins) is long jc) prices.Add(new(&quot;JC&quot;, jc));
+                    if (article.Price(ShopCurrency.Ogrines) is long og) prices.Add(new(&quot;OGR&quot;, og));
+                    offers.Add(new(article.Id, kind, article.Name, prices.ToArray()));
+                }
+                catch (ShopException) { }
+            }
+            return new(account, identity?.Nickname ?? legacy, identity?.Tag ?? LegacyTag(account), available,
+                Ogrines(connection, null, account), activeCharacter &gt; 0 ? activeCharacter : null, activeName,
+                activeCharacter &gt; 0 ? Coins(connection, null, activeCharacter) : 0, offers.ToArray(), deleted.ToArray(),
+                CharacterCount(connection, null, account, serverId), limit)</pre></article><article><h3>Jondo.Unity.Server/Managers/AdventureMode.cs:77</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/AdventureMode.cs#L77-L77">Source</a><pre>                            &amp;&amp; doc.RootElement.TryGetProperty(&quot;isEvolutive&quot;, out var flag)
+                            &amp;&amp; (flag.ValueKind == JsonValueKind.True
+                                || (flag.ValueKind == JsonValueKind.Number &amp;&amp; flag.TryGetInt32(out int on) &amp;&amp; on != 0)))
+                            evolutive.Add(reader.GetInt32(0));
+                    }
+                    catch (JsonException) { }
+                }
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($&quot;[AdventureMode] Could not read the subareas: {ex.Message}&quot;);</pre></article><article><h3>Jondo.Unity.Server/Managers/ColorPaletteManager.cs:69</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/ColorPaletteManager.cs#L69-L69">Source</a><pre>                try
+                {
+                    if (JsonSerializer.Deserialize&lt;int[]&gt;(reader.GetString(1)) is { } colors)
+                        palettes[reader.GetInt32(0)] = colors;
+                }
+                catch (JsonException) { }
+            }
+            return palettes;
+        }
+
+        public static int GetSlotsUnlockedDirect(SqliteConnection connection, long characterId)</pre></article><article><h3>Jondo.Unity.Server/Managers/DatabaseBackups.cs:187</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseBackups.cs#L187-L187">Source</a><pre>            to.Open();
+            // Unlike a command, the copy does not wait for a write in progress: it gives up at once.
+            for (long until = Environment.TickCount64 + (long)Patience.TotalMilliseconds; ; Thread.Sleep(20))
+            {
+                try { from.BackupDatabase(to); return; }
+                catch (SqliteException busy) when (IsBusy(busy) &amp;&amp; Environment.TickCount64 &lt; until) { }
+            }
+        }
+
+        private static string UniqueDirectory(string root, string stem)
+        {</pre></article><article><h3>Jondo.Unity.Server/Managers/DatabaseManager.cs:1350</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L1350-L1350">Source</a><pre>                                int lvl = g.TryGetProperty(&quot;level&quot;, out var l) ? l.GetInt32() : 1;
+                                data.Grades.Add(new Managers.MobSpawnManager.MonsterGrade { Level = lvl });
+                            }
+                        }
+                    }
+                    catch { }
+                    monsters[data.Id] = data;
+                }
+            }
+
+            var cmdSubareas = connection.CreateCommand();</pre></article><article><h3>Jondo.Unity.Server/Managers/DatabaseManager.cs:1376</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L1376-L1376">Source</a><pre>                        else if (doc.RootElement.TryGetProperty(&quot;Array&quot;, out var arrProp))
+                        {
+                            foreach (var m in arrProp.EnumerateArray()) list.Add(m.GetInt32());
+                        }
+                    }
+                    catch { }
+                    subareas[id] = list;
+                }
+            }
+
+            var cmdMapSubareas = connection.CreateCommand();</pre></article><article><h3>Jondo.Unity.Server/Managers/DatabaseManager.cs:2570</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L2570-L2570">Source</a><pre>                using var add = connection.CreateCommand();
+                add.CommandText = &quot;ALTER TABLE Characters ADD COLUMN LastIp TEXT;&quot;;
+                add.ExecuteNonQuery();
+                Console.WriteLine(&quot;[SQLite] LastIp column added to Characters.&quot;);
+            }
+            catch (Exception) { }
+        }
+
+        /// &lt;summary&gt;Records when a character last entered the world.&lt;/summary&gt;
+        public static void TouchLastConnection(long characterId, string ip = &quot;&quot;)
+        {</pre></article><article><h3>Jondo.Unity.Server/Managers/DatabaseManager.cs:3425</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L3425-L3425">Source</a><pre>                            if (dict != null)
+                            {
+                                foreach (var kvp in dict) item.Effects[kvp.Key] = kvp.Value;
+                            }
+                        }
+                        catch (Exception) { }
+                    }
+                }
+
+                list.Add(item);
+            }</pre></article><article><h3>Jondo.Unity.Server/Managers/DatabaseManager.cs:3745</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L3745-L3745">Source</a><pre>                    if (id == 0) continue;
+                    salida.Add(FreshEffect(id, reader.GetInt32(1), reader.GetInt32(2), reader.GetInt32(3), reader.GetInt32(4)));
+                }
+                return salida.Count &gt; 0 ? &quot;[&quot; + string.Join(&quot;,&quot;, salida) + &quot;]&quot; : &quot;[]&quot;;
+            }
+            catch { }
+            return &quot;[]&quot;;
+        }
+
+        /// &lt;summary&gt;
+        /// The level needed to wear an item. Zero if it is not known.</pre></article><article><h3>Jondo.Unity.Server/Managers/DatabaseManager.cs:4234</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L4234-L4234">Source</a><pre>            {
+                using var doc = System.Text.Json.JsonDocument.Parse(data);
+                if (doc.RootElement.TryGetProperty(&quot;realWeight&quot;, out var weight))
+                    return weight.TryGetInt32(out int w) ? w : (int)weight.GetDouble();
+            }
+            catch (Exception) { }
+            return 0;
+        }
+
+        public static void SeedInventory(long characterId, List&lt;PlayerItem&gt; items)
+        {</pre></article><article><h3>Jondo.Unity.Server/Managers/DatabaseManager.cs:4449</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L4449-L4449">Source</a><pre>                Path.Combine(@&quot;..\dofus3_data&quot;, filename),
+                filename
+            };
+            foreach (var path in candidates)
+            {
+                try { if (File.Exists(path)) return path; } catch { }
+            }
+            return null;
+        }
+
+        public static void PopulateMonstersFromJSON(SqliteConnection connection)</pre></article><article><h3>Jondo.Unity.Server/Managers/DatabaseManager.cs:4803</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L4803-L4803">Source</a><pre>                    cmd.CommandText = &quot;SELECT Grade FROM SpellLevels WHERE SpellId = $sid ORDER BY Grade;&quot;;
+                    cmd.Parameters.AddWithValue(&quot;$sid&quot;, id);
+                    using var reader = cmd.ExecuteReader();
+                    while (reader.Read()) found.Add(reader.GetInt32(0));
+                }
+                catch { }
+                return found.ToArray();
+            });
+            if (grades.Length == 0 || Array.IndexOf(grades, grade) &gt;= 0) return grade;
+            int below = 0;
+            foreach (int g in grades) if (g &lt; grade &amp;&amp; g &gt; below) below = g;</pre></article><article><h3>Jondo.Unity.Server/Managers/DatabaseManager.cs:4891</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L4891-L4891">Source</a><pre>                    {
+                        stats.StartingSpellLevelId = ssp.GetInt32();
+                    }
+                }
+            }
+            catch { }
+
+            // Parse Spells (can be in the Monsters row or from the grades)
+            try
+            {
+                // Spells are stored as a JSON string, could be &quot;[626, 4195]&quot; or similar</pre></article><article><h3>Jondo.Unity.Server/Managers/DatabaseManager.cs:4911</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L4911-L4911">Source</a><pre>                                stats.SpellIds.Add(s.GetInt32());
+                        }
+                    }
+                }
+            }
+            catch { }
+
+            // Always merge the template attacks, even when Monsters.Spells was populated.
+            // A startingSpellId is a behaviour level, not one of these spell ids.
+            if (MonsterCatalogue.Current.Find(monsterId) is { } template)
+            {</pre></article><article><h3>Jondo.Unity.Server/Managers/DatabaseManager.cs:5209</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L5209-L5209">Source</a><pre>                if (root.TryGetProperty(&quot;maxCastPerTurn&quot;, out var pt)) data.MaxCastPerTurn = pt.GetInt32();
+                if (root.TryGetProperty(&quot;castInLine&quot;, out var line)) data.CastInLine = line.GetInt32() != 0;
+                if (root.TryGetProperty(&quot;castInDiagonal&quot;, out var diagonal)) data.CastInDiagonal = diagonal.GetInt32() != 0;
+                if (root.TryGetProperty(&quot;castTestLos&quot;, out var los)) data.NeedsLineOfSight = los.GetInt32() != 0;
+            }
+            catch { }
+
+            // The damage of the weapon he wears.
+            //
+            // CAREFUL WITH WHERE IT COMES FROM. In the stored instance, a damage effect is
+            // «[96, 0, 9, 13]»: 96 is the effect, 0 is the VALUE -- which for damage goes empty --</pre></article><article><h3>Jondo.Unity.Server/Managers/DatabaseManager.cs:6600</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L6600-L6600">Source</a><pre>                            break;
+                        }
+                    }
+                }
+            }
+            catch { }
+
+            string effectsJson = reader.IsDBNull(4) ? &quot;[]&quot; : reader.GetString(4);
+            try
+            {
+                using var doc = System.Text.Json.JsonDocument.Parse(effectsJson);</pre></article><article><h3>Jondo.Unity.Server/Managers/DatabaseManager.cs:6690</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DatabaseManager.cs#L6690-L6690">Source</a><pre>                            });
+                        }
+                    }
+                }
+            }
+            catch { }
+
+            return data;
+        }
+
+        public static List&lt;int&gt; GetBreedSpellIds(int breedId)</pre></article><article><h3>Jondo.Unity.Server/Managers/DungeonManager.cs:1061</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DungeonManager.cs#L1061-L1061">Source</a><pre>                        [DungeonOverrideContent.Property] = JsonNode.Parse(patches.GetRawText())
+                    };
+                    overrides = DungeonOverrideContent.Overrides(root);
+                }
+            }
+            catch (FileNotFoundException) { }
+            catch (DirectoryNotFoundException) { }
+            catch (IOException ex) { throw OverrideError(ex); }
+            catch (UnauthorizedAccessException ex) { throw OverrideError(ex); }
+            catch (JsonException ex) { throw OverrideError(ex); }
+            catch (InvalidDataException ex) { throw OverrideError(ex); }</pre></article><article><h3>Jondo.Unity.Server/Managers/DungeonManager.cs:1062</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/DungeonManager.cs#L1062-L1062">Source</a><pre>                    };
+                    overrides = DungeonOverrideContent.Overrides(root);
+                }
+            }
+            catch (FileNotFoundException) { }
+            catch (DirectoryNotFoundException) { }
+            catch (IOException ex) { throw OverrideError(ex); }
+            catch (UnauthorizedAccessException ex) { throw OverrideError(ex); }
+            catch (JsonException ex) { throw OverrideError(ex); }
+            catch (InvalidDataException ex) { throw OverrideError(ex); }
+            catch (InvalidOperationException ex) { throw OverrideError(ex); }</pre></article><article><h3>Jondo.Unity.Server/Managers/Equipment.cs:368</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Equipment.cs#L368-L368">Source</a><pre>                                                    n &gt; 2 ? numbers[2] : 0,
+                                                    n &gt; 3 ? numbers[3] : 0,
+                                                    text));
+                }
+            }
+            catch { }
+        }
+
+        /// &lt;summary&gt;
+        /// Reads the inventory out of an ivx as it goes past. Kept for the capture&#x27;s own inventory;
+        /// &lt;see cref=&quot;LoadFrom&quot;/&gt; is what the emulator uses now.</pre></article><article><h3>Jondo.Unity.Server/Managers/Expeditions.cs:393</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Expeditions.cs#L393-L395">Source</a><pre>                {
+                    _hallOf[characterId] = found;
+                    return found;
+                }
+            }
+            catch (SqliteException)
+            {
+            }
+            return 0;
+        }
+
+        /// &lt;summary&gt;
+        /// Where an expedition lets this character out: the hall he set off from. Any other</pre></article><article><h3>Jondo.Unity.Server/Managers/GuildRaidManager.cs:788</h3><p>annulation_ou_fermeture</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildRaidManager.cs#L788-L788">Source</a><pre>            }
+            var goals = MetGoals(raid);
+
+            if (_clocks.TryRemove(raid.Id, out var clock))
+            {
+                try { clock.Cancel(); } catch (ObjectDisposedException) { }
+                clock.Dispose();
+            }
+            _running.TryRemove(raid.Id, out _);
+            GuildRaidLuminarium.Forget(raid);
+            GuildRaidStagings.Forget(raid);</pre></article><article><h3>Jondo.Unity.Server/Managers/GuildRaidManager.cs:847</h3><p>annulation_ou_fermeture</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildRaidManager.cs#L847-L847">Source</a><pre>            var board = GuildRaidBoard.Find(raid.Uuid);
+            if (board == null) return GuildRaidProtocol.RunningResult.FailedRestart;
+
+            if (_clocks.TryRemove(raid.Id, out var clock))
+            {
+                try { clock.Cancel(); } catch (ObjectDisposedException) { }
+                clock.Dispose();
+            }
+            raid.Restart(DateTimeOffset.UtcNow, DurationOf(raid.RaidId));
+            GuildRaidLuminarium.Shuffle(raid);
+            StartClock(raid);</pre></article><article><h3>Jondo.Unity.Server/Managers/GuildRaidManager.cs:993</h3><p>annulation_ou_fermeture</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildRaidManager.cs#L993-L993">Source</a><pre>        /// &lt;summary&gt;For the tests: forgets everything in progress.&lt;/summary&gt;
+        internal static void Forget()
+        {
+            foreach (var clock in _clocks.Values)
+            {
+                try { clock.Cancel(); clock.Dispose(); } catch (ObjectDisposedException) { }
+            }
+            _clocks.Clear();
+            _running.Clear();
+            _cameFrom.Clear();
+        }</pre></article><article><h3>Jondo.Unity.Server/Managers/Interactives.cs:356</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/Interactives.cs#L356-L356">Source</a><pre>                            if (neighbours.ValueKind == JsonValueKind.Array)
+                                _subAreaNeighbours[reader.GetInt32(0)] = neighbours.EnumerateArray()
+                                    .Where(n =&gt; n.TryGetInt32(out _)).Select(n =&gt; n.GetInt32()).ToArray();
+                        }
+                    }
+                    catch { }
+                }
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($&quot;[Interactives] Could not read the subarea levels: {ex.Message}&quot;);</pre></article><article><h3>Jondo.Unity.Server/Managers/MapManager.cs:154</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MapManager.cs#L154-L154">Source</a><pre>                }
+                catch
+                {
+                    // Finish the private read even on failure. Never replace the backup error.
+                    try { loading.GetAwaiter().GetResult(); }
+                    catch { }
+                    throw;
+                }
+                try { _cells = loading.GetAwaiter().GetResult(); }
+                catch (Exception ex)
+                {</pre></article><article><h3>Jondo.Unity.Server/Managers/MapManager.cs:276</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MapManager.cs#L276-L276">Source</a><pre>                                        flags = fElem.GetInt64();
+                                        if (tDoc.RootElement.TryGetProperty(&quot;worldMap&quot;, out var world))
+                                            worldMap = world.GetInt32();
+                                    }
+                                }
+                                catch { }
+                            }
+
+                            var info = new MapInfo
+                            {
+                                MapId = mapId,</pre></article><article><h3>Jondo.Unity.Server/Managers/MobSpawnManager.cs:405</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L405-L405">Source</a><pre>                            foreach(var g in root.EnumerateArray()) {
+                                int lvl = g.TryGetProperty(&quot;level&quot;u8, out var l) ? l.GetInt32() : 1;
+                                data.Grades.Add(new MonsterGrade { Level = lvl });
+                            }
+                        }
+                    } catch {}
+                    monsters[id] = data;
+                }
+            }
+            _monsters = monsters;
+        }</pre></article><article><h3>Jondo.Unity.Server/Managers/MobSpawnManager.cs:606</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MobSpawnManager.cs#L606-L606">Source</a><pre>                                                : mData.Grades[grade].Level
+                                        });
+                                    }
+                                }
+                            }
+                        } catch {}
+
+                        // A group that was only its criminal, or only wanted monsters that did not get to
+                        // stay, is no group.
+                        if (group.Members.Count == 0) continue;
+</pre></article><article><h3>Jondo.Unity.Server/Managers/MonsterFlags.cs:44</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/MonsterFlags.cs#L44-L44">Source</a><pre>            try
+            {
+                RareMonsterPool.ReadSpawnTemplates(connection, flags);
+                _preloaded = flags;
+            }
+            catch (SqliteException) { } // Of can still answer from the world.
+        }
+
+        internal static void UseWorld() =&gt; _preloaded = null;
+
+        /// &lt;summary&gt;Whether the template carries the quest monster bit. A template world.db does not have is not.&lt;/summary&gt;</pre></article><article><h3>Jondo.Unity.Server/Managers/NameBinding.cs:75</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/NameBinding.cs#L75-L75">Source</a><pre>                    if (ultimo &lt;= 0) continue;
+
+                    _domain[name] = cola[..ultimo].Replace(&quot;.&quot;, &quot;&quot;).ToLowerInvariant();
+                }
+            }
+            catch { }
+
+            _real.Sort(StringComparer.OrdinalIgnoreCase);
+            return _real;
+        }
+</pre></article><article><h3>Jondo.Unity.Server/Managers/NameBinding.cs:106</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/NameBinding.cs#L106-L106">Source</a><pre>        public static IReadOnlyCollection&lt;string&gt; Hints(string opcode)
+        {
+            if (_hints == null)
+            {
+                _hints = new Dictionary&lt;string, HashSet&lt;string&gt;&gt;(StringComparer.Ordinal);
+                try { LoadHints(); } catch { }
+            }
+
+            return _hints.TryGetValue(opcode, out var hints) ? hints : Array.Empty&lt;string&gt;();
+        }
+</pre></article><article><h3>Jondo.Unity.Server/Managers/NameBinding.cs:174</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/NameBinding.cs#L174-L174">Source</a><pre>                    var parts = line.Split(&#x27;\t&#x27;);
+                    if (parts.Length &gt;= 2 &amp;&amp; parts[0].Trim().Length == 3)
+                        _bound[parts[0].Trim()] = parts[1].Trim();
+                }
+            }
+            catch { }
+
+            return _bound;
+        }
+
+        /// &lt;summary&gt;This opcode&#x27;s name if someone has bound it, or an empty string.&lt;/summary&gt;</pre></article><article><h3>Jondo.Unity.Server/Managers/NameBinding.cs:208</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/NameBinding.cs#L208-L208">Source</a><pre>                        var parts = line.Split(&#x27;\t&#x27;);
+                        if (parts.Length &gt;= 4 &amp;&amp; parts[0].Trim().Length == 3 &amp;&amp; parts[3].Trim().Length &gt; 0)
+                            _meaning[parts[0].Trim()] = parts[3].Trim();
+                    }
+                }
+                catch { }
+            }
+
+            return _meaning.TryGetValue(opcode, out string? what) ? what : &quot;&quot;;
+        }
+</pre></article><article><h3>Jondo.Unity.Server/Managers/NpcShops.cs:262</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/NpcShops.cs#L262-L262">Source</a><pre>                        if (byRid.TryGetValue(rid.GetInt64(), out var piece)) pieces.Add(piece);
+                    }
+
+                    if (pieces.Count &gt; 0) _effects[gid] = pieces;
+                }
+                catch { }
+            }
+        }
+
+        /// &lt;summary&gt;
+        /// The hand-written sellers, on top of the measured ones.</pre></article><article><h3>Jondo.Unity.Server/Managers/OsavoraSeasons.cs:70</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/OsavoraSeasons.cs#L70-L70">Source</a><pre>        private static TimeZoneInfo FindParis()
+        {
+            foreach (string id in new[] { &quot;Europe/Paris&quot;, &quot;Romance Standard Time&quot; })
+            {
+                try { return TimeZoneInfo.FindSystemTimeZoneById(id); }
+                catch (TimeZoneNotFoundException) { }
+                catch (InvalidTimeZoneException) { }
+            }
+            return TimeZoneInfo.Utc;
+        }
+</pre></article><article><h3>Jondo.Unity.Server/Managers/OsavoraSeasons.cs:71</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/OsavoraSeasons.cs#L71-L71">Source</a><pre>        {
+            foreach (string id in new[] { &quot;Europe/Paris&quot;, &quot;Romance Standard Time&quot; })
+            {
+                try { return TimeZoneInfo.FindSystemTimeZoneById(id); }
+                catch (TimeZoneNotFoundException) { }
+                catch (InvalidTimeZoneException) { }
+            }
+            return TimeZoneInfo.Utc;
+        }
+
+        /// &lt;summary&gt;A moment on Paris&#x27;s clock, the one Ankama&#x27;s servers keep.&lt;/summary&gt;</pre></article><article><h3>Jondo.Unity.Server/Managers/RareMonsterPool.cs:175</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/RareMonsterPool.cs#L175-L175">Source</a><pre>                    var row = doc.RootElement;
+                    int archmonster = row[0].ValueKind == JsonValueKind.Number &amp;&amp; row[0].TryGetInt32(out int rare) ? rare : 0;
+                    bool wanted = row[1].ValueKind == JsonValueKind.Number &amp;&amp; row[1].TryGetInt32(out int bounty) &amp;&amp; bounty != 0;
+                    templates[id] = new SpawnTemplate(archmonster, wanted, ZoneIds(row[2]));
+                }
+                catch (JsonException) { } // SQLite accepts deeper nesting than JsonDocument.
+            }
+            return templates;
+        }
+
+        /// &lt;summary&gt;Full independent documents for callers that need the entire template.&lt;/summary&gt;</pre></article><article><h3>Jondo.Unity.Server/Managers/RareMonsterPool.cs:196</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/RareMonsterPool.cs#L196-L196">Source</a><pre>                {
+                    // SQLite already has UTF-8 bytes. Parse those without a UTF-16 string per row.
+                    using var doc = JsonDocument.Parse(reader.GetFieldValue&lt;byte[]&gt;(1));
+                    templates[reader.GetInt32(0)] = doc.RootElement.Clone();
+                }
+                catch (JsonException) { } // A malformed row does not discard the other templates.
+            }
+            return templates;
+        }
+
+        /// &lt;summary&gt;</pre></article><article><h3>Jondo.Unity.Server/Managers/TreasureQuests.cs:118</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/TreasureQuests.cs#L118-L118">Source</a><pre>        private static TimeZoneInfo FindParis()
+        {
+            foreach (string id in new[] { &quot;Europe/Paris&quot;, &quot;Romance Standard Time&quot; })
+            {
+                try { return TimeZoneInfo.FindSystemTimeZoneById(id); }
+                catch (TimeZoneNotFoundException) { }
+                catch (InvalidTimeZoneException) { }
+            }
+            return TimeZoneInfo.Utc;
+        }
+</pre></article><article><h3>Jondo.Unity.Server/Managers/TreasureQuests.cs:119</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/TreasureQuests.cs#L119-L119">Source</a><pre>        {
+            foreach (string id in new[] { &quot;Europe/Paris&quot;, &quot;Romance Standard Time&quot; })
+            {
+                try { return TimeZoneInfo.FindSystemTimeZoneById(id); }
+                catch (TimeZoneNotFoundException) { }
+                catch (InvalidTimeZoneException) { }
+            }
+            return TimeZoneInfo.Utc;
+        }
+
+        /// &lt;summary&gt;The hunting day a moment falls on: the Paris date, the day starting at 7:00.&lt;/summary&gt;</pre></article><article><h3>Jondo.Unity.Server/Managers/VictoryRespawnGates.cs:198</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/VictoryRespawnGates.cs#L198-L198">Source</a><pre>        {
+            // Access fails closed even when the authored group was removed or a
+            // broadcast failed; an expired encounter must not leave a free door.
+            bool closed = entry.Window.Close(token);
+            Console.WriteLine($&quot;[VictoryGates] Restore {entry.Rule.Id}: {ex.Message}&quot;);
+            try { if (closed &amp;&amp; Current(entry)) await ShowAsync(entry.Rule, false); } catch { }
+        }
+    }
+
+    private static async Task ShowAsync(Rule rule, bool open)
+    {</pre></article><article><h3>Jondo.Unity.Server/Mods/ServerModLoader.cs:183</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Mods/ServerModLoader.cs#L183-L183">Source</a><pre>                foreach (var host in _started.Where(host =&gt; ids.Contains(host.Id, Ids)).ToArray())
+                {
+                    try { host.Mod.StartGameplay(); }
+                    catch (Exception ex)
+                    {
+                        try { HandleFailure(host.Id, ex); } catch (ModStartupException) { }
+                        host.Stop();
+                        _started.Remove(host);
+                    }
+                }
+            var back = ids.Where(Running).ToArray();</pre></article><article><h3>Jondo.Unity.Server/Mods/ServerModLoader.cs:599</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Mods/ServerModLoader.cs#L599-L599">Source</a><pre>        try
+        {
+            if ((File.GetAttributes(path) &amp; FileAttributes.ReparsePoint) != 0)
+                throw new InvalidDataException($&quot;Links are not supported in server mod packages: &#x27;{path}&#x27;.&quot;);
+        }
+        catch (FileNotFoundException) { }
+        catch (DirectoryNotFoundException) { }
+    }
+
+    private static ModStartupException StartupError(string id, Exception error)
+    {</pre></article><article><h3>Jondo.Unity.Server/Mods/ServerModLoader.cs:600</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Mods/ServerModLoader.cs#L600-L600">Source</a><pre>        {
+            if ((File.GetAttributes(path) &amp; FileAttributes.ReparsePoint) != 0)
+                throw new InvalidDataException($&quot;Links are not supported in server mod packages: &#x27;{path}&#x27;.&quot;);
+        }
+        catch (FileNotFoundException) { }
+        catch (DirectoryNotFoundException) { }
+    }
+
+    private static ModStartupException StartupError(string id, Exception error)
+    {
+        if (error is TargetInvocationException { InnerException: { } cause })</pre></article><article><h3>Jondo.Unity.Server/Network/AlterationMessages.cs:92</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/AlterationMessages.cs#L92-L92">Source</a><pre>    private static TimeZoneInfo FindParis()
+    {
+        foreach (string id in new[] { &quot;Europe/Paris&quot;, &quot;Romance Standard Time&quot; })
+        {
+            try { return TimeZoneInfo.FindSystemTimeZoneById(id); }
+            catch (TimeZoneNotFoundException) { }
+            catch (InvalidTimeZoneException) { }
+        }
+        return TimeZoneInfo.Local;
+    }
+}</pre></article><article><h3>Jondo.Unity.Server/Network/AlterationMessages.cs:93</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/AlterationMessages.cs#L93-L93">Source</a><pre>    {
+        foreach (string id in new[] { &quot;Europe/Paris&quot;, &quot;Romance Standard Time&quot; })
+        {
+            try { return TimeZoneInfo.FindSystemTimeZoneById(id); }
+            catch (TimeZoneNotFoundException) { }
+            catch (InvalidTimeZoneException) { }
+        }
+        return TimeZoneInfo.Local;
+    }
+}</pre></article><article><h3>Jondo.Unity.Server/Network/ChatServer.cs:310</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/ChatServer.cs#L310-L312">Source</a><pre>            {
+                using var json = JsonDocument.Parse(payload);
+                if (json.RootElement.TryGetProperty(&quot;token&quot;, out var value) &amp;&amp; value.ValueKind == JsonValueKind.String)
+                    token = value.GetString() ?? &quot;&quot;;
+            }
+            catch (JsonException)
+            {
+            }
+
+            long account = ClientLaunchRegistry.ResolveToken(token);
+            if (account &lt;= 0)
+            {
+                await connection.SendAsync(Application, Encoding.UTF8.GetBytes(&quot;{\&quot;success\&quot;:false,\&quot;errCode\&quot;:1}&quot;));</pre></article><article><h3>Jondo.Unity.Server/Network/ConnectionProtocol.cs:407</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/ConnectionProtocol.cs#L407-L407">Source</a><pre>                    {
+                        if (g.FieldNumber == 2 &amp;&amp; g.WireType == 0) return g.VarIntValue;
+                    }
+                }
+            }
+            catch { }
+            return -1;
+        }
+
+        // ─── Helpers ────────────────────────────────────────────────────────────
+</pre></article><article><h3>Jondo.Unity.Server/Network/ControlApiWorld.cs:137</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/ControlApiWorld.cs#L137-L137">Source</a><pre>                    int monster = one.TryGetProperty(&quot;monstruo&quot;, out var m) &amp;&amp; m.TryGetInt32(out int mv) ? mv : 0;
+                    int grade = one.TryGetProperty(&quot;grado&quot;, out var g) &amp;&amp; g.TryGetInt32(out int gv) ? gv : 1;
+                    if (monster &gt; 0) members.Add((monster, Math.Clamp(grade, 1, 6)));
+                }
+            }
+            catch (JsonException) { }
+            return members;
+        }
+
+        /// &lt;summary&gt;
+        /// POST /api/carcel: sends a connected character to jail for ten minutes, and the caller to</pre></article><article><h3>Jondo.Unity.Server/Network/GameNodeProxy.cs:468</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/GameNodeProxy.cs#L468-L468">Source</a><pre>            // Missing aliases, malformed frames and absent UIDs still reach diagnostics.
+            bool rawAllowed = UsesLegacyRouting;
+            if (!rawAllowed &amp;&amp; RawMessages.Available &amp;&amp; (frame != null || decodeFailure == &quot;missing_mapping&quot;))
+            {
+                try { rawAllowed = RawMessages.Request(payload) != null; }
+                catch (Exception ex) when (ex is InvalidProtocolBufferException or InvalidDataException or ArgumentException) { }
+            }
+            if (!rawAllowed)
+            {
+                var rejection = RequestDiagnostics.Describe(session, payload, frame, decodeFailure ?? &quot;missing_handler&quot;);
+                try</pre></article><article><h3>Jondo.Unity.Server/Network/HaapiServer.cs:106</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/HaapiServer.cs#L106-L106">Source</a><pre>        /// exception, thirteen thousand of which buried the log in one afternoon.
+        /// &lt;/summary&gt;
+        private static async Task AtenderSinRuidoAsync(HttpListenerContext ctx, ClientModCatalog clientMods, ServerModControlRoutes? modRoutes)
+        {
+            try { await AtenderConTechoAsync(ctx, clientMods, modRoutes); }
+            catch (HttpListenerException) { try { ctx.Response.Abort(); } catch { } }
+            catch (ObjectDisposedException) { }
+            catch (Exception ex) { Console.WriteLine($&quot;[HAAPI Error] {ex.GetType().Name}: {ex.Message}&quot;); }
+        }
+
+        private static async Task AtenderConTechoAsync(HttpListenerContext ctx, ClientModCatalog clientMods, ServerModControlRoutes? modRoutes)</pre></article><article><h3>Jondo.Unity.Server/Network/HaapiServer.cs:107</h3><p>annulation_ou_fermeture</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/HaapiServer.cs#L107-L107">Source</a><pre>        /// &lt;/summary&gt;
+        private static async Task AtenderSinRuidoAsync(HttpListenerContext ctx, ClientModCatalog clientMods, ServerModControlRoutes? modRoutes)
+        {
+            try { await AtenderConTechoAsync(ctx, clientMods, modRoutes); }
+            catch (HttpListenerException) { try { ctx.Response.Abort(); } catch { } }
+            catch (ObjectDisposedException) { }
+            catch (Exception ex) { Console.WriteLine($&quot;[HAAPI Error] {ex.GetType().Name}: {ex.Message}&quot;); }
+        }
+
+        private static async Task AtenderConTechoAsync(HttpListenerContext ctx, ClientModCatalog clientMods, ServerModControlRoutes? modRoutes)
+        {</pre></article><article><h3>Jondo.Unity.Server/Network/HaapiServer.cs:669</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/HaapiServer.cs#L669-L669">Source</a><pre>                            authenticatedToken = candidate;
+                            return accountId;
+                        }
+                    }
+                }
+                catch { }
+            }
+            return 0;
+        }
+    }
+}</pre></article><article><h3>Jondo.Unity.Server/Network/ProtoMessage.cs:221</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/ProtoMessage.cs#L221-L221">Source</a><pre>                        if (sub.Write(sb, budget)) sb.Append(&quot;… &quot;);
+                        sb.Append(&#x27;}&#x27;);
+                        return;
+                    }
+                }
+                catch { }
+            }
+
+            string text = System.Text.Encoding.UTF8.GetString(field.BytesValue);
+            if (text.Length &gt; 0 &amp;&amp; text.All(c =&gt; !char.IsControl(c)))
+            {</pre></article><article><h3>Jondo.Unity.Server/Network/ProtoMessage.cs:274</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/ProtoMessage.cs#L274-L274">Source</a><pre>                                sb.AppendLine($&quot;SubMessage ({field.BytesValue.Length} B) [{sub.Fields.Count} fields]:&quot;);
+                                sub.DumpFieldsRecursive(sb, indent + &quot;    &quot;, ref lineCount, maxLines);
+                                parsedSub = true;
+                            }
+                        }
+                        catch { }
+                    }
+
+                    if (!parsedSub)
+                    {
+                        string text = System.Text.Encoding.UTF8.GetString(field.BytesValue);</pre></article><article><h3>Jondo.Unity.Server/Network/ServerTimeMessages.cs:29</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/ServerTimeMessages.cs#L29-L29">Source</a><pre>    private static TimeZoneInfo FindParis()
+    {
+        foreach (string id in new[] { &quot;Europe/Paris&quot;, &quot;Romance Standard Time&quot; })
+        {
+            try { return TimeZoneInfo.FindSystemTimeZoneById(id); }
+            catch (TimeZoneNotFoundException) { }
+            catch (InvalidTimeZoneException) { }
+        }
+        return TimeZoneInfo.Local;
+    }
+}</pre></article><article><h3>Jondo.Unity.Server/Network/ServerTimeMessages.cs:30</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/ServerTimeMessages.cs#L30-L30">Source</a><pre>    {
+        foreach (string id in new[] { &quot;Europe/Paris&quot;, &quot;Romance Standard Time&quot; })
+        {
+            try { return TimeZoneInfo.FindSystemTimeZoneById(id); }
+            catch (TimeZoneNotFoundException) { }
+            catch (InvalidTimeZoneException) { }
+        }
+        return TimeZoneInfo.Local;
+    }
+}</pre></article><article><h3>Jondo.Unity.Server/Network/SessionRegistry.cs:141</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/SessionRegistry.cs#L141-L141">Source</a><pre>        {
+            if (session.AccountId &lt;= 0) return 0;
+            var others = _sessions.Values.Where(s =&gt; s.Id != session.Id &amp;&amp; s.AccountId == session.AccountId).ToList();
+            foreach (var other in others)
+            {
+                try { other.Stream?.Dispose(); } catch { }
+            }
+
+            var until = DateTime.UtcNow + wait;
+            while (others.Any(o =&gt; _sessions.ContainsKey(o.Id)) &amp;&amp; DateTime.UtcNow &lt; until)
+                await Task.Delay(50);</pre></article><article><h3>Jondo.Unity.Server/Network/SessionTeardown.cs:35</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/SessionTeardown.cs#L35-L35">Source</a><pre>                {
+                    try
+                    {
+                        await MapPresenceService.Live.RemoveAsync(session.Map, session.CharacterId, session.Id);
+                    }
+                    catch { }
+
+                    // And out of the party, if he was in one: the ones who stay have to be told,
+                    // because otherwise they see a member who no longer exists.
+                    try
+                    {</pre></article><article><h3>Jondo.Unity.Server/Network/SessionTeardown.cs:44</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/SessionTeardown.cs#L44-L44">Source</a><pre>                    try
+                    {
+                        using (SessionContext.Push(session))
+                            await PartyHandler.DisconnectedAsync(session.CharacterId);
+                    }
+                    catch { }
+
+                    // And his alliance sees him disconnected.
+                    try
+                    {
+                        await AllianceHandler.DisconnectedAsync(session.CharacterId);</pre></article><article><h3>Jondo.Unity.Server/Network/SessionTeardown.cs:51</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/SessionTeardown.cs#L51-L51">Source</a><pre>                    // And his alliance sees him disconnected.
+                    try
+                    {
+                        await AllianceHandler.DisconnectedAsync(session.CharacterId);
+                    }
+                    catch { }
+
+                    session.LeaveWorld();
+                }
+            }
+</pre></article><article><h3>Jondo.Unity.Server/Network/SessionTeardown.cs:58</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/SessionTeardown.cs#L58-L58">Source</a><pre>                    session.LeaveWorld();
+                }
+            }
+
+            // A tax collector&#x27;s items left in the recycling window go to the bag.
+            try { RecycleHandler.Abandon(session); } catch { }
+            ConquestHandler.Forget(session.State.CharacterId);
+
+            // A commission half done ends for the one left behind too, and so do a trade and a
+            // workshop.
+            try { await CommissionHandler.AbandonAsync(session); } catch { }</pre></article><article><h3>Jondo.Unity.Server/Network/SessionTeardown.cs:63</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/SessionTeardown.cs#L63-L63">Source</a><pre>            try { RecycleHandler.Abandon(session); } catch { }
+            ConquestHandler.Forget(session.State.CharacterId);
+
+            // A commission half done ends for the one left behind too, and so do a trade and a
+            // workshop.
+            try { await CommissionHandler.AbandonAsync(session); } catch { }
+            try { await TradeHandler.AbandonAsync(session); } catch { }
+            try { await ArtisanHandler.LeftAsync(session); } catch { }
+
+            // His companions go with him, each saved; the group waits a while for whoever of it comes
+            // back -- changing character is how another of it is taken in hand.</pre></article><article><h3>Jondo.Unity.Server/Network/SessionTeardown.cs:64</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/SessionTeardown.cs#L64-L64">Source</a><pre>            ConquestHandler.Forget(session.State.CharacterId);
+
+            // A commission half done ends for the one left behind too, and so do a trade and a
+            // workshop.
+            try { await CommissionHandler.AbandonAsync(session); } catch { }
+            try { await TradeHandler.AbandonAsync(session); } catch { }
+            try { await ArtisanHandler.LeftAsync(session); } catch { }
+
+            // His companions go with him, each saved; the group waits a while for whoever of it comes
+            // back -- changing character is how another of it is taken in hand.
+            if (session.State.CharacterId &gt; 0) Managers.CompanionSessions.OnSessionLeaving(session);</pre></article><article><h3>Jondo.Unity.Server/Network/SessionTeardown.cs:65</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Network/SessionTeardown.cs#L65-L65">Source</a><pre>
+            // A commission half done ends for the one left behind too, and so do a trade and a
+            // workshop.
+            try { await CommissionHandler.AbandonAsync(session); } catch { }
+            try { await TradeHandler.AbandonAsync(session); } catch { }
+            try { await ArtisanHandler.LeftAsync(session); } catch { }
+
+            // His companions go with him, each saved; the group waits a while for whoever of it comes
+            // back -- changing character is how another of it is taken in hand.
+            if (session.State.CharacterId &gt; 0) Managers.CompanionSessions.OnSessionLeaving(session);
+</pre></article><article><h3>Jondo.Unity.Server/Program.cs:127</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Program.cs#L127-L127">Source</a><pre>        internal static string StartupFailure(Exception error)
+            =&gt; $&quot;[!] Fatal error while starting Jondo Server:{Environment.NewLine}{error}&quot;;
+
+        private static async Task StartServicesAndWaitAsync()
+        {
+            try { Console.Clear(); } catch { }
+            Console.ForegroundColor = ConsoleColor.Cyan;
+            Console.WriteLine(&quot;======================================================================&quot;);
+            Console.WriteLine(&quot;                         JONDO — SERVER                              &quot;);
+            Console.WriteLine(&quot;======================================================================&quot;);
+            Console.ResetColor();</pre></article><article><h3>Jondo.Unity.Server/Program.cs:343</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Program.cs#L343-L343">Source</a><pre>            // A client that starts and never gets to connect to 5555 —or a launcher that closes
+            // right in the middle— left the account marked as busy FOREVER, and the registry
+            // rejected it on every later attempt. CreatedAtUtc had been set from the start
+            // without anyone reading it; now it is what releases them.
+            await using var launchCleanup = new System.Threading.Timer(
+                _ =&gt; { try { Network.ClientLaunchRegistry.SoltarLosCaducados(TimeSpan.FromMinutes(5)); } catch { } },
+                null, TimeSpan.FromMinutes(1), TimeSpan.FromMinutes(1));
+
+            // The Koliseo&#x27;s queues, looked at again every few seconds: the rating window widens
+            // with the wait, so a match that was not possible at enrolment may be now.
+            await using var matchmaking = new System.Threading.Timer(</pre></article><article><h3>Jondo.Unity.Server/Program.cs:462</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Program.cs#L462-L462">Source</a><pre>            try
+            {
+                using var process = System.Diagnostics.Process.GetProcessById(previous);
+                process.WaitForExit(30_000);
+            }
+            catch (ArgumentException) { }       // already gone
+            catch (InvalidOperationException) { }
+        }
+
+        /// &lt;summary&gt;
+        /// Requests a graceful shutdown of the emulator. The server window calls it when closing.</pre></article><article><h3>Jondo.Unity.Server/Program.cs:463</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Program.cs#L463-L463">Source</a><pre>            {
+                using var process = System.Diagnostics.Process.GetProcessById(previous);
+                process.WaitForExit(30_000);
+            }
+            catch (ArgumentException) { }       // already gone
+            catch (InvalidOperationException) { }
+        }
+
+        /// &lt;summary&gt;
+        /// Requests a graceful shutdown of the emulator. The server window calls it when closing.
+        /// It is idempotent: it does not matter how many times it is called.</pre></article><article><h3>Jondo.Unity.Server/Program.cs:483</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Program.cs#L483-L483">Source</a><pre>
+        private static void StopServices()
+        {
+            if (Interlocked.Exchange(ref _servicesStopped, 1) != 0) return;
+            Console.WriteLine(&quot;[+] Stopping services...&quot;);
+            try { Managers.PlayTime.WriteAll(); } catch { }
+            try { Bots.SimulatedPlayers.Stop(); } catch { }
+            try { Dofus2.Dofus2Bots.Stop(); } catch { }
+            try { Wakfu.WakfuFrontend.Stop(); } catch { }
+            try { HaapiServer.Stop(); } catch { }
+            try { ZaapServer.Stop(); } catch { }</pre></article><article><h3>Jondo.Unity.Server/Program.cs:484</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Program.cs#L484-L484">Source</a><pre>        private static void StopServices()
+        {
+            if (Interlocked.Exchange(ref _servicesStopped, 1) != 0) return;
+            Console.WriteLine(&quot;[+] Stopping services...&quot;);
+            try { Managers.PlayTime.WriteAll(); } catch { }
+            try { Bots.SimulatedPlayers.Stop(); } catch { }
+            try { Dofus2.Dofus2Bots.Stop(); } catch { }
+            try { Wakfu.WakfuFrontend.Stop(); } catch { }
+            try { HaapiServer.Stop(); } catch { }
+            try { ZaapServer.Stop(); } catch { }
+            try { GameServerProxy.Stop(); } catch { }</pre></article><article><h3>Jondo.Unity.Server/Program.cs:485</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Program.cs#L485-L485">Source</a><pre>        {
+            if (Interlocked.Exchange(ref _servicesStopped, 1) != 0) return;
+            Console.WriteLine(&quot;[+] Stopping services...&quot;);
+            try { Managers.PlayTime.WriteAll(); } catch { }
+            try { Bots.SimulatedPlayers.Stop(); } catch { }
+            try { Dofus2.Dofus2Bots.Stop(); } catch { }
+            try { Wakfu.WakfuFrontend.Stop(); } catch { }
+            try { HaapiServer.Stop(); } catch { }
+            try { ZaapServer.Stop(); } catch { }
+            try { GameServerProxy.Stop(); } catch { }
+            try { GameNodeProxy.Stop(); } catch { }</pre></article><article><h3>Jondo.Unity.Server/Program.cs:486</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Program.cs#L486-L486">Source</a><pre>            if (Interlocked.Exchange(ref _servicesStopped, 1) != 0) return;
+            Console.WriteLine(&quot;[+] Stopping services...&quot;);
+            try { Managers.PlayTime.WriteAll(); } catch { }
+            try { Bots.SimulatedPlayers.Stop(); } catch { }
+            try { Dofus2.Dofus2Bots.Stop(); } catch { }
+            try { Wakfu.WakfuFrontend.Stop(); } catch { }
+            try { HaapiServer.Stop(); } catch { }
+            try { ZaapServer.Stop(); } catch { }
+            try { GameServerProxy.Stop(); } catch { }
+            try { GameNodeProxy.Stop(); } catch { }
+            try { ChatServer.Stop(); } catch { }</pre></article><article><h3>Jondo.Unity.Server/Program.cs:487</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Program.cs#L487-L487">Source</a><pre>            Console.WriteLine(&quot;[+] Stopping services...&quot;);
+            try { Managers.PlayTime.WriteAll(); } catch { }
+            try { Bots.SimulatedPlayers.Stop(); } catch { }
+            try { Dofus2.Dofus2Bots.Stop(); } catch { }
+            try { Wakfu.WakfuFrontend.Stop(); } catch { }
+            try { HaapiServer.Stop(); } catch { }
+            try { ZaapServer.Stop(); } catch { }
+            try { GameServerProxy.Stop(); } catch { }
+            try { GameNodeProxy.Stop(); } catch { }
+            try { ChatServer.Stop(); } catch { }
+            Console.WriteLine(&quot;[+] Services stopped.&quot;);</pre></article><article><h3>Jondo.Unity.Server/Program.cs:488</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Program.cs#L488-L488">Source</a><pre>            try { Managers.PlayTime.WriteAll(); } catch { }
+            try { Bots.SimulatedPlayers.Stop(); } catch { }
+            try { Dofus2.Dofus2Bots.Stop(); } catch { }
+            try { Wakfu.WakfuFrontend.Stop(); } catch { }
+            try { HaapiServer.Stop(); } catch { }
+            try { ZaapServer.Stop(); } catch { }
+            try { GameServerProxy.Stop(); } catch { }
+            try { GameNodeProxy.Stop(); } catch { }
+            try { ChatServer.Stop(); } catch { }
+            Console.WriteLine(&quot;[+] Services stopped.&quot;);
+        }</pre></article><article><h3>Jondo.Unity.Server/Program.cs:489</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Program.cs#L489-L489">Source</a><pre>            try { Bots.SimulatedPlayers.Stop(); } catch { }
+            try { Dofus2.Dofus2Bots.Stop(); } catch { }
+            try { Wakfu.WakfuFrontend.Stop(); } catch { }
+            try { HaapiServer.Stop(); } catch { }
+            try { ZaapServer.Stop(); } catch { }
+            try { GameServerProxy.Stop(); } catch { }
+            try { GameNodeProxy.Stop(); } catch { }
+            try { ChatServer.Stop(); } catch { }
+            Console.WriteLine(&quot;[+] Services stopped.&quot;);
+        }
+</pre></article><article><h3>Jondo.Unity.Server/Program.cs:490</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Program.cs#L490-L490">Source</a><pre>            try { Dofus2.Dofus2Bots.Stop(); } catch { }
+            try { Wakfu.WakfuFrontend.Stop(); } catch { }
+            try { HaapiServer.Stop(); } catch { }
+            try { ZaapServer.Stop(); } catch { }
+            try { GameServerProxy.Stop(); } catch { }
+            try { GameNodeProxy.Stop(); } catch { }
+            try { ChatServer.Stop(); } catch { }
+            Console.WriteLine(&quot;[+] Services stopped.&quot;);
+        }
+
+        /// &lt;summary&gt;</pre></article><article><h3>Jondo.Unity.Server/Program.cs:491</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Program.cs#L491-L491">Source</a><pre>            try { Wakfu.WakfuFrontend.Stop(); } catch { }
+            try { HaapiServer.Stop(); } catch { }
+            try { ZaapServer.Stop(); } catch { }
+            try { GameServerProxy.Stop(); } catch { }
+            try { GameNodeProxy.Stop(); } catch { }
+            try { ChatServer.Stop(); } catch { }
+            Console.WriteLine(&quot;[+] Services stopped.&quot;);
+        }
+
+        /// &lt;summary&gt;
+        /// A line in the debug log.</pre></article><article><h3>Jondo.Unity.Server/Protocol/NetworkMessage.cs:81</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Protocol/NetworkMessage.cs#L81-L81">Source</a><pre>                if (typeUrl != null)
+                {
+                    LogTrafficEnriched(&quot;Client -&gt; Server&quot;, typeUrl, payload);
+                }
+            }
+            catch { }
+            
+            return payload;
+        }
+
+        /// &lt;summary&gt;</pre></article><article><h3>Jondo.Unity.Server/Protocol/NetworkMessage.cs:119</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Protocol/NetworkMessage.cs#L119-L119">Source</a><pre>                if (typeUrl != null)
+                {
+                    LogTrafficEnriched(&quot;Server -&gt; Client&quot;, typeUrl, payload);
+                }
+            }
+            catch { }
+            
+            byte[] frame = new byte[lenBytes.Length + payload.Length];
+            Buffer.BlockCopy(lenBytes, 0, frame, 0, lenBytes.Length);
+            Buffer.BlockCopy(payload, 0, frame, lenBytes.Length, payload.Length);
+            await WriteSerializedAsync(stream, frame, WriteTimeout,</pre></article><article><h3>Jondo.Unity.Server/Protocol/NetworkMessage.cs:202</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Protocol/NetworkMessage.cs#L202-L202">Source</a><pre>                catch (OperationCanceledException) when (limit.IsCancellationRequested)
+                {
+                    DeadStreams.AddOrUpdate(stream, new object());
+                    Jondo.Unity.Server.Program.LogDebug(
+                        $&quot;[Net] A client has not read for {timeout.TotalSeconds:0} s; its socket is closed.&quot;);
+                    try { stream.Dispose(); } catch { }
+                    return;
+                }
+                catch (Exception ex) when (ex is IOException or ObjectDisposedException
+                                           or System.Net.Sockets.SocketException
+                                           or InvalidOperationException)</pre></article><article><h3>Jondo.Unity.Server/Protocol/NetworkMessage.cs:216</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Protocol/NetworkMessage.cs#L216-L216">Source</a><pre>                        $&quot;[Net] Socket closed; whatever is written to it from now on is dropped: {ex.Message}&quot;);
+                    return;
+                }
+                // A delivery record follows its successful write, under the same socket gate.
+                // Diagnostic failures cannot change delivered bytes or stop later writes.
+                try { recordTraffic?.Invoke(); } catch { }
+                Interlocked.Increment(ref _paquetesFuera);
+                Interlocked.Add(ref _bytesFuera, frame.Length);
+            }
+            finally
+            {</pre></article><article><h3>Jondo.Unity.Server/Protocol/NetworkMessage.cs:291</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Protocol/NetworkMessage.cs#L291-L291">Source</a><pre>            // with the envelope&#x27;s, an empty message seemed to weigh thirty-six bytes.
+            if (!mapped)
+            {
+                byte[] dentro = Jondo.Unity.Server.Network.ConnectionProtocol.ReadPayload(shown, opcode) ?? shown;
+                try { fields = Jondo.Unity.Server.Network.ProtoMessage.Parse(dentro).Compact(); }
+                catch { }
+            }
+
+            string where = direction.StartsWith(&quot;Client&quot;, StringComparison.Ordinal)
+                ? &quot;client&gt;server&quot; : &quot;server&gt;client&quot;;
+</pre></article><article><h3>Jondo.Unity.Server/ServerRestart.cs:65</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/ServerRestart.cs#L65-L65">Source</a><pre>            foreach (var session in SessionRegistry.All())
+            {
+                if (!session.HasCharacter) continue;
+                string text = CommandTexts.Get(session.State.Language, &quot;server.restart&quot;, seconds);
+                try { await session.SendAsync(InfoMessages.Notice(text)); }
+                catch (Exception) { }
+            }
+            Console.WriteLine($&quot;[Settings] The server restarts in {seconds} s to apply its new settings.&quot;);
+        }
+    }
+}</pre></article><article><h3>Jondo.Unity.Server/TemporisHost.cs:181</h3><p>type_specifique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/TemporisHost.cs#L181-L181">Source</a><pre>    public async ValueTask DisposeAsync()
+    {
+        foreach (var child in children)
+        {
+            try { child.StandardInput.Close(); }
+            catch (IOException) { }
+        }
+        foreach (var child in children)
+        {
+            try
+            {</pre></article><article><h3>Jondo.Unity.Server/TemporisHost.cs:194</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/TemporisHost.cs#L194-L194">Source</a><pre>            catch (TimeoutException)
+            {
+                Console.WriteLine($&quot;[Temporis] PID {child.Id} did not shut down in time; it is ended.&quot;);
+                // Left alive it would keep its ports and its lock, and the next run could not open that edition.
+                try { child.Kill(entireProcessTree: true); }
+                catch (Exception ex) when (ex is InvalidOperationException or System.ComponentModel.Win32Exception) { }
+            }
+            finally { child.Dispose(); }
+        }
+    }
+}</pre></article><article><h3>Jondo.Unity.Server/UI/Pages/ConsolePage.cs:164</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/UI/Pages/ConsolePage.cs#L164-L164">Source</a><pre>        }
+    }
+
+    public void Tick()
+    {
+        try { _metrics.Sample(); } catch { }
+        foreach (var row in _rows)
+        {
+            if (row.Metric.Group) continue;
+            // Do not inspect mutable world registries until initialization has finished.
+            try { row.Value.Text = Program.Ready ? row.Metric.Read() : &quot;—&quot;; }</pre></article><article><h3>Jondo.Unity.Server/UI/ServerControl.cs:33</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/UI/ServerControl.cs#L33-L33">Source</a><pre>    /// &lt;/summary&gt;
+    internal static bool Kick(Guid session)
+    {
+        var player = SessionRegistry.All().FirstOrDefault(s =&gt; s.Id == session);
+        if (player?.Stream == null) return false;
+        try { player.Stream.Dispose(); } catch { }
+        Console.WriteLine($&quot;[Server] {player.State.CharacterName} was kicked from the server window.&quot;);
+        return true;
+    }
+
+    /// &lt;summary&gt;A line in every player&#x27;s chat, in each one&#x27;s language; how many it reached.&lt;/summary&gt;</pre></article><article><h3>Jondo.Unity.Server/UI/ServerPreferences.cs:32</h3><p>generique</p><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/UI/ServerPreferences.cs#L32-L32">Source</a><pre>                {
+                    var saved = ServerSettings.Load();
+                    saved.WindowLanguage = LauncherTexts.Code(value);
+                    saved.Save();
+                }
+                catch { }
+            }
+        }
+
+        /// &lt;summary&gt;
+        /// The language of a saved code. Nobody has chosen while it is empty: the system&#x27;s then, as the</pre></article></main><script>q.oninput=()=>document.querySelectorAll("article").forEach(a=>a.hidden=!a.textContent.toLowerCase().includes(q.value.toLowerCase()))</script></html>

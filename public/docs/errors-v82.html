@@ -1,0 +1,221 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Retours ignorés V82</title><style>body{font:16px system-ui;max-width:1000px;margin:2rem auto;padding:1rem}pre{white-space:pre-wrap;background:#eee;padding:1rem}article{border-bottom:1px solid #ccc;padding:1rem 0}</style><a href="index.html">Accueil</a><h1>Retours booléens ignorés</h1><p>Candidats statiques, pas des bugs confirmés.</p><input id="q" placeholder="Filtrer" oninput="document.querySelectorAll('article').forEach(e=>e.hidden=!e.textContent.toLowerCase().includes(this.value.toLowerCase()))"><article><h2>ERR82-001 — Retour booléen non exploité dans cette instruction; contexte à auditer.</h2><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Bots/SimulatedPlayer.LobbyGear.cs#L29-L39">Jondo.Unity.Server/Bots/SimulatedPlayer.LobbyGear.cs:34</a><p>lexical_candidate</p><pre>        {
+            if (stop.IsCancellationRequested || session.State.IsInFight) return;
+            if (WornIn(session, slot)?.Template == piece.Gid || InBag(session, piece.Gid) != null)
+                continue;
+            using (await session.EnterTurnAsync())
+                await Equipment.GiveAsync(session, piece.Gid, 1);
+        }
+        if (!session.State.IsInFight)
+        {
+            await PutOnAsync(session, plan, stop);
+            await OutfitMountAsync(session, stop);</pre><p>À auditer</p></article><article><h2>ERR82-002 — Retour booléen non exploité dans cette instruction; contexte à auditer.</h2><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/QuestWatcher.cs#L43-L53">Jondo.Unity.Server/Handlers/QuestWatcher.cs:48</a><p>lexical_candidate</p><pre>        public static async Task FightEndedAsync(GameSession session, FightInstance fight, bool won)
+        {
+            using var context = SessionContext.Push(session);
+            // The description of Clé du Destin says a fight breaks the blessing.
+            if (Equipment.HowMany(session, 12581) &gt; 0)
+                await Equipment.TakeAsync(session, 12581, 1);
+            if (!won)
+            {
+                await CreditDefeatAsync(session, fight);
+                return;
+            }</pre><p>À auditer</p></article><article><h2>ERR82-003 — Retour booléen non exploité dans cette instruction; contexte à auditer.</h2><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/TeleportHandler.cs#L140-L150">Jondo.Unity.Server/Handlers/TeleportHandler.cs:145</a><p>lexical_candidate</p><pre>                await session.SendAsync(InfoMessages.Message(InfoMessages.KamasLost,
+                    route.Fare.ToString(System.Globalization.CultureInfo.InvariantCulture)));
+            }
+            // Sotsiah&#x27;s single-use workshop key is spent only after admission.
+            if (landed &gt;= 0 &amp;&amp; sourceMapId == 212864003 &amp;&amp; elementId == 523697 &amp;&amp; toMap == 214436872)
+                await Managers.Equipment.TakeAsync(session, 10067, 1);
+            if (landed &gt;= 0)
+                Console.WriteLine($&quot;[Teleport] Element {elementId}: {sourceMapId} -&gt; &quot; +
+                                  $&quot;{toMap}, cell {landed}.&quot;);
+        }
+</pre><p>À auditer</p></article><article><h2>ERR82-004 — Progression malgré consommation échouée</h2><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/TimeExplosivesHandler.cs#L98-L108">Jondo.Unity.Server/Handlers/TimeExplosivesHandler.cs:103</a><p>reviewed_candidate</p><pre>
+            if (log.ObjectivePending(place.Objective))
+            {
+                if (place.GuardedBy == 0)
+                {
+                    await Equipment.TakeAsync(session, kind.Explosive, 1);
+                    TimeExplosives.Reroll(state.CharacterId);
+                    Console.WriteLine($&quot;[TimeExplosives] {state.CharacterName} sets off explosive {kind.Explosive} on {mapId}.&quot;);
+                    await Quests.TickAsync(session, book.Quest, place.Objective);
+                }
+                else</pre><p>Forcer TakeAsync à retourner false; vérifier objectif et inventaire.</p></article><article><h2>ERR82-005 — Retour booléen non exploité dans cette instruction; contexte à auditer.</h2><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/TimeExplosivesHandler.cs#L113-L123">Jondo.Unity.Server/Handlers/TimeExplosivesHandler.cs:118</a><p>lexical_candidate</p><pre>                    await GuardiansAsync(session, place);
+                }
+            }
+            else if (state.ElementsUsed.Contains(place.BeatenMark))
+            {
+                await Equipment.TakeAsync(session, kind.Explosive, 1);
+                TimeExplosives.Reroll(state.CharacterId);
+                Console.WriteLine($&quot;[TimeExplosives] {state.CharacterName} sets off the guarded explosive on {mapId}.&quot;);
+                await Quests.TickAsync(session, book.Quest, place.GuardedBy);
+            }
+            else</pre><p>À auditer</p></article><article><h2>ERR82-006 — Retour booléen non exploité dans cette instruction; contexte à auditer.</h2><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/TreasureHuntHandler.cs#L245-L255">Jondo.Unity.Server/Handlers/TreasureHuntHandler.cs:250</a><p>lexical_candidate</p><pre>            {
+                hunt = TreasureHunts.Begin(TreasureHunts.World, state.CharacterId, TreasureHunts.Legendary,
+                                           legendary.Id, DateTimeOffset.UtcNow.ToUnixTimeMilliseconds(), _dice);
+                if (hunt == null)
+                {
+                    await Equipment.GiveAsync(session, legendary.MapItem, 1);
+                    answer = TreasureHunts.NoQuestFound;
+                }
+            }
+            else if (answer == TreasureHunts.RequestOk) answer = TreasureHunts.NotAvailable;
+</pre><p>À auditer</p></article><article><h2>ERR82-007 — Retour booléen non exploité dans cette instruction; contexte à auditer.</h2><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/TreasureHuntHandler.cs#L470-L480">Jondo.Unity.Server/Handlers/TreasureHuntHandler.cs:475</a><p>lexical_candidate</p><pre>                if (pirate is { ReadyToFight: true, Legendary: &gt;= 53 and &lt;= 56 }
+                    &amp;&amp; pirate.Flags.LastOrDefault()?.MapId == fight.RoleplayMapId
+                    &amp;&amp; LegendaryHunts.Of(pirate.Legendary) is { } chart)
+                {
+                    TreasureHunts.End(who, TreasureHunts.Legendary);
+                    await Equipment.GiveAsync(SessionContext.Current, won ? chart.Chest : chart.MapItem, 1);
+                    if (won)
+                    {
+                        // This event has no step reward row. DPLN reports 2,625,000 at 200.
+                        // Inferred lower brackets use the same scale on the chart level.
+                        long experience = SecondaryCharacters.WithMultiplier(PirateExperience(chart), SessionContext.State);</pre><p>À auditer</p></article><article><h2>ERR82-008 — Retour booléen non exploité dans cette instruction; contexte à auditer.</h2><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/TreasureHuntHandler.cs#L499-L509">Jondo.Unity.Server/Handlers/TreasureHuntHandler.cs:504</a><p>lexical_candidate</p><pre>                if (dimension == null)
+                {
+                    var mine = TreasureHunts.Get(who, TreasureHunts.Legendary);
+                    if (mine == null || mine.Legendary != legendary.Id || !mine.ReadyToFight) continue;
+                    TreasureHunts.End(who, TreasureHunts.Legendary);
+                    await Equipment.GiveAsync(SessionContext.Current, won ? legendary.Chest : legendary.MapItem, 1);
+                    Console.WriteLine($&quot;[Hunts] {SessionContext.State.CharacterName} has &quot; + (won ? &quot;beaten&quot; : &quot;lost to&quot;) +
+                                      $&quot; criminal {legendary.Monster} of legendary hunt {legendary.Id}.&quot;);
+                    await SendFinishedAsync(SessionContext.Current, TreasureHunts.Legendary);
+                    return;
+                }</pre><p>À auditer</p></article><article><h2>ERR82-009 — Retour booléen non exploité dans cette instruction; contexte à auditer.</h2><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/WantedHandler.cs#L66-L76">Jondo.Unity.Server/Handlers/WantedHandler.cs:71</a><p>lexical_candidate</p><pre>            var session = SessionContext.Current;
+            if (criminal.Follower == 0 || Equipment.HowMany(session, criminal.Follower) &gt; 0) return;
+            var slots = BonusSlots.SlotsFor(BonusSlots.FollowerType);
+            bool free = slots.Any(s =&gt; Equipment.InSlot(session, s) == null);
+            if (free &amp;&amp; await BonusItemHandler.PlaceAsync(session, criminal.Follower, slots) != null) return;
+            await Equipment.GiveAsync(session, criminal.Follower, 1);
+        }
+
+        /// &lt;summary&gt;The criminal handed over: out of the follower&#x27;s slot, and the captor drawn again without him.&lt;/summary&gt;
+        internal static async Task LetGoAsync(NetworkStream stream, WantedPosters.Criminal criminal)
+        {</pre><p>À auditer</p></article><article><h2>ERR82-010 — Retour booléen non exploité dans cette instruction; contexte à auditer.</h2><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Handlers/WantedHandler.cs#L82-L92">Jondo.Unity.Server/Handlers/WantedHandler.cs:87</a><p>lexical_candidate</p><pre>                await AlterationHandler.RemoveSlotItemAsync(session, item);
+
+            // A capture made before the loot filter may have left another copy in the bag.
+            int remaining = Equipment.HowMany(session, criminal.Follower);
+            if (remaining &gt; 0)
+                await Equipment.TakeAsync(session, criminal.Follower, remaining);
+            if (worn.Count &gt; 0)
+                await SlotLookHandler.RedrawAsync(session);
+        }
+
+        /// &lt;summary&gt;Whether this character is after him: the quest in hand, and he is not caught yet.&lt;/summary&gt;</pre><p>À auditer</p></article><article><h2>ERR82-011 — Restitution non contrôlée</h2><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/CrocuzkoRepellent.cs#L105-L115">Jondo.Unity.Server/Managers/CrocuzkoRepellent.cs:110</a><p>reviewed_candidate</p><pre>                else if (name == Collect &amp;&amp; CanCollect(stage, gid =&gt; Equipment.HowMany(session, gid)))
+                {
+                    if (!await Equipment.TakeAsync(session, EmptyVial, 1)) return;
+                    if (!await Equipment.GiveAsync(session, FullVial, 1))
+                    {
+                        await Equipment.GiveAsync(session, EmptyVial, 1);
+                        return;
+                    }
+                    await session.SendAsync(InfoMessages.ItemChange(InfoMessages.ItemLost, 1, EmptyVial));
+                    await session.SendAsync(InfoMessages.ItemChange(InfoMessages.ItemGained, 1, FullVial));
+                }</pre><p>Forcer les deux GiveAsync à échouer; vérifier fiole et signalement.</p></article><article><h2>ERR82-012 — Retour booléen non exploité dans cette instruction; contexte à auditer.</h2><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/FleasterCacao.cs#L63-L73">Jondo.Unity.Server/Managers/FleasterCacao.cs:68</a><p>lexical_candidate</p><pre>            return true;
+
+        if (!await Equipment.TakeAsync(session, template, 1))
+            return true;
+        if (!await Equipment.GiveAsync(session, 21097, 1))
+            await Equipment.GiveAsync(session, template, 1);
+        else
+            await Handlers.NpcHandler.ComesInAsync(session, 4842);
+        return true;
+    }
+</pre><p>À auditer</p></article><article><h2>ERR82-013 — Retour booléen non exploité dans cette instruction; contexte à auditer.</h2><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/FleasterCacao.cs#L90-L100">Jondo.Unity.Server/Managers/FleasterCacao.cs:95</a><p>lexical_candidate</p><pre>                await QuestFollowers.TakeAsync(stream, Disguise, 1);
+                return true;
+            }
+            if (!await Equipment.TakeAsync(session, Ring, 1))
+            {
+                await Equipment.TakeAsync(session, UndoRing, 1);
+                await QuestFollowers.TakeAsync(stream, Disguise, 1);
+            }
+        }
+        else if (template == UndoRing &amp;&amp; await Equipment.GiveAsync(session, Ring, 1))
+        {</pre><p>À auditer</p></article><article><h2>ERR82-014 — Retour booléen non exploité dans cette instruction; contexte à auditer.</h2><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/FleasterCacao.cs#L103-L113">Jondo.Unity.Server/Managers/FleasterCacao.cs:108</a><p>lexical_candidate</p><pre>                if (Equipment.HowMany(session, Disguise) &gt; 0)
+                    await QuestFollowers.TakeAsync(stream, Disguise, 1);
+            }
+            else
+            {
+                await Equipment.TakeAsync(session, Ring, 1);
+            }
+        }
+        return true;
+    }
+}</pre><p>À auditer</p></article><article><h2>ERR82-015 — Retour booléen non exploité dans cette instruction; contexte à auditer.</h2><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/FossilAmber.cs#L84-L94">Jondo.Unity.Server/Managers/FossilAmber.cs:89</a><p>lexical_candidate</p><pre>        {
+            await session.SendAsync(InfoMessages.Notice(Handlers.CommandTexts.Get(session.State.Language, &quot;amber.stand&quot;)));
+            return;
+        }
+        if ((uint)run.Seed % cells.Length == slot)
+            await Equipment.GiveAsync(session, 34467, 1);
+        else
+        {
+            int residue = index % 2 == 0 ? 34469 : 34479;
+            if (Equipment.HowMany(session, residue) == 0)
+                await Equipment.GiveAsync(session, residue, 1);</pre><p>À auditer</p></article><article><h2>ERR82-016 — Retour booléen non exploité dans cette instruction; contexte à auditer.</h2><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/FossilAmber.cs#L89-L99">Jondo.Unity.Server/Managers/FossilAmber.cs:94</a><p>lexical_candidate</p><pre>            await Equipment.GiveAsync(session, 34467, 1);
+        else
+        {
+            int residue = index % 2 == 0 ? 34469 : 34479;
+            if (Equipment.HowMany(session, residue) == 0)
+                await Equipment.GiveAsync(session, residue, 1);
+            await session.SendAsync(InfoMessages.Notice(Handlers.CommandTexts.Get(session.State.Language, &quot;amber.none&quot;)));
+        }
+    }
+
+    internal static async Task FinishAsync(GameSession session)</pre><p>À auditer</p></article><article><h2>ERR82-017 — Retour booléen non exploité dans cette instruction; contexte à auditer.</h2><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/FossilAmber.cs#L104-L114">Jondo.Unity.Server/Managers/FossilAmber.cs:109</a><p>lexical_candidate</p><pre>            if (count &gt; 0) await Equipment.TakeAsync(session, id, count);
+        }
+        var member = GuildStore.MemberOf(session.CharacterId);
+        var now = new DateTimeOffset(Jondo.Unity.World.Quests.QuestLog.Clock());
+        if (!Claim(member, now, out var offer)) return;
+        await Equipment.GiveAsync(session, 34420, 1);
+        var guild = GuildStore.ById(member.GuildId);
+        if (guild != null)
+            await Handlers.GuildMissionWatcher.RewardAsync(session, guild, session.CharacterId, offer, now);
+    }
+}</pre><p>À auditer</p></article><article><h2>ERR82-018 — Retour booléen non exploité dans cette instruction; contexte à auditer.</h2><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/GuildRaidManager.cs#L602-L612">Jondo.Unity.Server/Managers/GuildRaidManager.cs:607</a><p>lexical_candidate</p><pre>            if (kind == null || kind.FloorOf(SubAreaOf(fightMapId)) == 0 || raid.RaidId != Raids.Gigalodon) return 0;
+
+            if (stream != null)
+            {
+                foreach (var (template, count) in RaidTreasures.InTheBag())
+                    await Equipment.TakeAsync(SessionContext.Current, template, count);
+            }
+            return EntryMapOf(kind);
+        }
+
+        // ─── Closed floors ───────────────────────────────────────────────────────</pre><p>À auditer</p></article><article><h2>ERR82-019 — Retour booléen non exploité dans cette instruction; contexte à auditer.</h2><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/KolossiumSouls.cs#L30-L40">Jondo.Unity.Server/Managers/KolossiumSouls.cs:35</a><p>lexical_candidate</p><pre>        if (target == null || Equipment.HowMany(session, target.Soul) != 0 ||
+            Equipment.HowMany(session, target.Marker) != 0) return;
+        if (!await Equipment.GiveAsync(session, target.Soul, 1)) return;
+        if (!await Equipment.GiveAsync(session, target.Marker, 1))
+        {
+            await Equipment.TakeAsync(session, target.Soul, 1);
+            return;
+        }
+        await AlterationHandler.LoseAsync(session, target.Alteration);
+    }
+</pre><p>À auditer</p></article><article><h2>ERR82-020 — Restitution non contrôlée</h2><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/KolossiumSouls.cs#L43-L53">Jondo.Unity.Server/Managers/KolossiumSouls.cs:48</a><p>reviewed_candidate</p><pre>
+    internal static async Task&lt;bool&gt; TradeAsync(GameSession session)
+    {
+        if (Carried(session) is not { } target || !await Equipment.TakeAsync(session, target.Soul, 1)) return false;
+        if (await Equipment.GiveAsync(session, 31434, target.Tokens)) return true;
+        await Equipment.GiveAsync(session, target.Soul, 1);
+        return false;
+    }
+
+    internal static async Task AbandonAsync(GameSession session)
+    {</pre><p>Forcer attribution jetons et restitution à échouer; vérifier âme et signalement.</p></article><article><h2>ERR82-021 — Retour booléen non exploité dans cette instruction; contexte à auditer.</h2><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/NpcHarvests.cs#L85-L95">Jondo.Unity.Server/Managers/NpcHarvests.cs:90</a><p>lexical_candidate</p><pre>    private static async Task StampAsync(GameSession session, Site site)
+    {
+        if (site.MemorialTimer == 0) return;
+        int previous = Equipment.HowMany(session, site.MemorialTimer);
+        if (previous &gt; 0) await Equipment.TakeAsync(session, site.MemorialTimer, previous);
+        await Equipment.GiveAsync(session, site.MemorialTimer, 1);
+    }
+
+    public static bool Eligible(GameSession session, Site site)
+    {
+        var log = Quests.Log;</pre><p>À auditer</p></article><article><h2>ERR82-022 — Retour booléen non exploité dans cette instruction; contexte à auditer.</h2><a href="https://github.com/Keka-Bron/JondoEmu/blob/41ae9815d52d44d9ccd346810010acb5da96aea5/Jondo.Unity.Server/Managers/VulkaniaShells.cs#L153-L163">Jondo.Unity.Server/Managers/VulkaniaShells.cs:158</a><p>lexical_candidate</p><pre>            if (!await Quests.CompleteByReplyAsync(session, quest, 4713 + quest - 727)) return;
+            if (score &gt;= 80 &amp;&amp; Quests.Log?.Active(Stamp) == true)
+                await Quests.CompleteByReplyAsync(session, Stamp, 4717);
+            // Tiered Krokille materials in the catalogue form five consecutive groups of four.
+            for (int i = 0; i &lt; Lots(score); i++)
+                await Equipment.GiveAsync(session, 12428 + 4 * Random.Shared.Next(5) + quest - 727, 1);
+        }
+
+        if (score &gt; 0) await Equipment.TakeAsync(session, Cards, score);
+        int shoes = Equipment.HowMany(session, 12470);
+        if (shoes &gt; 0) await Equipment.TakeAsync(session, 12470, shoes);</pre><p>À auditer</p></article></html>

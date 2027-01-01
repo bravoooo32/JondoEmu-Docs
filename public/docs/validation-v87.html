@@ -1,0 +1,11 @@
+<html lang="fr"><meta charset="utf-8"><title>Validation V87</title><h1>Validation V87</h1><pre># V87 — Collecte des preuves expérimentales
+
+- SDK .NET absent ; téléchargement bloqué par DNS (dot.net).
+- 11/11 empreintes des projets V86 vérifiées contre le dépôt archivé.
+- Analyseur TRX ajouté : résultats individuels, compteurs, états prudents.
+- 7/7 cas synthétiques réussis ; aucun test C# exécuté.
+- Les rapports TRX ne prouvent pas à eux seuls la provenance du code exécuté. Utiliser un dossier neuf par exécution et conserver le commit, les journaux et la version SDK.
+- API/MCP et émulateur inchangés.
+
+Exécution externe : `python knowledge/validation-v86/run.py /chemin/depot --suite Protocol --output resultats-neufs` puis `python knowledge/validation-v87/collect.py resultats-neufs --output evidence.json`.
+</pre></html>
