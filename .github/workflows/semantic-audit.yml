@@ -6,9 +6,11 @@ permissions:
 jobs:
   audit:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/checkout@v4
         with:
           repository: Keka-Bron/JondoEmu
@@ -18,22 +20,23 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '10.0.x'
-      - name: Restore projects individually
+      - name: Preflight actual compiler capture and source generation
+        run: python3 tools/semantic/preflight.py audit
+      - name: Record SDK and build actual compiler inputs
         shell: bash
         run: |
           mkdir -p audit
-          python3 tools/semantic/restore_projects.py upstream audit
-      - name: Capture evaluated inputs
-        run: python3 tools/semantic/capture_evaluated.py upstream audit
-      - name: Reconstruct semantic index
+          dotnet --info > audit/dotnet-info.txt
+          python3 tools/semantic/build_and_capture.py upstream audit
+      - name: Reconstruct semantic index from captured compiler inputs
         run: dotnet run --project tools/semantic/SemanticIndex.csproj -- upstream audit audit/compiler-inputs.json
-      - name: Summarize coverage
+      - name: Validate report and compare matched projects
         if: always()
         run: python3 tools/semantic/summarize.py audit
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v215-semantic-audit
+          name: v215-semantic-audit-pass2
           path: audit/
           if-no-files-found: warn
           retention-days: 7

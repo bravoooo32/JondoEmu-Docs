@@ -1,0 +1,24 @@
+<Project>
+  <!-- Imported only through the audit build command. Do not edit the upstream projects.
+       Csc's actual inputs are captured AFTER a successful CoreCompile.
+       Empty command line outputs (incrementally skipped compiler) must never erase a capture. -->
+  <Target Name="JondoDocumentationCapture" AfterTargets="CoreCompile"
+          Condition="'$(DesignTimeBuild)' != 'true' and '$(TargetFramework)' == 'net10.0' and '@(CscCommandLineArgs)' != ''">
+    <PropertyGroup>
+      <_JondoCaptureDir>$(IntermediateOutputPath)jondo-docs-capture/</_JondoCaptureDir>
+    </PropertyGroup>
+    <MakeDir Directories="$(_JondoCaptureDir)" />
+    <WriteLinesToFile File="$(_JondoCaptureDir)csc-args.txt" Lines="@(CscCommandLineArgs)" Overwrite="true" Encoding="UTF-8" />
+    <WriteLinesToFile File="$(_JondoCaptureDir)sources.txt" Lines="@(Compile->'%(FullPath)')" Overwrite="true" Encoding="UTF-8" />
+    <WriteLinesToFile File="$(_JondoCaptureDir)references.txt" Lines="@(ReferencePathWithRefAssemblies->'%(FullPath)')" Overwrite="true" Encoding="UTF-8" />
+    <ItemGroup>
+      <_JondoAuditInfo Include="project=$(MSBuildProjectFullPath)" />
+      <_JondoAuditInfo Include="assembly=$(AssemblyName)" />
+      <_JondoAuditInfo Include="framework=$(TargetFramework)" />
+      <_JondoAuditInfo Include="configuration=$(Configuration)" />
+      <_JondoAuditInfo Include="generated=$(CompilerGeneratedFilesOutputPath)" />
+      <_JondoAuditInfo Include="rid=$(RuntimeIdentifier)" />
+    </ItemGroup>
+    <WriteLinesToFile File="$(_JondoCaptureDir)metadata.txt" Lines="@(_JondoAuditInfo)" Overwrite="true" Encoding="UTF-8" />
+  </Target>
+</Project>

@@ -93,56 +93,67 @@ ISymbol? Declaration(SemanticModel model,SyntaxNode n) => n switch {
     VariableDeclaratorSyntax v when v.Parent?.Parent is FieldDeclarationSyntax or EventFieldDeclarationSyntax => model.GetDeclaredSymbol(n),
     _ => null
 };
-var ordered=new List<JsonElement>();
-var byPath=projects.ToDictionary(p=>p.GetProperty("project").GetString()!);
-var seen=new HashSet<string>();
-void Visit(JsonElement pr) {
- string key=pr.GetProperty("project").GetString()!; if(!seen.Add(key))return;
- if(pr.TryGetProperty("sourceProjects",out var deps))foreach(var v in deps.EnumerateArray())if(byPath.TryGetValue(v.GetString()!,out var dep))Visit(dep);
- ordered.Add(pr);
-}
-foreach(var pr in projects)Visit(pr);
-var compilations=new Dictionary<string,CSharpCompilation>();
+var ordered=projects.OrderBy(p=>p.GetProperty("project").GetString()).ToArray();
+void SaveManifest() => File.WriteAllText(Path.Combine(output,"semantic-manifest.json"),
+    JsonSerializer.Serialize(new{sha,profile,configuration="Debug",method="Actual Csc command line captured from successful CoreCompile + emitted generator source; static reconstruction, not runtime or full analyzer/build equivalence.",roslyn=typeof(Compilation).Assembly.GetName().Version?.ToString(),projects=projectReports,failed,workspaceDiagnostics=wsErrors,edgeCounts},new JsonSerializerOptions{WriteIndented=true}));
 foreach(var project in ordered)
 {
     string projectKey=project.GetProperty("project").GetString()!,assembly=project.GetProperty("assembly").GetString()!;
     Console.WriteLine("Analyze "+projectKey+" ...");
     long resolvedCalls=0, files=0, bound=0, unbound=0, internalEdges=0,metadataEdges=0,externalEdges=0, declCount=0, errors=0,warnings=0;
+    long invResolved=0,invUnresolved=0,ctorResolved=0,ctorUnresolved=0;
     var ext=new Dictionary<string,long>();
     var filesWithErrors=new HashSet<string>();
     string baseDir=Path.GetDirectoryName(Path.Combine(root,projectKey))!;
     var raw=project.GetProperty("args").EnumerateArray().Select(x=>x.GetString()!).ToArray();
     var parsed=CSharpCommandLineParser.Default.Parse(raw,baseDir,sdkDirectory:null);
     var trees=new List<SyntaxTree>();
-    foreach(var f in parsed.SourceFiles){
-        string path=Path.GetFullPath(f.Path,baseDir);
-        if(File.Exists(path))trees.Add(CSharpSyntaxTree.ParseText(SourceText.From(File.ReadAllText(path)),parsed.ParseOptions,path));
-        else wsErrors.Add(projectKey+": compiler source absent: "+Rel(path));
-    }
+    var sourcePaths=new HashSet<string>(StringComparer.Ordinal);
     var refs=new List<MetadataReference>();
-    foreach(var r in parsed.MetadataReferences){
+    var referencePaths=new HashSet<string>(StringComparer.Ordinal);
+    var inputIssues=new List<string>();
+    foreach(var d in parsed.Errors.Where(d=>d.Severity==DiagnosticSeverity.Error))
+        inputIssues.Add("compiler argument error: "+d);
+    foreach(var f in parsed.SourceFiles)
+        sourcePaths.Add(Path.GetFullPath(f.Path,baseDir));
+    // Check Csc source list against independently captured MSBuild Compile items.
+    foreach(var f in project.GetProperty("compileSources").EnumerateArray())
+    {
+        string path=Path.GetFullPath(f.GetString()!,baseDir);
+        if(!sourcePaths.Contains(path))inputIssues.Add("missing Csc source argument: "+Rel(path));
+    }
+    // Source generators have already run during the actual build; add only their
+    // emitted .cs files (never sweep obj or invent global usings/attributes).
+    foreach(var f in project.GetProperty("generatedSources").EnumerateArray())
+        sourcePaths.Add(Path.GetFullPath(f.GetString()!,baseDir));
+    foreach(var path in sourcePaths.Order(StringComparer.Ordinal))
+    {
+        if(File.Exists(path))trees.Add(CSharpSyntaxTree.ParseText(SourceText.From(File.ReadAllText(path)),parsed.ParseOptions,path));
+        else inputIssues.Add("compiler source absent: "+Rel(path));
+    }
+    foreach(var r in parsed.MetadataReferences)
+    {
         string path=Path.GetFullPath(r.Reference,baseDir);
-        if(File.Exists(path)){try {refs.Add(MetadataReference.CreateFromFile(path,r.Properties));} catch(Exception e){wsErrors.Add(projectKey+": "+e.Message);}}
-        else wsErrors.Add(projectKey+": compiler reference absent: "+Path.GetFileName(path));
+        if(File.Exists(path)){
+            try{refs.Add(MetadataReference.CreateFromFile(path,r.Properties));referencePaths.Add(path);}
+            catch(Exception e){inputIssues.Add("metadata reference: "+e.Message);}
+        }else inputIssues.Add("compiler reference absent: "+Path.GetFileName(path));
     }
-    if(project.TryGetProperty("sourceProjects",out var depPaths))foreach(var d in depPaths.EnumerateArray()){
-        string dp=d.GetString()!;
-        if(!byPath.TryGetValue(dp,out var dep))continue;
-        string depAsm=dep.GetProperty("assembly").GetString()!;
-        string dpDir=Path.GetDirectoryName(Path.Combine(root,dp))!;
-        // Use existing build reference assemblies where available, otherwise a source compilation reference.
-        string? found=Directory.Exists(Path.Combine(dpDir,"obj","Debug"))?Directory.EnumerateFiles(Path.Combine(dpDir,"obj","Debug"),depAsm+".dll",SearchOption.AllDirectories).FirstOrDefault(f=>Path.GetFileName(Path.GetDirectoryName(f))=="ref"):null;
-        if(found!=null){
-            try{refs.Add(MetadataReference.CreateFromFile(found));}catch(Exception e){wsErrors.Add(projectKey+": "+e.Message);}
-        }else if(compilations.TryGetValue(dp,out var dc))refs.Add(dc.ToMetadataReference());
-        else wsErrors.Add(projectKey+": project reference unavailable "+dp);
+    foreach(var r in project.GetProperty("compileReferences").EnumerateArray())
+    {
+        string path=Path.GetFullPath(r.GetString()!,baseDir);
+        if(!referencePaths.Contains(path))inputIssues.Add("missing Csc reference argument: "+Path.GetFileName(path));
     }
-    if(project.TryGetProperty("implicitUsings",out var implicitUsings)&&implicitUsings.GetString()=="enable"&&!trees.Any(t=>t.FilePath.EndsWith(".GlobalUsings.g.cs"))){
-        trees.Add(CSharpSyntaxTree.ParseText("global using System; global using System.Collections.Generic; global using System.IO; global using System.Linq; global using System.Net.Http; global using System.Threading; global using System.Threading.Tasks;",parsed.ParseOptions,Path.Combine(baseDir,"obj","DocumentationGlobalUsings.g.cs")));
+    if(trees.Count==0||refs.Count==0)inputIssues.Add("empty source/reference inputs");
+    if(inputIssues.Count!=0)
+    {
+        wsErrors.AddRange(inputIssues.Select(e=>projectKey+": "+e));
+        failed.Add(new{project=projectKey,error="Captured inputs failed validation",issueCount=inputIssues.Count});
+        SaveManifest();
+        continue;
     }
     var compilation=CSharpCompilation.Create(assembly,trees,refs,parsed.CompilationOptions);
-    compilations[projectKey]=compilation;
-    // Diagnostics are for this design-time compilation, not a build/test result.
+    // Diagnostics below are for the reconstructed compilation, not the original build or executed tests.
     foreach(var d in compilation.GetDiagnostics().Where(d=>d.Severity is DiagnosticSeverity.Error or DiagnosticSeverity.Warning)){
         bool error=d.Severity==DiagnosticSeverity.Error;
         if(error)errors++;else warnings++;
@@ -197,9 +208,9 @@ foreach(var project in ordered)
             }
             if(n is InvocationExpressionSyntax or ObjectCreationExpressionSyntax or ImplicitObjectCreationExpressionSyntax or ConstructorInitializerSyntax){
                 var info=model.GetSymbolInfo(n);
-                if(Usable(info.Symbol)){resolvedCalls++;Emit(n,info.Symbol!,n is InvocationExpressionSyntax?"call":"construct");}
+                if(Usable(info.Symbol)){resolvedCalls++;if(n is InvocationExpressionSyntax)invResolved++;else ctorResolved++;Emit(n,info.Symbol!,n is InvocationExpressionSyntax?"call":"construct");}
                 else{
-                    unbound++;
+                    unbound++;if(n is InvocationExpressionSyntax)invUnresolved++;else ctorUnresolved++;
                     var pos=n.GetLocation().GetLineSpan().StartLinePosition;
                     string expr=n is InvocationExpressionSyntax inv?inv.Expression.ToString():n.ToString();
                     Write(unresolved,new{project=projectKey,path=file,line=pos.Line+1,col=pos.Character+1,expression=expr.Length>250?expr[..250]:expr,reason=info.CandidateReason.ToString(),candidates=info.CandidateSymbols.Take(8).Select(x=>x.ToDisplayString(SymbolDisplayFormat.CSharpErrorMessageFormat))});
@@ -212,12 +223,13 @@ foreach(var project in ordered)
         }
         if(files%100==0)Console.WriteLine($"  {files} files, {internalEdges} source edges");
     }
-    projectReports.Add(new {project=projectKey,assembly,files,declarations=declCount,boundOccurrences=bound,sourceEdges=internalEdges,assemblyEdges=metadataEdges,nonSourceOccurrences=externalEdges,resolvedCalls,unresolvedCalls=unbound,callResolutionRate=(resolvedCalls+unbound)==0?(double?)null:(double)resolvedCalls/(resolvedCalls+unbound),diagnosticErrors=errors,diagnosticWarnings=warnings,filesWithErrors=filesWithErrors.Order(),topNonSourceAssemblies=ext.OrderByDescending(x=>x.Value).Take(20)});
+    projectReports.Add(new {project=projectKey,assembly,files,compilerSources=trees.Count,compilerReferences=refs.Count,generatedSources=project.GetProperty("generatedSources").GetArrayLength(),invocations=new {resolved=invResolved,unresolved=invUnresolved},constructions=new {resolved=ctorResolved,unresolved=ctorUnresolved},declarations=declCount,boundOccurrences=bound,sourceEdges=internalEdges,assemblyEdges=metadataEdges,nonSourceOccurrences=externalEdges,resolvedCalls,unresolvedCalls=unbound,callResolutionRate=(resolvedCalls+unbound)==0?(double?)null:(double)resolvedCalls/(resolvedCalls+unbound),diagnosticErrors=errors,diagnosticWarnings=warnings,filesWithErrors=filesWithErrors.Order(),topNonSourceAssemblies=ext.OrderByDescending(x=>x.Value).Take(20)});
     Console.WriteLine($"DONE {projectKey}: {files} files; {internalEdges} source edges; {errors} errors; {unbound} unresolved calls");
     targetCache.Clear();
     edges.Flush(); declarations.Flush(); diagnostics.Flush(); unresolved.Flush();
-    File.WriteAllText(Path.Combine(output,"semantic-manifest.json"),JsonSerializer.Serialize(new{sha,profile,method="Roslyn reconstructed compilation from read-only MSBuild evaluated compile items and project.assets.json compile references, SDK reference pack, existing generated sources. Same project source anchors; cross-project assembly targets joined by documentation ID. No build targets, source generators, analyzers or runtime dispatch. Diagnostics indicate limitations.",roslyn=typeof(Compilation).Assembly.GetName().Version?.ToString(),projects=projectReports,failed,workspaceDiagnostics=wsErrors,edgeCounts},new JsonSerializerOptions{WriteIndented=true}));
-    // project compilations are shared across references; allow collection of semantic model caches.
+    SaveManifest();
+    // No retained source-compilation references.
     GC.Collect();
 }
-return 0;
+SaveManifest();
+return projectReports.Count==0?1:0;

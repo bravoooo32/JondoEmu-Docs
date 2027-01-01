@@ -1,0 +1,506 @@
+{
+  "sha": "41ae9815d52d44d9ccd346810010acb5da96aea5",
+  "profile": "default",
+  "method": "previous restore-only reconstruction",
+  "projects": [
+    {
+      "project": "Jondo.Dofus2.Data/Jondo.Dofus2.Data.csproj",
+      "errors": 0,
+      "resolvedCalls": 373,
+      "unresolvedCalls": 0,
+      "files": 7
+    },
+    {
+      "project": "Jondo.Dofus2.Data.Tests/Jondo.Dofus2.Data.Tests.csproj",
+      "errors": 2,
+      "resolvedCalls": 136,
+      "unresolvedCalls": 1,
+      "files": 1
+    },
+    {
+      "project": "Jondo.Dofus2.Protocol/Jondo.Dofus2.Protocol.csproj",
+      "errors": 0,
+      "resolvedCalls": 6495,
+      "unresolvedCalls": 0,
+      "files": 6
+    },
+    {
+      "project": "Jondo.Unity.Core/Jondo.Unity.Core.csproj",
+      "errors": 0,
+      "resolvedCalls": 442,
+      "unresolvedCalls": 7,
+      "files": 10
+    },
+    {
+      "project": "Jondo.Unity.Contract/Jondo.Unity.Contract.csproj",
+      "errors": 0,
+      "resolvedCalls": 378,
+      "unresolvedCalls": 0,
+      "files": 27
+    },
+    {
+      "project": "Jondo.Unity.Cytrus/Jondo.Unity.Cytrus.csproj",
+      "errors": 0,
+      "resolvedCalls": 120,
+      "unresolvedCalls": 1,
+      "files": 4
+    },
+    {
+      "project": "Jondo.Unity.Reversing/Jondo.Unity.Reversing.csproj",
+      "errors": 0,
+      "resolvedCalls": 1280,
+      "unresolvedCalls": 0,
+      "files": 22
+    },
+    {
+      "project": "Jondo.Unity.Deobfuscator/Jondo.Unity.Deobfuscator.csproj",
+      "errors": 0,
+      "resolvedCalls": 427,
+      "unresolvedCalls": 0,
+      "files": 6
+    },
+    {
+      "project": "Jondo.Unity.Sprites/Jondo.Unity.Sprites.csproj",
+      "errors": 0,
+      "resolvedCalls": 224,
+      "unresolvedCalls": 0,
+      "files": 3
+    },
+    {
+      "project": "Jondo.Unity.Launcher/Jondo.Unity.Launcher.csproj",
+      "errors": 475,
+      "resolvedCalls": 7022,
+      "unresolvedCalls": 113,
+      "files": 82
+    },
+    {
+      "project": "Jondo.Unity.Mcp/Jondo.Unity.Mcp.csproj",
+      "errors": 0,
+      "resolvedCalls": 642,
+      "unresolvedCalls": 0,
+      "files": 9
+    },
+    {
+      "project": "Jondo.Unity.Protocol.Connection/Jondo.Unity.Protocol.Connection.csproj",
+      "errors": 0,
+      "resolvedCalls": 0,
+      "unresolvedCalls": 0,
+      "files": 2
+    },
+    {
+      "project": "Jondo.Unity.Protocol.Connection.Wire/Jondo.Unity.Protocol.Connection.Wire.csproj",
+      "errors": 2,
+      "resolvedCalls": 0,
+      "unresolvedCalls": 2,
+      "files": 1
+    },
+    {
+      "project": "Jondo.Unity.ProtocolGenerator/Jondo.Unity.ProtocolGenerator.csproj",
+      "errors": 0,
+      "resolvedCalls": 518,
+      "unresolvedCalls": 0,
+      "files": 3
+    },
+    {
+      "project": "Jondo.Unity.Protocol.Connection.Tests/Jondo.Unity.Protocol.Connection.Tests.csproj",
+      "errors": 54,
+      "resolvedCalls": 262,
+      "unresolvedCalls": 92,
+      "files": 4
+    },
+    {
+      "project": "Jondo.Unity.Protocol.Game/Jondo.Unity.Protocol.Game.csproj",
+      "errors": 0,
+      "resolvedCalls": 0,
+      "unresolvedCalls": 0,
+      "files": 18
+    },
+    {
+      "project": "Jondo.Unity.Protocol.Game.Wire/Jondo.Unity.Protocol.Game.Wire.csproj",
+      "errors": 7,
+      "resolvedCalls": 130,
+      "unresolvedCalls": 7,
+      "files": 3
+    },
+    {
+      "project": "Jondo.Unity.Protocol.Game.Tests/Jondo.Unity.Protocol.Game.Tests.csproj",
+      "errors": 13,
+      "resolvedCalls": 3664,
+      "unresolvedCalls": 32,
+      "files": 40
+    },
+    {
+      "project": "Jondo.Unity.Protocol/Jondo.Unity.Protocol.csproj",
+      "errors": 0,
+      "resolvedCalls": 168,
+      "unresolvedCalls": 0,
+      "files": 6
+    },
+    {
+      "project": "Jondo.Unity.ProtocolBuilder/Jondo.Unity.ProtocolBuilder.csproj",
+      "errors": 0,
+      "resolvedCalls": 563,
+      "unresolvedCalls": 0,
+      "files": 1
+    },
+    {
+      "project": "Jondo.Unity.World/Jondo.Unity.World.csproj",
+      "errors": 0,
+      "resolvedCalls": 4479,
+      "unresolvedCalls": 1,
+      "files": 48
+    },
+    {
+      "project": "Jondo.Wakfu.Protocol/Jondo.Wakfu.Protocol.csproj",
+      "errors": 0,
+      "resolvedCalls": 4457,
+      "unresolvedCalls": 4,
+      "files": 70
+    },
+    {
+      "project": "Jondo.Wakfu.Server/Jondo.Wakfu.Server.csproj",
+      "errors": 10,
+      "resolvedCalls": 26341,
+      "unresolvedCalls": 3,
+      "files": 303
+    },
+    {
+      "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+      "errors": 21,
+      "resolvedCalls": 100842,
+      "unresolvedCalls": 197,
+      "files": 1007
+    },
+    {
+      "project": "Jondo.Unity.Replay.Tests/Jondo.Unity.Replay.Tests.csproj",
+      "errors": 1,
+      "resolvedCalls": 2189,
+      "unresolvedCalls": 0,
+      "files": 3
+    },
+    {
+      "project": "Jondo.Unity.Server.Tests/Fixtures/ServerModDependency/Fixture.ServerModDependency.csproj",
+      "errors": 0,
+      "resolvedCalls": 0,
+      "unresolvedCalls": 0,
+      "files": 1
+    },
+    {
+      "project": "Jondo.Unity.Server.Tests/Fixtures/ServerMod/Fixture.ServerMod.csproj",
+      "errors": 0,
+      "resolvedCalls": 8,
+      "unresolvedCalls": 0,
+      "files": 1
+    },
+    {
+      "project": "Jondo.Unity.Server.Tests/Fixtures/SingleFileMod/Fixture.SingleFileMod.csproj",
+      "errors": 0,
+      "resolvedCalls": 3,
+      "unresolvedCalls": 0,
+      "files": 1
+    },
+    {
+      "project": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj",
+      "errors": 21,
+      "resolvedCalls": 14198,
+      "unresolvedCalls": 198,
+      "files": 117
+    },
+    {
+      "project": "Jondo.Unity.Studio/Jondo.Unity.Studio.csproj",
+      "errors": 0,
+      "resolvedCalls": 6715,
+      "unresolvedCalls": 17,
+      "files": 65
+    },
+    {
+      "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+      "errors": 560,
+      "resolvedCalls": 133936,
+      "unresolvedCalls": 675,
+      "files": 1349
+    },
+    {
+      "project": "Jondo.Wakfu.Tests/Jondo.Wakfu.Tests.csproj",
+      "errors": 11764,
+      "resolvedCalls": 29100,
+      "unresolvedCalls": 8479,
+      "files": 178
+    },
+    {
+      "project": "JondoFix.Tests/JondoFix.Tests.csproj",
+      "errors": 0,
+      "resolvedCalls": 223,
+      "unresolvedCalls": 1,
+      "files": 3
+    },
+    {
+      "project": "ModSources/DynamicEconomy.Server/DynamicEconomy.Server.csproj",
+      "errors": 0,
+      "resolvedCalls": 3253,
+      "unresolvedCalls": 4,
+      "files": 26
+    },
+    {
+      "project": "ModSources/Headhunters.Server/Headhunters.Server.csproj",
+      "errors": 0,
+      "resolvedCalls": 332,
+      "unresolvedCalls": 0,
+      "files": 5
+    },
+    {
+      "project": "ModSources/Headhunters.Server/Tests/Headhunters.Server.Tests.csproj",
+      "errors": 54,
+      "resolvedCalls": 389,
+      "unresolvedCalls": 45,
+      "files": 4
+    },
+    {
+      "project": "ModSources/Heroes.Server/Heroes.Server.csproj",
+      "errors": 0,
+      "resolvedCalls": 807,
+      "unresolvedCalls": 0,
+      "files": 15
+    },
+    {
+      "project": "ModSources/Heroes.Server/Mcp/Heroes.Mcp.csproj",
+      "errors": 0,
+      "resolvedCalls": 47,
+      "unresolvedCalls": 0,
+      "files": 1
+    },
+    {
+      "project": "ModSources/Heroes.Server/Tests/Heroes.Server.Tests.csproj",
+      "errors": 307,
+      "resolvedCalls": 3788,
+      "unresolvedCalls": 342,
+      "files": 22
+    },
+    {
+      "project": "ModSources/Playerbots.Server/Playerbots.Server.csproj",
+      "errors": 0,
+      "resolvedCalls": 104,
+      "unresolvedCalls": 0,
+      "files": 3
+    },
+    {
+      "project": "ModSources/Playerbots.Server/Tests/Playerbots.Server.Tests.csproj",
+      "errors": 31,
+      "resolvedCalls": 145,
+      "unresolvedCalls": 31,
+      "files": 2
+    },
+    {
+      "project": "ModSources/StuffHelper.Server/StuffHelper.Server.csproj",
+      "errors": 0,
+      "resolvedCalls": 16,
+      "unresolvedCalls": 0,
+      "files": 1
+    },
+    {
+      "project": "ModSources/StuffHelper.Server/Tests/StuffHelper.Server.Tests.csproj",
+      "errors": 2,
+      "resolvedCalls": 575,
+      "unresolvedCalls": 1,
+      "files": 12
+    }
+  ],
+  "errorsByCode": {
+    "CS5001": 11,
+    "CS0122": 3313,
+    "CS0103": 5907,
+    "CS0234": 15,
+    "CS0246": 3965,
+    "CS0619": 6,
+    "CS8795": 10,
+    "CS9248": 2,
+    "CS1501": 33,
+    "CS1729": 2,
+    "CS1061": 13,
+    "CS0272": 20,
+    "CS1503": 7,
+    "CS1739": 2,
+    "CS8130": 10,
+    "CS0411": 4,
+    "CS0815": 1,
+    "CS7036": 1,
+    "CS1929": 1,
+    "CS0117": 1
+  },
+  "historicalV214Projects": [
+    {
+      "project": "Jondo.Dofus2.Data/Jondo.Dofus2.Data.csproj",
+      "errors": 0,
+      "unresolvedCalls": 0,
+      "files": 7
+    },
+    {
+      "project": "Jondo.Dofus2.Protocol/Jondo.Dofus2.Protocol.csproj",
+      "errors": 0,
+      "unresolvedCalls": 0,
+      "files": 6
+    },
+    {
+      "project": "Jondo.Unity.Core/Jondo.Unity.Core.csproj",
+      "errors": 0,
+      "unresolvedCalls": 7,
+      "files": 10
+    },
+    {
+      "project": "Jondo.Unity.Contract/Jondo.Unity.Contract.csproj",
+      "errors": 0,
+      "unresolvedCalls": 0,
+      "files": 27
+    },
+    {
+      "project": "Jondo.Unity.Cytrus/Jondo.Unity.Cytrus.csproj",
+      "errors": 0,
+      "unresolvedCalls": 1,
+      "files": 4
+    },
+    {
+      "project": "Jondo.Unity.Reversing/Jondo.Unity.Reversing.csproj",
+      "errors": 0,
+      "unresolvedCalls": 0,
+      "files": 22
+    },
+    {
+      "project": "Jondo.Unity.Deobfuscator/Jondo.Unity.Deobfuscator.csproj",
+      "errors": 0,
+      "unresolvedCalls": 0,
+      "files": 6
+    },
+    {
+      "project": "Jondo.Unity.Protocol.Connection/Jondo.Unity.Protocol.Connection.csproj",
+      "errors": 0,
+      "unresolvedCalls": 0,
+      "files": 2
+    },
+    {
+      "project": "Jondo.Unity.Protocol.Connection.Wire/Jondo.Unity.Protocol.Connection.Wire.csproj",
+      "errors": 0,
+      "unresolvedCalls": 0,
+      "files": 1
+    },
+    {
+      "project": "Jondo.Unity.ProtocolGenerator/Jondo.Unity.ProtocolGenerator.csproj",
+      "errors": 1,
+      "unresolvedCalls": 0,
+      "files": 3
+    },
+    {
+      "project": "Jondo.Unity.Protocol.Connection.Tests/Jondo.Unity.Protocol.Connection.Tests.csproj",
+      "errors": 0,
+      "unresolvedCalls": 0,
+      "files": 4
+    },
+    {
+      "project": "Jondo.Unity.Sprites/Jondo.Unity.Sprites.csproj",
+      "errors": 0,
+      "unresolvedCalls": 0,
+      "files": 3
+    },
+    {
+      "project": "Jondo.Unity.Launcher/Jondo.Unity.Launcher.csproj",
+      "errors": 475,
+      "unresolvedCalls": 113,
+      "files": 82
+    },
+    {
+      "project": "Jondo.Unity.Protocol.Game/Jondo.Unity.Protocol.Game.csproj",
+      "errors": 0,
+      "unresolvedCalls": 0,
+      "files": 18
+    },
+    {
+      "project": "Jondo.Unity.Protocol.Game.Wire/Jondo.Unity.Protocol.Game.Wire.csproj",
+      "errors": 0,
+      "unresolvedCalls": 0,
+      "files": 3
+    },
+    {
+      "project": "Jondo.Unity.Protocol.Game.Tests/Jondo.Unity.Protocol.Game.Tests.csproj",
+      "errors": 0,
+      "unresolvedCalls": 3,
+      "files": 40
+    },
+    {
+      "project": "Jondo.Unity.Protocol/Jondo.Unity.Protocol.csproj",
+      "errors": 0,
+      "unresolvedCalls": 0,
+      "files": 6
+    },
+    {
+      "project": "Jondo.Unity.Server.Tests/Fixtures/ServerModDependency/Fixture.ServerModDependency.csproj",
+      "errors": 0,
+      "unresolvedCalls": 0,
+      "files": 1
+    },
+    {
+      "project": "Jondo.Unity.Server.Tests/Fixtures/ServerMod/Fixture.ServerMod.csproj",
+      "errors": 0,
+      "unresolvedCalls": 0,
+      "files": 1
+    },
+    {
+      "project": "Jondo.Unity.Server.Tests/Fixtures/SingleFileMod/Fixture.SingleFileMod.csproj",
+      "errors": 0,
+      "unresolvedCalls": 0,
+      "files": 1
+    },
+    {
+      "project": "Jondo.Unity.World/Jondo.Unity.World.csproj",
+      "errors": 0,
+      "unresolvedCalls": 1,
+      "files": 48
+    },
+    {
+      "project": "Jondo.Wakfu.Protocol/Jondo.Wakfu.Protocol.csproj",
+      "errors": 0,
+      "unresolvedCalls": 4,
+      "files": 70
+    },
+    {
+      "project": "Jondo.Wakfu.Server/Jondo.Wakfu.Server.csproj",
+      "errors": 10,
+      "unresolvedCalls": 3,
+      "files": 303
+    },
+    {
+      "project": "Jondo.Unity.Server/Jondo.Unity.Server.csproj",
+      "errors": 5,
+      "unresolvedCalls": 180,
+      "files": 1007
+    },
+    {
+      "project": "Jondo.Unity.Server.Tests/Jondo.Unity.Server.Tests.csproj",
+      "errors": 0,
+      "unresolvedCalls": 158,
+      "files": 117
+    },
+    {
+      "project": "Jondo.Unity.Studio/Jondo.Unity.Studio.csproj",
+      "errors": 0,
+      "unresolvedCalls": 17,
+      "files": 65
+    },
+    {
+      "project": "Jondo.Unity.Tests/Jondo.Unity.Tests.csproj",
+      "errors": 530,
+      "unresolvedCalls": 621,
+      "files": 1349
+    },
+    {
+      "project": "ModSources/DynamicEconomy.Server/DynamicEconomy.Server.csproj",
+      "errors": 0,
+      "unresolvedCalls": 4,
+      "files": 26
+    },
+    {
+      "project": "ModSources/Playerbots.Server/Playerbots.Server.csproj",
+      "errors": 0,
+      "unresolvedCalls": 0,
+      "files": 3
+    }
+  ]
+}
