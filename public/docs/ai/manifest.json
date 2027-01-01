@@ -314,5 +314,12 @@
       "file": "methods-15-00.json",
       "count": 67
     }
-  ]
+  ],
+  "functional_routes": "functional-routes-v212.json",
+  "functional_markdown": {
+    "fr": "functional-fr.md",
+    "en": "functional-en.md",
+    "es": "functional-es.md"
+  },
+  "exact_method_routing": "routes/README.md"
 }
