@@ -1,17 +1,29 @@
-# JondoEmu Technical Documentation - v0.1.3-alpha (V214)
+# JondoEmu-Docs
 
-Independent community documentation for JondoEmu, not an official project. Source snapshot: `41ae9815d52d44d9ccd346810010acb5da96aea5`.
+Documentation technique communautaire (non officielle) pour **JondoEmu**, publiée sous forme de site statique via **GitHub Pages**. Elle sert de base de connaissances consultable par des humains **et** par des intelligences artificielles.
 
-## Upgrade an existing V213 GitHub Pages repository
-1. Keep the existing repository and all current files. Extract the V214 overlay into its root (merge folders / replace matching files only). Do **not** delete the existing public directory.
-2. Review the change list, V214-REPORT.md and AUDIT.md. Commit and push via GitHub Desktop.
-3. Keep the existing GitHub Actions Pages configuration. Wait for the deployment to succeed, then open `/llms.txt` and `/docs/impact-v214.html` on your published site.
-4. For a fresh install, first deploy complete V212 and V213; this V214 archive is an overlay, not a standalone site.
+## À quoi ça sert ?
 
-## AI access
-Copy either ready-to-use prompt from the [How to use with AI guide](https://bravoooo32.github.io/JondoEmu-Docs/docs/how-to-use-ai.html).
+- **Pour les humains** : comprendre l'architecture, les méthodes et les impacts des versions de JondoEmu (V212, V213, V214…), avec des rapports d'audit et des index de méthodes.
+- **Pour les IA** : fournir un point d'entrée structuré (`llms.txt`) et des invites prêtes à l'emploi pour interroger la documentation de manière fiable.
 
-Start with `public/llms.txt`, then one V213 fast index and one card. For impact/change use V214 topic records or exact method, see public/docs/ai/impact/README.md. Fall back to V212 indexes as needed. The local API and MCP are distributed separately; this static site does not host them.
+## Comment l'utiliser ?
 
-## Limitations
-12,638 indexed methods; 1,531 overlap documentary references. Neither is proof of functional coverage. V213 retrieval benchmark is not an end-to-end AI billing benchmark. V214 uses a previous reconstructed default-profile Roslyn index with 1,021 diagnostic errors; methods and relationships are not runtime coverage. V214 deployment is pending. Upstream MIT notice is retained; no new license is assigned to original documentation without owner approval.
+### Côté humain
+1. Consulter le site publié (GitHub Pages) et naviguer dans les rapports (`V214-REPORT.md`, `AUDIT.md`) et les index de méthodes.
+2. Pour une nouvelle installation, déployer d'abord les versions complètes **V212** et **V213**, car la V214 est un **overlay** (correctif), pas un site autonome.
+
+### Côté IA
+1. Suivre le guide « How to use with AI » et copier l'une des invites prêtes à l'emploi.
+2. Commencer par `public/llms.txt`, puis utiliser un index rapide V213 et une fiche ; pour les impacts et changements, consulter `public/docs/ai/impact/README.md`.
+
+## Limitations importantes
+
+- **12 638 méthodes indexées** et **1 531 références documentaires** en overlap : cela ne garantit pas une couverture fonctionnelle complète.
+- L'index Roslyn de la V214 contient **1 021 erreurs de diagnostic** ; les relations et méthodes ne reflètent pas une couverture d'exécution réelle.
+- Le déploiement de la V214 est encore en attente.
+- **API locale et MCP** ne sont **pas hébergés** par ce site statique ; ils sont distribués séparément.
+
+## Licence
+
+La notice MIT amont est conservée. Aucune nouvelle licence n'est attribuée à la documentation originale sans l'approbation du propriétaire.
